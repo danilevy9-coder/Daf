@@ -1,0 +1,18 @@
+question  | וניחזי זוזי
+answer    | לא צריכא דנקט
+tannaic   | נאמן דיין
+question  | וניחזי זכותא
+answer    | לא צריכא דקריע
+statement | אמר רב נחמן
+tannaic   | כדתניא
+tannaic   | אבא שאול
+question  | מאי בדוקי
+tannaic   | דתנן היתה
+ruling    | ואמר רב יהודה
+answer    | חדא להכשיר
+question  | הניחא
+answer    | דאבא שאול
+ruling    | אמר רבא הלכה
+tannaic   | מתני' כל
+question  | גמ' מאי
+answer    | אמר רב יהודה

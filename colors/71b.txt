@@ -1,0 +1,30 @@
+answer    | כאן להשיאו
+statement | אמר רב יוסף
+story     | זעירי
+question  | מאי דעתיך
+answer    | אטו כהני
+story     | עולא איקלע
+verse     | נשים בציון
+question  | וכי תימא
+verse     | השוכבים
+statement | ואמר רבי יוסי
+question  | ומגדף
+answer    | אלא אמר ר' אבהו
+story     | אמר ליה היכי
+statement | אמר רב שתיקותיה
+question  | איני
+answer    | לא בשתיקותא
+statement | אמר רב יהודה
+statement | אמר ר' יהושע
+statement | א"ר פפא סבא
+question  | עד היכן
+answer    | רב אמר עד נהר
+question  | לעיל בדיגלת
+answer    | רב אמר עד בגדא
+question  | והאמר רבי חייא
+answer    | אלא עד מושכני
+question  | לתחתית
+answer    | אמר רב שמואל
+question  | לעיל בפרת
+answer    | רב אמר עד אקרא
+story     | לייט

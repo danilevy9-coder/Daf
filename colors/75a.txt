@@ -1,0 +1,38 @@
+tannaic   | כל שאתה
+question  | מאי איכא בין תנא
+answer    | א"ר יוחנן
+verse     | בנים אשר
+tannaic   | רשב"ג אומר
+question  | מאי איכא בין ר'
+answer    | אמר עולא
+statement | דאמר מר
+statement | אמר רב חסדא
+question  | למעוטי מאי
+answer    | למעוטי אלמנת
+tannaic   | דתנן העיד
+question  | מאי טעמא הוי
+answer    | הוי ספק
+tannaic   | ודאן בודאן
+ruling    | אמר רב יהודה
+question  | כי אמריתה
+question  | ורמי
+statement | דאיתמר
+answer    | איפוך
+question  | תרתי
+answer    | צריכא דאי
+answer    | ואי בעית אימא לעולם
+question  | אי הכי היינו
+answer    | אלא מאי שתוקי שמשתקין אותו מדין
+question  | פשיטא השתא
+answer    | אלא מאי שתוקי שמשתקין אותו מנכסי
+question  | פשיטא מי
+answer    | לא צריכא
+answer    | ואי בעית אימא מאי
+question  | כמאן
+answer    | צריכא דאי
+tannaic   | צריכא תניא
+question  | מאי טעמא אמר
+answer    | אמר רב יוסף
+tannaic   | דתניא גר
+rejection | א"ל אביי
+answer    | אלא כי אתא

@@ -1,0 +1,8 @@
+story     | אין שואלין
+statement | אמר רבי אבין
+verse     | שבטי יה
+statement | אמר ר' חמא ברבי
+verse     | בעת ההיא
+statement | אמר רבה בר רב הונא
+statement | אמר רבי חלבו
+statement | אמר רבי חמא בר חנינא

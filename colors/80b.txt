@@ -1,0 +1,26 @@
+tannaic   | נקורים
+statement | א"ר יהושע
+question  | ודילמא
+statement | א"ר יוחנן
+tannaic   | מתני' לא
+question  | גמ' מ"ט
+answer    | תנא דבי
+question  | מנא הני
+answer    | א"ר יוחנן
+verse     | כי יסיתך
+question  | פשטיה
+answer    | אמר אביי
+question  | נימא מתני'
+tannaic   | דתניא כל
+answer    | אפילו תימא
+statement | ורבנן סברי
+verse     | מה יתאונן
+answer    | ואבא שאול
+answer    | ורבנן כי
+tannaic   | אבל אשה
+statement | אמר רב יהודה
+story     | הוה מעשה
+statement | אמר רב יוסף
+question  | נימא מסייע
+tannaic   | מוסרין
+answer    | תלמידי חכמים אין

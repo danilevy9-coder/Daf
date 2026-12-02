@@ -1,0 +1,45 @@
+answer    | מוקים לה
+question  | אלא מתניתא
+answer    | לא מאי
+statement | אמר רב יהודה
+question  | איני
+answer    | מאן דמתני
+statement | איכא דאמרי
+tannaic   | אין בודקין
+question  | מאי טעמא אי
+answer    | אי לאו
+tannaic   | ולא מן הדוכן
+question  | מאי טעמא דאמר
+answer    | דאמר מר
+tannaic   | ולא מסנהדרין
+question  | מאי טעמא דתני
+answer    | דתני רב יוסף
+statement | אמר מרימר
+question  | אימא
+answer    | אמר רב אחא
+question  | ודלמא
+answer    | אמר רב נחמן
+tannaic   | כל מי שהוחזקו
+question  | למימרא
+tannaic   | ורמינהו
+answer    | אמר אביי
+tannaic   | וגבאי
+question  | מאי טעמא כיון
+answer    | כיון
+story     | אושפזיכניה
+statement | אמר אביי
+story     | רבי זירא
+tannaic   | רבי יוסי אומר
+question  | מאי טעמא דייקי
+answer    | דייקי
+tannaic   | רבי חנינא בן
+statement | אמר רב יהודה אמר שמואל
+statement | אמר רב יוסף
+question  | וטעמא מאי
+answer    | אמר רב יהודה אמר רב כדי
+question  | והאיכא צלק
+answer    | לא דיתיב בעמון
+question  | והאיכא אוריה
+answer    | לא דיתיב בחת
+question  | והאיכא אתי
+statement | ועוד אמר

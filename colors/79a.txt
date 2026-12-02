@@ -1,0 +1,19 @@
+tannaic   | שניהם נותנים
+statement | גמ' וצריכא
+statement | איתמר קידשה
+question  | אימת
+answer    | לא צריכא
+question  | ושמואל מאי שנא ממקוה
+tannaic   | דתנן מקוה
+answer    | שאני התם
+question  | אדרבה
+answer    | התם תרתי
+question  | ושמואל מאי שנא מחבית
+tannaic   | דתניא היה
+question  | ורמינן
+answer    | ואמר רב חנינא
+tannaic   | דתניא כל
+answer    | אבל לרבנן
+question  | אדרבה
+answer    | התם תרתי
+question  | נימא כתנאי

@@ -1,0 +1,7 @@
+answer    | מחטא
+tannaic   | תניא רבי
+verse     | לי הכסף
+tannaic   | ר"ש בן אלעזר
+verse     | עונותיכם
+tannaic   | רבי נהוראי
+verse     | וקוי

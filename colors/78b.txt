@@ -1,0 +1,25 @@
+inquiry   | האי קרא
+answer    | אמר ליה אין וכתב
+verse     | ונר אלהים
+question  | והלא
+answer    | אלא נר
+verse     | והאלמנה
+question  | מכהן אין
+answer    | הכי קאמר
+tannaic   | תניא נמי
+statement | רבי יהודה לטעמיה
+tannaic   | ר' יוסי אומר
+ruling    | אמר רב המנונא
+story     | ומיום
+ruling    | אמר רב נחמן
+tannaic   | מתני' האומר
+question  | גמ' מאי
+answer    | לא מיבעיא קאמר
+tannaic   | רבי יהודה אומר נאמנים: כדתניא
+question  | אמר ליה רב נחמן
+answer    | בצריך
+question  | פשיטא
+answer    | מגו
+question  | ולרבי מאיר
+answer    | שנפלו
+tannaic   | מתני' מי

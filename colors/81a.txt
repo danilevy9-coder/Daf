@@ -1,0 +1,21 @@
+answer    | לאתרויי
+statement | אמר רב יהודה
+question  | נימא מסייע
+tannaic   | מוסרים
+answer    | תרי ואיהו
+story     | רב ורב יהודה
+statement | אמר רב מלקין על ייחוד
+statement | אמר רב אשי
+story     | מר זוטרא מלקי
+statement | אמר רב מלקין על לא
+verse     | אל בני
+story     | מר זוטרא מותיב
+statement | אמר רבה
+statement | אמר רב יוסף
+story     | רב ביבי
+question  | והא אמר
+answer    | שאני
+statement | אמר רב כהנא
+tannaic   | במתניתא
+statement | אמר אביי
+story     | אביי דייר

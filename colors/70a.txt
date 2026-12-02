@@ -1,0 +1,24 @@
+verse     | לא תאכל
+tannaic   | גירי וחרורי
+question  | מנלן אמר
+answer    | אמר רב חסדא
+tannaic   | ממזרי
+question  | מנלן דכתיב
+verse     | וישמע
+answer    | קסבר
+question  | הניחא
+answer    | אלא מהכא
+verse     | ואלה העולים
+statement | תל מלח
+statement | אמר רבי אבהו
+statement | איכא דאמרי
+statement | אמר רבה בר בר חנה
+statement | אמר רבה בר רב אדא
+verse     | בה' בגדו
+statement | ושמא תאמר ממון
+question  | מאי משמע
+answer    | אמר רב נחמן
+statement | ואמר רבה בר רב אדא
+tannaic   | ותנא על
+statement | ואמר שמואל
+story     | ההוא גברא

@@ -1,0 +1,30 @@
+statement | זונה משוי
+statement | אמר רב יהודה
+question  | ולילקי
+answer    | בשלא
+question  | מתיב רבא
+tannaic   | אלמנה וגרושה
+question  | מאי לאו
+answer    | לא שני
+question  | אי הכי
+answer    | ה"ק
+question  | והתניא גרושה
+answer    | מדרבנן
+statement | אמר אביי
+statement | רבא אמר
+statement | ומודה אביי
+statement | ומודה רבא
+statement | ושניהם
+tannaic   | רבי יהודה אומר בת
+tannaic   | תניא רבי יהודה
+question  | ורבי יהודה
+answer    | גר נמי
+tannaic   | ר' אליעזר בן
+tannaic   | תניא רבי שמעון
+verse     | וכל הטף
+question  | והלא
+answer    | ורבנן
+statement | וכולן
+verse     | אלמנה וגרושה
+statement | רבי יהודה סבר
+inquiry   | אמר ליה רב נחמן

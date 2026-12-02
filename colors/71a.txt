@@ -1,0 +1,25 @@
+statement | מטהר שבטים
+verse     | וישב מצרף
+statement | אמר רבי יהושע
+question  | מאי מגישי
+answer    | א"ר יצחק
+statement | גופא
+story     | בימי רבי בקשו
+story     | בימי רבי פנחס
+statement | א"ר יוחנן
+proof     | אמר אביי
+tannaic   | משפחת
+tannaic   | תאנא
+statement | אמר רב נחמן בר יצחק מסתברא כמאן דאמר פעם אחת בשבוע כדתניא
+tannaic   | כדתניא
+statement | אמר רבה בר בר
+statement | אמר רב נחמן בר יצחק מסתברא כמאן דאמר פעם אחת בשבוע דכתיב
+verse     | זה שמי
+story     | רבא
+statement | רבי אבינא
+tannaic   | ת"ר בראשונה
+tannaic   | תניא אמר
+statement | אמר רב יהודה
+statement | אמר שמואל
+question  | הא גופא
+answer    | אמר רב הונא

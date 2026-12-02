@@ -1,0 +1,27 @@
+story     | תיב שפיר
+story     | רבי חייא בר אשי
+tannaic   | דתניא אישה
+verse     | ולא ידע
+tannaic   | מתייחד אדם
+statement | אמר רב יהודה
+statement | כי אמרה
+question  | תנן
+tannaic   | מתייחד אדם עם אמו ועם
+answer    | אמר לך שמואל
+tannaic   | הא דתניא
+answer    | אלא תנאי
+tannaic   | דתניא אמר רבי מאיר
+story     | אמר רבי אבהו
+story     | אביי
+story     | רב חנן
+statement | אמר רבא
+tannaic   | הגדילו
+question  | וכמה
+answer    | אמר רב אדא
+statement | איכא
+statement | אמר רפרם
+question  | מאי טעמא
+answer    | יצר
+story     | רב אחא בר אבא
+statement | דאמר רב יהודה
+statement | דאמר שמואל

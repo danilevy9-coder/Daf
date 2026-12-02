@@ -1,0 +1,18 @@
+statement | הכל לשם
+tannaic   | מתני' לא
+question  | גמ' מאי
+tannaic   | והתניא
+answer    | אלא רווק
+tannaic   | ר' אלעזר אומר
+inquiry   | איבעיא
+answer    | תא שמע
+tannaic   | ר' יהודה אומר לא
+tannaic   | מתני' כל
+verse     | וקוי
+tannaic   | גמ' תנו
+question  | מאי טעמא
+answer    | לא משום
+tannaic   | תנו רבנן עשרה
+statement | דרש בר
+question  | מאי היא
+answer    | אמר רב יהודה

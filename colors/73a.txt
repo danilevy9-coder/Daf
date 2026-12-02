@@ -1,0 +1,30 @@
+answer    | חד לכהנים
+answer    | ורבי יהודה
+answer    | ואיבעית אימא ה"נ
+verse     | לא יבא
+answer    | ואיבעית אימא הני
+verse     | הקהל
+answer    | ולרבי יוסי
+tannaic   | אחד גר
+statement | מסייעא
+story     | דרש ר' זירא
+story     | דרש רבא
+ruling    | והילכתא
+tannaic   | אלו הן
+statement | אמר רבא דבר תורה שתוקי
+question  | מאי אמרת
+answer    | הוה ליה
+question  | ומה טעם אמרו שתוקי
+answer    | גזירה
+question  | אלא מעתה שתוקי
+answer    | כל כי
+question  | בת שתוקית
+answer    | אלא לא
+statement | ואמר רבא דבר תורה
+question  | ומה טעם אמרו אסופי
+answer    | שמא ישא
+question  | אלא מעתה אסופי
+answer    | כל הני
+question  | בת אסופי
+answer    | אלא לא שכיח ה"נ
+statement | אמר רבא בר רב הונא

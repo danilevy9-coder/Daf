@@ -1,0 +1,33 @@
+tannaic   | מתני' בת
+question  | גמ' מאי
+answer    | מהו דתימא
+tannaic   | ישראל שנשא חללה:
+question  | מנא הני
+answer    | אמר ר' יוחנן
+verse     | ולא יחלל
+question  | אלא מעתה
+answer    | מי כתיב
+question  | בת בנו
+answer    | כתיב לא
+question  | בת בתו
+answer    | אם כן
+tannaic   | חלל שנשא בת ישראל בתו
+question  | הא תנא
+answer    | איידי
+statement | מתניתין דלא
+tannaic   | דתניא רבי דוסתאי
+question  | מאי טעמיה
+answer    | אמר קרא
+tannaic   | תנו רבנן לא
+question  | מאי אם נפשך
+answer    | וכי תימא
+tannaic   | תנו רבנן איזו
+question  | מאי פסולים
+answer    | אמר רב יהודה
+question  | הרי אלמנה
+answer    | אמר רבה
+question  | מאי מוזכרת
+answer    | אמר רב יצחק
+tannaic   | ת"ר אלמנה
+statement | אמר מר
+question  | האי אלמנה

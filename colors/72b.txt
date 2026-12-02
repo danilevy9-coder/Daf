@@ -1,0 +1,22 @@
+story     | היום יושב
+verse     | וזרח
+verse     | צוה ה'
+statement | רב יהודה אמר כגון
+verse     | ויהי כהנבאי
+statement | רב ושמואל
+story     | כי הא
+statement | מאן דאמר לרעה
+verse     | ותבא אותי
+question  | תסתיים
+statement | דאמר רבי חייא
+answer    | לעולם אימא
+statement | אמר רב יהודה אמר שמואל זו
+story     | אמימר
+tannaic   | ת"ר ממזירי
+question  | בשלמא לרבי
+answer    | כדמתרגם
+ruling    | אמר רב יהודה אמר שמואל הלכה
+statement | אמר רב יוסף
+tannaic   | ת"ר גר
+question  | מ"ט דרבי יוסי
+answer    | חמשה

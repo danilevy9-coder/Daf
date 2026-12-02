@@ -1,0 +1,22 @@
+question  | הרי גופין
+answer    | אלא שבא
+question  | היכי דמי
+answer    | אי דלא
+question  | אלא דאתרו
+tannaic   | והתנן נזיר
+answer    | לא צריכא
+question  | אלמנה וגרושה
+answer    | אמר רבא האי
+question  | אלא זונה
+answer    | אמר רב חנא
+tannaic   | תני תנא
+answer    | אמר ליה דאמר
+tannaic   | דתניא רבי שמעון
+question  | דאי רבנן
+answer    | אפי' תימא
+answer    | איכא דאמרי
+inquiry   | אמר ליה רב פפא
+answer    | אמר ליה אין
+proof     | אמר רבא מנא
+tannaic   | דתניא לא
+statement | אמר רב אשי

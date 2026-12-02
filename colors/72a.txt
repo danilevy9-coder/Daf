@@ -1,0 +1,29 @@
+story     | והאידנא
+question  | אמר ליה אביי
+answer    | אמר ליה מאי
+statement | אמר רב פפא כמחלוקת
+statement | אמר רמי
+tannaic   | תניא נמי
+statement | אמר רב פפא והאידנא
+question  | מאי חביל
+answer    | אמר רב פפא זו
+story     | ההוא גברא
+statement | אמר אביי אמר
+question  | והיכא
+answer    | אמר ר' יוחנן מאיהי
+question  | והא אמר
+answer    | אמר אביי רצועה
+statement | אמר רב איקא
+story     | א"ל אביי
+statement | ופליגא
+verse     | וינחם
+question  | מאי חברותיה
+answer    | אמר שמואל כרך
+question  | קסלקא
+answer    | אלא מושכי
+verse     | ותלת
+statement | אמר רבי יוחנן זו
+verse     | וארו
+tannaic   | תני רב יוסף
+story     | ר' אמי
+story     | כי הוה ניחא

@@ -1,0 +1,24 @@
+answer    | ופוטרים
+question  | מאי דרשי
+answer    | לא תהיה
+statement | ורבי עקיבא
+statement | ויש אומרים
+question  | מאן יש
+answer    | אמר רב אידי
+tannaic   | דתניא מצת
+question  | ואלא הכי
+answer    | לפי שאין בקיאין בתורת
+statement | אמר רב נחמן
+question  | מאי קא
+answer    | ניתני חדא מעשה שהיה כך היה ורבא
+statement | ורבא אמר
+question  | איסורא
+answer    | ניתני חדא מעשה שהיה כך היה: מתני'
+tannaic   | מתני' הנושא
+question  | גמ' מאי שנא
+answer    | בדקו נשי
+question  | ואיהי
+answer    | בדידיה
+statement | רב אדא
+tannaic   | במתניתא
+question  | בשלמא

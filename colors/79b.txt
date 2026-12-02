@@ -1,0 +1,17 @@
+tannaic   | מי מוציא
+question  | נימא רב
+answer    | אמר לך רב
+answer    | ושמואל אמר
+question  | נימא כהני
+tannaic   | תנא חדא
+question  | מאי לאו
+answer    | לא אידי
+question  | ונימא
+rejection | ותסברא
+story     | הא רב יוסף
+statement | אמר ליה מר זוטרא
+ruling    | והילכתא כוותיה דרב:
+tannaic   | מתני' מי
+statement | גמ' אמר רבה
+tannaic   | תנו רבנן
+statement | אמר ריש

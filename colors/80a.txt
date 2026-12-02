@@ -1,0 +1,14 @@
+statement | לא שנו
+statement | ורבי יוחנן אמר
+statement | ואזדא
+statement | מלקין על החזקות כרב
+statement | סוקלין ושורפין על החזקות כדרבה
+story     | א"ר שמעון בן פזי
+statement | ואין שורפין תרומה על החזקות דאמר
+tannaic   | דתנן תינוק
+question  | והוינן
+answer    | קסבר
+statement | אר"ל
+question  | אלא איזו
+answer    | כדתנן
+tannaic   | תניא כותיה

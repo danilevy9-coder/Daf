@@ -1,0 +1,35 @@
+verse     | דברי ריבות
+question  | אלא ארץ
+answer    | דכתיב
+verse     | לכן הנה
+question  | מאי איריא
+answer    | מסייע
+statement | דאמר ר' אלעזר
+statement | איתמר אביי
+answer    | איבעית
+question  | בשלמא למאן דאמר עלו היינו דאמר
+statement | דאמר רב יהודה
+question  | אלא למ"ד העלום מידע
+answer    | נהי דידעי
+question  | בשלמא למאן דאמר עלו היינו דכתיב
+verse     | ואקבצם
+question  | אלא למאן דאמר העלום הא
+answer    | נהי דאיזהור
+tannaic   | כהני לויי
+question  | מנלן דסליקו
+verse     | וישבו
+tannaic   | חללי גירי
+question  | חללי מנלן
+tannaic   | דתניא
+question  | ולמאן דאמר
+answer    | שאני התם
+question  | ואלא מאי
+answer    | דמעיקרא
+answer    | ואיבעית
+question  | אי הכי מאי
+answer    | דמעיקרא ליכא
+question  | והכתיב
+answer    | הכי קאמר
+verse     | וכל זר
+verse     | ובת כהן
+statement | ואמר מר
