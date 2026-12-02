@@ -1,0 +1,14 @@
+tannaic   | כל מצוה שנצטוו
+question  | השמטת כספים חובת
+answer    | לא נצרכא
+tannaic   | דתניא רבי אומר
+question  | שילוח עבדים חובת
+answer    | סד"א הואיל
+tannaic   | תנן התם
+question  | מאי הלכה
+answer    | אמר רב יהודה אמר שמואל הלכתא
+answer    | עולא אמר רבי יוחנן
+proof     | א"ל עולא לרב יהודה
+tannaic   | דתנן ספק ערלה
+tannaic   | תנן כרם
+proof     | אלא לדידך

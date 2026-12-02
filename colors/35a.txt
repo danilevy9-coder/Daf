@@ -1,0 +1,20 @@
+question  | ולרבי יוחנן בן ברוקא דאמר
+answer    | משום דהוה ת"ת
+question  | ולרבי יוחנן בן ברוקא נמי
+answer    | צריכי דאי
+question  | הניחא למ"ד
+answer    | אמר רבא פפונאי
+verse     | והיה לך לאות
+answer    | הוקשה כל
+question  | הניחא למ"ד תפילין
+answer    | מאן שמעת
+question  | ולר' יהודה
+answer    | משום דהואי
+tannaic   | וכל מצות לא
+question  | מנהני מילי
+answer    | אמר רב יהודה אמר רב וכן
+verse     | איש או אשה כי יעשו
+answer    | השוה הכתוב אשה לאיש לכל עונשים
+tannaic   | דבי רבי אליעזר
+tannaic   | דבי חזקיה
+statement | וצריכא דאי

@@ -1,0 +1,19 @@
+tannaic   | במה דברים אמורים
+proof     | מסייע ליה לשמואל
+statement | דאמר שמואל
+proof     | אמר רב אחא בריה דרב איקא תדע שאילו
+rejection | א"ל מי דמי
+proof     | איכא דאמרי
+rejection | מי דמי התם גופים
+tannaic   | וזוקקים את הנכסים
+statement | אמר עולא מנין
+verse     | ואמרה האשה
+tannaic   | ותנן על מה
+question  | האי ארוסה
+tannaic   | והתנן ארוסה
+question  | מ"ט תחת
+answer    | אלא דקני לה
+question  | מי בדקי
+answer    | אלא ע"י גלגול
+question  | אשכחן סוטה
+answer    | תנא דבי רבי

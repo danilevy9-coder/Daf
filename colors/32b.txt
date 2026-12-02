@@ -1,0 +1,18 @@
+answer    | הכא תורה דיליה
+verse     | ובתורתו יהגה
+question  | איני והא רבא
+answer    | אפ"ה הידור
+statement | אמר רב אשי אפילו למ"ד הרב
+question  | מיתיבי מעשה
+story     | מעשה ברבי אליעזר
+answer    | אלא אי איתמר
+verse     | שום תשים
+tannaic   | ת"ר מפני שיבה
+question  | רבי יוסי הגלילי היינו
+answer    | איכא בינייהו
+question  | מ"ט דרבי יוסי
+answer    | אמר לך אי ס"ד
+question  | ות"ק
+answer    | משום דבעי
+question  | ותנא קמא מ"ט
+answer    | אי ס"ד כדקאמר רבי

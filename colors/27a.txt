@@ -1,0 +1,23 @@
+story     | נתון לו ליהושע
+proof     | ש"מ בעינן צבורים
+rejection | שאני התם כי
+proof     | ת"ש דאמר רבא בר יצחק
+statement | אמר רב שני שטרות
+statement | ורב חייא בר אבין
+tannaic   | כאותה ששנינו
+proof     | שמע מינה לא
+rejection | שאני שטר
+question  | והא עלה קתני
+answer    | ש"מ:
+inquiry   | איבעיא להו מי
+proof     | ת"ש דקתני
+rejection | ולטעמיך
+ruling    | והלכתא צבורים
+inquiry   | איבעיא להו שדה במכר
+proof     | ת"ש עישור שאני עתיד למוד נתון ליהושע
+answer    | ש"מ
+inquiry   | איבעיא להו שדה לאחד
+proof     | ת"ש עישור שאני עתיד למוד נתון לעקיבא
+rejection | ואי בעית אימא שאני
+statement | אמר רבא לא שנו
+tannaic   | תניא כוותיה

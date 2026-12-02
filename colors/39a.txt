@@ -1,0 +1,26 @@
+proof     | ניתני או זה
+rejection | האמר ליה שמואל
+story     | מר בריה דרבנא
+story     | אמר ליה לוי
+statement | אמרי חריפי
+story     | שלחה רב יהודה
+question  | ואינהו כמאן
+tannaic   | כי הא דתניא
+question  | ולא והאנן תנן
+answer    | תני חדש
+statement | אמר רבי אסי אמר ר' יוחנן ערלה
+question  | א"ל ר' זירא
+tannaic   | והתניא ספק
+answer    | אישתומם
+statement | אמר רבי אסי אמר רבי יוחנן לוקין
+question  | אמר ליה רבי אלעזר
+answer    | לא קשיא כאן בכלאי הכרם כאן בהרכבת
+statement | דאמר שמואל
+question  | ואלא הכתיב
+answer    | ההוא למעוטי
+story     | רב חנן ורב ענן
+story     | רב יוסף מערב
+question  | א"ל אביי והאנן
+answer    | א"ל לא קשיא
+statement | הדר אמר רב יוסף
+question  | אמר ליה אביי בשלמא

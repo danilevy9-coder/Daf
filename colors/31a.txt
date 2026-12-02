@@ -1,0 +1,19 @@
+tannaic   | שמשדלתו בדברים
+tannaic   | תני תנא קמיה
+statement | אמר ר' יצחק כל
+verse     | כה אמר ה' השמים
+statement | אמר רבי יהושע בן לוי אסור
+verse     | מלא כל הארץ
+story     | רב הונא בריה
+story     | שאל בן אלמנה
+statement | דרש עולא רבה
+verse     | יודוך ה'
+statement | מאמר פיך לא
+statement | רבא אמר מהכא
+story     | בעו מיניה מרב עולא
+statement | אמר רב יהודה אמר שמואל שאלו
+story     | נכנסו חכמי
+statement | וא"ר חנינא ומה
+story     | אמר רב יוסף מריש
+story     | כי אתא רב דימי
+tannaic   | תני אבימי

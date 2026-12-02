@@ -1,0 +1,31 @@
+statement | אין תלמיד חכם
+question  | מיתיבי ר' שמעון
+tannaic   | ר' שמעון בן אלעזר אומר
+question  | ואי אמרת
+answer    | לא לעולם
+statement | אמר ר' אלעזר כל
+verse     | וטוב לא יהיה
+statement | מורא זו
+question  | ואימא מוראת
+answer    | ר' אלעזר פני
+inquiry   | איבעיא להו בנו והוא רבו מהו לעמוד
+proof     | ת"ש דאמר ליה שמואל
+rejection | שאני רב יחזקאל
+question  | אלא מאי קאמר
+answer    | הכי קאמר ליה
+inquiry   | איבעיא להו בנו והוא רבו מהו שיעמוד
+proof     | ת"ש דאמר ר' יהושע
+rejection | ה"ק אני
+inquiry   | איבעיא להו רכוב
+proof     | אמר אביי ת"ש
+tannaic   | טמא יושב
+statement | ואמר רב נחמן בר כהן
+inquiry   | איבעיא להו מהו לעמוד
+answer    | ר' חלקיה
+story     | ר' אלעי ור' יעקב
+statement | לייט עלה
+verse     | והביטו אחרי משה עד בואו האהלה ר'
+statement | ר' אמי ור' יצחק
+statement | א"ר אבדימי
+tannaic   | כל מצות עשה
+tannaic   | ת"ר איזוהי

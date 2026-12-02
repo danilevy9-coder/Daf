@@ -22,7 +22,7 @@ To add more dapim: `python3 build/make.py public 2 82` (needs `fonttools`).
 
 ## Colour coding
 
-`colors/<page>.txt` marks each passage of the Gemara as a question, answer, tannaic source and so on. See `colors/README.md`. Done for 9a–15b (first pass, needs review).
+`colors/<page>.txt` marks each passage of the Gemara as a question, answer, tannaic source and so on. See `colors/README.md`. Done for perek 1, 2a–41a (first pass, needs review).
 
 ## Offline
 

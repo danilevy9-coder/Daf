@@ -1,0 +1,20 @@
+tannaic   | ותפילין ואיזוהי
+question  | וכללא הוא
+answer    | אמר רבי יוחנן אין למדין
+tannaic   | דתנן בכל מערבין
+question  | ותו ליכא
+answer    | אלא אין למדין
+tannaic   | ומצות עשה שהזמן גרמא נשים פטורות: מנלן
+question  | מנלן גמר
+answer    | גמר מתפילין
+question  | ותפילין גמר
+answer    | גמר לה מתלמוד
+question  | ונקיש תפילין
+answer    | תפילין לתלמוד
+question  | ונקיש מזוזה
+answer    | לא סלקא דעתך
+verse     | למען ירבו
+answer    | גברי בעי
+question  | והרי סוכה
+answer    | אמר אביי איצטריך
+answer    | ורבא אמר

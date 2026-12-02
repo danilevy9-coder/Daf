@@ -1,0 +1,11 @@
+tannaic   | כתנאי ומעוך
+tannaic   | מתני' בהמה גסה
+statement | גמ' דרש רב
+question  | אשכחינהו שמואל
+answer    | אמר הדר ביה
+tannaic   | דתניא וחכ"א
+question  | מתקיף לה רב יוסף
+answer    | אמר ליה אביי
+answer    | רבי זירא אמר
+question  | שמעת מינה
+answer    | הכא במאי עסקינן

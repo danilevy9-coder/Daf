@@ -1,0 +1,15 @@
+answer    | שלא ניתנה להתבע
+question  | אשכחן בודאי
+answer    | תניא רשב"י
+question  | עד היכן
+answer    | אמר רב יהודה אמר רב דא"ל
+question  | ההוא שמותי
+tannaic   | דתניא הקורא
+answer    | אלא אמר רבא הישבע
+question  | האי טענתא
+answer    | רבא לטעמיה
+question  | אי הכי היינו
+answer    | מהו דתימא
+tannaic   | מתני' כל הנעשה
+question  | גמ' חליפין
+answer    | אמר רב יהודה הכי

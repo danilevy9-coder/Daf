@@ -1,0 +1,36 @@
+inquiry   | משל מי
+answer    | רב יהודה אמר משל
+ruling    | אורו ליה רבנן
+question  | מיתיבי נאמר
+tannaic   | נאמר כבד את
+answer    | ואי אמרת משל אב מאי נפקא ליה מיניה לביטול
+question  | ת"ש ב' אחים
+tannaic   | ב' אחים שני
+question  | ואי אמרת משל בן
+answer    | לא צריכא להעדפה
+question  | אי הכי היינו
+answer    | אפילו הכי
+question  | ת"ש שאלו
+tannaic   | שאלו את ר"א
+question  | ואי אמרת משל אב מאי נפקא לי'
+answer    | בראוי ליורשו
+story     | וכי הא דרבה בר רב הונא
+question  | ודלמא רתח
+answer    | דמחיל ליה
+question  | והא קעבר
+answer    | דעבד ליה בפומבייני
+question  | ודילמא משום
+answer    | דעבד ליה בשעת
+story     | מתני ליה רב יחזקאל
+tannaic   | הנשרפים בנסקלים
+story     | אמר ליה רב יהודה בריה
+answer    | א"ל התם רבנן
+statement | א"ל שמואל לרב יהודה
+tannaic   | דתניא הרי
+answer    | אלא אומר לו אבא מקרא
+tannaic   | אלעזר בן מתיא
+ruling    | אמר רב מתנה הלכה
+statement | א"ר יצחק בר שילא
+statement | ורב יוסף אמר אפי'
+verse     | ויי' הולך
+question  | אמר רבא הכי השתא

@@ -1,0 +1,26 @@
+statement | כל היכא דליכא
+statement | כי פליגי היכא
+tannaic   | ת"ר לפדות את בנו ולעלות
+question  | בשלמא לר' יהודה
+answer    | דאמר קרא כל בכור בניך תפדה והדר
+tannaic   | ת"ר מנין שאם
+question  | פשיטא
+answer    | מהו דתימא
+tannaic   | ללמדו תורה: מנלן
+question  | מנלן דכתיב ולמדתם
+statement | והיכא דלא אגמריה
+question  | איהי מנלן
+answer    | דכתיב ולימדתם ולמדתם כל שמצווה
+question  | ואיהי מנלן
+answer    | דכתיב ולימדתם ולמדתם כל שאחרים
+question  | ומנין שאין
+answer    | דאמר קרא ולמדתם
+tannaic   | ת"ר הוא ללמוד
+story     | כי הא דרב יעקב
+tannaic   | ת"ר ללמוד תורה ולישא
+statement | אמר רב יהודה אמר שמואל
+answer    | ולא פליגי
+story     | משתבח ליה
+statement | רב הונא לטעמיה
+tannaic   | וכן תנא דבי
+statement | אמר רב חסדא האי

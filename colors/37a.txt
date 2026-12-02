@@ -1,0 +1,11 @@
+tannaic   | חוץ מן הערלה וכלאים
+question  | גמ' מאי תלויה
+answer    | אמר רב יהודה ה"ק
+question  | מנה"מ
+tannaic   | דת"ר אלה
+tannaic   | חוץ מן הערלה והכלאים:
+inquiry   | איבעיא להו
+proof     | ת"ש דאמר אביי
+tannaic   | דתניא ללמדך
+proof     | מדאמר אביי
+question  | מכדי רבי ישמעאל

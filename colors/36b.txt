@@ -1,0 +1,13 @@
+statement | והקריבו זו קבלת
+tannaic   | והזאות
+question  | הזאה דהיכא
+answer    | אלא הזאה דבן
+tannaic   | חוץ ממנחת
+story     | א"ל רבי אליעזר לרבי יאשיה
+question  | מנין למנחת
+question  | מנלן בגופה
+answer    | אלא תנופה
+answer    | אתיא יד יד
+question  | אשכחן סוטה
+answer    | אתיא כף
+tannaic   | מתני' כל מצוה

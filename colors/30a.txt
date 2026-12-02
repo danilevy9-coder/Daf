@@ -1,0 +1,25 @@
+statement | הוה אמינא לשטן
+story     | א"ל רבא לר' נתן
+tannaic   | כתנאי חנוך
+question  | עד היכן חייב
+answer    | אמר רב יהודה אמר שמואל כגון
+question  | מיתיבי למדו
+tannaic   | למדו מקרא
+answer    | כזבולון בן דן ולא
+question  | ואבי אביו מי
+tannaic   | והתניא ולמדתם
+answer    | הוא דאמר כי
+tannaic   | דתניא ולמדתם
+statement | אמר ריב"ל כל
+verse     | והודעתם לבניך ולבני בניך וסמיך
+story     | רבי חייא בר אבא אשכחיה
+statement | אמר רב ספרא
+question  | מי יודע
+answer    | לא צריכא ליומי
+statement | לפיכך נקראו
+inquiry   | בעי רב יוסף וא"ו
+answer    | א"ל ניתי
+inquiry   | בעי רב יוסף והתגלח
+answer    | א"ל אביי פסוקי
+tannaic   | תנו רבנן חמשת
+tannaic   | תנו רבנן ושננתם

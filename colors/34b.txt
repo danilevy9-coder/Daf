@@ -1,0 +1,18 @@
+answer    | איצטריך סד"א נילף חמשה
+question  | והרי ראיה
+answer    | איצטריך סד"א נילף ראיה
+question  | ואדילפינן
+answer    | אמר אביי אשה
+question  | אלמנה מאי
+answer    | בשרויה
+question  | ונילף מהקהל
+answer    | משום דהוה מצה
+question  | אי הכי תפילין
+answer    | צריכי דאי
+question  | אי הכי מצה
+answer    | אלא ניכתוב רחמנא
+question  | הניחא למאן
+question  | ותו מצות עשה
+answer    | דיליף ממורא
+question  | ונילף מתלמוד
+answer    | משום דהוה ליה תלמוד

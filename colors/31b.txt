@@ -1,0 +1,18 @@
+tannaic   | ומביאו לחיי
+statement | אמר רבי אבהו כגון
+story     | חמשה בני סמכי
+story     | אמר ליה רב יעקב בר אבוה
+answer    | א"ל מאמך
+story     | רבי טרפון הוה
+story     | רב יוסף כי הוה
+statement | אמר רבי יוחנן אשרי
+question  | איני והאמר אביי
+story     | רב אסי הוה
+tannaic   | ת"ר מכבדו בחייו
+statement | והני מילי תוך
+tannaic   | תנו רבנן חכם משנה
+question  | אבוה דמאן
+answer    | אלא אמר רבא שם
+story     | כי הא דמר בר רב אשי
+tannaic   | ת"ר איזהו מורא
+inquiry   | איבעיא להו

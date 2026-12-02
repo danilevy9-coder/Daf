@@ -1,0 +1,22 @@
+question  | ביאה ומושב כתיב
+answer    | ה"ק ללמד
+question  | אי הכי אמר
+answer    | חדא ועוד
+question  | במאי קמיפלגי
+answer    | בקירבו נסכים
+statement | אמר אביי האי תנא
+tannaic   | דתנא דבי ר' ישמעאל
+question  | ואידך משום
+answer    | ואידך צריכי
+question  | ואידך נכתוב
+answer    | ואידך אי כתב
+question  | והשתא דאמרת
+answer    | איצטריך ס"ד אמינא הואיל ובענינא דמועדות
+question  | מושב דכתב רחמנא גבי חלב
+answer    | איצטריך סד"א הואיל ובענינא דקרבנות
+question  | מושב דכתב רחמנא גבי מצה
+answer    | איצטריך סד"א הואיל וכתיב
+question  | ביאה דכתב
+answer    | ההוא מיבעי
+question  | בשלמא למ"ד
+verse     | ויאכלו מעבור

@@ -1,0 +1,27 @@
+answer    | אחת היא
+answer    | אביי אמר היינו
+question  | ואי סבירא לן
+answer    | אי לאו ג"ש
+question  | השתא נמי
+answer    | ואי משום ג"ש
+tannaic   | לכדתניא לא יקרחו
+answer    | א"כ נכתוב קרא
+answer    | רבא אמר היינו
+question  | ורבא מאי טעמא
+answer    | קרח קרחה
+question  | ואביי מאי
+answer    | אמר לך תפילין
+question  | ובין לאביי
+answer    | האי מיבעי לכדתניא
+tannaic   | לכדתניא בנים
+question  | מאי ואומר
+answer    | וכי תימא
+tannaic   | מתני' הסמיכות
+verse     | דבר אל בני ישראל וסמך
+answer    | בני ישראל סומכים
+tannaic   | תנופות
+verse     | דבר אל בני ישראל והניף
+answer    | בני ישראל מניפין
+tannaic   | הגשות
+verse     | וזאת תורת המנחה
+answer    | בני אהרן ולא בנות אהרן: קמיצות

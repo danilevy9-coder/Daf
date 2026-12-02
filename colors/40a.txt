@@ -1,0 +1,33 @@
+story     | נושאי קיסר
+tannaic   | דתנינא כל הבא
+verse     | גבורי כח
+story     | ר' צדוק תבעתיה
+story     | רב כהנא הוה
+question  | רמי ליה רבא
+tannaic   | תנן אלו דברים
+verse     | למען יאריכון
+question  | בשילוח הקן נמי
+answer    | תנא ושייר תני
+question  | תני תנא אלו
+answer    | אמר רבא רב אידי
+tannaic   | הזכות יש לה
+question  | ואלא מה אני מקיים ויאכלו
+answer    | עבירה שעושה
+tannaic   | מחשבה טובה
+question  | מאי ולחושבי
+answer    | אמר רב אסי
+tannaic   | מחשבה רעה
+question  | ואלא מה אני מקים הנני
+answer    | מחשבה שעושה
+question  | ואלא הא דכתיב
+answer    | אמר רב אחא בר יעקב
+answer    | עולא אמר כדרב
+statement | אמר רבי אבהו משום
+statement | אמר רבי אלעאי
+question  | איני והתניא
+tannaic   | והתניא כל
+answer    | לא קשיא הא דמצי
+tannaic   | תנן התם אין
+question  | מאי אין מקיפין
+answer    | אמר מר זוטרא
+tannaic   | ת"ר לעולם

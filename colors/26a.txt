@@ -1,0 +1,29 @@
+answer    | אי נמי בחבילי
+tannaic   | מתני' נכסים
+question  | גמ' בכסף מנלן
+answer    | אמר חזקיה אמר קרא שדות
+question  | ואימא עד דאיכא
+answer    | אי כתיב יקנו
+statement | אמר רב לא שנו
+story     | כי הא דרב אידי
+tannaic   | ובשטר: מנלן
+question  | מנלן אילימא
+answer    | אלא מהכא
+statement | אמר שמואל לא שנו
+question  | מתיב רב המנונא
+tannaic   | בשטר כיצד
+answer    | הוא מותיב לה
+answer    | רב אשי אמר במתנה
+tannaic   | ובחזקה: מנלן
+answer    | אמר חזקיה אמר קרא ושבו
+tannaic   | דבי ר' ישמעאל
+tannaic   | ושאין להם
+question  | מנלן דכתיב
+answer    | דכתיב וכי תמכרו
+question  | ולר' יוחנן
+answer    | תנא תקנתא
+tannaic   | נכסים שאין להם אחריות: מנהני
+answer    | אמר חזקיה דאמר
+inquiry   | איבעיא להו בעינן
+proof     | אמר רב יוסף תא
+tannaic   | ר' עקיבא אומר

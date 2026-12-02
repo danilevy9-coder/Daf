@@ -1,0 +1,12 @@
+answer    | כיון שזכה זה נתחייב
+proof     | דיקא נמי
+question  | ולמאי דסליק
+answer    | ה"ק פירות נמי
+question  | הניחא לרב ששת
+answer    | ה"ק יש דמים
+question  | מ"ט
+answer    | סבר לה כר' יוחנן
+question  | ולר"ל דאמר
+answer    | על כרחך
+tannaic   | מתני' רשות
+tannaic   | גמ' ת"ר כיצד

@@ -1,0 +1,33 @@
+verse     | אמור לחכמה
+question  | מאי את אויבים
+answer    | אמר רבי חייא בר אבא אפי'
+tannaic   | ת"ר ושמתם
+tannaic   | ת"ר קשה יצר
+statement | אמר רב יצחק
+statement | ואמר ר"ש בן לוי
+tannaic   | תנא דבי ר' ישמעאל
+tannaic   | להשיאו אשה
+question  | מנלן דכתיב קחו
+answer    | דכתיב קחו
+question  | בשלמא בנו
+answer    | הכי קאמר
+tannaic   | ללמדו אומנות
+question  | מנלן אמר חזקיה
+answer    | אמר חזקיה
+tannaic   | ויש אומרים
+question  | מאי טעמא חיותיה
+answer    | חיותיה הוא
+tannaic   | רבי יהודה אומר כל
+question  | ליסטות ס"ד
+answer    | אלא כאילו
+question  | מאי בינייהו
+answer    | איכא בינייהו
+tannaic   | כל מצות האב
+question  | מאי כל מצות האב על הבן אילימא
+tannaic   | והתניא האב חייב
+answer    | אמר רב יהודה הכי
+tannaic   | דת"ר איש אין
+statement | אמר רב אידי בר אבין
+tannaic   | ת"ר נאמר כבד
+tannaic   | ת"ר שלשה שותפין
+tannaic   | תניא רבי אומר

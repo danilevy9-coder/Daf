@@ -1,0 +1,28 @@
+statement | יתרת וחתכה
+statement | אמר רב הונא והוא
+story     | סבי דנזוניא
+tannaic   | דתנן עשרים
+tannaic   | ותני עלה
+question  | אמר מר רבי אומר
+answer    | אלא לאו סירוס
+question  | ורבי לשון לא
+tannaic   | הרי מי שהיה
+question  | מאי לאו על לשונו
+answer    | לא על שפתיו
+question  | על שפתיו פשיטא
+answer    | מהו דתימא
+question  | והתניא על לשונו
+answer    | אלא רבי אומר סירוס
+question  | ומאי אף
+answer    | אקמייתא
+question  | אי הכי נקדמה
+answer    | תנא שמעה
+statement | אמר עולא הכל
+question  | ורבנן נמי נדמייה
+answer    | טהרה מטהרה
+question  | ורבי נדמייה
+answer    | וכבס בגדיו הפסיק
+question  | וסבר רבי לענין
+statement | והאמר רבין
+answer    | נהי דביאת
+statement | דאמר רבי זירא

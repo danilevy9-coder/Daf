@@ -1,0 +1,33 @@
+tannaic   | עד שימשוך ויחזיק
+question  | אמאי ה"נ
+answer    | אטו הדיוט
+tannaic   | מתני' כל מצות
+question  | גמ' מאי כל
+tannaic   | והתניא איש
+answer    | אמר רב יהודה ה"ק
+tannaic   | דת"ר האב חייב
+question  | ליסטות ס"ד
+answer    | אלא כאילו
+tannaic   | למולו מנלן
+question  | מנלן דכתיב וימל
+verse     | וימל אברהם
+statement | והיכא דלא מהליה אבוה
+verse     | המול לכם
+statement | והיכא דלא מהליה בי
+verse     | וערל זכר
+question  | איהי מנלן
+verse     | כאשר צוה אותו
+answer    | אותו ולא אותה
+question  | אשכחן מיד
+answer    | תנא דבי ר' ישמעאל
+tannaic   | לפדותו: מנלן
+verse     | כל בכור בניך תפדה והיכא
+statement | והיכא דלא פרקיה
+question  | ואיהי מנלן דלא מיפקדה
+answer    | דכתיב תיפדה
+question  | ואיהי מנלן דלא מיחייבא
+answer    | דכתיב תפדה תיפדה
+question  | ומנין שאין
+answer    | דאמר קרא כל בכור
+tannaic   | תנו רבנן הוא לפדות
+statement | אמר רבי ירמיה

@@ -1,0 +1,29 @@
+answer    | ארבע על ארבע
+tannaic   | מתני' כל העושה
+question  | גמ' ורמינהי
+tannaic   | אלו דברים
+answer    | אמר רב יהודה הכי
+question  | מכלל דהנך
+answer    | אמר רב שמעיה
+question  | ורמינהו כל
+answer    | אמר אביי מתניתין
+answer    | רבא אמר הא מני
+tannaic   | דתניא רבי יעקב
+question  | ודלמא לאו
+answer    | ר' יעקב מעשה
+question  | ודלמא מהרהר בעבירה
+answer    | מחשבה רעה
+question  | ודלמא מהרהר בעבודת
+answer    | איהו נמי הכי
+question  | והא א"ר אלעזר
+answer    | התם בהליכתן
+question  | והא אמר רבי אלעזר שלוחי
+answer    | סולם רעוע
+verse     | ויאמר שמואל
+statement | אמר רב יוסף אילמלי
+question  | ואחר מאי
+answer    | איכא דאמרי
+question  | רמי רב טובי
+tannaic   | ישב ולא עבר
+answer    | אמר ליה התם
+story     | כי הא דרבי חנינא

@@ -1,0 +1,33 @@
+statement | איש דבר מצות
+tannaic   | חוץ מבל תקיף
+question  | בשלמא בל תטמא
+verse     | אמור אל הכהנים
+answer    | בני אהרן ולא
+question  | אלא בל תקיף
+answer    | דכתיב לא תקיפו
+verse     | לא תקיפו פאת ראשכם ולא תשחית את פאת זקנך כל
+answer    | כל שישנו
+question  | ומנלן דלא
+answer    | איבעית אימא סברא
+answer    | ואיבעית אימא קרא
+question  | ולא והתניא
+tannaic   | זקן אשה
+question  | מאי לאו להשחתה
+answer    | אמר אביי להשחתה
+question  | ואי סבירא לן
+answer    | אי לאו ג"ש
+question  | השתא נמי
+answer    | ואי משום ג"ש
+tannaic   | לכדתניא לא יגלחו
+answer    | א"כ ניכתוב
+question  | ואלא הא דתניא
+answer    | אמר מר זוטרא לטומאת
+question  | טומאת נגעים
+answer    | אלא אמר מר זוטרא לטהרת
+question  | טהרת נגעים נמי
+answer    | איצטריך סד"א
+tannaic   | איסי תני
+question  | מ"ט דאיסי
+answer    | דדריש הכי
+question  | ואימא בנים
+answer    | קסבר איסי

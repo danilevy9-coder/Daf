@@ -1,0 +1,29 @@
+answer    | מפני שיבה תקום והדרת תקום
+question  | אמר מר יכול יהדרנו
+question  | וקימה לית
+answer    | אלא אקיש
+statement | מכאן אמרו
+question  | ולא והתנן
+tannaic   | כל בעלי אומניות
+answer    | א"ר יוחנן מפניהם
+statement | אמר רבי יוסי בר אבין
+question  | ודלמא שאני
+question  | אמר מר יכול יעמוד מפניו מבית
+story     | והא ר' חייא
+question  | טעמא דבהן
+answer    | לא קשיא הא בבתי
+proof     | ה"נ מסתברא
+rejection | דילמא לאונסיה
+tannaic   | יכול יעצים
+question  | אטו ברשיעי
+answer    | אלא יכול יעצים
+tannaic   | תנא איזוהי
+statement | אמר אביי לא אמרן
+story     | אביי מכי
+tannaic   | ר' שמעון בן אלעזר אומר מנין
+statement | אמר אביי נקטינן
+story     | רבינא הוה יתיב
+tannaic   | איסי בן יהודה אומר
+ruling    | אמר ר' יוחנן הלכה
+story     | ר' יוחנן הוה קאי
+statement | א"ר אייבו

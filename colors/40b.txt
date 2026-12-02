@@ -1,0 +1,15 @@
+tannaic   | יראה אדם עצמו
+question  | וניהוי כמחצה
+answer    | אמר ריש לקיש
+tannaic   | מתני' כל שישנו
+statement | גמ' אמר רבי
+story     | וכבר היה רבי טרפון
+tannaic   | תניא רבי יוסי
+question  | מאה ושלש מאה
+answer    | קסבר יובל
+statement | וכשם שהלימוד
+tannaic   | כל שאינו לא במקרא
+statement | א"ר יוחנן ופסול
+tannaic   | ת"ר האוכל
+ruling    | אמר רב אידי
+statement | דרש בר קפרא
