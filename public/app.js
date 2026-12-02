@@ -13,9 +13,47 @@
   function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
   function runsHtml(runs) {
     return runs.map(function (r) {
-      return r[0] === 'n' ? esc(r[1]) : '<span class="' + r[0] + '">' + esc(r[1]) + '</span>';
+      var cls = (r[0] === 'n' ? '' : r[0]) + (r[2] ? ' k k-' + r[2] : '');
+      if (!cls) return esc(r[1]);
+      return '<span class="' + cls.trim() + '"' + (r[2] ? ' data-k="' + r[2] + '"' : '') + '>' + esc(r[1]) + '</span>';
     }).join('');
   }
+  var key = document.getElementById('key');
+  function drawKey() {
+    key.innerHTML = '';
+    var cats = doc.cats || [];
+    key.hidden = !cats.length;
+    if (!cats.length) return;
+    cats.forEach(function (c) {
+      var b = document.createElement('span');
+      b.className = 'chip k-' + c;
+      b.setAttribute('data-k', c);
+      b.innerHTML = '<b>' + esc(meta.cats[c].he) + '</b> <i>' + esc(meta.cats[c].en) + '</i>';
+      key.appendChild(b);
+    });
+    var t = document.createElement('button');
+    t.type = 'button';
+    t.id = 'ktoggle';
+    t.textContent = document.body.classList.contains('nocolor') ? 'Show colours' : 'Hide colours';
+    t.addEventListener('click', function () {
+      var off = document.body.classList.toggle('nocolor');
+      t.textContent = off ? 'Show colours' : 'Hide colours';
+      try { localStorage.setItem('daf-nocolor', off ? '1' : ''); } catch (e) {}
+    });
+    key.appendChild(t);
+  }
+  // tapping a coloured passage points to its entry in the key
+  page.addEventListener('click', function (e) {
+    var k = e.target.closest && e.target.closest('[data-k]');
+    if (!k) return;
+    var chip = key.querySelector('.chip[data-k="' + k.getAttribute('data-k') + '"]');
+    if (!chip) return;
+    Array.prototype.forEach.call(key.querySelectorAll('.chip.on'), function (c) { c.classList.remove('on'); });
+    chip.classList.add('on');
+    clearTimeout(page._kt);
+    page._kt = setTimeout(function () { chip.classList.remove('on'); }, 2500);
+  });
+  try { if (localStorage.getItem('daf-nocolor')) document.body.classList.add('nocolor'); } catch (e) {}
   function el(cls, html, st) {
     var e = document.createElement('div');
     e.className = cls;
@@ -113,6 +151,7 @@
     getPage(p).then(function (d) {
       if (cur !== p) return;
       doc = d;
+      drawKey();
       draw();
       rescale();
       page.classList.remove('loading');
@@ -154,7 +193,7 @@
     meta.pages.forEach(function (p) {
       var o = document.createElement('option');
       o.value = p.page;
-      o.textContent = 'דף ' + p.daf + (p.amud === 'a' ? '.' : ':');
+      o.textContent = 'דף ' + p.daf + (p.amud === 'a' ? '.' : ':') + (p.c ? ' ●' : '');
       pick.appendChild(o);
     });
     show(location.hash.slice(1) || meta.pages[0].page);

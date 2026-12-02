@@ -19,6 +19,10 @@ Currently built: daf 9a–15b.
 
 To add more dapim: `python3 build/make.py public 2 82` (needs `fonttools`).
 
+## Colour coding
+
+`colors/<page>.txt` marks each passage of the Gemara as a question, answer, tannaic source and so on. See `colors/README.md`. So far: 9a (first pass).
+
 ## Sources
 
 Text with line breaks: HebrewBooks.org via the talmud.dev feed (their terms apply).

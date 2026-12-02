@@ -1,0 +1,28 @@
+# Kiddushin 9a — Gemara. First pass, needs review by someone who knows the sugya.
+story     | חומרי פתכייתא אתאי
+statement | אמר רב חמא כל הבה
+story     | ההוא גברא דהוה קא שתי
+statement | אמר רב חמא כל אשקויי
+story     | ההוא גברא דהוה קא שדי
+statement | אמר רב זביד
+inquiry   | איבעיא להו הב אשקי
+answer    | אמר רבינא מקודשת
+ruling    | והלכתא אינה מקודשת
+tannaic   | ת"ר בשטר כיצד
+question  | מתקיף לה ר' זירא
+answer    | אמר רבא התם מעניינא
+verse     | ומכר מאחוזתו
+answer    | במוכר תלה רחמנא
+verse     | כי יקח בבעל
+answer    | בבעל תלה רחמנא
+question  | התם נמי כתיב שדות
+verse     | שדות בכסף יקנו קרי
+answer    | קרי ביה יקנו מאי
+question  | מאי טעמא קרית
+verse     | ומכר ה"נ
+question  | ה"נ קרי ביה
+verse     | את בתי נתתי
+answer    | אלא אמר רבא
+verse     | ואקח את ספר המקנה
+statement | ואמר רבא אמר רב נחמן
+inquiry   | בעי ר' שמעון בן לקיש
