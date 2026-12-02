@@ -1,5 +1,7 @@
 story     | היום יושב
 verse     | וזרח
+back      | עד שלא כבתה
+verse     | ונר אלהים
 verse     | צוה ה'
 statement | רב יהודה אמר כגון
 verse     | ויהי כהנבאי
@@ -7,6 +9,7 @@ statement | רב ושמואל
 story     | כי הא
 statement | מאן דאמר לרעה
 verse     | ותבא אותי
+back      | ממשמע שנאמר
 question  | תסתיים
 statement | דאמר רבי חייא
 answer    | לעולם אימא

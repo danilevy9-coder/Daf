@@ -8,6 +8,7 @@ answer    | תנא דבי
 question  | מנא הני
 answer    | א"ר יוחנן
 verse     | כי יסיתך
+back      | וכי בן אם
 question  | פשטיה
 answer    | אמר אביי
 question  | נימא מתני'
@@ -15,6 +16,7 @@ tannaic   | דתניא כל
 answer    | אפילו תימא
 statement | ורבנן סברי
 verse     | מה יתאונן
+back      | אפילו בשעת אנינותו
 answer    | ואבא שאול
 answer    | ורבנן כי
 tannaic   | אבל אשה

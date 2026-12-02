@@ -18,6 +18,7 @@ answer    | דאמר קרא
 answer    | ורבנן ההוא
 answer    | ורבי אליעזר
 answer    | ורבנן כל
+none      | הדרן עלך
 tannaic   | עשרה  יוחסים
 tannaic   | גמ' עשרה
 question  | מאי איריא

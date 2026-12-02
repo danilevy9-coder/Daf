@@ -1,3 +1,4 @@
+answer    | למטה
 tannaic   | דתניא בן תשע
 question  | מתיב רב ששת
 tannaic   | ר' שמעון אומר ד'
@@ -7,7 +8,7 @@ proof     | ה"נ מסתברא
 question  | מתיב רב עמרם
 tannaic   | ואלו מעניקים
 question  | ואם איתא ניתני נמי מיתת אב וכי
-answer    | תיובתא דריש לקיש
+rejection | תיובתא דריש
 question  | והא ריש לקיש
 answer    | קל וחומר פריכא
 tannaic   | תני חדא ענק

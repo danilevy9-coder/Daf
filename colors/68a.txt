@@ -2,6 +2,7 @@ question  | אפילו נדה
 statement | אמר אביי
 answer    | אמר חזקיה
 verse     | ותהי נדתה
+back      | אפילו בשעת
 question  | מכדי
 answer    | קולא
 answer    | רב אחא בר יעקב
@@ -24,4 +25,5 @@ tannaic   | וכל מי
 question  | שפחה כנענית
 answer    | אמר רב הונא
 verse     | שבו לכם
+back      | עם הדומה
 question  | אשכחן

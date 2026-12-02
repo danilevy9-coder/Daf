@@ -1,4 +1,13 @@
 tannaic   | עד שימשוך ויחזיק
+question  | מאי טעמא
+answer    | ונתן הכסף וקם לו
+tannaic   | משכו במאתים
+question  | מאי טעמא
+answer    | לא יהא כח
+tannaic   | פדאו במאתים
+question  | מאי טעמא
+answer    | ונתן הכסף וקם לו
+tannaic   | פדאו במנה
 question  | אמאי ה"נ
 answer    | אטו הדיוט
 tannaic   | מתני' כל מצות
@@ -21,6 +30,8 @@ answer    | אותו ולא אותה
 question  | אשכחן מיד
 answer    | תנא דבי ר' ישמעאל
 tannaic   | לפדותו: מנלן
+question  | מנלן
+answer    | דכתיב
 verse     | כל בכור בניך תפדה והיכא
 statement | והיכא דלא פרקיה
 question  | ואיהי מנלן דלא מיפקדה

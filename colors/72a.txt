@@ -17,6 +17,7 @@ statement | אמר רב איקא
 story     | א"ל אביי
 statement | ופליגא
 verse     | וינחם
+back      | חלח זו
 question  | מאי חברותיה
 answer    | אמר שמואל כרך
 question  | קסלקא

@@ -19,6 +19,7 @@ STY={'side':{'n':(RASHI,1),'rb':(RASHI,1),'sq':(VB,1.36),'big':(VB,1.45),'sm':(R
      'main':{'n':(VILNA,1),'gm':(VB,1.3),'cap':(VB,1.55),'sm':(VILNA,.72),'had':(VB,1.25)}}
 FIXES=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'fixes.json'),encoding='utf8'))
 TOK=re.compile(r'(<[^>]+>|\r?\n)')
+MARK=re.compile(r'((?<![^\s])[א-ת]\](?![^\s]))')
 def parse(h,kind):
     """returns list of lines; line = list of (style,text)"""
     h=re.sub(r'(?<![<\w/])span class="',r'<span class="',h)
@@ -55,8 +56,11 @@ def parse(h,kind):
         if not t.strip(): continue
         lead=t.startswith(' ')
         ln=[(s,re.sub(r'\s+',' ',x)) for s,x in ln if x]
+        # the small bracketed letters that point to the marginal glosses
+        ln=[(('sm' if MARK.fullmatch(part) else s),part) for s,x in ln for part in (MARK.split(x) if s=='n' else [x]) if part]
         ln[0]=(ln[0][0],ln[0][1].lstrip()); ln[-1]=(ln[-1][0],ln[-1][1].rstrip())
         ln=[r for r in ln if r[1]]
+        if kind=='main' and t.strip().startswith('הדרן עלך'): ln=[('had',x) for s,x in ln]   # the source marks only some of them
         out.append({'runs':ln,'lead':lead})
     # catchword: last line with leading space and <=2 words
     cw=None

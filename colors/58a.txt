@@ -1,5 +1,6 @@
 tannaic   | הראוים ליקרב
 verse     | לכלב
+back      | אותו אתה משליך
 story     | אשכחינהו
 tannaic   | אמר להו תניא
 question  | אלמא חולין

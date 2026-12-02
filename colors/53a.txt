@@ -16,6 +16,7 @@ tannaic   | מעשר שני בין
 question  | מנא הני
 answer    | אמר רב אחא
 verse     | וכל מעשר
+back      | לה' הוא ולא
 question  | הרי תרומת
 answer    | דלא כתיב ביה לה' והרי חלה
 question  | והרי חלה

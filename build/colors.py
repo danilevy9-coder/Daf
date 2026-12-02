@@ -19,7 +19,7 @@ def read(path):
         ln=ln.strip()
         if not ln or ln.startswith('#'): continue
         cat,anchor=[x.strip() for x in ln.split('|',1)]
-        if cat not in CATS: raise SystemExit(f'{path}: unknown category {cat}')
+        if cat not in CATS and cat not in ('back','none'): raise SystemExit(f'{path}: unknown category {cat}')
         segs.append((cat,[norm(w) for w in anchor.split()]))
     return segs
 def apply(lines,path):
@@ -41,6 +41,10 @@ def apply(lines,path):
         for j in range(pos,len(wn)-len(anc)+1):
             if wn[j:j+len(anc)]==anc: found=j; break
         if found is None: raise SystemExit(f'{path}: cannot find "{" ".join(anc)}" after word {pos}')
+        if cat=='back':   # resume whatever was running before the verse (or other insert) just ended
+            prev=[c for _,c in starts[:-1]] if starts else []
+            cat=next((c for c in reversed(prev) if c!='verse'),None)
+        elif cat=='none': cat=None   # leave uncoloured (e.g. a Hadran line)
         starts.append((found,cat)); pos=found+1
     for n,(s,cat) in enumerate(starts):
         e=starts[n+1][0] if n+1<len(starts) else len(words)

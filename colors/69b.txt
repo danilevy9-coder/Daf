@@ -31,5 +31,6 @@ answer    | דמעיקרא ליכא
 question  | והכתיב
 answer    | הכי קאמר
 verse     | וכל זר
+back      | ולא מידי דמיקרי קדשים דאמר
 verse     | ובת כהן
 statement | ואמר מר

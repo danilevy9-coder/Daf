@@ -1,4 +1,5 @@
-answer    | נילף מיניה משום
+question  | נילף מיניה
+answer    | משום דהוה מעילה
 question  | טביחה ומכירה מאי
 answer    | אמר קרא וטבחו
 tannaic   | דבי ר' ישמעאל

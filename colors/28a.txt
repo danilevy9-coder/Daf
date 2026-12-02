@@ -1,6 +1,6 @@
 answer    | שלא ניתנה להתבע
 question  | אשכחן בודאי
-answer    | תניא רשב"י
+tannaic   | תניא רשב"י
 question  | עד היכן
 answer    | אמר רב יהודה אמר רב דא"ל
 question  | ההוא שמותי

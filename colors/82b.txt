@@ -5,3 +5,5 @@ tannaic   | ר"ש בן אלעזר
 verse     | עונותיכם
 tannaic   | רבי נהוראי
 verse     | וקוי
+back      | בזקנותו מהו
+none      | הדרן עלך

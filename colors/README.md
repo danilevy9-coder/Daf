@@ -19,3 +19,18 @@ Categories are defined in `build/colors.py` (and their colours in `public/style.
 - `rejection` — pushing off a proof or an answer (הכי קאמר, לעולם, דלמא).
 - `story` — a מעשה.
 - `ruling` — והלכתא.
+
+## Two helper words
+
+- `back` — carry on with whatever was running before the verse that has just ended.
+  Put it straight after a `verse` line, with the first words that follow the pasuk,
+  so the drasha on the verse is not coloured as part of the verse.
+- `none` — leave the text plain. Used for the הדרן עלך line at the end of a perek.
+
+## Checks
+
+- `python3 -I scripts/check_colors.py 9a 9b …` — every segment is found.
+- `python3 -I scripts/lint_colors.py head|markers|long|kw` — text left uncoloured at the top of a page,
+  a מתני' / גמ' that does not start a segment, runs that are suspiciously long, and
+  telltale words (מיתיבי, ת"ר, איבעיא להו …) sitting inside the wrong colour.
+- `python3 -I scripts/check_text.py` — compares every line of every built page with the source text.

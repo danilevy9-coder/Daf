@@ -5,6 +5,7 @@ answer    | אמר קרא לא
 question  | אשכחנא
 answer    | א"ר יוחנן
 verse     | כי יסיר
+back      | בנך הבא מישראלית
 statement | אמר רבינא
 question  | נימא קסבר
 answer    | נהי

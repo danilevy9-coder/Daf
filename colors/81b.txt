@@ -2,6 +2,7 @@ story     | תיב שפיר
 story     | רבי חייא בר אשי
 tannaic   | דתניא אישה
 verse     | ולא ידע
+back      | כשהיה רבי עקיבא
 tannaic   | מתייחד אדם
 statement | אמר רב יהודה
 statement | כי אמרה
@@ -12,7 +13,7 @@ tannaic   | הא דתניא
 answer    | אלא תנאי
 tannaic   | דתניא אמר רבי מאיר
 story     | אמר רבי אבהו
-story     | אביי
+story     | אפילו עם בהמה אביי
 story     | רב חנן
 statement | אמר רבא
 tannaic   | הגדילו

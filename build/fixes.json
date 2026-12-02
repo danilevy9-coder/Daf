@@ -1,4 +1,19 @@
 {
-  "_note": "Corrections to typos in the source text. Each entry: [text as fetched, corrected text].",
-  "9b": {"main": [["ציאה בעינן לשמה אף", "יציאה בעינן לשמה אף"]]}
+ "_note": "Corrections to typos in the source text. Each entry: [text as fetched, corrected text].",
+ "9b": {
+  "main": [
+   [
+    "ציאה בעינן לשמה אף",
+    "יציאה בעינן לשמה אף"
+   ]
+  ]
+ },
+ "20a": {
+  "tosafot": [
+   [
+    "שסופה ליעקר:\r\n[0] ד\"ז",
+    "שסופה ליעקר:\r\nד\"ז"
+   ]
+  ]
+ }
 }

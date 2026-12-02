@@ -12,8 +12,10 @@ answer    | לדבריו
 statement | איתמר קידושין
 statement | אמר רבא בר אהינא
 verse     | כי יקח
+back      | קידושין המסורין
 question  | תנן המקדש
 tannaic   | המקדש אשה ובתה
+question  | ואמאי קידושין שאין
 answer    | אמר לך רבא ולטעמיך
 tannaic   | מעשה בחמש
 question  | ה"ד אילימא

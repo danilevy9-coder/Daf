@@ -2,6 +2,8 @@ answer    | ורבי ישמעאל סבר
 question  | ומי סבר לה ר' ישמעאל
 statement | והאמר רבי יוחנן
 verse     | ובת
+back      | מי שיש לו אלמנות
+question  | ואי ס"ד סבר
 answer    | אלא ר' אלעזר
 question  | ומי סבר לה רבי אלעזר
 statement | והאמר ר' אלעזר

@@ -15,6 +15,7 @@ tannaic   | בשטר כיצד
 answer    | הוא מותיב לה
 answer    | רב אשי אמר במתנה
 tannaic   | ובחזקה: מנלן
+question  | מנלן
 answer    | אמר חזקיה אמר קרא ושבו
 tannaic   | דבי ר' ישמעאל
 tannaic   | ושאין להם
@@ -23,6 +24,7 @@ answer    | דכתיב וכי תמכרו
 question  | ולר' יוחנן
 answer    | תנא תקנתא
 tannaic   | נכסים שאין להם אחריות: מנהני
+question  | מנהני
 answer    | אמר חזקיה דאמר
 inquiry   | איבעיא להו בעינן
 proof     | אמר רב יוסף תא

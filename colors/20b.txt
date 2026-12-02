@@ -1,4 +1,4 @@
-answer    | זה הנמכר לעבודת
+tannaic   | זה הנמכר לעבודת
 answer    | אמר ליה התם
 tannaic   | דתני דבי רבי
 question  | ואימא גאולה

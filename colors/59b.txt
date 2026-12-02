@@ -2,6 +2,7 @@ tannaic   | מעשה מוציא
 question  | בשלמא
 answer    | שאני מחשבה
 verse     | כי יתן
+back      | וקרינן כי
 statement | רב זביד
 tannaic   | וכן היא
 inquiry   | לא קדשה

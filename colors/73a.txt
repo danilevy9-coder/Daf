@@ -2,6 +2,7 @@ answer    | חד לכהנים
 answer    | ורבי יהודה
 answer    | ואיבעית אימא ה"נ
 verse     | לא יבא
+back      | ממזר ודאי הוא
 answer    | ואיבעית אימא הני
 verse     | הקהל
 answer    | ולרבי יוסי

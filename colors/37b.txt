@@ -20,3 +20,4 @@ question  | ביאה דכתב
 answer    | ההוא מיבעי
 question  | בשלמא למ"ד
 verse     | ויאכלו מעבור
+back      | ממחרת הפסח אכול

@@ -5,6 +5,7 @@ tannaic   | ישראל שנשא חללה:
 question  | מנא הני
 answer    | אמר ר' יוחנן
 verse     | ולא יחלל
+back      | מה להלן זכרים
 question  | אלא מעתה
 answer    | מי כתיב
 question  | בת בנו

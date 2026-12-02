@@ -1,5 +1,6 @@
 tannaic   | בעובד כוכבים שישנו
 tannaic   | ובשטר: מנלן
+question  | מנלן
 answer    | אמר עולא אמר קרא
 verse     | אם אחרת יקח לו
 answer    | הקישה הכתוב

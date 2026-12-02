@@ -16,8 +16,10 @@ tannaic   | מתני' המקדש אשה
 question  | גמ' מנהני
 answer    | אמר רמי
 verse     | אשה אל אחותה
+back      | התורה אמרה
 rejection | אמר ליה רבא
 verse     | ונכרתו
+back      | אי קידושין לא
 answer    | אלא אמר רבא
 statement | דאמר רבה כל
 statement | גופא אמר

@@ -1,8 +1,11 @@
 story     | אין שואלין
+statement | מכריז רב יהודה
 statement | אמר רבי אבין
 verse     | שבטי יה
+back      | אימתי הוי
 statement | אמר ר' חמא ברבי
 verse     | בעת ההיא
+back      | לכל ישראל לא
 statement | אמר רבה בר רב הונא
 statement | אמר רבי חלבו
 statement | אמר רבי חמא בר חנינא

@@ -17,6 +17,8 @@ tannaic   | לכדתניא בנים
 question  | מאי ואומר
 answer    | וכי תימא
 tannaic   | מתני' הסמיכות
+tannaic   | גמ' סמיכות
+answer    | דכתיב
 verse     | דבר אל בני ישראל וסמך
 answer    | בני ישראל סומכים
 tannaic   | תנופות

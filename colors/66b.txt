@@ -5,13 +5,17 @@ answer    | ואביי אמר
 question  | ובן גרושה ובן
 answer    | אמר רב יהודה אמר שמואל דאמר קרא והיתה
 verse     | והיתה לו
+back      | בין זרע כשר
 statement | אבוה דשמואל
 verse     | ברך ה'
+back      | אפילו חולין
 statement | רבי ינאי
 verse     | ובאת
+back      | וכי תעלה
 question  | בעל מום
 answer    | אמר רב יהודה אמר שמואל דאמר קרא לכן
 verse     | לכן
+back      | כשהוא שלם
 question  | והא שלום
 answer    | אמר רב נחמן
 tannaic   | מתני' כל

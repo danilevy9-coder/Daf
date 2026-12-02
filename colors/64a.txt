@@ -15,6 +15,8 @@ rejection | אמר רב אשי ותסברא
 answer    | אלא אמר רב אשי
 statement | דאמר רב הונא
 verse     | את בתי
+statement | לאיש אסרה
+answer    | בנישואין הימניה
 tannaic   | מתני' מי שאמר
 question  | גמ' אלמא
 tannaic   | דתניא בשעת

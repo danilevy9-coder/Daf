@@ -10,6 +10,7 @@ tannaic   | כל שאין
 question  | מנא הני
 answer    | דאמר רבי חייא
 verse     | ויצאה
+back      | לאחרים ולא לקרובים
 question  | מתקיף לה רבי אבא
 answer    | בן בהדיא
 question  | ואימא אידי ואידי לבן
@@ -22,4 +23,5 @@ question  | בשלמא
 rejection | איכא למיפרך
 answer    | אלא א"ר יונה
 verse     | כל אשר יעשה
+back      | הוקשו כל
 question  | אי הכי

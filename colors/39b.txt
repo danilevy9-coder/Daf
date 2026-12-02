@@ -1,4 +1,4 @@
-answer    | ארבע על ארבע
+question  | ארבע על ארבע
 tannaic   | מתני' כל העושה
 question  | גמ' ורמינהי
 tannaic   | אלו דברים

@@ -15,6 +15,7 @@ tannaic   | דתניא האומר חרופתי
 question  | ויהודה הויא
 answer    | ה"ק האומר חרופתי
 verse     | והיא שפחה נחרפת
+back      | ועוד ביהודה
 question  | ויהודה ועוד
 answer    | אלא ה"ק האומר
 question  | במאי עסקינן
@@ -31,4 +32,4 @@ statement | אמר רב הונא אמר שמואל הלכה כר' יוסי
 question  | א"ל רב יימר
 answer    | א"ל אין הכי נמי
 tannaic   | וכן בגירושין
-answer    | פשיטא נתן
+statement | פשיטא נתן

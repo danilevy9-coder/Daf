@@ -1,8 +1,10 @@
+question  | מוקצה ונעבד
 answer    | כי אסירי
 question  | מתקיף לה רבי ירמיה
 answer    | אלא אמר רבי יוחנן
 tannaic   | דבי ר' ישמעאל
 verse     | ושלח
+back      | כשדה מה
 question  | האי שדה
 tannaic   | לכדתניא
 answer    | ואידך א"כ

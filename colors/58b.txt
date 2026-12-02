@@ -12,6 +12,7 @@ tannaic   | המקדש בתרומות
 tannaic   | ורמינהו
 answer    | אמר אביי
 proof     | דיקא נמי
+none      | הדרן עלך
 tannaic   | האומר  לחבירו
 tannaic   | גמ' האומר לחבירו צא וקדש תנא
 answer    | ותנא דידן

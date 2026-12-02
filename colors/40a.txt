@@ -1,11 +1,13 @@
 story     | נושאי קיסר
 tannaic   | דתנינא כל הבא
 verse     | גבורי כח
+back      | כגון רבי צדוק
 story     | ר' צדוק תבעתיה
 story     | רב כהנא הוה
 question  | רמי ליה רבא
 tannaic   | תנן אלו דברים
 verse     | למען יאריכון
+back      | בגמילות חסדים כתיב
 question  | בשילוח הקן נמי
 answer    | תנא ושייר תני
 question  | תני תנא אלו

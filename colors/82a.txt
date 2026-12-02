@@ -9,6 +9,7 @@ answer    | תא שמע
 tannaic   | ר' יהודה אומר לא
 tannaic   | מתני' כל
 verse     | וקוי
+back      | בזקנותו מהו
 tannaic   | גמ' תנו
 question  | מאי טעמא
 answer    | לא משום

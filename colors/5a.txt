@@ -27,4 +27,5 @@ statement | אמר רב הונא חופה
 question  | וכסף אינו מאכיל
 statement | והאמר עולא
 verse     | וכהן כי יקנה נפש
+back      | והאי קנין כספו
 answer    | אלא פריך הכי

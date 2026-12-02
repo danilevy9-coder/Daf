@@ -31,7 +31,8 @@ def seg(ws,C):
     for b1 in range(n+1):
         for b2 in range(b1,n+1):
             t=pre['N'][b1]+pre['H'][b2]-pre['H'][b1]+pre['F'][n]-pre['F'][b2]
-            if best is None or t<best[0]-1e-9: best=(t,b1,b2)
+            # on a tie keep a line in the narrower class: a lone last line is not a full-width line
+            if best is None or t<best[0]-1e-9 or (abs(t-best[0])<=1e-9 and b1==best[1] and b2>best[2]): best=(t,b1,b2)
     _,b1,b2=best
     return ['N']*b1+['H']*(b2-b1)+['F']*(n-b2), best[0]
 def classify_side(lines):
@@ -84,7 +85,7 @@ def layout(page):
     rashi_right = amud=='a'
     info={}
     for kind,L,cls,off,right in(('rashi',R,rcls,roff,rashi_right),('tosafot',T,tcls,toff,not rashi_right)):
-        info[kind]={'cls':cls,'off':off,'n':len(L),'end':off+len(L)}
+        info[kind]={'cls':cls,'off':off,'n':len(L),'end':off+len(L),'endc':off+len(L)+(1 if (r[kind]['cw'] and L) else 0)}
         i=0
         while i<len(L):
             l=L[i]; x0,x1=side_x(cls[i],right,wd[kind]); y=Y0+(off+i)*P
@@ -138,13 +139,13 @@ def layout(page):
         xl,xr=wleft+gapN,W-wright-gapN
         if c=='H':
             vac = 'rashi' if ri['end']<=ti['end'] else 'tosafot'
-            endrow=info[vac]['end']
+            endrow=info[vac]['endc']   # the commentary's catchword keeps its own row, as in the print
             need=Y0+endrow*P+0.15*P
             if y<need: y=need
             if (vac=='rashi')==rashi_right: xr=W
             else: xl=0
         elif c=='F':
-            endrow=max(ri['end'] if not first_row(ri,('H','F')) else 0, ti['end'] if not first_row(ti,('H','F')) else 0)
+            endrow=max(ri['endc'] if not first_row(ri,('H','F')) else 0, ti['endc'] if not first_row(ti,('H','F')) else 0)
             need=Y0+endrow*P+0.15*P
             if y<need: y=need
             xl,xr=0,W
@@ -156,6 +157,7 @@ def layout(page):
     gend=y
     if limit_row is not None and gl:
         lim_y=Y0+limit_row*P-0.1*P
+        if r['main']['cw']: lim_y-=0.8*P   # leave a row for the Gemara's catchword
         if gend>lim_y:
             y0g=gl[0]['y']; ff=(lim_y-y0g)/(gend-y0g)
             if ff<0.9: warn.append(f'gemara compress {ff:.2f}')
@@ -167,7 +169,7 @@ def layout(page):
     height=max([it['y'] for it in out]+[0])+2.4*P
     def hit(cw):
         for it in out:
-            if abs(it['y']-cw['y'])<0.8*P and it['x']-5<cw['x']<it['x']+it['w']+5 and it['k']!=cw['k']: return True
+            if abs(it['y']-cw['y'])<0.6*P and it['x']-5<cw['x']<it['x']+it['w']+5 and it['k']!=cw['k']: return True
             if it['k']==cw['k'] and abs(it['y']-cw['y'])<0.5*P and it['x']-5<cw['x']<it['x']+it['w']+5: return True
         return False
     cws=[c for c in cws if not hit(c)]
@@ -252,6 +254,8 @@ def mk(k,x,y,w,runs,nat,cls):
     ratio=nat/w
     if text.lstrip().startswith('הדרן עלך'):
         return {'k':k,'x':round(x,1),'y':round(y,1),'w':round(w,1),'j':0,'a':'c','r':[[s,t] for s,t in runs],'_q':ratio}
+    if 'שייך לע"' in text and len(text.split())<=4:   # the printers' small note that a comment belongs to the other side
+        return {'k':k,'x':round(x,1),'y':round(y,1),'w':round(w,1),'j':0,'a':'c','r':[['sm',t] for s,t in runs],'_q':ratio}
     # a short line stays short only where a passage really ends; every other line fills its column
     j=1 if (ratio>=0.80 or (not text.endswith(':') and ratio>=0.60)) else 0
     return {'k':k,'x':round(x,1),'y':round(y,1),'w':round(w,1),'j':j,'r':[[s,t] for s,t in runs],'_q':ratio}

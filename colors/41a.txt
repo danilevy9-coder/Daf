@@ -1,4 +1,5 @@
 statement | לא עלתה בידו
+none      | הדרן עלך
 tannaic   | האיש מקדש בו ובשלוחו
 question  | גמ' השתא
 answer    | אמר רב יוסף מצוה בו
