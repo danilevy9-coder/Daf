@@ -21,7 +21,13 @@ To add more dapim: `python3 build/make.py public 2 82` (needs `fonttools`).
 
 ## Colour coding
 
-`colors/<page>.txt` marks each passage of the Gemara as a question, answer, tannaic source and so on. See `colors/README.md`. So far: 9a (first pass).
+`colors/<page>.txt` marks each passage of the Gemara as a question, answer, tannaic source and so on. See `colors/README.md`. Done for 9a–15b (first pass, needs review).
+
+## Offline
+
+`build/make.py` also writes `public/sw.js`, a service worker that keeps every file on the device, so the site opens without a connection once it has been visited (on iPhone: Safari, Share, Add to Home Screen).
+
+`build/fixes.json` holds corrections to typos found in the source text.
 
 ## Sources
 

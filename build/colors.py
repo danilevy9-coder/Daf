@@ -6,6 +6,8 @@ CATS={  # key: (Hebrew label, English label)
  'statement':('מימרא','Statement'),
  'question':('קושיא','Question'),
  'answer':('תירוץ','Answer'),
+ 'proof':('ראיה','Proof'),
+ 'rejection':('דחיה','Rejection'),
  'inquiry':('בעיא','Inquiry'),
  'story':('מעשה','Story'),
  'ruling':('הלכתא','Ruling'),

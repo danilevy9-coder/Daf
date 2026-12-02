@@ -201,4 +201,14 @@
   }).catch(function () {
     page.innerHTML = '<div id="err">The site data could not be loaded. Check your connection and try again.</div>';
   });
+
+  // offline: a service worker keeps a copy of every page on the device
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    var note = document.getElementById('offline');
+    navigator.serviceWorker.register('sw.js').then(function () {
+      return navigator.serviceWorker.ready;
+    }).then(function () {
+      if (note) note.textContent = 'Saved on this device. It will open without a connection.';
+    }).catch(function () {});
+  }
 })();

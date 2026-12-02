@@ -1,0 +1,44 @@
+inquiry   | יציאה בעינן לשמה
+answer    | בתר דבעיא הדר פשטה
+verse     | ויצאה והיתה: איתמר
+statement | איתמר כתבו לשמה
+statement | אמר רב פפא אימא
+verse     | ויצאה והיתה מקיש
+statement | מקיש הוייה ליציאה מה יציאה לשמה
+verse     | ויצאה והיתה מקיש
+statement | מקיש הוייה ליציאה מה יציאה בעינן
+question  | מיתיבי אין כותבין
+tannaic   | אין כותבין שטרי
+question  | מאי לאו שטרי
+answer    | לא שטרי פסיקתא
+statement | דאמר רב גידל
+tannaic   | ובביאה: מנא
+question  | מנא לן אמר
+answer    | אמר ר' אבהו
+verse     | בעולת בעל מלמד
+answer    | מלמד שנעשה לה בעל
+question  | א"ל ר' זירא לר' אבהו
+tannaic   | ובעלה מלמד שנקנית
+answer    | אי מהתם הוה
+question  | מתקיף לה ר' אבא
+answer    | אמרוה רבנן קמיה
+rejection | א"ל אביי עד כאן
+question  | מאי היא דתניא
+tannaic   | דתניא באו עליה
+answer    | אמר רב נחמן בר יצחק
+question  | ור' יוחנן האי ובעלה
+answer    | ההוא מיבעי ליה
+question  | מה ליבמה
+answer    | ס"ד אמינא הואיל
+verse     | אם אחרת יקח לו
+answer    | הקישה הכתוב
+question  | ורבי האי סברא
+answer    | א"כ לכתוב רחמנא
+question  | ולרבא דאמר בר אהינא
+verse     | כי יקח איש אשה ובעלה
+question  | קידושין המסורין לביאה
+answer    | אם כן נכתוב קרא או בעלה
+question  | ורבי האי בעולת בעל
+answer    | האי מיבעי ליה בעל
+question  | ומי אית ליה לרבי
+tannaic   | והתניא באו עליה

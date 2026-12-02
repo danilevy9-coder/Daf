@@ -17,6 +17,7 @@ RASHI=Font('Mekorot-Rashi.ttf'); VILNA=Font('Mekorot-Vilna.ttf'); VB=Font('Mekor
 # style -> (font, size factor)
 STY={'side':{'n':(RASHI,1),'rb':(RASHI,1),'sq':(VB,1.36),'big':(VB,1.45),'sm':(RASHI,.72)},
      'main':{'n':(VILNA,1),'gm':(VB,1.3),'cap':(VB,1.55),'sm':(VILNA,.72),'had':(VB,1.25)}}
+FIXES=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'fixes.json'),encoding='utf8'))
 TOK=re.compile(r'(<[^>]+>|\r?\n)')
 def parse(h,kind):
     """returns list of lines; line = list of (style,text)"""
@@ -69,6 +70,8 @@ def load(p):
     d=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','raw',p+'.json'))); r={}
     for k,kind in (('mainText','main'),('rashi','rashi'),('tosafot','tosafot')):
         h=d.get(k,{}).get('hebrew','') if isinstance(d.get(k),dict) else ''
+        for a,b in FIXES.get(p,{}).get(kind,[]):
+            if b not in h: h=h.replace(a,b,1)
         L,cw=parse(h,kind)
         for l in L: l['w']=width(l,kind)
         r[kind]={'lines':L,'cw':cw}
