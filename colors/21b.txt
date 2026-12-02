@@ -1,0 +1,23 @@
+rejection | ההוא לקובעו
+proof     | ת"ש מה ת"ל
+answer    | אמר רב נחמן בר יצחק לקרוב
+tannaic   | והנרצע נקנה
+verse     | ורצע אדוניו
+tannaic   | וקונה את עצמו ביובל
+verse     | ועבדו ולא
+answer    | ולא את הבן
+tannaic   | תנו רבנן מרצע
+question  | במאי קמיפלגי
+answer    | דרבי דריש
+question  | אמר מר המרצע
+answer    | כדאמר רבא
+tannaic   | א"ר אלעזר יודן
+question  | ויעשה בעל מום
+answer    | אמר רבה בר רב שילא
+inquiry   | איבעיא להו עבד עברי כהן
+statement | רב אמר מותר ושמואל
+question  | א"ל רב נחמן לרב ענן
+answer    | וליכא תו
+inquiry   | איבעיא להו כהן מהו
+statement | רב אמר מותר ושמואל אמר אסור בביאה
+tannaic   | ת"ר וראית

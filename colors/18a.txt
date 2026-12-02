@@ -1,0 +1,37 @@
+answer    | וכאן שהורתו שלא
+statement | רב חייא בר אבין
+verse     | כי ירושה לעשו
+question  | ודלמא ישראל
+answer    | אלא מהכא
+verse     | כי לבני לוט
+question  | ורב חייא בר אבין מאי
+answer    | מי כתיב וחשב
+question  | ורבא מאי טעמא
+answer    | משום כבודו
+tannaic   | תנו רבנן יש בעברי
+question  | אמר מר יש בעברי
+tannaic   | יתירה עליו אמה
+answer    | אמר רב ששת כגון
+question  | פשיטא גיטא
+answer    | מהו דתימא
+question  | אי הכי אמאי
+answer    | ה"ק אם לא
+tannaic   | ואינה נמכרת ונשנית
+question  | מכלל דעבד עברי
+tannaic   | והתניא בגניבתו
+answer    | אמר רבא לא קשיא
+rejection | א"ל אביי בגניבתו
+answer    | אלא אמר אביי לא
+tannaic   | ת"ר גניבו אלף
+statement | אמר רבא בהא זכנהו
+tannaic   | ומפדין אותה
+statement | סבר רבא למימר
+rejection | א"ל אביי מאי
+answer    | אלא אמר אביי בעל
+question  | אי הכי עבד עברי
+answer    | הדר אזיל
+question  | ה"נ הדר אזיל
+answer    | הא קתני אינה
+tannaic   | דתניא מוכר אדם
+statement | ובפלוגתא דהני
+tannaic   | דתניא בבגדו

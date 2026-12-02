@@ -1,0 +1,27 @@
+story     | זה פירש למיתה
+tannaic   | דתניא גר שמת
+tannaic   | וקונה את עצמו בכסף כו'
+question  | בכסף ע"י אחרים
+answer    | אלא פשיטא מדעתו
+question  | אי הכי אימא
+answer    | וכי תימא מאי
+question  | והא לא תני
+tannaic   | דתניא בשטר
+answer    | אמר אביי לעולם
+question  | אי הכי שטר
+answer    | האי שטרא
+question  | הכא נמי האי
+answer    | טיבעא מיהא
+answer    | רבא אמר כסף
+tannaic   | וחכמים אומרים
+question  | בכסף ע"י עצמו אין
+answer    | וכ"ת מאי
+question  | א"ה אימא
+answer    | וכי תימא מאי ע"י אחרים
+question  | אי הכי נערבינהו
+answer    | אלא בכסף בין
+tannaic   | דתניא ר' שמעון
+statement | ושלש מחלוקות
+question  | אמר רבה מ"ט
+answer    | גמר לה
+inquiry   | בעי רבה

@@ -1,0 +1,21 @@
+answer    | זה הנמכר לעבודת
+answer    | אמר ליה התם
+tannaic   | דתני דבי רבי
+question  | ואימא גאולה
+answer    | אמר רב נחמן בר יצחק תרי
+question  | ואימא הכי קאמר
+answer    | א"כ נכתוב
+statement | אמר רב יוסף דרשינהו
+inquiry   | בעא מיניה רב הונא בר חיננא מרב ששת עבד
+answer    | א"ל לאו אמרת
+statement | אמר אביי אם תימצי
+question  | והאמרת נתרבה
+answer    | כגון דאוקיר
+statement | משכחת לה לחומרא
+inquiry   | בעא מיניה רב הונא בר חיננא מרב ששת המוכר
+answer    | א"ל ממדרשו
+tannaic   | דתניא אם גאל
+answer    | האי מוכר בית
+question  | איתיביה אם גאל
+tannaic   | אם גאל יגאל מלמד
+answer    | לא קשיא

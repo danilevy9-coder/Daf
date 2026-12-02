@@ -1,0 +1,30 @@
+answer    | למר למעוטי כספים
+tannaic   | ת"ר אשר ברכך
+tannaic   | תנו רבנן עבד עברי עובד
+question  | אמר מר עבד עברי
+tannaic   | דתנו רבנן ועבדך
+question  | אדרבה מרבה
+answer    | כלום יש יבום אלא במקום שאין בן הא
+question  | אלא טעמא דאיכא
+answer    | שדה אחוזה נמי
+tannaic   | אמה העבריה אינה עובדת
+question  | מנהני מילי אמר
+answer    | אמר רבי פדא
+verse     | ואף לאמתך תעשה כן הקישה
+answer    | הקישה הכתוב לנרצע
+question  | והאי לאמתך
+tannaic   | לכדתניא ואף לאמתך
+answer    | א"כ נכתוב קרא
+tannaic   | הנרצע והנמכר
+verse     | ורצע אדוניו
+question  | נמכר לעובד כוכבים מנין
+answer    | אמר חזקיה אמר
+statement | אמר רבא דבר תורה
+tannaic   | דתנן גר ועובד
+question  | ואי סלקא דעתך
+answer    | אלא מדרבנן
+tannaic   | תניא נמי הכי
+statement | עובד כוכבים את הגר
+tannaic   | דתנן לוה מעות
+question  | והתניא רוח
+answer    | לא קשיא כאן שהורתו

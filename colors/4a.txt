@@ -1,0 +1,22 @@
+answer    | יציאה דכוותה
+question  | והא לא דמיא
+answer    | בהפרת נדרים מיהא
+tannaic   | דתנן נערה המאורסה
+question  | והאי ויצאה חנם
+tannaic   | דתניא ויצאה חנם אלו
+answer    | אמר רבינא אם כן
+question  | וממאי דדרשינן
+tannaic   | דתניא וזרע אין לה
+question  | והא אפיקתיה
+answer    | זרע זרעה לא
+question  | ותנא גופיה מנליה
+answer    | אמרי כתיב מאן
+statement | ואיצטריך למכתב קידושיה
+tannaic   | גופא ויצאה חנם
+question  | ולכתוב רחמנא נערות
+answer    | אמר רבה בא זה
+tannaic   | דתניא תושב זה
+rejection | א"ל אביי מי דמי
+answer    | אלא אמר אביי לא נצרכה
+question  | מתקיף לה מר בר רב אשי
+answer    | אלא אמר מר בר רב אשי

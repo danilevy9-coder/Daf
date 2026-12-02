@@ -1,0 +1,11 @@
+tannaic   | אין אשה פודה
+question  | היכי דמי
+answer    | אלא לאו כי
+question  | ואיפכא שמענא
+answer    | אמר אביי איפוך
+answer    | רבא אמר לעולם
+tannaic   | תנא יוצא בשן
+question  | בשלמא שן ועין
+answer    | דומיא דשן
+question  | ואימא ניהוו
+answer    | צריכא דאי

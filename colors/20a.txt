@@ -1,0 +1,22 @@
+tannaic   | לקרובים והלא דין
+question  | ור"מ לפסולין
+answer    | מהיכא דנפקא
+tannaic   | תני חדא מוכרה
+question  | בשלמא אינו
+answer    | לעולם כרבנן
+tannaic   | ת"ר אם בגפו
+question  | מאי (בגפו)
+answer    | אמר רבא לומר
+question  | א"ל אביי ההוא
+answer    | אי מהתם
+tannaic   | ר' אליעזר בן יעקב אומר יחידי נכנס יחידי יצא מאי
+question  | מאי יחידי יצא
+answer    | אמר רב נחמן בר יצחק הכי
+tannaic   | ת"ר נמכר במנה
+statement | אמר אביי הריני
+question  | א"ל ההוא מרבנן
+answer    | לא סלקא דעתך
+tannaic   | דתניא כי טוב
+question  | ואימא הני מילי
+answer    | מדרבי יוסי
+tannaic   | דתניא רבי יוסי ברבי חנינא

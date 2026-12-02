@@ -1,0 +1,22 @@
+answer    | חופה שגומרת
+question  | מה לכסף שכן פודין
+answer    | ביאה תוכיח
+question  | מה לביאה שכן
+answer    | כסף יוכיח וחזר
+question  | מה לצד השוה שבהן שכן הנאתן
+answer    | שטר יוכיח
+question  | מה לשטר שכן
+answer    | כסף וביאה יוכיחו
+question  | מה להצד השוה שבהן שכן ישנן
+answer    | ורב הונא כסף
+rejection | אמר רבא שתי תשובות
+answer    | א"ל אביי הא דקאמרת
+tannaic   | ת"ר כיצד בכסף
+question  | מתקיף לה רב פפא
+answer    | אלא ה"ק נתן
+answer    | ואב"א נתן הוא
+statement | אמר שמואל בקידושין
+question  | אמר ליה רב פפא לאביי
+tannaic   | והתנן האומר אהא
+answer    | הכא במאי עסקינן
+question  | אי הכי מאי קמ"ל

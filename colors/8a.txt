@@ -1,0 +1,31 @@
+statement | אף שוה כסף
+proof     | אמר רב יוסף מנא אמינא לה דתניא מכסף
+tannaic   | מכסף מקנתו
+proof     | האי תבואה
+verse     | ישיב גאולתו
+proof     | לרבות שוה כסף
+rejection | ואידך ה"ק
+question  | ולרב נחמן
+answer    | אלא לעולם דלית
+proof     | אמר רב יוסף מנא אמינא לה דתניא עגל
+tannaic   | עגל זה לפדיון
+proof     | האי פדיון
+rejection | לא לעולם דלא
+story     | כי הא דרב כהנא
+statement | אמר רב אשי לא
+story     | כי הא דמר
+statement | אמר רבי אלעזר
+answer    | מאי טעמא כיון
+statement | ואמר רב הונא אמר רב
+question  | מיתיבי התקדשי
+answer    | הכא במאי עסקינן
+question  | הא מדסיפא
+answer    | לא רישא וסיפא
+proof     | והכי נמי מסתברא
+rejection | אי משום הא
+answer    | רב אשי אמר
+question  | האי דינר של נחשת
+answer    | לא צריכא דיהביה
+question  | האי דינר רע
+answer    | אמר רב פפא כגון
+statement | אמר רבא אמר רב נחמן

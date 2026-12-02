@@ -1,0 +1,12 @@
+tannaic   | תמותות שחוטות
+tannaic   | ת"ר אם אמר
+question  | אמר מר אמר בתחילת
+question  | ותו אמר בסוף
+answer    | אמר רבא (מאי
+tannaic   | ת"ר לו אשה
+inquiry   | בעי רב ביבי
+answer    | תיקו
+tannaic   | ת"ר כי טוב
+tannaic   | ת"ר ויצא
+statement | וצריכא דאי
+tannaic   | ת"ר

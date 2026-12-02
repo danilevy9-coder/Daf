@@ -1,0 +1,18 @@
+tannaic   | כיון שפירש טליתו
+question  | במאי קמיפלגי
+answer    | ר"א סבר יש
+inquiry   | בעי רבה בר אבוה
+proof     | תא שמע בבגדו
+tannaic   | בבגדו בה כיון
+proof     | זבוני הוא דלא
+rejection | אמר רב נחמן בר יצחק
+proof     | ת"ש אין מוכרה
+tannaic   | אין מוכרה לקרובים
+proof     | האי אלמנה
+question  | והא אין אדם
+answer    | ואמר רב עמרם
+proof     | ואי אמרת נישואין
+question  | ואלא מאי אירוסין
+answer    | אלא מאי אית לך
+rejection | אפילו תימא
+question  | האי מאי בשלמא

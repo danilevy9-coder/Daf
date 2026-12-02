@@ -1,0 +1,18 @@
+answer    | לא אמר ולא כלום
+inquiry   | אמר לה לאשתו הרי את לעצמך
+proof     | א"ל רבינא לרב אשי ת"ש
+tannaic   | גופו של גט
+proof     | השתא ומה עבד
+inquiry   | א"ל רבינא לרב אשי אמר
+proof     | א"ל ר"נ לרב אשי
+tannaic   | המוכר עבדו
+question  | ה"ד אונו
+answer    | אמר רב ששת
+statement | אמר אביי המקדש במלוה
+question  | האי הנאת מלוה
+answer    | לא צריכא דארווח
+statement | אמר רבא הילך מנה
+question  | מאי קסבר רבא
+answer    | אלא אמר רב אשי
+statement | א"ל רב הונא מר
+statement | אמר רבא תן מנה

@@ -1,0 +1,26 @@
+tannaic   | דתניא בן תשע
+question  | מתיב רב ששת
+tannaic   | ר' שמעון אומר ד'
+question  | ואם איתא ניתני
+answer    | ואלא ארבעה מאי
+proof     | ה"נ מסתברא
+question  | מתיב רב עמרם
+tannaic   | ואלו מעניקים
+question  | ואם איתא ניתני נמי מיתת אב וכי
+answer    | תיובתא דריש לקיש
+question  | והא ריש לקיש
+answer    | קל וחומר פריכא
+tannaic   | תני חדא ענק
+question  | מאי לאו הא דנפקא
+answer    | לא אידי ואידי
+question  | בשלמא ענק אמה
+tannaic   | דתניא והתנחלתם
+question  | אלא ענק ע"ע
+answer    | אמר רב יוסף יו"ד
+answer    | אביי אמר הכי
+tannaic   | דתניא תוטאי
+tannaic   | גופא אלו מעניקים
+question  | מנה"מ
+tannaic   | דת"ר יכול לא יהו
+question  | בורח השלמה בעי
+tannaic   | דתניא מנין לבורח

@@ -1,0 +1,30 @@
+tannaic   | ומנין שאף בשטר
+verse     | ונתן הכסף וקם לו
+tannaic   | אמר קרא ויצאה
+question  | ואקיש נמי יציאה
+answer    | אמר אביי יאמרו
+question  | אי הכי שטר נמי
+answer    | מילי דהאי שטרא
+question  | הכא נמי האי כספא
+answer    | טיבעא מיהא
+answer    | רבא אמר אמר קרא
+question  | ואימא בכתיבה
+answer    | הא כתיב ויצאה
+question  | ומה ראית
+answer    | מסתברא קאי
+question  | ולרבי יוסי הגלילי
+answer    | אמר קרא ספר כריתות
+question  | ורבנן האי כריתות
+answer    | מיבעי ליה לדבר
+tannaic   | כדתניא הרי זה
+question  | ורבי יוסי הגלילי מכרת
+answer    | מכרת כריתות קא
+question  | חדא מחדא לא אתיא
+answer    | לא ליכתוב רחמנא בשטר
+question  | וכ"ת כסף נמי
+answer    | באישות מיהא
+statement | אמר רב הונא חופה
+question  | וכסף אינו מאכיל
+statement | והאמר עולא
+verse     | וכהן כי יקנה נפש
+answer    | אלא פריך הכי

@@ -1,0 +1,34 @@
+answer    | שן דחלב
+question  | ואימא כי יכה
+question  | אי מה הפרט
+tannaic   | אלמה תניא תלש
+answer    | לחפשי ישלחנו ריבויא
+question  | ואי ריבויא
+tannaic   | אלמה תניא הכהו
+answer    | א"כ שן ועין
+tannaic   | ת"ר בכולם
+question  | קנס הוא
+answer    | אלא הואיל
+question  | מ"ט דר"ש
+answer    | יליף שילוח
+answer    | ור"מ אי כתב
+tannaic   | ת"ר הכהו על עינו וסמאה
+question  | אמר רב שמן
+tannaic   | והתני רמי
+statement | ואמר רב יוסף אמרי
+answer    | א"ל שאני אדם
+tannaic   | כדתניא המבעית
+tannaic   | ת"ר הכהו על עינו וכהתה
+tannaic   | תניא אידך הרי
+statement | וצריכא דאי
+tannaic   | תנו רבנן הרי שהיה
+question  | ורבנן האי ושחתה
+answer    | מיבעי להו לכדתניא
+tannaic   | לכדתניא ר"א
+question  | ואידך מושחת
+answer    | מושחת שחתה נפקא
+answer    | ואידך שחת
+statement | א"ר ששת הרי
+answer    | מ"ט מחוסר
+tannaic   | ותנא תונא
+statement | א"ר חייא בר אשי

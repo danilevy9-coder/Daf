@@ -1,0 +1,22 @@
+answer    | הא רבנן הא ר"ש תני
+tannaic   | תני חדא לוה
+answer    | ל"ק הא רבנן
+question  | א"ל רב אחא בריה
+answer    | א"ל רב אחא סבא
+question  | א"ל מר זוטרא
+answer    | א"ל רבינא משום
+inquiry   | בעא מיניה רב הונא
+answer    | א"ל אינו נגאל
+question  | איתיביה בכל
+answer    | לא בתי חצרים
+question  | בתי חצרים בהדיא
+answer    | ההוא לקובעו
+tannaic   | דתניא וגאל
+question  | אמרי ליה רבנן
+answer    | קשיא
+question  | איתיביה אביי
+answer    | כדאמר רב נחמן בר יצחק
+question  | היכא איתמר
+inquiry   | אהא דאיבעיא להו
+proof     | ת"ש בכל גאולה
+rejection | לא עבד עברי הנמכר לעובד

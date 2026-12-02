@@ -1,0 +1,34 @@
+tannaic   | יכול אפילו חלה
+answer    | אמר רב ששת הכא
+tannaic   | אמר מר יכול
+question  | והתניא חלה
+answer    | אמר רב ששת בעושה
+question  | הא גופא קשיא
+answer    | הכי קאמר חלה
+tannaic   | תנו רבנן כמה
+question  | אמר מר חמש
+answer    | הא קמ"ל מיבצר
+question  | מאי טעמא דרבי מאיר
+answer    | יליף ריקם
+question  | ואימא חמש סלעים
+answer    | אי כתיב ריקם
+question  | ונילף ריקם ריקם
+answer    | אמר קרא אשר
+question  | מאי טעמא דרבי יהודה
+answer    | יליף נתינה
+question  | ונילף נתינה נתינה מערכין
+answer    | חדא דתפשתה
+question  | מאי טעמיה דרבי שמעון
+answer    | גמר נתינה
+question  | ואימא בפחות
+answer    | אשר ברכך
+question  | ונילף נתינה נתינה מעבד
+answer    | חדא דתפשתה מרובה לא תפשתה ועוד
+answer    | ר' שמעון מיכה
+question  | בשלמא לר' מאיר
+answer    | האי מיבעי ליה לכדתניא
+tannaic   | יכול לא יהו
+question  | ור' שמעון פרדות
+answer    | משבחן בגופייהו
+statement | וצריכא דאי כתב
+question  | יקב למה לי

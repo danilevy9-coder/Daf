@@ -1,0 +1,48 @@
+tannaic   | בעובד כוכבים שישנו
+tannaic   | ובשטר: מנלן
+answer    | אמר עולא אמר קרא
+verse     | אם אחרת יקח לו
+answer    | הקישה הכתוב
+question  | הניחא למ"ד
+statement | דאיתמר שטר אמה
+question  | הניחא לרב הונא
+answer    | אמר רב אחא בר יעקב
+verse     | לא תצא כצאת העבדים אבל
+answer    | אבל נקנית היא כקנין עבדים ומאי ניהו שטר
+question  | ואימא אבל נקנית
+answer    | אמר קרא והתנחלתם
+verse     | והתנחלתם אותם
+answer    | אותם בחזקה
+question  | ואימא אותם בשטר
+answer    | הכתיב לא תצא
+question  | ומה ראית
+answer    | מסתברא שטר
+question  | אדרבה חזקה
+answer    | באישות מיהת
+answer    | אי בעית אימא להכי
+question  | ורב הונא האי
+answer    | ההוא מיבעי ליה שאינה
+question  | ורב חסדא א"כ
+answer    | ש"מ תרתי
+tannaic   | וקונה את עצמו בשנים
+verse     | שש שנים יעבד
+tannaic   | ביובל: דכתיב
+verse     | עד שנת היובל
+tannaic   | בגרעון כסף: אמר
+statement | אמר חזקיה דאמר
+tannaic   | תנא וקונה את עצמו
+question  | בשלמא כסף
+question  | אלא האי שטר
+answer    | אמר רבא זאת
+tannaic   | יתירה עליו אמה
+statement | אמר ר"ל אמה העבריה
+question  | מיתיבי רב הושעיא
+tannaic   | יתירה עליו אמה העבריה שקונה
+question  | ואם איתא ניתני
+answer    | תנא ושייר
+question  | מאי שייר
+answer    | אי משום מיתת האדון
+question  | ואלא ניתני
+answer    | תנא דבר שיש
+question  | והא סימנין
+answer    | אמר רב ספרא

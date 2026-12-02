@@ -1,0 +1,28 @@
+tannaic   | אילו נאמר אזנו
+question  | והכתיב ורצע
+answer    | אלא הייתי אומר
+tannaic   | רבן יוחנן בן זכאי
+tannaic   | מתני' עבד כנעני
+question  | גמ' מנלן
+answer    | דכתיב והתנחלתם
+verse     | והתנחלתם אותם
+answer    | הקישן הכתוב
+question  | אי מה שדה
+answer    | תלמוד לומר לעולם
+tannaic   | תנא אף בחליפין
+answer    | ותנא דידן
+statement | אמר שמואל עבד
+question  | בשלמא לתנא
+answer    | כי קתני מילתא
+question  | וקראו לא
+tannaic   | והתניא כיצד במסירה
+answer    | אמרי בהמה
+statement | אמר רב אשי עבד קטן
+tannaic   | תנו רבנן כיצד בחזקה
+question  | מאי קאמר
+answer    | אמר רב אשי הגביהו
+question  | השתא דאמרת
+answer    | כי קאמרינן
+question  | הוא שלא כדרכה
+answer    | אמר רב אחיי
+story     | ר' יהודה הנדואה

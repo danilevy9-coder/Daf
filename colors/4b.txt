@@ -1,0 +1,10 @@
+answer    | קמ"ל ויצאה חנם
+question  | ולמר בר רב אשי
+answer    | ה"מ היכא דליכא
+tannaic   | ותנא מייתי לה מהכא
+question  | הא למה לי קרא
+answer    | אמר רב אשי משום
+statement | ואיצטריך למיכתב ויצאה
+tannaic   | ובעלה מלמד שנקנית
+question  | ולמה לי קרא
+answer    | אמר רב אשי משום

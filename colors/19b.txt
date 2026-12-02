@@ -1,0 +1,18 @@
+statement | וכי משייר
+tannaic   | ת"ר כיצד מצות
+question  | משל למאן
+answer    | אמר רב אחא בריה דרבא משל לרבנן
+question  | פשיטא
+answer    | מהו דתימא
+tannaic   | תניא אידך המוכר את בתו והלך
+question  | משל למאן אילימא לרבנן
+answer    | אלא אמר רב אחא
+question  | פשיטא
+answer    | מהו דתימא
+tannaic   | תניא אידך המוכר את בתו ופסק
+question  | ולר"מ תנאו קיים
+tannaic   | והתניא האומר
+answer    | אמר חזקיה שאני
+question  | ורבנן האי לאמה
+answer    | האי מיבעי להו
+tannaic   | לכדתניא לאמה

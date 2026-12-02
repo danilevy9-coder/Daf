@@ -13,4 +13,5 @@ for p in sys.argv[1:]:
         open(cache,'wb').write(urllib.request.urlopen(req,timeout=60).read())
     d=json.load(open(cache))
     print(f'----- {p} EN')
-    for i,e in enumerate(d['versions'][0]['text']): print(f'[{i+1}]',strip(e)[:230])
+    if os.environ.get('EN'):
+        for i,e in enumerate(d['versions'][0]['text']): print(f'[{i+1}]',strip(e)[:170])

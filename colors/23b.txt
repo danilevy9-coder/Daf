@@ -1,0 +1,13 @@
+inquiry   | לר' שמעון בן אלעזר
+answer    | בתר דבעיא
+question  | ואלא הא דאמר
+statement | הני כהני שלוחי
+question  | ולא והא עבדא
+answer    | ולא היא ישראל
+tannaic   | דתניא נראין
+tannaic   | ובלבד שיהא
+question  | נימא בהא קמיפלגי
+answer    | אמר רבה אמר רב ששת
+answer    | ור' אלעזר אמר
+question  | ורמי דרבי מאיר
+tannaic   | דתניא

@@ -1,0 +1,34 @@
+answer    | לישני בתראי
+verse     | כי יקח ולא
+answer    | ולא שיקח
+verse     | ושלחה ולא
+answer    | ולא שישלח
+tannaic   | ת"ר הרי את אשתי
+question  | וליתנינהו כולהו
+answer    | תנא תלת תלת
+inquiry   | איבעיא להו מיוחדת
+proof     | פשוט מיהא חדא
+tannaic   | דתניא האומר לקוחתי
+inquiry   | איבעיא להו חרופתי
+proof     | ת"ש דתניא האומר חרופתי
+tannaic   | דתניא האומר חרופתי
+question  | ויהודה הויא
+answer    | ה"ק האומר חרופתי
+verse     | והיא שפחה נחרפת
+question  | ויהודה ועוד
+answer    | אלא ה"ק האומר
+question  | במאי עסקינן
+tannaic   | דתנן היה מדבר
+statement | ואמר רב הונא אמר שמואל הלכה
+answer    | אמרי לעולם במדבר
+answer    | תיקו
+tannaic   | גופא היה מדבר
+statement | אמר רב יהודה אמר שמואל והוא
+tannaic   | כתנאי רבי אומר
+question  | ואי לאו דעסוקין
+answer    | אמר אביי מענין
+statement | אמר רב הונא אמר שמואל הלכה כר' יוסי
+question  | א"ל רב יימר
+answer    | א"ל אין הכי נמי
+tannaic   | וכן בגירושין
+answer    | פשיטא נתן

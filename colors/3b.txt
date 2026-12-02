@@ -1,0 +1,32 @@
+answer    | לא מקניא נפשה
+question  | מניינא דסיפא
+answer    | למעוטי חליצה
+question  | ואימא ה"נ
+answer    | אמר קרא ספר
+tannaic   | בכסף: מנ"ל
+question  | מנ"ל ותו
+tannaic   | האב זכאי בבתו
+question  | מנלן דמיקניא
+answer    | אמר רב יהודה אמר רב דאמר
+verse     | ויצאה חנם אין כסף אין
+answer    | אין כסף לאדון זה
+question  | ואימא לדידה
+answer    | הכי השתא אביה
+verse     | את בתי נתתי
+question  | ואימא ה"מ קטנה
+answer    | אמר קרא בנעוריה
+verse     | בנעוריה בית אביה
+answer    | כל שבח נעורים
+question  | ואלא הא דאמר רב הונא
+statement | אמר רב מנין שמעשה
+verse     | וכי ימכור איש
+statement | מה אמה מעשה
+question  | תיפוק ליה מבנעוריה
+answer    | אלא בהפרת נדרים הוא דכתיב ה"נ
+question  | וכ"ת נילף מיניה
+answer    | מאיסורא לא ילפינן
+question  | וכי תימא נילף מקנסא
+answer    | ממונא מקנסא לא
+question  | וכ"ת נילף מבושת
+answer    | שאני בושת ופגם
+answer    | אלא מסתברא דכי

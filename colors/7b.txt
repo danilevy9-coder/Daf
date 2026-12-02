@@ -1,0 +1,11 @@
+statement | ש"מ בעלי חיים
+inquiry   | בעי רבא חצייך
+answer    | תיקו
+inquiry   | בעי רבא שתי
+answer    | תיקו
+inquiry   | בעי רב פפא
+answer    | תיקו
+inquiry   | בעי רב אשי
+answer    | תיקו
+story     | ההוא גברא דאקדיש
+statement | אי דאמר לה בכל
