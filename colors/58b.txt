@@ -1,0 +1,18 @@
+answer    | א"ל הוצאה
+question  | נימא כתנאי
+tannaic   | הגונב
+question  | מאי לאו
+answer    | לא דכולי
+answer    | ואיבעית אימא דכולי עלמא כמי
+statement | דאמר שמואל
+answer    | ואיבעית אימא דכולי עלמא לית
+answer    | ואיבעית אימא דכולי עלמא אית
+question  | תנן המקדש
+tannaic   | המקדש בתרומות
+tannaic   | ורמינהו
+answer    | אמר אביי
+proof     | דיקא נמי
+tannaic   | האומר  לחבירו
+tannaic   | גמ' האומר לחבירו צא וקדש תנא
+answer    | ותנא דידן
+question  | מאי שנא

@@ -1,0 +1,27 @@
+question  | תהי בה
+answer    | אלא א"ר יוחנן
+question  | אמר מר זכרים
+answer    | דמייתי נמי תודה
+question  | והא בעיא
+answer    | דמייתי נמי לחם ודילמא אשם
+question  | ודילמא אשם הוא
+answer    | אשם בן
+question  | ודילמא אשם מצורע
+answer    | לא שכיחי
+question  | ודילמא פסח
+answer    | פסח בזמנו
+question  | ודילמא בכור
+answer    | למאי
+question  | אמר מר נקבות
+answer    | דמייתי תודה
+question  | והא בעינן
+answer    | דמייתי נמי לחם ודילמא חטאת
+question  | ודילמא חטאת היא
+answer    | חטאת בת
+question  | ודילמא חטאת שעברה
+answer    | לא שכיח
+question  | אשתכח
+tannaic   | תניא חנניא
+question  | לחטאת סלקא
+answer    | אלא אמר אביי
+tannaic   | תנו רבנן

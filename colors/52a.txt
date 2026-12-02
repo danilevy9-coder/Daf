@@ -1,0 +1,21 @@
+tannaic   | האחד חולץ
+question  | ת"ש דתני
+tannaic   | לזה חמשה
+question  | וכ"ת
+ruling    | והילכתא
+tannaic   | מעשה בחמש
+statement | אמר רב ש"מ
+question  | ממאי
+answer    | מדקתני
+statement | ושמע מינה אשה
+question  | ואידך מאי
+answer    | קידושין שאין
+story     | כי סליק
+question  | מי אמר רב הכי
+statement | והאמר ר' יוחנן
+answer    | הכי קא"ל
+question  | מיתיבי קידשה
+tannaic   | קידשה בגזל
+answer    | התם בגזל
+question  | הא מדקתני
+answer    | פירושי

@@ -1,0 +1,16 @@
+answer    | אינה לשכירות
+answer    | ואיבעית אימא דכ"ע ישנה
+answer    | ואי בעית אימא דכ"ע אין
+tannaic   | דתניא בשכר
+question  | בין ת"ק
+answer    | שכירות בין
+tannaic   | מתני' התקדשי
+tannaic   | גמ' ת"ר התקדשי
+answer    | ולא קשיא
+tannaic   | אם הטעה לשבח
+question  | ולית ליה לר"ש
+answer    | אמר רב שימי
+question  | אי הכי התקדשי
+answer    | אלא אמר רבא
+statement | אמר אביי ר"ש
+tannaic   | דתנן

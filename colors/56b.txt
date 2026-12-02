@@ -1,0 +1,28 @@
+answer    | כשברח
+question  | ואי לא
+answer    | מסתברא
+tannaic   | מתני' המקדש
+question  | גמ' בערלה
+tannaic   | דתניא ערלים
+question  | בכלאי הכרם: מנלן
+answer    | אמר חזקיה
+verse     | פן תקדש
+statement | רב אשי אמר
+question  | אי מה קדש
+answer    | אלא מחוורתא
+question  | שור הנסקל
+tannaic   | דתניא ממשמע
+question  | מאי משמע
+answer    | שמעון בן זומא
+question  | ממאי דהאי
+answer    | וכדר' אבהו
+question  | הני מילי
+answer    | הכא איסור
+question  | מתקיף לה מר זוטרא
+answer    | מידי סכין
+tannaic   | תניא בכל
+question  | והשתא דנפקא
+answer    | להנאת
+question  | ולהנך
+answer    | מאת בשרו
+question  | ואידך

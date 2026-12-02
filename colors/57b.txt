@@ -1,0 +1,27 @@
+answer    | כי אסירי
+question  | מתקיף לה רבי ירמיה
+answer    | אלא אמר רבי יוחנן
+tannaic   | דבי ר' ישמעאל
+verse     | ושלח
+question  | האי שדה
+tannaic   | לכדתניא
+answer    | ואידך א"כ
+statement | רבא אמר
+question  | בשער נזיר: מנלן
+answer    | דאמר קרא
+question  | אי מה קדש
+answer    | מי קרינן
+question  | בפטר חמור: נימא
+tannaic   | דתניא פטר
+answer    | אמר רב נחמן
+question  | בשר בחלב: מנלן
+tannaic   | דתנא דבי
+statement | מתניתין דלא
+tannaic   | דתניא ר"ש
+question  | וחולין שנשחטו בעזרה: מנא
+answer    | אמר ר' יוחנן
+question  | אי מה שלי
+answer    | אמר קרא
+rejection | איכא למיפרך
+answer    | אלא אמר אביי
+tannaic   | מה תלמוד

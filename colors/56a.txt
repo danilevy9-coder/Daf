@@ -1,0 +1,8 @@
+tannaic   | ואם לקח
+question  | והאנן
+answer    | אמר רבי אלעזר
+question  | מתקיף לה
+tannaic   | ותנן אין
+answer    | אלא הכא
+question  | אמר מר אם
+answer    | אמר שמואל

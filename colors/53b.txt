@@ -1,0 +1,14 @@
+answer    | ולאו ממילא
+verse     | הוא בהוייתו
+tannaic   | ובהקדש במזיד
+statement | א"ר יעקב
+statement | אמר ר' ירמיה
+statement | ור' יעקב אמר
+inquiry   | בעא מיניה רבא
+answer    | אמר ליה אשה
+inquiry   | בעא מינה רב חייא
+answer    | אמר ליה אף
+question  | איתיביה חנוני
+tannaic   | חנוני כבעל
+answer    | רבי מאיר לדבריו
+statement | אמר רב

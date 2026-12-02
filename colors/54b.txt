@@ -1,0 +1,27 @@
+answer    | תרי תנאי
+statement | אמר עולא
+question  | וכי מאחר
+answer    | אלא כי אתא
+ruling    | אמר רב נחמן אמר רב אדא
+question  | כר"מ במעשר
+tannaic   | דתנן כרם
+question  | מ"ט דב"ה
+answer    | גמרי
+question  | וב"ה אומרים כמעשר
+answer    | אלא לאו כר"מ
+question  | כר' יהודה בהקדש
+tannaic   | דתנן שילח
+question  | וכר' יהודה במעשר
+tannaic   | והתנן הפודה
+question  | מני אילימא ר"מ היא
+answer    | לא לעולם ר"מ
+question  | ת"ש הפודה
+tannaic   | הפודה נטע
+question  | מני אילימא ר"מ מי
+answer    | לעולם ר"מ והכא
+question  | ת"ש משך
+tannaic   | משך הימנו
+question  | מני אילימא ר"מ אמאי
+answer    | לעולם ר' יהודה
+question  | ואי סתמא
+ruling    | אמר רב נחמן בר יצחק

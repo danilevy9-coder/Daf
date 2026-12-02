@@ -1,0 +1,10 @@
+tannaic   | ושוין שמוכרה
+question  | האי אלמנה
+answer    | אמר רב עמרם
+statement | איתמר מת
+statement | אמר רב הונא אמר רב
+question  | מאי אמרת
+answer    | הכל יודעים
+statement | דאמר ריש לקיש
+story     | הנהו בי תרי
+statement | אמר רבינא אפילו

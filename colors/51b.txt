@@ -1,0 +1,30 @@
+answer    | אלא לאו דאמר
+question  | לרבא קשיא
+answer    | אביי מתרץ לטעמיה רבא
+answer    | ורבא מתרץ
+question  | ת"ש המקדש
+tannaic   | המקדש את בתו
+question  | ואמאי
+answer    | אמר לך רבא הכא
+question  | הא בוגרות
+answer    | מאי בוגרות
+question  | אי הכי מאי
+answer    | הכא במאי עסקינן דשויתיה
+question  | מי לא
+answer    | אפ"ה
+question  | ת"ש מי שיש
+tannaic   | מי שיש לו
+answer    | הכא במאי עסקינן כשהוכרו
+proof     | דיקא נמי דקתני איני
+question  | אי הכי מאי למימרא לאפוקי
+answer    | לאפוקי
+question  | ת"ש מי שקידש
+tannaic   | מי שקידש
+answer    | הכא במאי עסקינן כשהוכרו ולבסוף נתערבו דיקא
+question  | אי הכי מאי למימרא סיפא איצטריכא ליה מת ולו
+answer    | סיפא איצטריכא ליה מת ולו
+question  | ת"ש שנים
+tannaic   | שנים שקדשו
+answer    | ה"נ שהוכרו
+question  | אי הכי מאי למימרא סיפא איצטריכא ליה מת ולזה
+answer    | סיפא איצטריכא ליה מת ולזה

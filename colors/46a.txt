@@ -1,0 +1,22 @@
+statement | נראין דברי תלמיד
+question  | אמר רבא מאי
+answer    | הואיל ונעשה
+statement | איתמר קטנה
+question  | איתיביה רב הונא
+tannaic   | אם מאן
+answer    | אמר להו רב
+question  | פיתה שלא לשום אישות קרא
+answer    | אמר ר"נ בר יצחק
+question  | א"ל רב יוסף
+answer    | א"ל אביי
+tannaic   | מתני' האומר
+question  | גמ' מאן תנא
+answer    | אמר רבה ר"ש
+tannaic   | בזו ובזו ובזו אם יש בכולן ש"פ
+question  | אהייא
+answer    | אלא אסיפא
+question  | ואפילו בקמייתא
+statement | אמר רבי יוחנן הרי
+answer    | רב ושמואל
+answer    | רבי אמי אמר
+statement | אמר רבא שמע

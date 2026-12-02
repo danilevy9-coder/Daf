@@ -1,0 +1,20 @@
+statement | לא שנו אלא
+tannaic   | תניא כותיה
+question  | האי באלון
+answer    | אלא לאו דאמר
+question  | הא מדקתני
+answer    | פירושי קא
+proof     | שמע מינה כל
+question  | הניחא למאן
+answer    | הכא כללי
+statement | אמר רב המקדש
+question  | נימא כתנאי
+tannaic   | המקדש במלוה אינה מקודשת ויש
+question  | מאי לאו
+answer    | ותסברא
+tannaic   | ושוים במכר
+answer    | אמר רב נחמן הונא
+question  | ואלא הא דאמר
+answer    | אמרי מנה
+question  | מיתיבי האומר
+tannaic   | האומר לאשה

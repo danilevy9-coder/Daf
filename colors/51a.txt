@@ -1,0 +1,19 @@
+tannaic   | המרבה במעשר
+question  | ואמאי נימא
+answer    | אמר ליה שאני
+question  | והרי מעשר
+answer    | שאני מעשר בהמה
+tannaic   | דתנן קרא
+question  | הרי תודה
+statement | ואיתמר תודה
+answer    | לאו איתמר
+question  | ורבא למה
+answer    | לדבריו
+statement | איתמר קידושין
+statement | אמר רבא בר אהינא
+verse     | כי יקח
+question  | תנן המקדש
+tannaic   | המקדש אשה ובתה
+answer    | אמר לך רבא ולטעמיך
+tannaic   | מעשה בחמש
+question  | ה"ד אילימא

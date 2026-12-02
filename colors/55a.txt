@@ -1,0 +1,11 @@
+tannaic   | תנן התם
+question  | אלא זכרים
+answer    | אמר ר' אושעיא
+question  | וקדושת הגוף מי
+tannaic   | והתנן אין
+answer    | ההיא ר' יהודה
+question  | מדרבי יהודה
+answer    | התם לא
+question  | אימר
+answer    | א"ל ההוא
+statement | איתמר נמי

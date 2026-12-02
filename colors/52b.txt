@@ -1,0 +1,21 @@
+question  | והא מתניתין
+answer    | לא קשיא
+story     | ההיא איתתא
+statement | אמר לית
+story     | ההוא אריסא
+statement | אמר ליה מאן
+story     | ההוא סרסיא
+statement | אמר לא אמרו
+tannaic   | דתניא כיצד
+statement | אבל הכא
+tannaic   | מתני' המקדש
+question  | גמ' נימא
+tannaic   | דתניא ומעלה
+answer    | אפי' תימא
+proof     | דיקא נמי
+story     | תנו רבנן לאחר
+tannaic   | מאי תניא
+statement | אמר ר' יוחנן שניהם
+verse     | וזה יהיה
+statement | ר' יהודה סבר
+statement | אמר ר' יוחנן

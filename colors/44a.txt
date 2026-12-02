@@ -1,0 +1,30 @@
+tannaic   | קטנה מן האירוסין
+answer    | אלא אי איתמר
+question  | הרי מאמר דמדעתה
+answer    | התם במאמר
+tannaic   | דתניא העושה
+question  | מאי טעמיה דרבי
+answer    | גמר מביאה
+question  | במאי קמיפלגי
+answer    | רבי סבר
+proof     | ה"נ מסתברא
+question  | אלא נימא
+answer    | אמר לך ר"ל הא מני
+question  | אי רבי יהודה
+answer    | אין ה"נ
+question  | ורבי יהודה מאי
+answer    | הואיל וזקוקה
+statement | השתא דאתית
+question  | תנן האיש
+tannaic   | האיש מקדש את בתו כשהיא
+question  | תיובתא דר"ל
+answer    | אמר לך ר"ל הא נמי
+question  | ומי מצית
+answer    | וכי תימא
+question  | ומי סבר
+tannaic   | והתניא זה הכלל
+answer    | אלא כולה
+story     | ר' אסי לא על
+statement | אמר רב נחמן בר יצחק אנא
+question  | למאי נפקא
+inquiry   | בעא מיניה רבא

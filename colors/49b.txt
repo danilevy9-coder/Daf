@@ -1,0 +1,19 @@
+answer    | מאי תורה מדרש
+statement | והני מילי דאמר לה
+tannaic   | ע"מ שאני תלמיד
+tannaic   | עשרה קבים חכמה
+question  | וגסות לבבל
+verse     | ואשא עיני
+statement | וא"ר יוחנן זו חנופה
+answer    | אין להכא
+proof     | דיקא נמי
+question  | איני והאמר
+answer    | מאי עניות
+verse     | אחות לנו
+statement | וא"ר יוחנן זו עילם
+tannaic   | עשרה קבים גבורה
+tannaic   | מתני' ע"מ
+story     | גמ' ההוא גברא
+statement | אמר רבא הוי
+question  | מנא ליה
+tannaic   | דתנן

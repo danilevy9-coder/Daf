@@ -1,0 +1,23 @@
+tannaic   | גט פשוט עדיו
+question  | והוינן בה
+answer    | ואמר רב אשי באתרא
+statement | ר' אלעזר דתנן
+tannaic   | האשה שאמרה
+answer    | אלמא קסבר
+statement | אמר עולא מחלוקת
+question  | מאי טעמא
+answer    | מסאנא
+tannaic   | תניא נמי הכי
+proof     | אמר רב אשי מתניתין
+question  | מתקיף לה מר בר רב אשי
+answer    | הכי השתא
+answer    | איבעית אימא הכא
+tannaic   | תנו רבנן על מנת שאני קריינא
+question  | יתרגם מדעתיה
+tannaic   | והתניא ר' יהודה אומר המתרגם
+answer    | אלא מאי תרגום
+statement | והני מילי דא"ל
+tannaic   | על מנת שאני שונה
+statement | חזקיה אמר
+question  | מיתיבי איזו
+tannaic   | ר' מאיר אומר הלכות

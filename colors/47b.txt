@@ -1,0 +1,19 @@
+tannaic   | הרי היא כפקדון עד
+proof     | עד כאן לא פליגי
+rejection | אמר (ליה) רבא
+question  | האי פקדון
+answer    | אלא תריץ
+question  | במאי קמיפלגי
+answer    | אמר רבה אשכחתינהו
+answer    | ואמינא להו
+question  | ואלא הא דאמר רב הונא
+answer    | לא עד כאן
+question  | נימא כתנאי התקדשי
+tannaic   | התקדשי לי בשטר חוב
+question  | האי שטר חוב
+answer    | לעולם שטר חוב דאחרים
+tannaic   | דתניא אותיות
+answer    | ואיבעית אימא דכ"ע לית
+statement | דאמר רב פפא
+answer    | ואיבעית אימא דכולי
+statement | דאמר שמואל

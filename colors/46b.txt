@@ -1,0 +1,28 @@
+statement | ושמע מינה מעות
+statement | איתמר המקדש
+answer    | רב אמר מעות חוזרים אדם
+question  | ולימא לה
+answer    | סבר לא
+answer    | ושמואל סבר
+question  | ונימא לה
+answer    | סבר כסיפא
+question  | מתיב רבינא
+tannaic   | המפריש חלתו
+question  | ואמאי גזל
+answer    | שאני התם
+question  | והאמרת אדם
+answer    | יודע ואינו יודע יודע שאין מפריש
+question  | ותיהוי תרומה ולא
+tannaic   | מי לא תנן מן
+answer    | בתרי מני
+answer    | ואיבעית אימא לעולם
+question  | והאמרת אדם יודע שאין מפרישין חלה קמח יודע
+answer    | יודע ואינו יודע יודע שאין מפרישין
+question  | ותיהוי תרומה ויחזור
+tannaic   | מי לא תנן משאינו
+answer    | הא אוקימנא
+question  | ולא צאית
+tannaic   | והתנן התורם
+answer    | שאני התם דמדאורייתא
+statement | דא"ר אלעאי
+statement | אמר רבא

@@ -1,0 +1,27 @@
+answer    | את לא
+tannaic   | כדתניא שמעון
+question  | בעגלה ערופה: מנלן
+answer    | אמרי דבי
+question  | ציפורי מצורע: מנלן
+tannaic   | דתנא דבי רבי ישמעאל
+statement | איתמר ציפורי
+question  | ועגלה ערופה גופה
+answer    | א"ר ינאי
+question  | אי מה עגלה
+answer    | הכי השתא
+question  | איתיביה ר' יוחנן
+tannaic   | כל צפור
+question  | ואי ס"ד מחיים אסורה לאחר
+answer    | מהו דתימא
+question  | איתיביה שחטה ונמצאת
+tannaic   | שחטה ונמצאת
+question  | ואי ס"ד מחיים אסורה הראשונה
+answer    | א"ל הכא
+question  | איתיביה שחטה שלא
+tannaic   | שחטה שלא
+answer    | תנאי היא
+tannaic   | דתנא דבי ר'
+statement | גופא כל
+question  | ואיפוך
+answer    | אמר רבי יוחנן משום
+question  | מתקיף לה רב שמואל

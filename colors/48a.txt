@@ -1,0 +1,19 @@
+statement | המוכר שטר
+answer    | ואיבעית אימא דכ"ע
+question  | במלוה על פה
+answer    | בדרב הונא
+question  | נימא כתנאי
+tannaic   | התקדשי לי בשטר ר"מ
+question  | האי שטר
+answer    | א"ר נחמן בר יצחק
+answer    | ואיבעית אימא כגון
+inquiry   | דבעי ר"ל
+answer    | בתר דבעיא
+verse     | ויצאה והיתה
+answer    | מר אית ליה
+answer    | ואי בעית אימא דכ"ע אית
+statement | דאיתמר כתבו
+question  | נימא כהני
+tannaic   | דתניא עשה לי
+question  | האי ממון
+answer    | לא דכולי עלמא

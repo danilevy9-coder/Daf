@@ -1,0 +1,26 @@
+tannaic   | פיחת עשרה
+question  | מנלן וכי
+answer    | אמר קרא אתם
+question  | ונכתוב רחמנא בתרומה
+answer    | משום דאיכא למפרך שכן ישנה
+question  | והא דתנן חבורה
+tannaic   | חבורה שאבד
+question  | מנלן וכי תימא דיליף מהנך
+answer    | נפקא ליה מדרבי
+statement | דא"ר יהושע
+verse     | ושחטו אותו
+statement | וכי כל הקהל
+question  | נכתוב רחמנא בקדשים
+answer    | משום דאיכא למפרך מה
+question  | חדא מחדא
+answer    | לא נכתוב רחמנא בקדשים
+question  | ואלא אתם גם
+answer    | מיבעי ליה לכדרבי
+question  | הא למה לי
+answer    | איצטריך ס"ד
+tannaic   | דתנן העובד
+question  | ולר' שמעון
+tannaic   | דתנן תרומת
+answer    | איצטריך סד"א הואיל
+question  | הניחא לרבי
+tannaic   | דתניא רבי יונתן

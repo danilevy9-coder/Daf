@@ -1,0 +1,10 @@
+statement | וכן בדיני ממונות
+question  | מאי קסבר
+answer    | אלא לעולם קסבר
+tannaic   | האיש מקדש את בתו
+tannaic   | תנן התם
+statement | אמר ר"ל כמחלוקת
+statement | ורבי יוחנן אמר
+statement | ואמר ר' יוסי בר' חנינא
+question  | והרי מאמר
+tannaic   | ותנן

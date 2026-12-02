@@ -1,0 +1,20 @@
+statement | שמא נתרצה הבן
+question  | אמרי ליה רבנן
+answer    | לא חציף
+question  | ודילמא ארצויי
+answer    | אמר ליה רבה בר שימי
+story     | ההוא גברא דקדיש
+statement | אמר רבינא אפילו
+question  | א"ל רב אחא
+answer    | א"ל אידי
+story     | ההוא דאמר
+statement | אמר אביי כתיב
+statement | רבא אמר חזקה
+question  | מאי בינייהו
+answer    | איכא בינייהו
+statement | נתקדשה לדעת אביה והלך
+story     | הוה עובדא
+statement | אמר רב שמואל בר רב יצחק
+statement | נתקדשה לדעת וניסת
+statement | נתקדשה שלא לדעת אביה וניסת
+question  | אמר עולא

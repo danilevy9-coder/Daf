@@ -1,0 +1,19 @@
+answer    | הא דטעו
+question  | אי דלא טעו
+answer    | יכולים למחות ברוחות
+statement | אמר רב נחמן האחין
+statement | אמר רבא הא דאמרן
+tannaic   | דתנן שום
+statement | והא דאמרן שתות
+statement | דאמר רבה
+question  | והא דתנן השולח
+tannaic   | השולח את
+answer    | שאני התם
+question  | והדתניא שליח
+tannaic   | שליח שלא
+answer    | שאני מעילה
+question  | ונילף מינה
+answer    | משום דהוי
+question  | שליחות יד מאי
+tannaic   | דתניא על כל
+question  | הניחא לב"ה

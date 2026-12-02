@@ -1,0 +1,36 @@
+answer    | נילף מיניה משום
+question  | טביחה ומכירה מאי
+answer    | אמר קרא וטבחו
+tannaic   | דבי ר' ישמעאל
+tannaic   | דבי חזקיה
+question  | הניחא למ"ד
+answer    | גלי רחמנא
+question  | אשכחן גבי
+answer    | דיליף משחוטי
+question  | אדיליף
+answer    | הדר כתב
+question  | ולמ"ד שני
+answer    | חד למעוטי
+question  | והא דתני
+tannaic   | האומר לשלוחו צא הרוג
+question  | מאי טעמיה דשמאי
+answer    | קסבר שני
+answer    | ואיבעית אימא לעולם
+question  | מכלל דת"ק
+answer    | אלא דינא
+answer    | ואיבעית אימא שאני
+question  | ואידך
+answer    | הרי לך
+statement | אמר רבא את"ל
+statement | איתמר רב אמר שליח
+question  | מ"ט דבי רבי שילא
+answer    | אלא רב אמר
+question  | מיתיבי אמר
+tannaic   | אמר לשלשה
+question  | עד כאן לא פליגי
+answer    | הוא דאמר כי
+tannaic   | דתניא רבי נתן
+question  | ורב כבית
+answer    | איפוך
+ruling    | והילכתא שליח
+statement | אמר רבא אמר רב נחמן

@@ -1,0 +1,16 @@
+statement | חזרנו על
+question  | ת"ש כתנות
+tannaic   | כתנות כהונה שבלו
+question  | מאי לאו
+answer    | לא בלו
+question  | ת"ש מועלים
+tannaic   | מועלים בחדתין
+question  | ואמאי
+answer    | לא תימא ר"מ אלא אימא ר' יהודה ת"ש
+question  | ת"ש דתניא
+tannaic   | אמר ר' ישמעאל
+answer    | לא תימא ר"מ אלא אימא ר' יהודה אי
+question  | אי ר' יהודה
+tannaic   | והתנן כאימרא
+question  | וכי תימא
+tannaic   | והתניא ר' יהודה
