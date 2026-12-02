@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>קידושין — צורת הדף</title>
+<meta name="description" content="Masechta Kiddushin in the Vilna page layout, as live text, line for line.">
+<link rel="preload" href="fonts/Mekorot-Rashi.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="fonts/Mekorot-Vilna.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="bar">
+  <button id="prev" type="button" aria-label="העמוד הקודם">›</button>
+  <div id="where">
+    <span id="mas">קידושין</span>
+    <select id="pick" aria-label="בחר דף"></select>
+  </div>
+  <button id="next" type="button" aria-label="העמוד הבא">‹</button>
+</header>
+<main id="wrap"><div id="page" aria-live="polite"></div></main>
+<footer id="foot" dir="ltr">
+  <p>Gemara, Rashi and Tosafos set line for line as in the Vilna Shas. The marginal notes are not included.</p>
+  <p>Text with line breaks: HebrewBooks.org, via the talmud.dev feed. Fonts: Mekorot Vilna (GPL v2) and Mekorot Rashi (LPPL). <a href="credits.html">Credits</a></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

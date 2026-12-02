@@ -1,0 +1,5 @@
+scans/
+shots/
+fetch.log
+__pycache__/
+*.pyc
