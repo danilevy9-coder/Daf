@@ -1,0 +1,34 @@
+question  | אמצעית שבכת
+answer    | הכא במאי
+proof     | והכי
+question  | ולטעמיך
+answer    | הכי השתא
+question  | אמר ליה רב הונא
+answer    | אמר ליה התם
+tannaic   | מתני' האומר
+tannaic   | גמ' האומר
+statement | וצריכא
+tannaic   | קידשתיך והיא
+question  | הא תו
+answer    | איצטריך
+tannaic   | קידשתי את בתך
+question  | הא תו למה לי איידי
+answer    | איידי
+statement | איתמר רב אמר
+question  | אהייא
+answer    | אלא שמעתתא
+statement | איתמר נמי
+question  | כופין ומבקשין
+answer    | ה"ק
+statement | אמר רב יהודה
+inquiry   | בעו מיניה
+statement | איתמר אמר רב נחמן
+question  | איתיביה רבא
+tannaic   | האומר לאשה
+answer    | הכא במאי
+question  | איתיביה המגרש
+tannaic   | המגרש
+question  | היכי דמי
+answer    | וליטעמיך
+tannaic   | ומודים
+answer    | אלא הכא

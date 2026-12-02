@@ -1,0 +1,25 @@
+question  | כל מקום דסיפא
+answer    | ולטעמיך
+statement | גופא
+question  | מאי באומות
+tannaic   | כדתניא
+tannaic   | נתגיירו
+question  | במאי
+answer    | אלא בעמוני
+tannaic   | כל שאין
+question  | מנא הני
+answer    | דאמר רבי חייא
+verse     | ויצאה
+question  | מתקיף לה רבי אבא
+answer    | בן בהדיא
+question  | ואימא אידי ואידי לבן
+answer    | לכתחילה מאחות
+question  | ואימא אידי ואידי באחות
+answer    | אין הכי
+question  | שאר עריות
+answer    | ילפינן
+question  | בשלמא
+rejection | איכא למיפרך
+answer    | אלא א"ר יונה
+verse     | כל אשר יעשה
+question  | אי הכי

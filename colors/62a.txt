@@ -1,0 +1,24 @@
+statement | חרב תאכלו
+question  | בשלמא לרבי חנינא
+verse     | אם לא שכב
+question  | אלא לרבי מאיר חנקי
+answer    | אמר ר' תנחום
+question  | בשלמא לר' מאיר היינו דכתיב הנקי
+answer    | אצטריך סד"א אם
+question  | בשלמא לרבי מאיר היינו דכתיב הוא
+verse     | יתחטא
+question  | אלא לרבי חנינא ב"ג למה לי אצטריך סד"א מצות
+answer    | אצטריך סד"א מצות
+question  | והזה הטהור
+answer    | אצטריך סד"א שלישי
+question  | וחטאו
+answer    | אצטריך סד"א הני
+tannaic   | מתני' המקדש
+tannaic   | גמ' תנן התם
+inquiry   | בעא מיניה רב אסי
+answer    | א"ל כל
+question  | איתיביה האומר
+tannaic   | האומר לאשה
+question  | בשלמא כולהו
+answer    | גר נמי
+statement | דאמר רבי חייא

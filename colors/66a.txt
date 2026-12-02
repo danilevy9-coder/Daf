@@ -1,0 +1,17 @@
+statement | שורך נרבע
+tannaic   | ותנא תונא
+proof     | האי ע"פ
+statement | וצריכא
+inquiry   | איבעיא
+statement | אמר אביי נאמן
+statement | רבא אמר
+proof     | אמר אביי מנא אמינא לה דההוא
+story     | דההוא סמיא
+answer    | ורבא אי
+proof     | ואמר אביי מנא
+story     | דתניא מעשה
+statement | אמר רב נחמן בר יצחק
+story     | מיד ותוצץ
+proof     | היכי דמי
+answer    | ורבא לעולם
+statement | אמר רבא

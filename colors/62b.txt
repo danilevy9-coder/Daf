@@ -1,0 +1,24 @@
+statement | גר צריך
+question  | מתקיף לה ר' אבא
+answer    | הכי השתא
+question  | ואלא הא דאמר
+answer    | נהי דבידו
+question  | תפשוט
+rejection | דלמא כי
+tannaic   | תניא כותיה
+statement | אמר רבה לא א"ר אליעזר בן יעקב אלא בשחת אבל
+statement | רב יוסף אמר אפילו באגם
+question  | מאי משמע
+answer    | אר"א
+verse     | הלכוף
+question  | כמאן אזלא הא דתניא האומר לחברו
+tannaic   | האומר לחברו
+statement | וא"ר חנינא
+answer    | כמאן אי
+statement | ואיכא דאמרי
+question  | כמאן אזלא הא דתניא האומר לחבירו
+tannaic   | האומר לחבירו אם
+statement | ואמר רבי חנינא
+answer    | כמאן כשהוכר
+statement | אמר אביי
+tannaic   | רבי דתניא

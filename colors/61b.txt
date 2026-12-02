@@ -1,0 +1,25 @@
+answer    | למה לי שמע
+answer    | ור' חנינא
+answer    | ורבי מאיר
+tannaic   | תניא אמר
+question  | והא לא
+answer    | לא קשיא
+question  | בשלמא לרבי
+verse     | אם תיטיב
+question  | אלא לר' חנינא למה
+answer    | סלקא
+question  | בשלמא לר' מאיר היינו דכתיב אז
+verse     | אז תנקה
+question  | אלא לרבי חנינא בן גמליאל למה לי איצטריך סלקא
+answer    | איצטריך סלקא
+question  | אם לא תאבה
+answer    | איצטריך סד"א
+question  | בשלמא לר' מאיר היינו דכתיב אם
+verse     | אם בחקותי
+question  | אלא לר' חנינא בן גמליאל למה לי איצטריך ס"ד
+answer    | איצטריך ס"ד
+question  | בשלמא לר"מ
+verse     | אם תאבו
+question  | אלא לרבי חנינא בן גמליאל למה לי אצטריך
+answer    | אצטריך
+question  | מאי

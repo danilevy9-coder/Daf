@@ -1,0 +1,37 @@
+question  | מאי בינייהו
+answer    | איכא בינייהו
+statement | וצריכא
+question  | מיתיבי
+tannaic   | הרי זה גיטך
+tannaic   | ועוד תניא
+proof     | עד כאן
+answer    | אמר לך רב יהודה
+statement | גופא
+story     | אמר רבי זירא
+question  | והתניא מהיום
+answer    | להודיעך כח דרבי
+question  | וניפלגי
+answer    | להודיעך כח דרבנן
+tannaic   | על מנת שאתן
+question  | פשיטא מהו
+answer    | מהו דתימא
+tannaic   | על מנת שיש לי מאתים
+question  | וניחוש
+answer    | לא קשיא
+tannaic   | ע"מ שאראך מאתים
+tannaic   | ואם הראה לה
+question  | פשיטא לא צריכא דאע"ג
+answer    | לא צריכא דאע"ג
+tannaic   | מתני' על מנת
+question  | גמ' וניחוש
+answer    | ל"ק
+question  | למה לי
+answer    | צריכא
+tannaic   | על מנת שיש לי במקום
+question  | פשיטא מהו
+answer    | מהו דתימא אמר
+tannaic   | על מנת שאראך בית
+tannaic   | ואם הראה בבקעה
+question  | פשיטא לא
+answer    | לא צריכא דנקיט
+question  | גבי הקדש

@@ -1,0 +1,19 @@
+answer    | אמרינן הן
+statement | אמר רב יצחק
+statement | אמר רבה בר רב הונא
+statement | ואיכא
+question  | מתיב רב אחדבוי
+tannaic   | שנים שבאו
+question  | היכי דמי
+answer    | ותסברא
+question  | מאי הוי עלה
+answer    | רב כהנא
+question  | אמר ליה רב אשי
+answer    | א"ל התם
+story     | מר זוטרא
+statement | אמר להו
+statement | אמר אביי אמר לו עד אחד אכלת
+tannaic   | ותנא תונא אמר
+statement | ואמר אביי אמר לו עד אחד נטמאו
+tannaic   | ותנא תונא עד
+statement | ואמר אביי אמר לו עד אחד

@@ -1,0 +1,24 @@
+answer    | על מנת שישתוק
+question  | אימא סיפא
+answer    | אלא אמר לה
+question  | רישא בחד
+answer    | א"ר ינאי
+statement | אמר ריש
+statement | רב יוסף
+tannaic   | מתני' קדשתי
+statement | גמ' אמר רב
+question  | נאמן ליתן גט אין
+answer    | אין אדם
+statement | רב אסי אמר
+question  | תנן רצו
+answer    | אמר לך רב
+tannaic   | תניא כוותיה
+inquiry   | איבעיא
+statement | רב אמר אין סוקלין ורב
+statement | רב אמר אין סוקלין כי
+statement | אמר רב אסי ומודינא
+story     | ואמר רב אסי הני
+rejection | ולא היא
+statement | ורב חסדא
+statement | דאמר רב חסדא
+tannaic   | תניא כוותיה

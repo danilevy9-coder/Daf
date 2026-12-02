@@ -1,0 +1,22 @@
+verse     | לא תסגיר
+tannaic   | רבי אומר
+question  | היכי דמי
+answer    | אמר רב נחמן
+tannaic   | רבי מאיר דתניא
+question  | ונחשוב נמי רבי יהודה
+answer    | היינו רבי
+question  | ונחשוב נמי רבי עקיבא
+tannaic   | דתניא קונם
+answer    | האיתמר
+tannaic   | מתני' האומר
+statement | גמ' אמר ריש
+question  | ובשכר
+tannaic   | והתניא בשכר
+question  | וכי תימא ה"נ בדיהב לה שוה פרוטה והא בשכר
+tannaic   | ועוד תניא
+question  | וכי תימא ה"נ בדיהב לה שוה פרוטה והא שמין
+answer    | אמר לך ריש
+question  | ומאי דוחקיה
+answer    | אמר רבא
+tannaic   | מתני' על מנת
+question  | גמ' מאי

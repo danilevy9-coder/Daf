@@ -1,0 +1,18 @@
+tannaic   | המקדיש שדהו
+question  | והוינן
+tannaic   | ורמינהו
+answer    | אמר מר עוקבא
+proof     | דיקא נמי
+question  | אי הכי
+answer    | הנהו
+tannaic   | גבי מכר
+statement | ואמר מר עוקבא
+question  | מ"ט
+answer    | אמר רב פפא
+inquiry   | הכא מאי
+answer    | מסתברא
+tannaic   | מתני' ר' מאיר
+verse     | ויאמר אליהם
+tannaic   | רבי חנינא
+question  | גמ' שפיר
+answer    | אמר לך רבי מאיר

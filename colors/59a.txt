@@ -1,0 +1,25 @@
+question  | ומאי שנא
+answer    | הכא רבותא
+story     | רבין
+question  | והתניא מה שעשה עשוי אלא שנהג בו מנהג רמאות לא
+answer    | לא יהבוה
+story     | רבה בר בר
+question  | והתניא מה שעשה עשוי אלא שנהג בו מנהג רמאות באגא
+answer    | באגא
+story     | רב גידל
+tannaic   | וכן האומר
+inquiry   | לא בא אחר וקידשה בתוך
+statement | רב ושמואל
+question  | מאי טעמא
+answer    | הני זוזי
+inquiry   | לא בא אחר וקידשה וחזרה
+statement | ר' יוחנן אמר
+statement | ריש לקיש
+question  | איתיביה ר' יוחנן
+tannaic   | ביטל אם
+answer    | שאני נתינת
+question  | איתיביה השולח
+tannaic   | השולח גט
+answer    | התם נמי
+question  | איתיביה ר"ל
+tannaic   | כל הכלים

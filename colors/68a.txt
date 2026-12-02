@@ -1,0 +1,27 @@
+question  | אפילו נדה
+statement | אמר אביי
+answer    | אמר חזקיה
+verse     | ותהי נדתה
+question  | מכדי
+answer    | קולא
+answer    | רב אחא בר יעקב
+question  | אי הכי
+answer    | אמר רב פפא
+verse     | כי תהיין לאיש שתי
+question  | וכי יש
+answer    | אלא אהובה
+question  | ולר"ע
+answer    | באלמנה
+tannaic   | דתניא רבי סימאי
+question  | ולר' ישבב
+answer    | בבעולה
+question  | ומאי שנא
+answer    | דהוי ליה
+question  | ורבנן אדמוקי
+answer    | הני חייבי
+statement | ורבי עקיבא
+tannaic   | וכל מי
+question  | שפחה כנענית
+answer    | אמר רב הונא
+verse     | שבו לכם
+question  | אשכחן

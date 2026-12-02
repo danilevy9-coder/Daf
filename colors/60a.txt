@@ -1,0 +1,16 @@
+statement | ובא אחר
+question  | פשיטא
+answer    | מהו דתימא
+statement | עולא אמר
+statement | אמר ליה רב משרשיא
+question  | מתיב רב חנינא
+tannaic   | מהיום ולאחר
+answer    | אמר רבא גט
+rejection | אמר ליה אביי
+answer    | אלא אמר אביי
+tannaic   | מתני' האומר
+statement | גמ' איתמר
+question  | מאי בינייהו
+answer    | איכא בינייהו
+tannaic   | ותנן נמי
+statement | איתמר רב הונא אמר והיא

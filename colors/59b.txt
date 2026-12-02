@@ -1,0 +1,30 @@
+tannaic   | מעשה מוציא
+question  | בשלמא
+answer    | שאני מחשבה
+verse     | כי יתן
+statement | רב זביד
+tannaic   | וכן היא
+inquiry   | לא קדשה
+statement | רבי יוחנן אמר
+question  | איתיביה רבי יוחנן לר"ל ביטל
+answer    | אמר רבא הכא
+question  | איתיביה ריש לקיש
+tannaic   | כל הכלים
+answer    | א"ל שאני
+question  | איתיביה רבי יוחנן לר"ל השולח
+tannaic   | השולח
+rejection | תיובתא דר"ל
+ruling    | והילכתא
+question  | קשיא הילכתא
+answer    | נהי דבטליה
+tannaic   | מקודשת לשני
+statement | אמר רב מקודשת
+story     | יתיב רב חסדא
+answer    | אמר ליה רב יוסף
+tannaic   | מעכשיו ולאחר
+statement | אמר רב מקודשת ואינה
+statement | לרב מספקא
+tannaic   | דתניא מהיום
+question  | ונימא
+answer    | צריכא דאילו
+statement | אמר אביי

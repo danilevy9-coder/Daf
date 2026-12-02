@@ -1,0 +1,19 @@
+proof     | מנא אמינא
+tannaic   | דתנן אמר
+proof     | האי בעל מום
+answer    | ואביי אמר
+question  | ובן גרושה ובן
+answer    | אמר רב יהודה אמר שמואל דאמר קרא והיתה
+verse     | והיתה לו
+statement | אבוה דשמואל
+verse     | ברך ה'
+statement | רבי ינאי
+verse     | ובאת
+question  | בעל מום
+answer    | אמר רב יהודה אמר שמואל דאמר קרא לכן
+verse     | לכן
+question  | והא שלום
+answer    | אמר רב נחמן
+tannaic   | מתני' כל
+tannaic   | גמ' כל
+question  | אמר ליה
