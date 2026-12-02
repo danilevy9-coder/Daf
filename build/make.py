@@ -25,6 +25,7 @@ def main(out,first,last):
         cats=CL.apply(L['lines'],cfile) if os.path.exists(cfile) else []
         doc={'page':p,'daf':heb(d),'amud':s,'perek':pk[2],'perekNum':pk[3],'h':L['h'],'f':L['f'],'lines':L['lines'],'bigs':L['bigs'],'cws':L['cws']}
         if cats: doc['cats']=cats
+        if L.get('box'): doc['box']=L['box']
         json.dump(doc,open(os.path.join(out,'data',p+'.json'),'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
         idx.append({'page':p,'daf':heb(d),'amud':s,**({'c':1} if cats else {})})
         if L['warn']: print('WARN',p,L['warn'])

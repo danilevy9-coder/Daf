@@ -16,8 +16,8 @@ def setsizes(pages):
     q=lambda v,f: sorted(v)[int(len(v)*f)]
     S_SIDE=A*W/q(nar,.90); S_MAIN=(1-2*A-2*G)*W/q(nm,.90)
     return S_SIDE,S_MAIN
-C_SIDE={'N':(12.4,15.6),'H':(23.5,29.5),'F':(48.0,1e9)}
-C_MAIN={'N':(12.6,15.8),'H':(22.3,27.5),'F':(31.5,1e9)}
+C_SIDE={'N':(12.4,17.0),'H':(23.5,29.5),'F':(48.0,1e9)}
+C_MAIN={'N':(12.6,17.0),'H':(22.3,27.5),'F':(31.5,1e9)}
 def seg(ws,C):
     """monotone N*,H*,F* segmentation"""
     n=len(ws); best=None
@@ -38,7 +38,7 @@ def classify_side(lines):
     ws=[l['w'] for l in lines]; n=len(ws)
     if n==0: return [],0
     top=ws[:4]
-    hastop = sum(1 for w in top if w>15.6)>=2 or (n<=4 and max(top)>15.6)
+    hastop = sum(1 for w in top if w>17.0)>=2 or (n<=4 and max(top)>17.0)
     if hastop:
         k=min(4,n); full=sum(1 for w in top if w>30)>=2
         tc=['F' if full else 'H']*k
@@ -112,6 +112,8 @@ def layout(page):
             cws.append({'k':kind[0],'x':x0+0.08*(x1-x0),'y':Y0+(off+len(L))*P,'t':r[kind]['cw']})
     # gemara
     L=M
+    if (info['rashi']['n']==0) != (info['tosafot']['n']==0):
+        return _single(page,r,out,bigs,cws,info,wd,gapN,sM,rashi_right,warn,f)
     ri,ti=info['rashi'],info['tosafot']
     start = 4 if (ri['n'] or ti['n']) else 0
     y=Y0+(start+0.55)*P if start else Y0
@@ -125,7 +127,12 @@ def layout(page):
         if fr is not None: lim.append(fr)
     limit_row=min(lim) if lim else None
     wright=wd['rashi' if rashi_right else 'tosafot']['N']; wleft=wd['tosafot' if rashi_right else 'rashi']['N']
-    gl=[]
+    gl=[]; box=None
+    if L and len(L[0]['runs'])==1 and L[0]['runs'][0][0]=='cap':
+        # the opening word of the masechta stands alone in a decorated box above the Gemara
+        xl,xr=wleft+gapN,W-wright-gapN; bw=(xr-xl)*0.82
+        box={'x':round(xl+(xr-xl-bw)/2,1),'y':round(y,1),'w':round(bw,1),'h':round(7.6*P,1),'t':L[0]['runs'][0][1].strip()}
+        y+=8.4*P; L=L[1:]; gcls=gcls[1:]
     for j,l in enumerate(L):
         c=gcls[j]
         xl,xr=wleft+gapN,W-wright-gapN
@@ -180,11 +187,71 @@ def layout(page):
         elif q_>1.03: rep['squeezed']+=1
         elif q_<0.88: rep['stretched']+=1
         else: rep['ok']+=1
-    return {'page':page,'lines':out,'bigs':bigs,'cws':cws,'h':round(height,1),'f':round(f,4),'cols':(round(wd['rashi']['N']/W,3),round(wg/W,3),round(wd['tosafot']['N']/W,3)),'rep':rep,
+    return {'page':page,'lines':out,'bigs':bigs,'cws':cws,'box':box,'h':round(height,1),'f':round(f,4),'cols':(round(wd['rashi']['N']/W,3),round(wg/W,3),round(wd['tosafot']['N']/W,3)),'rep':rep,
             'info':{k:(''.join(c[-1] if not c.startswith('T') else c[1].lower() for c in v['cls']),v['off']) for k,v in info.items()},'g':''.join(gcls),'warn':warn}
+
+def _single(page,r,out,bigs,cws,info,wd,gapN,sM,rashi_right,warn,f):
+    """Only one commentary on the page: the Gemara takes the rest of the width beside it."""
+    kind='rashi' if info['rashi']['n'] else 'tosafot'
+    ci=info[kind]; right=(kind=='rashi')==rashi_right
+    # width actually used by the commentary below its top block
+    body=[it for it in out if it['k']==kind[0] and it['y']>=Y0+4*P-1 and it['w']<0.9*W]
+    cw=max([it['w'] for it in body],default=A*W)
+    M=r['main']['lines']; gcls,_=seg([l['w'] for l in M],C_MAIN)
+    start=4 if ci['cls'] and ci['cls'][0]=='TF' else 0
+    y=Y0+(start+0.55)*P if start else Y0
+    full_from=None
+    for j,c in enumerate(ci['cls']):
+        if c=='F' and full_from is None: full_from=ci['off']+j
+    gl=[]
+    for j,l in enumerate(M):
+        c=gcls[j]
+        if c=='F':
+            need=Y0+ci['end']*P+0.15*P
+            y=max(y,need); xl,xr=0,W
+        else:
+            xl,xr=(0,W-cw-gapN) if right else (cw+gapN,W)
+            if full_from is not None and y>Y0+full_from*P-0.2*P:
+                xl,xr=0,W
+        runs=l['runs']
+        nat=sum(STY['main'][s_][0].w(t)*STY['main'][s_][1] for s_,t in runs)*sM
+        it=mk('g',xl,y,xr-xl,runs,nat,c)
+        if any(s_=='had' for s_,t in runs): it['a']='c'; it['j']=0
+        gl.append(it); y+=GP
+    # if the commentary's full-width lines start while the Gemara is still beside it, move them below
+    gend=y
+    if full_from is not None:
+        fy=Y0+full_from*P
+        if gend>fy:
+            shift=gend-fy+0.3*P
+            for it in out:
+                if it['k']==kind[0] and it['y']>=fy-1: it['y']+=shift
+            for c_ in cws:
+                if c_['k']==kind[0] and c_['y']>=fy-1: c_['y']+=shift
+    out=out+gl
+    if r['main']['cw'] and gl:
+        last=gl[-1]; cws.append({'k':'g','x':last['x']+0.06*last['w'],'y':gend,'t':r['main']['cw']})
+    height=max([it['y'] for it in out]+[0])+2.4*P
+    for c_ in cws: height=max(height,c_['y']+2*P)
+    rep={'gap':0,'squeezed':0,'stretched':0,'ok':0}
+    for it in out:
+        q_=it.pop('_q')
+        if not it['j']: rep['gap']+=1
+        elif q_>1.03: rep['squeezed']+=1
+        elif q_<0.88: rep['stretched']+=1
+        else: rep['ok']+=1
+    rects=[(it['x'],it['y'],it['x']+it['w'],it['y']+(GP if it['k']=='g' else P)*0.8,it['k']) for it in out]
+    ov=sum(1 for a_ in range(len(rects)) for b_ in range(a_+1,len(rects))
+           if rects[a_][4]!=rects[b_][4] and rects[a_][0]<rects[b_][2]-2 and rects[b_][0]<rects[a_][2]-2 and rects[a_][1]<rects[b_][3]-2 and rects[b_][1]<rects[a_][3]-2)
+    if ov: warn.append(f'overlaps {ov}')
+    return {'page':page,'lines':out,'bigs':bigs,'cws':cws,'h':round(height,1),'f':round(f,4),'cols':(0,0,0),'rep':rep,
+            'info':{k:(''.join(c[-1] if not c.startswith('T') else c[1].lower() for c in v['cls']),v['off']) for k,v in info.items()},'g':''.join(gcls),'warn':warn}
+
 def mk(k,x,y,w,runs,nat,cls):
     text=''.join(t for s,t in runs).rstrip()
     ratio=nat/w
+    if text.lstrip().startswith('הדרן עלך'):
+        return {'k':k,'x':round(x,1),'y':round(y,1),'w':round(w,1),'j':0,'a':'c','r':[[s,t] for s,t in runs],'_q':ratio}
     # a short line stays short only where a passage really ends; every other line fills its column
     j=1 if (ratio>=0.80 or (not text.endswith(':') and ratio>=0.60)) else 0
     return {'k':k,'x':round(x,1),'y':round(y,1),'w':round(w,1),'j':j,'r':[[s,t] for s,t in runs],'_q':ratio}

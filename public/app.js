@@ -102,6 +102,13 @@
       d.appendChild(s);
       fitList.push([{ w: b.w, j: 0 }, s, 0]);
     });
+    if (doc.box) {
+      var bx = doc.box;
+      el('tbox', null, { left: (bx.x + g.MX) + 'px', top: bx.y + 'px', width: bx.w + 'px', height: bx.h + 'px' });
+      var tw = el('tword', null, { left: (bx.x + g.MX) + 'px', top: bx.y + 'px', width: bx.w + 'px', height: bx.h + 'px',
+        lineHeight: bx.h + 'px', fontSize: (bx.h * 0.36) + 'px' });
+      tw.textContent = bx.t;
+    }
     doc.cws.forEach(function (c) {
       var main = c.k === 'g';
       el('cw ' + c.k, esc(c.t), {

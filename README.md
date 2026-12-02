@@ -4,7 +4,7 @@ Static site. Each amud of Masechta Kiddushin is drawn in the Vilna page shape
 with the printed line breaks: every line of Gemara, Rashi and Tosafos starts
 and ends on the same word as the print.
 
-Currently built: daf 9a–15b.
+Built: the whole masechta, 2a–82b.
 
 ## Layout
 
@@ -16,6 +16,7 @@ Currently built: daf 9a–15b.
   - `layout.py` sorts lines into narrow / half / full width and places them.
   - `make.py <out> <first daf> <last daf>` writes `data/`.
 - `raw/` — the source text per amud as fetched (`scripts/fetch.py`).
+- `scripts/fetch_scans.sh` downloads the Romm Vilna page images Sefaria publishes, for checking the layout by eye (not committed).
 
 To add more dapim: `python3 build/make.py public 2 82` (needs `fonttools`).
 
