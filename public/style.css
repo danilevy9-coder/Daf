@@ -4,12 +4,13 @@
 
 :root{--paper:#fffdf8;--ink:#141414;--desk:#ece8df;--bar:#2b2a28;}
 *{box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 html,body{margin:0;background:var(--desk);color:var(--ink);}
 body{font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;}
 
 #bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:8px;
   padding:8px 12px;background:var(--bar);color:#fff;}
-#bar button{font-size:26px;line-height:1;width:44px;height:40px;border:0;border-radius:8px;background:#45433f;color:#fff;cursor:pointer;}
+#bar button{display:flex;align-items:center;justify-content:center;font-size:26px;line-height:1;width:44px;height:40px;border:0;border-radius:8px;background:#45433f;color:#fff;cursor:pointer;}
 #bar button:disabled{opacity:.3;cursor:default;}
 #where{display:flex;align-items:center;gap:10px;font-family:"Mekorot Vilna Bold","Mekorot Vilna",serif;font-size:22px;}
 #pick{font:inherit;font-size:19px;padding:4px 8px;border-radius:8px;border:0;background:#fff;color:#111;direction:rtl;}
@@ -25,7 +26,7 @@ body{font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;}
 .ln.c>span{transform-origin:center center;}
 .r,.t{font-family:"Mekorot Rashi",serif;}
 .g{font-family:"Mekorot Vilna",serif;}
-.rb{-webkit-text-stroke:.5px currentColor;}
+.rb{-webkit-text-stroke:.95px currentColor;}
 .sm{font-size:.72em;}
 .bigi{font-family:"Mekorot Vilna Bold",serif;font-size:1.45em;line-height:0;}
 .gm{font-family:"Mekorot Vilna Bold",serif;font-size:1.3em;line-height:0;}

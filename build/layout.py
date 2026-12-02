@@ -46,46 +46,72 @@ def classify_side(lines):
         return ['T'+x for x in tc]+body,0
     body,c=seg(ws,C_SIDE)
     return body,4
-def side_x(cls,inner,amud):
-    right = (inner and amud=='a') or ((not inner) and amud=='b')
-    c=cls[-1]
-    if c=='F': return 0,W
-    wd = A*W if c=='N' else H*W
-    return (W-wd,W) if right else (0,wd)
+def _meas(lines,cls,want,size):
+    """natural widths (px) of the lines of a class, leaving out lines beside a drop word"""
+    skip=set()
+    for i,l in enumerate(lines):
+        if l['runs'][0][0]=='big': skip.add(i); skip.add(i+1)
+    return [l['w']*size for i,l in enumerate(lines) if cls[i] in want and i not in skip]
+def _q(vals,f,default,minn=5):
+    if len(vals)<minn: return default
+    v=sorted(vals); return v[min(len(v)-1,int(len(v)*f))]
+def _share(a,b,total,lo,hi):
+    wa=total*a/(a+b); wa=max(lo,min(hi,wa)); return wa,total-wa
+def side_x(c,right,wd):
+    if c in('F','TF'): return 0,W
+    w=wd['T'] if c=='TH' else wd[c]
+    return (W-w,W) if right else (0,w)
 def layout(page):
     amud=page[-1]; r=load(page); warn=[]
     out=[]; bigs=[]; cws=[]
+    R=r['rashi']['lines']; T=r['tosafot']['lines']; M=r['main']['lines']
+    rcls,roff=classify_side(R); tcls,toff=classify_side(T)
+    gcls,_=seg([l['w'] for l in M],C_MAIN)
+    # column measures taken from the text itself: in print every full line of a column
+    # was set to the same width, so the longer lines show what that width was
+    gapN=G*W; gapH=(1-2*H)*W
+    mr=_q(_meas(R,rcls,{'N'},S_SIDE),.92,A*W); mt=_q(_meas(T,tcls,{'N'},S_SIDE),.92,A*W)
+    mg=_q([l['w']*S_MAIN for i,l in enumerate(M) if gcls[i]=='N'],.92,(1-2*A-2*G)*W)
+    sc=(W-2*gapN)/(mr+mg+mt); f=1.0   # type size is the same on every page
+    sS=S_SIDE*f; sM=S_MAIN*f
+    wd={'rashi':{'N':mr*sc},'tosafot':{'N':mt*sc}}; wg=mg*sc
+    def half(cl,minn):
+        a_=_q(_meas(R,rcls,{cl},sS),.75 if minn<3 else .9,None,minn); b_=_q(_meas(T,tcls,{cl},sS),.75 if minn<3 else .9,None,minn)
+        if a_ and b_: return _share(a_,b_,W-gapH,0.42*W,0.56*W)
+        return (max(0.35*W,min(W,a_)) if a_ and minn>=3 else H*W, max(0.35*W,min(W,b_)) if b_ and minn>=3 else H*W)
+    wd['rashi']['T'],wd['tosafot']['T']=half('TH',2)
+    wd['rashi']['H'],wd['tosafot']['H']=half('H',3)
+    rashi_right = amud=='a'
     info={}
-    for kind,inner in(('rashi',True),('tosafot',False)):
-        L=r[kind]['lines']; cls,off=classify_side(L)
+    for kind,L,cls,off,right in(('rashi',R,rcls,roff,rashi_right),('tosafot',T,tcls,toff,not rashi_right)):
         info[kind]={'cls':cls,'off':off,'n':len(L),'end':off+len(L)}
         i=0
         while i<len(L):
-            l=L[i]; x0,x1=side_x(cls[i],inner,amud); y=Y0+(off+i)*P
-            runs=[(('bigi' if (s_=='big' and n_>0) else s_),t_) for n_,(s_,t_) in enumerate(l['runs'])]; indent=0
+            l=L[i]; x0,x1=side_x(cls[i],right,wd[kind]); y=Y0+(off+i)*P
+            runs=[(('bigi' if (s_=='big' and n_>0) else s_),t_) for n_,(s_,t_) in enumerate(l['runs'])]
             if runs[0][0]=='big':
-                word=runs[0][1].strip(); bw=VB.w(word)*BIGF*S_SIDE; gap=0.28*S_SIDE
+                word=runs[0][1].strip(); bw=VB.w(word)*BIGF*sS; gap=0.28*sS
                 rest=runs[1:]
-                restw=sum(STY['side'][s][0].w(t)*STY['side'][s][1] for s,t in rest)*S_SIDE
+                restw=sum(( VB.w(t)*1.45 if s=='bigi' else STY['side'][s][0].w(t)*STY['side'][s][1]) for s,t in rest)*sS
                 nxt=L[i+1] if i+1<len(L) else None
-                drop = nxt is not None and cls[i+1]==cls[i] and nxt['runs'][0][0]!='big' and nxt['w']*S_SIDE <= (x1-x0)-bw*0.80
+                drop = nxt is not None and cls[i+1]==cls[i] and nxt['runs'][0][0]!='big' and nxt['w']*sS <= (x1-x0)-bw*0.80
                 if drop and rest:
+                    bx = x1-bw if True else x0
                     bigs.append({'x':x1-bw,'y':y,'w':bw,'h':2*P,'t':word,'k':kind[0]})
                     tw=(x1-x0)-bw-gap
                     out.append(mk(kind[0],x0,y,tw,rest,restw,cls[i]))
-                    nl=L[i+1]; out.append(mk(kind[0],x0,y+P,tw,nl['runs'],nl['w']*S_SIDE,cls[i+1]))
+                    nl=L[i+1]; out.append(mk(kind[0],x0,y+P,tw,nl['runs'],nl['w']*sS,cls[i+1]))
                     i+=2; continue
                 else:
                     runs=[('bigi',runs[0][1])]+rest
-            nat=sum(( VB.w(t)*1.45 if s=='bigi' else STY['side'][s][0].w(t)*STY['side'][s][1]) for s,t in runs)*S_SIDE
+            nat=sum(( VB.w(t)*1.45 if s=='bigi' else STY['side'][s][0].w(t)*STY['side'][s][1]) for s,t in runs)*sS
             out.append(mk(kind[0],x0,y,x1-x0,runs,nat,cls[i]))
             i+=1
         if r[kind]['cw'] and L:
-            x0,x1=side_x(cls[-1],inner,amud)
+            x0,x1=side_x(cls[-1],right,wd[kind])
             cws.append({'k':kind[0],'x':x0+0.08*(x1-x0),'y':Y0+(off+len(L))*P,'t':r[kind]['cw']})
     # gemara
-    L=r['main']['lines']; ws=[l['w'] for l in L]
-    gcls,_=seg(ws,C_MAIN)
+    L=M
     ri,ti=info['rashi'],info['tosafot']
     start = 4 if (ri['n'] or ti['n']) else 0
     y=Y0+(start+0.55)*P if start else Y0
@@ -93,19 +119,17 @@ def layout(page):
         for j,c in enumerate(i_['cls']):
             if c in want: return i_['off']+j
         return None
-    # rows where commentaries go H/F below (must be below gemara normal part)
     lim=[]
     for i_ in (ri,ti):
         fr=first_row(i_,('H','F'))
         if fr is not None: lim.append(fr)
     limit_row=min(lim) if lim else None
-    rashi_right = amud=='a'
+    wright=wd['rashi' if rashi_right else 'tosafot']['N']; wleft=wd['tosafot' if rashi_right else 'rashi']['N']
     gl=[]
     for j,l in enumerate(L):
         c=gcls[j]
-        xl,xr=(A+G)*W,(1-A-G)*W
+        xl,xr=wleft+gapN,W-wright-gapN
         if c=='H':
-            # extend into the column of the commentary that ended earlier
             vac = 'rashi' if ri['end']<=ti['end'] else 'tosafot'
             endrow=info[vac]['end']
             need=Y0+endrow*P+0.15*P
@@ -118,7 +142,7 @@ def layout(page):
             if y<need: y=need
             xl,xr=0,W
         runs=l['runs']
-        nat=sum(STY['main'][s][0].w(t)*STY['main'][s][1] for s,t in runs)*S_MAIN
+        nat=sum(STY['main'][s][0].w(t)*STY['main'][s][1] for s,t in runs)*sM
         it=mk('g',xl,y,xr-xl,runs,nat,c)
         if any(s=='had' for s,t in runs): it['a']='c'; it['j']=0
         gl.append(it); y+=GP
@@ -126,15 +150,14 @@ def layout(page):
     if limit_row is not None and gl:
         lim_y=Y0+limit_row*P-0.1*P
         if gend>lim_y:
-            y0g=gl[0]['y']; f=(lim_y-y0g)/(gend-y0g)
-            if f<0.9: warn.append(f'gemara compress {f:.2f}')
-            for it in gl: it['y']=y0g+(it['y']-y0g)*f
+            y0g=gl[0]['y']; ff=(lim_y-y0g)/(gend-y0g)
+            if ff<0.9: warn.append(f'gemara compress {ff:.2f}')
+            for it in gl: it['y']=y0g+(it['y']-y0g)*ff
             gend=lim_y
     out+=gl
     if r['main']['cw'] and gl:
         last=gl[-1]; cws.append({'k':'g','x':last['x']+0.06*last['w'],'y':gend,'t':r['main']['cw']})
     height=max([it['y'] for it in out]+[0])+2.4*P
-    # collisions for catchwords: drop cw overlapping a line
     def hit(cw):
         for it in out:
             if abs(it['y']-cw['y'])<0.8*P and it['x']-5<cw['x']<it['x']+it['w']+5 and it['k']!=cw['k']: return True
@@ -142,7 +165,6 @@ def layout(page):
         return False
     cws=[c for c in cws if not hit(c)]
     for c in cws: height=max(height,c['y']+2*P)
-    # overlap check between commentary lines and gemara
     rects=[(it['x'],it['y'],it['x']+it['w'],it['y']+(GP if it['k']=='g' else P)*0.8,it['k']) for it in out]
     ov=0
     for a_ in range(len(rects)):
@@ -150,12 +172,27 @@ def layout(page):
             x0,y0,x1,y1,k1=rects[a_]; u0,v0,u1,v1,k2=rects[b_]
             if k1!=k2 and x0<u1-2 and u0<x1-2 and y0<v1-2 and v0<y1-2: ov+=1
     if ov: warn.append(f'overlaps {ov}')
-    return {'page':page,'lines':out,'bigs':bigs,'cws':cws,'h':round(height,1),'info':{k:(''.join(c[-1] if not c.startswith('T') else c[1].lower() for c in v['cls']),v['off']) for k,v in info.items()},'g':''.join(gcls),'warn':warn}
+    # fill report
+    rep={'gap':0,'squeezed':0,'stretched':0,'ok':0}
+    for it in out:
+        q_=it.pop('_q')
+        if not it['j']: rep['gap']+=1
+        elif q_>1.03: rep['squeezed']+=1
+        elif q_<0.88: rep['stretched']+=1
+        else: rep['ok']+=1
+    return {'page':page,'lines':out,'bigs':bigs,'cws':cws,'h':round(height,1),'f':round(f,4),'cols':(round(wd['rashi']['N']/W,3),round(wg/W,3),round(wd['tosafot']['N']/W,3)),'rep':rep,
+            'info':{k:(''.join(c[-1] if not c.startswith('T') else c[1].lower() for c in v['cls']),v['off']) for k,v in info.items()},'g':''.join(gcls),'warn':warn}
 def mk(k,x,y,w,runs,nat,cls):
-    j=1 if nat>=0.80*w else 0
-    return {'k':k,'x':round(x,1),'y':round(y,1),'w':round(w,1),'j':j,'r':[[s,t] for s,t in runs]}
+    text=''.join(t for s,t in runs).rstrip()
+    ratio=nat/w
+    # a short line stays short only where a passage really ends; every other line fills its column
+    j=1 if (ratio>=0.80 or (not text.endswith(':') and ratio>=0.60)) else 0
+    return {'k':k,'x':round(x,1),'y':round(y,1),'w':round(w,1),'j':j,'r':[[s,t] for s,t in runs],'_q':ratio}
 if __name__=='__main__':
     allp=[f"{d}{s}" for d in range(2,83) for s in "ab"]
     print('sizes',setsizes(allp))
+    import collections
+    tot=collections.Counter()
     for p in sys.argv[1:]:
-        L=layout(p); print(p,L['info'],'G:',L['g'],'h',L['h'],L['warn'],'bigs',len(L['bigs']),'cw',[c['t'] for c in L['cws']])
+        L=layout(p); tot.update(L['rep']); print(p,'f',L['f'],'cols',L['cols'],L['rep'],L['warn'])
+    print('TOTAL',dict(tot))

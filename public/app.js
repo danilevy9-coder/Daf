@@ -63,60 +63,99 @@
     return e;
   }
 
+  var fitList = [], lastNat = null;
+
   function draw() {
-    var g = meta.geom, PW = g.W + 2 * g.MX;
+    var g = meta.geom, PW = g.W + 2 * g.MX, f = doc.f || 1;
+    var sSide = g.sSide * f, sMain = g.sMain * f;
     page.innerHTML = '';
     page.style.width = PW + 'px';
     page.style.height = (doc.h + 20) + 'px';
     // running head
     var num = doc.daf + (doc.amud === 'a' ? '.' : ':');
-    var title = doc.perek + ' פרק ' + doc.perekNum + ' ' + meta.masechta;
+    var title = doc.perek + '\u2003פרק ' + doc.perekNum + '\u2003' + meta.masechta;
     el('hd', esc(title), { left: '0', width: PW + 'px', textAlign: 'center', top: '12px', fontSize: '34px' });
     var n = el('hd', esc(num), { top: '12px', fontSize: '34px' });
     n.style[doc.amud === 'a' ? 'left' : 'right'] = (g.MX + 4) + 'px';
 
-    var fit = [];
+    fitList = [];
     doc.lines.forEach(function (l) {
       var main = l.k === 'g';
       var h = main ? g.GP : g.P;
       var d = el('ln ' + l.k + (l.a === 'c' ? ' c' : ''), null, {
         left: (l.x + g.MX) + 'px', top: l.y + 'px', width: l.w + 'px',
-        height: h + 'px', lineHeight: h + 'px', fontSize: (main ? g.sMain : g.sSide) + 'px'
+        height: h + 'px', lineHeight: h + 'px', fontSize: (main ? sMain : sSide) + 'px'
       });
       var s = document.createElement('span');
       s.innerHTML = runsHtml(l.r);
       d.appendChild(s);
-      fit.push([l, s]);
+      // the most a word space may be tightened before the letters are narrowed
+      fitList.push([l, s, 0.35 * (main ? g.spMain * sMain : g.spSide * sSide)]);
     });
     doc.bigs.forEach(function (b) {
       var d = el('big', null, {
         left: (b.x + g.MX) + 'px', top: b.y + 'px', width: b.w + 'px',
-        height: b.h + 'px', lineHeight: (b.h * 1.04) + 'px', fontSize: (g.bigF * g.sSide) + 'px'
+        height: b.h + 'px', lineHeight: (b.h * 1.04) + 'px', fontSize: (g.bigF * sSide) + 'px'
       });
       var s = document.createElement('span');
       s.textContent = b.t;
       d.appendChild(s);
-      fit.push([{ w: b.w, j: 0 }, s]);
+      fitList.push([{ w: b.w, j: 0 }, s, 0]);
     });
     doc.cws.forEach(function (c) {
       var main = c.k === 'g';
       el('cw ' + c.k, esc(c.t), {
         left: (c.x + g.MX) + 'px', top: c.y + 'px',
-        fontSize: ((main ? g.sMain : g.sSide) * 0.8) + 'px', lineHeight: (main ? g.GP : g.P) + 'px'
+        fontSize: ((main ? sMain : sSide) * 0.8) + 'px', lineHeight: (main ? g.GP : g.P) + 'px'
       });
     });
-    // measure, then stretch or squeeze each line to its width
-    var widths = fit.map(function (f) { return f[1].getBoundingClientRect().width / scale; });
-    fit.forEach(function (f, i) {
-      var l = f[0], s = f[1], nat = widths[i];
-      if (nat > l.w) {
-        s.style.transform = 'scaleX(' + (l.w / nat) + ')';
-      } else if (l.j) {
-        var sp = (s.textContent.match(/ /g) || []).length;
-        if (sp) s.style.wordSpacing = ((l.w - nat) / sp) + 'px';
+    lastNat = null;
+    fit();
+  }
+
+  // Set every line to its exact width: stretch the word spaces of a short line,
+  // tighten them on a long one, and only then narrow the letters.
+  // Safe to call again: it starts from the natural width each time.
+  function fit() {
+    if (!fitList.length) return;
+    var i, s;
+    for (i = 0; i < fitList.length; i++) {
+      s = fitList[i][1];
+      s.style.wordSpacing = '';
+      s.style.transform = '';
+    }
+    var nat = fitList.map(function (x) { return x[1].getBoundingClientRect().width / scale; });
+    if (lastNat && lastNat.length === nat.length) {
+      var same = true;
+      for (i = 0; i < nat.length; i++) if (Math.abs(nat[i] - lastNat[i]) > 0.3) { same = false; break; }
+      if (same) nat = lastNat;
+    }
+    lastNat = nat;
+    fitList.forEach(function (x, k) {
+      var l = x[0], sp = x[1], tight = x[2], w = nat[k];
+      var gaps = (sp.textContent.match(/ /g) || []).length;
+      if (w > l.w) {
+        // a long line: narrow the letters a touch (up to 4%), then tighten the word
+        // spaces, and only narrow further if it still does not fit
+        var take = gaps ? Math.min(tight, Math.max(0, (w * 0.96 - l.w) / (0.96 * gaps))) : 0;
+        if (take) sp.style.wordSpacing = (-take) + 'px';
+        sp.style.transform = 'scaleX(' + (l.w / (w - take * gaps)) + ')';
+      } else if (l.j && gaps) {
+        sp.style.wordSpacing = ((l.w - w) / gaps) + 'px';
       }
     });
   }
+  // Fonts can arrive after the first drawing (slow connection, first visit on a phone).
+  // Measure again whenever they do, and a few times shortly after each page is drawn.
+  function refitSoon() {
+    [120, 500, 1500, 4000].forEach(function (ms) { setTimeout(fit, ms); });
+  }
+  if (document.fonts) {
+    if (document.fonts.ready) document.fonts.ready.then(fit);
+    if (document.fonts.addEventListener) document.fonts.addEventListener('loadingdone', fit);
+  }
+  window.addEventListener('pageshow', fit);
+  window.addEventListener('orientationchange', function () { setTimeout(fit, 300); });
 
   function rescale() {
     if (!meta) return;
@@ -154,6 +193,7 @@
       drawKey();
       draw();
       rescale();
+      refitSoon();
       page.classList.remove('loading');
       window.scrollTo(0, 0);
       // warm the neighbours

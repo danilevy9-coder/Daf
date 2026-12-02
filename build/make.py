@@ -23,12 +23,12 @@ def main(out,first,last):
         L=LY.layout(p); d=int(p[:-1]); s=p[-1]; pk=perek(d,s)
         cfile=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','colors',p+'.txt')
         cats=CL.apply(L['lines'],cfile) if os.path.exists(cfile) else []
-        doc={'page':p,'daf':heb(d),'amud':s,'perek':pk[2],'perekNum':pk[3],'h':L['h'],'lines':L['lines'],'bigs':L['bigs'],'cws':L['cws']}
+        doc={'page':p,'daf':heb(d),'amud':s,'perek':pk[2],'perekNum':pk[3],'h':L['h'],'f':L['f'],'lines':L['lines'],'bigs':L['bigs'],'cws':L['cws']}
         if cats: doc['cats']=cats
         json.dump(doc,open(os.path.join(out,'data',p+'.json'),'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
         idx.append({'page':p,'daf':heb(d),'amud':s,**({'c':1} if cats else {})})
         if L['warn']: print('WARN',p,L['warn'])
-    meta={'masechta':'קידושין','pages':idx,'cats':{k:{'he':v[0],'en':v[1]} for k,v in CL.CATS.items()},'geom':{'W':LY.W,'MX':LY.MX,'P':LY.P,'GP':LY.GP,'sSide':round(ss,3),'sMain':round(sm,3),'bigF':LY.BIGF}}
+    meta={'masechta':'קידושין','pages':idx,'cats':{k:{'he':v[0],'en':v[1]} for k,v in CL.CATS.items()},'geom':{'W':LY.W,'MX':LY.MX,'P':LY.P,'GP':LY.GP,'sSide':round(ss,3),'sMain':round(sm,3),'bigF':LY.BIGF,'spSide':0.172,'spMain':0.25}}
     json.dump(meta,open(os.path.join(out,'data','index.json'),'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
     print('wrote',len(pages),'pages; sizes',ss,sm)
     write_sw(out)
