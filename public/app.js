@@ -557,7 +557,7 @@
   function toggleMenu(open) {
     var o = open == null ? menu.hidden : open;
     menu.hidden = !o; bmenu.setAttribute('aria-expanded', o ? 'true' : 'false');
-    if (o) syncMenu();
+    if (o) { syncMenu(); closeSheet(); }
   }
   bmenu.addEventListener('click', function () { toggleMenu(); });
   document.addEventListener('click', function (e) { if (!menu.hidden && !menu.contains(e.target) && !bmenu.contains(e.target)) toggleMenu(false); });
@@ -699,9 +699,19 @@
 
   // offline: a service worker keeps a copy of every page on the device
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
-    var note = $('offline');
-    navigator.serviceWorker.register('sw.js').then(function () {
-      return navigator.serviceWorker.ready;
+    var note = $('offline'), sw = navigator.serviceWorker, had = !!sw.controller, reloading = false;
+    // when a newer copy of the site takes over, show it at once
+    sw.addEventListener('controllerchange', function () {
+      if (!had || reloading) return;
+      reloading = true; location.reload();
+    });
+    sw.register('sw.js', { updateViaCache: 'none' }).then(function (reg) {
+      // an app left open on the home screen is never loaded afresh, so look for a new version
+      // whenever it comes back to the front, and once an hour while it stays open
+      var check = function () { if (navigator.onLine !== false) reg.update().catch(function () {}); };
+      document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') check(); });
+      setInterval(check, 3600000);
+      return sw.ready;
     }).then(function () {
       if (note) note.textContent = 'Saved on this device. It will open without a connection.';
     }).catch(function () {});
