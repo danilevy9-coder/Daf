@@ -1,0 +1,32 @@
+# usage: fetch_sefaria.py <out dir> 12a 12b ...
+# Study data from Sefaria's public API, trimmed to what the site uses:
+# the vocalised and punctuated Aramaic, the English, and the links that stand
+# for the notes on a Vilna page (Ein Mishpat, Mesoras HaShas, verses) and the
+# commentaries printed with it.
+import json,os,sys,time,urllib.request
+out=sys.argv[1]; pages=sys.argv[2:]
+KEEP={'Rashi','Tosafot','Rif','Rosh','Chidushei Halachot','Chidushei Agadot','Yam shel Shelomoh','Tosafot Ri HaZaken','Steinsaltz'}
+def get(url):
+    for a in range(4):
+        try:
+            req=urllib.request.Request(url,headers={'User-Agent':'kiddushin-daf-build/1.0'})
+            return json.loads(urllib.request.urlopen(req,timeout=90).read())
+        except Exception as e:
+            print('retry',a,url,e,flush=True); time.sleep(3+3*a)
+    raise SystemExit('failed '+url)
+for p in pages:
+    f=os.path.join(out,p+'.json')
+    if os.path.exists(f): continue
+    ref='Kiddushin.'+p
+    he=get(f'https://www.sefaria.org/api/v3/texts/{ref}?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Vocalized%20Aramaic&return_format=text_only')
+    en=get(f'https://www.sefaria.org/api/v3/texts/{ref}?version=english%7CWilliam%20Davidson%20Edition%20-%20English')
+    links=[]
+    for l in get(f'https://www.sefaria.org/api/links/{ref}?with_text=1'):
+        t=(l.get('collectiveTitle') or {}).get('en')
+        if (l['category']=='Commentary' and t in KEEP) or 'ein mishpat' in l['type'] or 'mesorat' in l['type'] or l['category'] in('Tanakh','Talmud','Mishnah','Tosefta','Midrash'):
+            links.append({k:l.get(k) for k in('ref','anchorRef','type','category','sourceHeRef','he')}|{'title':t or l['index_title']})
+    v=lambda d:d['versions'][0]
+    d={'he':v(he)['text'],'heVersion':v(he)['versionTitle'],'heLicense':v(he).get('license'),
+       'en':v(en)['text'],'enVersion':v(en)['versionTitle'],'enLicense':v(en).get('license'),'links':links}
+    json.dump(d,open(f,'w',encoding='utf8'),ensure_ascii=False,indent=0)
+    print(p,'segments',len(d['he']),len(d['en']),'links',len(links),os.path.getsize(f)//1024,'KB',flush=True); time.sleep(1)

@@ -20,17 +20,37 @@
 <body>
 <header id="bar">
   <button id="prev" type="button" aria-label="העמוד הקודם"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <button id="bsearch" type="button" aria-label="Search"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
   <div id="where">
     <span id="mas">קידושין</span>
     <select id="pick" aria-label="בחר דף"></select>
   </div>
+  <button id="bmenu" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
   <button id="next" type="button" aria-label="העמוד הבא"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 </header>
+<nav id="menu" hidden dir="ltr" aria-label="Menu">
+  <button type="button" id="mmark"></button>
+  <button type="button" id="mgo" hidden></button>
+  <label><input type="checkbox" id="onight"> Night mode</label>
+  <label><input type="checkbox" id="ocolor"> Colours</label>
+  <label id="lnikud"><input type="checkbox" id="onikud"> Nikud and punctuation <small></small></label>
+  <label id="lmargin"><input type="checkbox" id="omargin"> Margin notes <small></small></label>
+  <button type="button" id="mprint">Print this daf / save as PDF</button>
+  <button type="button" id="mreport">Report a mistake</button>
+</nav>
+<section id="search" hidden dir="rtl" aria-label="Search">
+  <div id="sbar"><input id="sq" type="search" inputmode="search" enterkeyhint="search" placeholder="חיפוש במסכת" autocomplete="off" autocapitalize="off" spellcheck="false"><button type="button" id="sx" aria-label="Close">✕</button></div>
+  <p id="sstat" dir="ltr"></p>
+  <ol id="sres"></ol>
+</section>
 <div id="key" hidden dir="rtl" aria-label="Colour key"></div>
 <main id="wrap"><div id="page" aria-live="polite"></div></main>
+<section id="back" hidden dir="rtl"></section>
+<aside id="sheet" hidden><button type="button" id="sheetx" aria-label="Close">✕</button><div id="sheetb"></div></aside>
 <footer id="foot" dir="ltr">
-  <p>Gemara, Rashi and Tosafos set line for line as in the Vilna Shas. The marginal notes are not included.</p>
-  <p>Text with line breaks: HebrewBooks.org, via the talmud.dev feed. Fonts: Mekorot Vilna (GPL v2) and Mekorot Rashi (LPPL). <a href="credits.html">Credits</a></p>
+  <p>Gemara, Rashi and Tosafos set line for line as in the Vilna Shas.</p>
+  <p>Text with line breaks: HebrewBooks.org, via the talmud.dev feed. Fonts: Mekorot Vilna (GPL v2) and Mekorot Rashi (LPPL).</p>
+  <p>On the pages marked ✦: nikud, punctuation and English from the William Davidson Talmud (Koren Steinsaltz), CC BY-NC; margin notes, Rif, Rosh, Maharsha, Maharshal and Jastrow by way of Sefaria. <a href="credits.html">Credits</a></p>
   <p id="offline"></p>
 </footer>
 <script src="app.js"></script>

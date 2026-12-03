@@ -1,0 +1,807 @@
+{
+"he": [
+"מִי כְּתִיב ״וּפָרָצוּ״? ״פָּרָצוּ״ כְּתִיב.",
+"הֲדוּר יָתְבִי וְקָאָמְרִי: הָא דִּתְנַן: הָאִשָּׁה שֶׁהֵבִיאָה חַטָּאתָהּ וּמֵתָה – יָבִיאוּ יוֹרְשִׁין עוֹלָתָהּ. אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: וְהוּא שֶׁהִפְרִישַׁתָּה מֵחַיִּים. אֲבָל לֹא הִפְרִישַׁתָּה מֵחַיִּים – לָא.",
+"אַלְמָא קָסָבַר שִׁיעְבּוּדָא לָאו דְּאוֹרָיְיתָא. אָמַר רַבִּי אַסִּי אָמַר רַבִּי יוֹחָנָן: אַף עַל גַּב שֶׁלֹּא הִפְרִישַׁתָּה מֵחַיִּים. אַלְמָא קָסָבַר: שִׁיעְבּוּדָא הָוֵה דְּאוֹרָיְיתָא.",
+"וְהָא פְּלִיגִי בַּהּ חֲדָא זִימְנָא, דְּרַב וּשְׁמוּאֵל דְּאָמְרִי תַּרְוַיְיהוּ: מִלְוָה עַל פֶּה – אֵינָהּ גּוֹבָה מִן הַיּוֹרְשִׁין וְלֹא מִן הַלָּקוֹחוֹת. וְרַבִּי יוֹחָנָן וְרֵישׁ לָקִישׁ דְּאָמְרִי תַּרְוַיְיהוּ: מִלְוָה עַל פֶּה – גּוֹבָה בֵּין מִן הַיּוֹרְשִׁין, בֵּין מִן הַלָּקוֹחוֹת.",
+"צְרִיכָא, דְּאִי אִיתְּמַר בְּהָא – בְּהָךְ קָאָמַר שְׁמוּאֵל, מִשּׁוּם דְּלָא מִלְוָה כְּתוּבָה בַּתּוֹרָה הִיא, אֲבָל בְּהָךְ – אֵימָא מוֹדֶה לְהוּ לְרַבִּי יוֹחָנָן וּלְרֵישׁ לָקִישׁ.",
+"וְאִי אַשְׁמְעִינַן בְּהָא – בְּהָא קָאָמַר רַבִּי יוֹחָנָן, דְּמִלְוָה כְּתוּבָה בַּתּוֹרָה כִּכְתוּבָה בִּשְׁטָר דָּמְיָא, אֲבָל בְּהָךְ – אֵימָא מוֹדֶה לֵיהּ לִשְׁמוּאֵל, צְרִיכָא.",
+"אָמַר רַב פָּפָּא: הִילְכְתָא, מִלְוָה עַל פֶּה – גּוֹבֶה מִן הַיּוֹרְשִׁין, וְאֵינוֹ גּוֹבֶה מִן הַלָּקוֹחוֹת. גּוֹבֶה מִן הַיּוֹרְשִׁין – שִׁיעְבּוּדָא דְּאוֹרָיְיתָא, וְאֵינוֹ גּוֹבֶה מִן הַלָּקוֹחוֹת – דְּלֵית לֵיהּ קָלָא.",
+"וְקוֹנָה אֶת עַצְמָהּ בְּגֵט וּבְמִיתַת הַבַּעַל. בִּשְׁלָמָא גֵּט, דִּכְתִיב: ״וְכָתַב לָהּ סֵפֶר כְּרִיתֻת״.",
+"אֶלָּא מִיתַת הַבַּעַל מְנָלַן? סְבָרָא הוּא: הוּא אַסְרַהּ וְהוּא שָׁרְתַהּ.",
+"וְהָא עֲרָיוֹת, דְּאָסַר לְהוּ וְלָא שָׁרֵי לְהוּ! אֶלָּא מִדְּאָמַר רַחֲמָנָא יְבָמָה שֶׁאֵין לָהּ בָּנִים – אֲסוּרָה, הָא יֵשׁ לָהּ בָּנִים – מוּתֶּרֶת.",
+"וְדִילְמָא: אֵין לָהּ בָּנִים – אֲסוּרָה לְעָלְמָא וְשַׁרְיָא לְיָבָם, וְיֵשׁ לָהּ בָּנִים – לְכוּלֵּי עָלְמָא נָמֵי אֲסוּרָה! אֶלָּא, מִדְּאָמַר רַחֲמָנָא אַלְמָנָה לְכֹהֵן גָּדוֹל – אֲסוּרָה, הָא לְכֹהֵן הֶדְיוֹט שַׁרְיָא.",
+"וְדִילְמָא לְכֹהֵן גָּדוֹל בְּלָאו, לְכוּלֵּי עָלְמָא בַּעֲשֵׂה? הַאי עֲשֵׂה מַאי עֲבִידְתֵּיהּ? אִי דְּאַהַנְיָא מִיתַת הַבַּעַל – תִּישְׁתְּרֵי לִגְמָרֵי, אִי דְּלָא אַהַנְיָא מִיתַת הַבַּעַל – תּוֹקְמַהּ בְּמִילְּתָא קַמַּיְיתָא!",
+"אַלְּמָה לָא? אַפִּיקְתַּהּ מִמִּיתָה וְאוֹקֵימְתַּהּ עַל עֲשֵׂה, מִידֵּי דְּהָוֵה אַפְּסוּלֵי הַמּוּקְדָּשִׁים,",
+"דְּמֵעִיקָּרָא אִית בְּהוּ מְעִילָה, וַאֲסִירִי בְּגִיזָּה וַעֲבוֹדָה. פַּרְקִינְהוּ – מְעִילָה לֵית בְּהוּ, בְּגִיזָּה וַעֲבוֹדָה אֲסִירִי.",
+"אֶלָּא מִדְּאָמַר קְרָא: ״פֶּן יָמוּת בַּמִּלְחָמָה וְאִישׁ אַחֵר יִקָּחֶנָּה״. מַתְקֵיף לַהּ רַב שִׁישָׁא בְּרֵיהּ דְּרַב אִידִי: אֵימָא, מַאן אַחֵר – יָבָם!",
+"אָמַר רַב אָשֵׁי: שְׁתֵּי תְּשׁוּבוֹת בַּדָּבָר: חֲדָא, דְּיָבָם לָא אִיקְּרִי אַחֵר. וְעוֹד: כְּתִיב: ״וּשְׂנֵאָהּ הָאִישׁ הָאַחֲרוֹן וְכָתַב לָהּ סֵפֶר כְּרִיתֻת״ ״אוֹ כִי יָמוּת הָאִישׁ הָאַחֲרוֹן״, וְאִיתַּקַּשׁ מִיתָה לְגֵירוּשִׁין – מָה גֵּירוּשִׁין שַׁרְיָא וְגוֹמֶרֶת, אַף מִיתָה שַׁרְיָא וְגוֹמֶרֶת.",
+"וְהַיְּבָמָה נִקְנֵית בְּבִיאָה כּוּ׳. בְּבִיאָה מְנָלַן? אָמַר קְרָא:"
+],
+"heVersion": "William Davidson Edition - Vocalized Aramaic",
+"heLicense": "CC-BY-NC",
+"en": [
+"The Gemara explains: <b>Is it written: And they break all bounds,</b> with the conjunction: And, which would indicate that all the sins are included as one unit? Rather, it <b>is written: “They break all bounds,”</b> from which it may be inferred that this punishment is given separately for each one of these sins.",
+"§ <b>They then sat and said</b> additional statements in the name of Rav Asi, one of which concerned <b>that which we learned</b> in a mishna (<i>Kinnim</i> 2:5): With regard to <b>a woman</b> after childbirth <b>who brought her sin-offering</b> for her ritual purification <b>and died, the heirs bring her burnt-offering</b> to fulfill her remaining sacrificial obligations. <b>Rav Yehuda says</b> that <b>Shmuel says: And</b> this <b>is</b> the <i>halakha</i> only <b>when</b> the woman herself had already <b>separated,</b> i.e., designated, the animal for the burnt-offering <b>in her lifetime. But</b> if she <b>had not separated it in her lifetime, no,</b> the heirs are not required to bring a burnt-offering on her behalf.",
+"The Gemara concludes: <b>Apparently,</b> Shmuel <b>maintains</b> that the property of a debtor is <b>not liened by Torah law.</b> In other words, one does not say that because she was required to bring a burnt-offering there is a lien on her property and the debt must be paid even if she did not set aside the animal before her death. <b>Rabbi Asi says</b> that <b>Rabbi Yoḥanan says:</b> This is the <i>halakha</i> <b>even though she did not separate</b> the burnt-offering <b>in her lifetime. Apparently,</b> Rabbi Yoḥanan <b>maintains</b> that the property of a debtor is <b>liened by Torah law.</b>",
+"The Gemara asks: <b>But</b> these Sages already <b>disagreed about</b> this issue <b>once;</b> why would they engage in the same dispute with regard to multiple applications? <b>As Rav and Shmuel both say:</b> With regard to <b>a loan</b> granted <b>by oral</b> agreement, i.e., without a document that places a lien on the land, if the debtor dies, the creditor <b>cannot collect</b> the loan <b>from the heirs or from those who purchased</b> the land. This is the <i>halakha</i> even if it is clear that there was a loan and the debtors do not dispute this fact. <b>And Rabbi Yoḥanan and Reish Lakish both say:</b> With regard to <b>a loan by oral</b> agreement, the creditor can <b>collect from the heirs and from those who purchased</b> from the debtor. This shows that those same Sages already disagreed as to whether a lien on a property exists by Torah law in the absence of a document.",
+"The Gemara answers: It is <b>necessary</b> to teach both cases <b>as, if</b> it <b>were stated</b> only <b>about this</b> case of a loan, one might say: It is only <b>with regard to this</b> situation <b>that Shmuel says</b> there is no lien on property, <b>because it is a loan that is not written in the Torah.</b> This loan is merely a private agreement between two individuals. <b>But with regard to this</b> obligation of a woman to bring a burnt-offering, one might <b>say</b> that <b>he concedes to Rabbi Yoḥanan and to Reish Lakish.</b> Since this woman’s obligation to bring a burnt-offering is written in the Torah, perhaps it creates a lien on her property despite the fact that there is no document to that effect.",
+"<b>And</b> conversely, <b>had</b> the <i>amora’im</i> <b>taught us about</b> their dispute only in <b>this</b> case of the burnt-offering of a woman following childbirth, one might say that <b>Rabbi Yoḥanan says</b> that the Torah imposes a lien only in <b>this</b> case of the burnt-offering, as <b>a loan written in the Torah is like one written in a document. But with regard to this</b> private loan, one might <b>say</b> that <b>he concedes to Shmuel</b> that the lien does not apply by Torah law. Therefore, it is <b>necessary</b> to state the dispute in both cases.",
+"<b>Rav Pappa said</b> that <b>the <i>halakha</i></b> is as follows: With regard to <b>a loan by oral</b> agreement, the creditor can <b>collect from the heirs but he cannot collect from those who purchased</b> from the debtor. The reason <b>he can collect from the heirs</b> is that the accepted opinion is that the property of a debtor is <b>liened by Torah law. But he cannot collect from those who purchased</b> from the debtor, because a loan by oral agreement <b>does not generate publicity,</b> i.e., people will not have heard about it. Therefore, they are not careful to avoid buying property from the debtor. These purchasers should not suffer due to a lien that was not well known.",
+"§ The mishna teaches: <b>And</b> a woman <b>acquires herself through a bill of divorce or through the death of the husband.</b> The Gemara asks: <b>Granted,</b> this is the <i>halakha</i> with regard to <b>a bill of divorce, as it is written</b> explicitly in the Torah: <b>“And he writes for her a scroll of severance,</b> and gives it in her hand, and sends her out of his house; and she departs out of his house and she goes and becomes another man’s wife” (Deuteronomy 24:1–2). This indicates that a bill of divorce enables a woman to marry whomever she wishes after the divorce.",
+"<b>But from where do we</b> derive that <b>the death of the husband</b> also enables a woman to remarry? The Gemara answers: This <b>is</b> based on <b>logical reasoning: He,</b> the husband, <b>rendered her forbidden</b> to every man, <b>and he</b> has <b>permitted her.</b> Since the husband is no longer alive, there is no one who renders her forbidden.",
+"The Gemara asks: <b>But</b> consider the status of <b>those with whom relations are forbidden, as he renders</b> her <b>forbidden to them, and</b> yet he <b>does not permit</b> her <b>to them</b> when he dies. For example, one may not marry one’s father’s wife even after the father dies. <b>Rather, from</b> the fact <b>that the Merciful One states</b> that <b>a <i>yevama</i> who does not have children</b> from her deceased husband <b>is prohibited</b> from marrying anyone besides the <i>yavam</i>, it may be inferred that a widow <b>who has children</b> from her deceased husband <b>is permitted</b> to remarry.",
+"The Gemara asks: <b>But perhaps</b> one should infer the following from that <i>halakha</i>: A woman who <b>does not have children</b> from her deceased husband <b>is forbidden to everyone and permitted to the <i>yavam</i>, and</b> a woman who <b>has children</b> from her deceased husband <b>is forbidden to everyone also. Rather,</b> the <i>halakha</i> that the death of the husband permits a woman to marry another man is derived <b>from</b> the fact that <b>the Merciful One states</b> that <b>a widow is forbidden to a High Priest.</b> This indicates that it is <b>permitted</b> for her <b>to</b> marry <b>a common priest,</b> and the same certainly applies to a non-priest.",
+"The Gemara asks: <b>But perhaps</b> one can say that she is forbidden <b>to a High Priest by a prohibition,</b> whereas she is forbidden <b>to everyone else</b> only <b>by</b> dint of <b>a positive mitzva.</b> The Gemara asks: <b>This positive mitzva, what is its purpose? If the death of the husband affects</b> her status, <b>she should be entirely permitted,</b> and <b>if the death of the husband does not affect</b> her status <b>she remains in her initial state</b> when her husband was alive, and therefore those who engage in sexual intercourse with her would be liable to receive the death penalty.",
+"The Gemara answers: And <b>why</b> is this suggestion <b>not</b> considered reasonable? One could argue that the death of the husband <b>removed her from</b> the class of people with whom one is punished with <b>death</b> for engaging in intercourse, <b>and placed her in</b> the class of people with whom one is prohibited to engage in intercourse due to <b>a positive mitzva, just as it is with consecrated</b> animals <b>that have been disqualified.</b> This is referring to animals that were designated as offerings but became invalid due to some blemish.",
+"The Gemara explains: The <i>halakha</i> with regard to such animals is <b>that initially,</b> when they are unblemished, <b>they are subject</b> to the <i>halakhot</i> of <b>misuse,</b> i.e., if one benefited from them he has misused consecrated items. <b>And</b> likewise <b>shearing</b> them and performing <b>labor</b> with them <b>is prohibited.</b> Once these animals have developed a blemish and <b>one has redeemed them,</b> the prohibition against <b>misuse</b> of consecrated items <b>does not apply to them,</b> but <b>shearing</b> them and performing <b>labor</b> with them remains <b>prohibited.</b> Based on this example, it is possible that the death of the husband does not render the woman entirely permitted. If so, one cannot derive from here that it is permitted for a wife whose husband has passed away to marry another man.",
+"<b>Rather,</b> the source that a widow may remarry is <b>from that</b> which <b>the verse states: “Lest he die in battle and another man take her”</b> (Deuteronomy 20:7). This indicates that a man may marry a widow. <b>Rav Sheisha, son of Rav Idi, objects to this:</b> One can <b>say: Who is</b> this <b>other</b> man mentioned by the verse? It is <b>a <i>yavam</i>.</b>",
+"<b>Rav Ashi said</b> that there are <b>two refutations of</b> this <b>statement: First, a <i>yavam</i> is not called “another,”</b> as his relationship with her is not entirely separate from that of the first husband. <b>And furthermore, it is written: “And the latter husband hates her, and writes her a scroll of severance and gives it in her hand and sends her out of his house, or if the latter husband dies”</b> (Deuteronomy 24:3). In this manner the verse <b>juxtaposes death to divorce: Just as divorce permits</b> a woman to everyone <b>and completes</b> the severing of a husband from his wife, thereby allowing her to marry another man, <b>so too, death permits</b> her <b>and completes</b> the severing, allowing her to marry another man.",
+"§ The mishna teaches: <b>And a <i>yevama</i></b> can be <b>acquired</b> by the deceased husband’s brother, the <i>yavam</i>, only <b>through intercourse.</b> And she acquires herself through <i>ḥalitza</i> or through the death of the <i>yavam</i>. The Gemara asks: <b>From where do we</b> derive that she can be acquired <b>through intercourse? The verse states:</b>"
+],
+"enVersion": "William Davidson Edition - English",
+"enLicense": "CC-BY-NC",
+"links": [
+{
+"ref": "Rashi on Kiddushin 13b:1:1",
+"anchorRef": "Kiddushin 13b:1",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "רש\"י על קידושין י״ג ב:א׳:א׳",
+"he": "מי כתיב ופרצו - דמוסיף על ענין ראשון דניקו על כן אכולא מילתא:",
+"title": "Rashi"
+},
+{
+"ref": "Rashi on Kiddushin 13b:1:2",
+"anchorRef": "Kiddushin 13b:1",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "רש\"י על קידושין י״ג ב:א׳:ב׳",
+"he": "פרצו כתיב - ומילתא באפי נפשה היא ועלה לחודה כתיב על כן תאבל:",
+"title": "Rashi"
+},
+{
+"ref": "Steinsaltz on Kiddushin 13b:1",
+"anchorRef": "Kiddushin 13b:1",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "ביאור שטיינזלץ על קידושין י״ג ב:א׳",
+"he": "<b>מי כתיב</b> <small>[האם נאמר]</small> <b>\"ופרצו\",</b> בו\"ו החיבור, לכלול את כל שאר העבירות כיחידה אחת? הלא <b>\"פרצו\" כתיב</b> <small>[נאמר],</small> לומר שעל כל אחת ואחת מעבירות אלה יש עונש זה.",
+"title": "Steinsaltz"
+},
+{
+"ref": "Rashi on Kiddushin 13b:10:1",
+"anchorRef": "Kiddushin 13b:10",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "רש\"י על קידושין י״ג ב:י׳:א׳",
+"he": "והא עריות - כגון אשת אביו וכלתו ואשת אחי אביו שע\"י קדושי הבעל נאסרו לקרוביו וכשימות הבעל לא שרו להו שאסורות לקרוביו לעולם:",
+"title": "Rashi"
+},
+{
+"ref": "Steinsaltz on Kiddushin 13b:10",
+"anchorRef": "Kiddushin 13b:10",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "ביאור שטיינזלץ על קידושין י״ג ב:י׳",
+"he": " ומקשים:  <b>והא</b> <small>[והרי]</small> <b>עריות דאסר להו ולא שרי להו</b> <small>[ש</small>הוא <small>אוסר אותן ואינו מתיר אותן</small> במיתתו<small>],</small> כגון אשת האב שגם אחרי שמת האוסר — אין האשה הזו מותרת למי שנאסרה עליו בחייו! <b>אלא</b> יש ללמוד זאת <b>מדאמר רחמנא</b> <small>[ממה שאמרה תורה]</small> ב<b>יבמה</b> שמת בעלה <b>שאין לה בנים</b> ש<b>אסורה</b> להינשא לכל אדם מלבד ליבם, ונסיק מכאן: <b>הא</b> <small>[הרי]</small> זו ש<b>יש לה בנים</b> — <b>מותרת</b> להינשא.",
+"title": "Steinsaltz"
+},
+{
+"ref": "Yevamot 55a:11-12",
+"anchorRef": "Kiddushin 13b:10-11",
+"type": "mesorat hashas",
+"category": "Talmud",
+"sourceHeRef": "יבמות נ״ה א:י״א-י״ב",
+"he": [
+"יֵשׁ לָהּ בָּנִים לְאַחַר מִיתַת בַּעְלָהּ לָא צְרִיכָא קְרָא, מִדְּאָמַר רַחֲמָנָא שֶׁאֵין לָהּ בָּנִים מוּתֶּרֶת, הָא יֵשׁ לָהּ בָּנִים אֲסוּרָה.",
+"וְדִלְמָא: אֵין לָהּ בָּנִים אֲסוּרָה לְעָלְמָא וְשַׁרְיָא לְיָבָם, יֵשׁ לָהּ בָּנִים שַׁרְיָא לְעָלְמָא וְשַׁרְיָא לְיָבָם! אִי נָמֵי: אֵין לָהּ בָּנִים מִצְוָה, יֵשׁ לָהּ בָּנִים רְשׁוּת!"
+],
+"title": "Yevamot"
+},
+{
+"ref": "Tosafot Ri HaZaken on Kiddushin 13b:3",
+"anchorRef": "Kiddushin 13b:10",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "תוספות ר\"י הזקן על קידושין י״ג ב:ג׳",
+"he": "עריות. הבאות מחמת הקדושין כגון אשת אביו לבנו ואשתו לאחיו שאסורות אף לאחר מיתת בעליהן:",
+"title": "Tosafot Ri HaZaken"
+},
+{
+"ref": "Tosafot on Kiddushin 13b:11:1",
+"anchorRef": "Kiddushin 13b:11",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "תוספות על קידושין י״ג ב:י״א:א׳",
+"he": "מדאמר רחמנא אלמנה לכ\"ג - וא\"ת ודלמא ה\"ק רחמנא אלמנה לכ\"ג אסורה אפילו כשהוא יבם הא לכולי עלמא שריא ליבמין אבל לעולם אימא לך דאשה לאחר מיתה נמי אסורה לכ\"ע שלא במקום יבום וי\"ל א\"כ ה\"ל למיכתב האי קרא אלמנה וגרושה וחללה בפרשת יבמין:",
+"title": "Tosafot"
+},
+{
+"ref": "Steinsaltz on Kiddushin 13b:11",
+"anchorRef": "Kiddushin 13b:11",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "ביאור שטיינזלץ על קידושין י״ג ב:י״א",
+"he": " ומקשים:  <b>ודילמא</b> <small>[ושמא]</small> נפרש אחרת: אשה ש<b>אין לה בנים</b> — <b>אסורה לעלמא</b> <small>[לכל]</small> <b>ושריא</b> <small>[ומותרת]</small> <b>ליבם, ו</b>זו ש<b>יש לה בנים</b> — <b>לכולי עלמא נמי</b> <small>[לכל העולם,</small> לכל האחרים, <small>גם כן]</small> <b>אסורה! אלא,</b> יש ללמוד זאת <b>מדאמר רחמנא</b> <small>[ממה שאמרה התורה]</small> <b>אלמנה לכהן גדול אסורה,</b> ומכאן נבין: <b>הא</b> <small>[הרי]</small> <b>לכהן הדיוט</b> היא <b>שריא</b> <small>[מותרת]</small> וכל שכן לישראל.",
+"title": "Steinsaltz"
+},
+{
+"ref": "Rashi on Kiddushin 13b:12:1",
+"anchorRef": "Kiddushin 13b:12",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "רש\"י על קידושין י״ג ב:י״ב:א׳",
+"he": "לכולי עלמא בעשה - ויצאה והיתה לאיש אחר ע\"י גירושין ולא ע\"י מיתה דושלחה לזו ולא לאחרת משמע ולאו הבא מכלל עשה עשה:",
+"title": "Rashi"
+},
+{
+"ref": "Rashi on Kiddushin 13b:12:2",
+"anchorRef": "Kiddushin 13b:12",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "רש\"י על קידושין י״ג ב:י״ב:ב׳",
+"he": "האי עשה מאי עבידתיה - שיהא הוא עומד בפניה ואיסור לאו וכרת שבה פקעו:",
+"title": "Rashi"
+},
+{
+"ref": "Rashi on Kiddushin 13b:12:3",
+"anchorRef": "Kiddushin 13b:12",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "רש\"י על קידושין י״ג ב:י״ב:ג׳",
+"he": "אי אהני מיתת הבעל כו' ואי לא אהני - דאשמיעך קרא דאין מיתה משלחת:",
+"title": "Rashi"
+},
+{
+"ref": "Rashi on Kiddushin 13b:12:4",
+"anchorRef": "Kiddushin 13b:12",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "רש\"י על קידושין י״ג ב:י״ב:ד׳",
+"he": "תוקמה במילתא קמייתא - ולא איצטריך למיכתב לאו בכ\"ג:",
+"title": "Rashi"
+},
+{
+"ref": "Tosafot on Kiddushin 13b:12:1",
+"anchorRef": "Kiddushin 13b:12",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "תוספות על קידושין י״ג ב:י״ב:א׳",
+"he": "לכ\"ע בעשה - אומר ר\"י דאיכא עשה באשת איש כגון ודבק באשתו (בראשית ב׳:כ״ד) ולא באשת חבירו תימה דלא ילפינן שתתיר מיתה מק\"ו מגט ומה גט שאינו מתיר ליבם בשום ענין אפילו אין לה בנים מתיר לעלמא בכל ענין מיתה שמתרת ליבם שאין לה בנים אינו דין שתתיר לעלמא בכל ענין:",
+"title": "Tosafot"
+},
+{
+"ref": "Steinsaltz on Kiddushin 13b:12",
+"anchorRef": "Kiddushin 13b:12",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "ביאור שטיינזלץ על קידושין י״ג ב:י״ב",
+"he": " ומקשים:  <b>ודילמא</b> <small>[ושמא]</small> נאמר כי <b>לכהן גדול</b> אסורה היא <b>בלאו</b> <small>[ב</small>איסור <small>לא</small> תעשה<small>]</small> ואילו <b>לכולי עלמא</b> <small>[לכל העולם]</small> אסורה היא רק <b>בעשה.</b> על כך תוהים: <b>האי עשה מאי עבידתיה</b> <small>[עשה זה מה מעשיו,</small> מה טעמו<small>]?</small> <b>אי דאהניא</b> <small>[אם שהועילה]</small> <b>מיתת הבעל</b> להתירה <b>תישתרי</b> <small>[</small>ש<small>תותר]</small> <b>לגמרי, אי</b> <small>[אם]</small> ש<b>לא אהניא</b> <small>[הועילה]</small> <b>מיתת הבעל</b> להתירה <b>תוקמה במילתא קמייתא</b> <small>[</small>ש<small>תישאר בעניינה הראשון]</small> בחיי בעלה ויהיה בה איסור מיתת בית דין!",
+"title": "Steinsaltz"
+},
+{
+"ref": "Rashi on Kiddushin 13b:13:1",
+"anchorRef": "Kiddushin 13b:13",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "רש\"י על קידושין י״ג ב:י״ג:א׳",
+"he": "אלמה לא - לשון קושיא הוא וכי לא דבר הגון הוא כן:",
+"title": "Rashi"
+},
+{
+"ref": "Rashi on Kiddushin 13b:13:2",
+"anchorRef": "Kiddushin 13b:13",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "רש\"י על קידושין י״ג ב:י״ג:ב׳",
+"he": "אפיקתיה - מיתת הבעל מחיוב מיתת בית דין ואוקימתה באיסור עשה:",
+"title": "Rashi"
+},
+{
+"ref": "Steinsaltz on Kiddushin 13b:13",
+"anchorRef": "Kiddushin 13b:13",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "ביאור שטיינזלץ על קידושין י״ג ב:י״ג",
+"he": " ומשיבים: אין זו קושיה,  <b>אלמה</b> <small>[</small>ו<small>מדוע]</small> <b>לא?</b> אפשר לומר שמיתת הבעל <b>אפיקתה</b> <small>[הוציאה אותה]</small> <b>מ</b>איסור <b>מיתה ואוקימתה</b> <small>[והעמידה אותה]</small> <b>על</b> איסור <b>עשה, מידי דהוה אפסולי</b> <small>[כמו שהוא על פסולי]</small> <b>המוקדשים,</b> בהמות שהוקדשו לקרבן ונפסלו מחמת מום,",
+"title": "Steinsaltz"
+},
+{
+"ref": "Rashi on Kiddushin 13b:14:1",
+"anchorRef": "Kiddushin 13b:14",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "רש\"י על קידושין י״ג ב:י״ד:א׳",
+"he": "מעיקרא - קודם פדיונן:",
+"title": "Rashi"
+},
+{
+"ref": "Rashi on Kiddushin 13b:14:2",
+"anchorRef": "Kiddushin 13b:14",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "רש\"י על קידושין י״ג ב:י״ד:ב׳",
+"he": "ואסירי בגיזה - כדאמרינן דכתיב לא תגוז:",
+"title": "Rashi"
+},
+{
+"ref": "Rashi on Kiddushin 13b:14:3",
+"anchorRef": "Kiddushin 13b:14",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "רש\"י על קידושין י״ג ב:י״ד:ג׳",
+"he": "פרקינהו מעילה לית בהו - ומותרין לאכילה לכל אדם ואסירי בגיזה כדאמרינן בבכורות (דף טו.) תזבח ולא גיזה בשר ולא חלב ודריש ליה בפסולי המוקדשין לאחר פדיונן:",
+"title": "Rashi"
+},
+{
+"ref": "Mishneh Torah, Trespass 1:1",
+"anchorRef": "Kiddushin 13b:14",
+"type": "ein mishpat / ner mitsvah",
+"category": "Halakhah",
+"sourceHeRef": "משנה תורה, הלכות מעילה א׳:א׳",
+"he": "אָסוּר לְהֶדְיוֹט לֵהָנוֹת מִקָּדְשֵׁי הַשֵּׁם. בֵּין מִדְּבָרִים הַקְּרֵבִין עַל גַּבֵּי הַמִּזְבֵּחַ. בֵּין מִקָּדְשֵׁי בֶּדֶק הַבַּיִת. וְכָל הַנֶּהֱנֶה בִּשְׁוֵה פְּרוּטָה מִקָּדְשֵׁי הַשֵּׁם מָעַל: ",
+"title": "Mishneh Torah, Trespass"
+},
+{
+"ref": "Sefer Mitzvot Gadol, Positive Commandments 210",
+"anchorRef": "Kiddushin 13b:14",
+"type": "ein mishpat / ner mitsvah",
+"category": "Halakhah",
+"sourceHeRef": "ספר מצוות גדול, עשין ר״י",
+"he": [
+"<b>הלכות מעילה</b><br>מצות עשה שישלם (א) המועל בקדשי ה׳ קרן וחומש ואשם שנא׳ בפרשת ויקרא נפש כי תמעול מעל וחטאה בשגגה מקדשי ה׳ והביא את אשמו לה׳ איל תמים מן הצאן כערכך כסף שקלים בשקל הקדש לאשם ואת אשר חטא מן הקדש ישלם ואת חמישיתו יוסף עליו ונתן אותו לכהן והכהן יכפר עליו באיל האשם ונסלח לו תניא בת״כ [שם פרק י״ט] ומביאה במעילה [דף י״ח] נאמר כאן וחטאה בשגגה מקדשי ה׳ ונאמר להלן בתרומה ולא תשאו עליו חטא מה להלן פגם ונהנה אף כאן פגם ונהנה עוד תניא [שם] שתמעול מעל ריבה שאר הנאות בלא אכילה ואפי׳ אכילתו והנאת חבירו שמצטרפין לשוה פרוטה עוד תניא [שם פ״ב] שמרבה מקדשי ה׳ כל הקדשים המיוחדים לה׳ ואפי׳ קדשי בדק הבית. עוד תניא [שם] אין לי אלא שהקדיש דברים הראויין למזבח למזבח דברים הראויין לבדק הבית לבדק הבית הקדיש דברים הראויין למזבח לבדק הבית או דברים הראויים לבדק הבית למזבח או הקדיש דברים שאינן ראויין לא לזה ולא לזה כגון ציר דגים וחגבים מניין ת״ל מקדשי ה׳ ריבה. והיכן הוזהר פי׳ רש״י [בפי׳ חומש שם] מחטא חטא בתרומה מה להלן הזהיר אף כאן הזהיר ואם כדבריו ראוי היה זה למנותו בפני עצמו בחשבון הלאוין אבל רבינו משה פירש [בפ״א דהלכות מעילה] שאזהרתו מלא תוכל לאכול בשעריך וגו׳ ונדריך ודרשו במכות [דף י״ז אזהרה לאוכל בשר העולה והוא הדין לכל קדש המיוחד לה׳ שאם נהנה ממנו בשוה פרוטה לוקה ולאו זה כבר מנינו אותו בחשבון הלאוין [ל״ת שכ״א], [בת״כ פרק י״ט דלעיל וכ״ש לוקה היינו כחכמים בסנהדרין דף פ״ג] לא נאמר חומש ואיל בכסף שקלים כלומר בשתי סלעים לאשם אלא במועל בשגגה אבל אם הזיד במעילה לוקה ומשלם מה שפגם מן ההקדש בלבד [בת״כ פ״ב ומבואר בב״ק דף קי״א] והכהן יכפר עליו באיל האשם איל ואשם מעכבין את הכפרה ואין החומש מעכב כלו׳ איל ואשם אשם הוא הקרן לימדך שהקרבן ותשלום הקרן בלבד מעכבין את הכפרה, [כרבא דאית ליה חומש בתחילת הקדש בב״מ דף נ״ד] ונהנה מן החומש הר״ז מוסיף חומש על חומש שני׳ במעילה [דף ד׳] כלל אמר ר׳ יהושע כל שהיתה לה שעת היתר לכהנים אין מועלין בה וכל שלא היתה לה שעת היתר לכהנים מועלין בה איזהו שהיתה לה שעת היתר לכהנים שלנה ושנטמאה ושיצתה ואיזו היא שלא היתה לה שעת היתר לכהנים שנשחטה חוץ לזמנה וחוץ למקומה ושקבלו פסולין וזרקו את דמה ואמר רבי יוחנן בגמרא [שם דף ה׳] היתר זריקה שנינו. ובפרק שני מפרש [דף ח׳] דחטאת העוף מועלין בה משהוקדשה עד שיזה דמה הוזה דמה אין בה מעילה [שם דף ט׳ וי׳] ועולת העוף ועולת בהמה והוא הדין לקומץ וללבונה ומנחת כהנים וחביתים ומנחת נסכים מועלי׳ בהן משעת הקדשן עד שיצאו אחר שריפתן מעל המזבח לבית הדשן. [שם דף ט׳] וכן פרים הנשרפים ושעירים הנשרפין מועלין בהן משעת הקדשן עד שישרפו ותגמר שריפתן בבית הדשן ויתיך הבשר אבל קודם שיתיך מועלין בהם אף בבית הדשן [שם] חטאת בהמה ואשם וזבחי שלמי צבור פועלין בכולם משהוקדשו עד שיזרוק את הדם נזרק את הדם מועלין באימוריהם עד שיצאו לבית הדשן ואין מועלין בבשר שתי הלחם מועלין בהן משהוקדשו בטרם ישימו אותם בתנור עד שיזרוק דם הכבשים נזרק דם הכבשים הותרו באכילה ואין בהן מעילה לחם הפנים מועלים בו משהוקדשו אע״פ שעדיין לא נאפ׳ עד שיקטיר הבזיכין הקטיר הבזיכין הותר באכילה המנחות מועלין בהן משהוקדשו אע״פ שעדיין לא נתקדשו בכלי שרת עד שיקטיר הקומץ קרב הקומץ הותרו השירים באכילה ואין שם מעילה אבל מועלין בקומץ עד שיצא לבית הדשן כאשר ביארנו תניא [בת״כ דלעיל] מקדשי ה׳ קדשים המיוחדים לה׳ פרט לקדשים קלים שאין בהן מעילה כלל אלא באימורים לאחר זריקת דמים ומועלין באימוריהן עד שיצאו לבית הדשן שהרי הן לאישים ואין מועלין בבשר שנינו במעילה [דף י״א] דם קל בתחילתו וחמור בסופו נסכים חמורים בתחלתן וקלים בסופן כיצד דם בתחילה אין פועלין בו יצא לנחל קדרון מועלין בו מפני שנמכר לגננים ודמיו הקדש הנסכים בתחילה מועלין בהן משהוקדשו ירדו לשיתין אין מועלין בהן ובגמרא אמר זעירי המקיז דם לבהמת קדשים אסור בהנאה ומועלין בו פי׳ הואיל ואינה יכולה לחיות בלא דם הרי הוא כגופה [שם פ״ב דף ט׳] דישון מזבח החיצון שעל התפוח אף אחר הרמת הדשן מועלין בו, [בפ״ג דף י״א] דישון מזבח הפנימי והמנורה לא נהנין ולא מועלין וצריך להתיישב בלשון הגמרא שאומר בשלמא מזבח החיצון כתיב ושמו אצל המזבח אלא מזבח הפנימי מנלן כו׳ [בפ״ב דף ט׳] הנהנה מקדשי קדשים לפני זריקת דמים או שנהנה מן העולה או מן הקומץ והלבונה ומנחת כהני׳ וחביתי׳ יפול מה שנהנה לנדבה. מעל בקרבנות הציבור יפול מה שנהנה ללשכה [במיימון רפ״ד דהלכות מעילה] המפריש מעות לחטאתו ולעולתו ולאשמו לתורי׳ ובני יונה מועלין בהן משעה שהפרישן הפרישן לשלמים אין מועלין בהן, [במעילה דף י״א] הפריש מעות לנזירותו אסור ליהנות בהן ואם נהנה לא מעל מפני שראוין לבא כולם שלמים ואין בשלמים מעילה אלא באימורין לאחר זריקת דמים תניא בתוס׳ אין מועלין בקדשי בדק הבית אלא בתלוש מן הקרקע אבל נהנה בקרקע עצמה או במחובר בה לא מעל אפי׳ פגם. שנינו בפ״ג [דף י״ג] גידולי הקדש פועלין בהן כיצד הקדיש שדה והוציאה עשבים אילן ועשה פירות מועלין בהן אבל המקדיש את הבור ריקם ואח״כ נתמלא מים שובך ונתמלא יונים הואיל ואין גדולן מן הקרקע ואינן גדולי הקדש אין מועלין בהן [שם בב״ב דף כ״ו] אילן של הקדש הסמוך לשדה הדיוט ושרשיו יוצאין בתוך השדה אם הי׳ בתוך שש עשרה אמה מועלין בהן יתר על כן לא נהנין ולא מועלין בתמורה [דף ב׳ וג׳] אמרינן קדשי גוים אם לבדק הבית הוקדשו מועלין בהן ואם קדשי מזבח הם אין בהם מעילה מה״ת שנ׳ בקרבנות דבר אל ב״י אבל אסור ליהנות בהן מד״ס [בפסחים דף כ״ו] קול ומראה וריח אין בהן מעילה אבל איסורא דרבנן איכא ובקטרת דווקא אחר שתעלה תימרותו שכבר נעשית מצותו ואין מועלין בו אבל הריח בו כשהעלה תימרותו מעל. [מל״ה דף תע״ה] המועל בקדשי בדק הבית כיון שמעל בשגגה נתחלל ההקדש וזה שיהנה אחריו פטור מעל בזדון הואיל ואינו חייב קרבן מעילה לא נתחלל ההקדש אלא הרי הוא בהוייתו ואם בא אחר ונהנה בו בשגגה מעל. בד״א כשמעל בהקדש והוציאו בתורת חולין והקנהו לאחר אבל אם נהנה בו ופגמו ולא הקנהו לאחר יש בו מועל אחר מועל ואין מועל אחר מועל בהקנותו לאחר במוקדשין אלא בבהמה למזבח וכלי שרת בלבד כדמפרש שם במעילה [דף י״ט] הטעם בכלי שרת אם אחרים מביא לידי קדושה הוא עצמו לא כל שכן. ותניא בתוספות [דמעילה] כיצד ביקע בקורדום של הקדש ונהנה בפרוטה ופגם ובא חבירו ובקע בו ונהנה ופגם כולן מעלו נטל הקרדום ונתנו לחבירו הוא מעל אבל חבירו לא מעל רכב על גבי חמור ונהנה בפרוטה ופגם ובא חבירו ורכב עליו ונהנה ופגם כולן מעלו נתן החמור לחבירו במתנה או מכרו הוא מעל וחבירו לא מעל וכן המשאיל קורדום של הקדש הוא מעל לפי טובת הנאה שבו וחבירו מותר לבקע בו לכתחילה והוא הדין לבהמה. אבל בקדשי מזבח שיש בהן קדושת הגוף יש מועל אחר מועל כיצד תלש צמר מן החטאת ובא חבירו ותלש ובא חבירו ותלש כולן מעלו וכן אם נתנה לחבירו וחבירו לחבירו כולן מעלו והוא הדין בכלי שרת. פירש רבינו משה [שם] שמה שאמרו הנוטל אבן או קורה של הקדש ונתנה לחבירו שניהם מעלו ואם נתנה ליד הגזבר שהיתה תחת ידו הוא מעל והגזבר לא מעל שאין הדברים אמורין אלא במועל בזדון שהרי לא נתחלל ההקדש הנוטל פרוטה של הקדש על דעת שהיא שלו לא מעל עד שיוציא אותה בחפציו או עד שיתן אותה במתנה נתנה לחבירו הוא מעל וחבירו לא מעל תניא [במעילה דף כ׳] נטל אבן או קורה של הקדש לא מעל שהרי לא בנאה עדיין בתוך ביתו בנאה בביתו מעל נתנה על גבי חלון שבתקרה ולא חיברה לא מעל עד שידור תחתיה בשוה פרוטה עוד שם מי ששגג ולקח הקדש או מעות הקדש ונתנן לשליח להוציאן בתורת חולין אם עשה השליח את שליחותו המשלח הוא שמעל ואם לא עשה שליחותו אלא עשה השליח מדעת עצמו השליח הוא שמעל כיצד בעל הבית שאמר לשלוחו תן מאותו בשר לאורחים הלך ונתן להם כבד או שאמר תן להם כבד ונתן להם בשר השליח מעל ואם עשה כדבריו בע״ה מעל [שם] השולח פרוטה ביד שלוחו לקנות לו בה חפץ ונזכר בעל הבית שהיא הקדש קודם שהגיע ליד החנווני השליח מעל שהוא שוגג ובעל הבית כבר נזכר ואין המזיד חייב בקרבן מעילה כמו שביארנו [לעיל] ועל מעילת השליח אמרינן [שם] שהלכות מעילה כהררים התלויין בשערה שהרי אנוס הוא נזכר אף השליח ויודע שהיא של הקדש קודם שהגיע לחנווני שניהן פטורין מקרבן מעילה וחנווני חייב לכשיוצי׳ אותה פרוטה שנתערבה במעותיו שהרי הוא שוגג הודיעו לחנווני שפרוטה שנתנו לו הקדש שניהם פטורין ונתפס המקח להקדש [שם] וכיצד יעשה כדי להציל החנווני מן החטא עד שיהא מותר להשתמש בכל המעות נוטל פרוטה של חולין או כלי כל שהוא ואומר פרוטה של הקדש בכל מקום שהיא מחוללת על זה ותעשה אותה פרוטה או הכלי הקדש ויהא מותר החנווני להשתמש בכל מעותיו. שנינו במעילה [דף כ״א] המפקיד מעות של הקדש אצל בעה״ב ונשתמש בהן והוציאם בע״ה מעל שהרי אין לו רשות מן הדין להשתמש בהן הפקידן אצל שלחני או חנווני לר׳ יהודא ולא היו חתומין ולא קשורין קשר משונה הואיל ויש לו רשות מן הדין להשתמש בהן שניהם פטורין כי גם בעל הפקדון פטור שהרי לא אמר לו השתמש בהן גרסינן במנחות [דף כ״א] ת״ר מלח שעל גבי האבר מועלין בו שעל גבי הכבש ושבראשו של מזבח אין מועלין בו. עוד גרסינן שם תנן התם תנאי ב״ד הוא על המלח ועל העצים שיהיו הכהנים ניאותין בהן אמר שמואל לא שנו אלא לאכילת קרבן אבל לאכילת חולין אין ניאותין חולין פשיטא מה עניין חולין למקדש ומתרץ אע״ג דאמר מר יאכלו שאם המנחה מועטת יאכלו עמה חולין ותרומה כדי שתהא נאכלת על השובע אפילו הכי מלח דקדשים לא יהבינן להו:"
+],
+"title": "Sefer Mitzvot Gadol"
+},
+{
+"ref": "Mishneh Torah, Trespass 1:9",
+"anchorRef": "Kiddushin 13b:14",
+"type": "ein mishpat / ner mitsvah",
+"category": "Halakhah",
+"sourceHeRef": "משנה תורה, הלכות מעילה א׳:ט׳",
+"he": "בֶּהֱמַת הֶקְדֵּשׁ שֶׁנָּפַל בָּהּ מוּם וְנִפְדַּת כְּמוֹ שֶׁבֵּאַרְנוּ אֵינָהּ מֻתֶּרֶת בְּגִזָּה וַעֲבוֹדָה וַהֲרֵי הִיא בְּאִסּוּרָהּ עַד שֶׁתִּשָּׁחֵט. נִשְׁחֲטָה אַחַר פִּדְיוֹנָהּ הֻתְּרָה בַּאֲכִילָה. בַּמֶּה דְּבָרִים אֲמוּרִים כְּשֶׁקָּדַם הֶקְדֵּשָׁן אֶת מוּמָן אוֹ קָדַם מוּם עוֹבֵר לְהֶקְדֵּשָׁן. אֲבָל הַמַּקְדִּישׁ בַּעֲלַת מוּם קָבוּעַ לַמִּזְבֵּחַ אֵינָהּ אֲסוּרָה בְּגִזָּה וַעֲבוֹדָה אֶלָּא מִדִּבְרֵיהֶם. נִפְדַּת הֲרֵי זוֹ כְּחֻלִּין לְכָל דָּבָר וְתֵצֵא לְחֻלִּין לְהִגָּזֵז וּלְהֵעָבֵד. חוּץ מִן הַבְּכוֹר וְהַמַּעֲשֵׂר שֶׁהַקְּדֻשָּׁה חָלָה עַל גּוּפָן אַף עַל פִּי שֶׁהֵן בַּעֲלֵי מוּמִין קְבוּעִין מִתְּחִלָּתָן. וְאֵינָן יוֹצְאִין לְחֻלִּין לְהִגָּזֵז וּלְהֵעָבֵד לְעוֹלָם. וְאָסוּר לְהַרְבִּיעַ בִּבְכוֹר אוֹ בִּפְסוּלֵי הַמֻּקְדָּשִׁין: ",
+"title": "Mishneh Torah, Trespass"
+},
+{
+"ref": "Steinsaltz on Kiddushin 13b:14",
+"anchorRef": "Kiddushin 13b:14",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "ביאור שטיינזלץ על קידושין י״ג ב:י״ד",
+"he": "<b>דמעיקרא</b> <small>[שמתחילה]</small> כשהיו תמימים <b>אית בהו</b> <small>[יש בהם]</small> <b>מעילה,</b> ואם נהנה מהם — הרי זה מועל בקדשים ומתחייב על כך, <b>ואסירי</b> <small>[ואסורים]</small> <b>בגיזה</b> (של צמרם) <b>ועבודה</b> בהם. ולאחר שנפל בהם מום, כאשר <b>פרקינהו</b> <small>[פדה אותם]</small> — דין <b>מעילה לית בהו</b> <small>[אין בהם],</small> אבל עדיין <b>בגיזה ועבודה</b> הם <b>אסירי</b> <small>[אסורים]</small> וכך אפשר לומר גם לגבי מיתת הבעל שאין היא מתירה לגמרי את האשה, ועדיין לא מצאנו מקור להתירה לנישואין.",
+"title": "Steinsaltz"
+},
+{
+"ref": "Steinsaltz on Kiddushin 13b:15",
+"anchorRef": "Kiddushin 13b:15",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "ביאור שטיינזלץ על קידושין י״ג ב:ט״ו",
+"he": "<b>אלא</b> יש לומר שהמקור להיתר באלמנה <b>מדאמר קרא</b> <small>[ממה שאמר הכתוב]</small> <b>\"פן ימות במלחמה ואיש אחר יקחנה\"</b> (דברים כ, ז) ומכאן למדים שיכול אדם אחר לשאת את האלמנה. <b>מתקיף לה</b> <small>[מקשה על כך]</small> <b>רב שישא בריה</b> <small>[בנו]</small> של <b>רב אידי: אימא</b> <small>[אמור]</small> ותפרש שם: <b>מאן</b> <small>[מיהו]</small> אותו איש <b>אחר</b> זה שנזכר בכתוב — <b>יבם.</b>",
+"title": "Steinsaltz"
+},
+{
+"ref": "Rashi on Kiddushin 13b:16:1",
+"anchorRef": "Kiddushin 13b:16",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "רש\"י על קידושין י״ג ב:ט״ז:א׳",
+"he": "איתקש מיתה לגירושין כו' - והאי דלא יליף ליה ממשמעות דקרא דכתיב בתריה לא יוכל בעלה הראשון כו' הא לאחר שרי משום דאיכא למפרך כדלעיל לזה בלאו ולכולי עלמא בעשה:",
+"title": "Rashi"
+},
+{
+"ref": "Tosafot on Kiddushin 13b:16:1",
+"anchorRef": "Kiddushin 13b:16",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "תוספות על קידושין י״ג ב:ט״ז:א׳",
+"he": "חדא דיבם לא איקרי אחר - תימה דגבי שדה אחוזה אמרינן לקמן (קידושין דף יז:) דיבם איקרי אחר דקאמר אם מכר את השדה לאיש אחר ואחיו הוי בכלל וי\"ל דלא דמי דבמקום שמדבר בכל אדם הוי יבם בכלל אחר אבל הכא דבעי למימר דמותרת ליבם דוקא א\"כ הוי יבם אחר דוקא:",
+"title": "Tosafot"
+},
+{
+"ref": "Steinsaltz on Kiddushin 13b:16",
+"anchorRef": "Kiddushin 13b:16",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "ביאור שטיינזלץ על קידושין י״ג ב:ט״ז",
+"he": "<b>אמר רב אשי שתי תשובות בדבר: חדא</b> <small>[אחת]</small> — ש<b>יבם לא איקרי</b> <small>[נקרא]</small> <b>אחר</b> שאינו איש זר לה. <b>ועוד כתיב</b> <small>[נאמר]:</small> <b>\"ושנאה האיש האחרון וכתב לה ספר כריתת... או כי ימות האיש האחרון\"</b> (שם כד, ג) <b>ואיתקש</b> <small>[והוקש]</small> בכתוב זה דין <b>מיתה לגירושין, מה גירושין שריא</b> <small>[מתיר]</small> את האשה לכל, <b>וגומרת,</b> כלומר, משלימה את הפירוד ואין עליה שום איסור להינשא לאחר, <b>אף מיתה שריא</b> <small>[מתירה]</small> <b>וגומרת</b> ומשלימה את ההיתר הזה להינשא לכל אדם.",
+"title": "Steinsaltz"
+},
+{
+"ref": "Tosafot Ri HaZaken on Kiddushin 13b:6",
+"anchorRef": "Kiddushin 13b:16",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "תוספות ר\"י הזקן על קידושין י״ג ב:ו׳",
+"he": "בשנים. שעבד שש שני':",
+"title": "Tosafot Ri HaZaken"
+},
+{
+"ref": "Steinsaltz on Kiddushin 13b:17",
+"anchorRef": "Kiddushin 13b:17",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "ביאור שטיינזלץ על קידושין י״ג ב:י״ז",
+"he": "<big>ג</big> שנינו במשנה ש<b>היבמה נקנית בביאה כו'.</b> ושואלים: <b>בביאה מנלן</b> <small>[מניין לנו]</small> שהיא נקנית? — <b>אמר קרא</b> <small>[הכתוב]:</small>",
+"title": "Steinsaltz"
+},
+{
+"ref": "Rashi on Kiddushin 13b:2:1",
+"anchorRef": "Kiddushin 13b:2",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "רש\"י על קידושין י״ג ב:ב׳:א׳",
+"he": "האשה - יולדת:",
+"title": "Rashi"
+},
+{
+"ref": "Rashi on Kiddushin 13b:2:2",
+"anchorRef": "Kiddushin 13b:2",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "רש\"י על קידושין י״ג ב:ב׳:ב׳",
+"he": "והוא שהפרישתה מחיים - ואשמעינן דקריבה לאחר מיתה אבל לא הפרישתה לא אשמעינן תנא לכוף את היורשין להקריבה שלא נתחייבו הנכסים:",
+"title": "Rashi"
+},
+{
+"ref": "Tosafot on Kiddushin 13b:2:1",
+"anchorRef": "Kiddushin 13b:2",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "תוספות על קידושין י״ג ב:ב׳:א׳",
+"he": "האשה שהביאה חטאתה ומתה. משנה היא במס' קנים (פ\"ב משנה ה) וקתני סיפא הביאה עולתה ומתה לא יביאו יורשיה חטאתה פירוש משום דהוי חטאת שמתו בעליה ולמיתה אזלא משמע דוקא יורשיה לא יביאו חטאתה אחר עולתה אבל היא עצמה אם היתה חיה מביאה חטאתה אחר עולתה ופטורה ותימה דבריש תמיד נשחט (פסחים נט.) אמרינן דכל חטאות קודמות לעולות שבאות עמהם אפילו חטאת העוף לעולת בהמה וא\"כ איך אפשר שהביאה עולתה קודם חטאתה וליכא למימר דלכתחילה קאמר דמצוה להיות החטאות קודמות לעולות אבל בדיעבד אם הקדימה העולה קריבה החטאת אחריה דהא פריך בפרק תמיד נשחט (שם) ומי קריבה והתניא והקריב את אשר לחטאת ראשונה מה ת\"ל כו' ומסיק זה בנה אב שכל החטאות קודמות לעולות הבאות עמהן אלמא משמע דאפילו בדיעבד לא קרבה וי\"ל דהתם מיירי במצורע ודוקא במצורע הוא דאמר אפילו בדיעבד לא קריבה משום דכתיב ביה הויה (ויקרא י״ד:ב׳) זאת תהיה דהוי עיכובא כדמוכח בפ\"ק דמנחות (דף ה.) אבל בעלמא אמרינן בדיעבד קרבה שפיר א\"נ י\"ל דלפי המסקנא דהתם (פסחים נט:) ניחא דקאמר ובדיעבד נמי כשר משום דכתיב והעלה דמשמע שהעלה כבר ומעתה ילפינן בעלמא מיניה מבנין אב דמאחר דגלי לן במצורע דבדיעבד קרבה הוא הדין בעלמא:",
+"title": "Tosafot"
+},
+{
+"ref": "Mishneh Torah, Offerings for Those with Incomplete Atonement 1:13",
+"anchorRef": "Kiddushin 13b:2",
+"type": "ein mishpat / ner mitsvah",
+"category": "Halakhah",
+"sourceHeRef": "משנה תורה, הלכות מחוסרי כפרה א׳:י״ג",
+"he": "הָאִשָּׁה שֶׁהֵבִיאָה חַטָּאתָהּ וּמֵתָה יָבִיאוּ הַיּוֹרְשִׁים עוֹלָתָהּ. אַף עַל פִּי שֶׁלֹּא הִפְרִישָׁה אוֹתָהּ מֵחַיִּים כְּבָר נִשְׁתַּעַבְּדוּ נְכָסֶיהָ לַקָּרְבָּן. וְהַשִּׁעְבּוּד דִּין תּוֹרָה הוּא:\n",
+"title": "Mishneh Torah, Offerings for Those with Incomplete Atonement"
+},
+{
+"ref": "Steinsaltz on Kiddushin 13b:2",
+"anchorRef": "Kiddushin 13b:2",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "ביאור שטיינזלץ על קידושין י״ג ב:ב׳",
+"he": "<big>א</big> <b>הדור יתבי וקאמרי</b> <small>[חזרו ישבו ואמרו]</small> עוד שמועות בשם רב אסי: <b>הא דתנן</b> <small>[זו ששנינו</small> במשנה<small>]:</small> <b>האשה</b> היולדת <b>שהביאה</b> קרבן <b>חטאתה</b> לטהרה מטומאת יולדת <b>ומתה</b> — <b>יביאו יורשין</b> קרבן <b>עולתה,</b> להשלים את חובותיה בקרבנות. <b>אמר רב יהודה אמר שמואל: ו</b>דין זה <b>הוא</b> דווקא כ<b>ש</b>כבר <b>הפרישתה</b> האשה עצמה את העולה הזו <b>מחיים</b> (בחייה). <b>אבל</b> אם עדיין <b>לא הפרישתה מחיים</b> — <b>לא</b> חייבים היורשים להביא קרבן עולה.",
+"title": "Steinsaltz"
+},
+{
+"ref": "Mishnah Kinnim 2:5",
+"anchorRef": "Kiddushin 13b:2",
+"type": "",
+"category": "Mishnah",
+"sourceHeRef": "משנה קינים ב׳:ה׳",
+"he": "חַטָּאת מִכָּן וְעוֹלָה מִכָּן וּסְתוּמָה בָּאֶמְצַע, פָּרַח מִן הָאֶמְצַע לַצְּדָדִין, אֶחָד הֵילָךְ וְאֶחָד הֵילָךְ — לֹא הִפְסִיד כְּלוּם, אֶלָּא יֹאמַר: זֶה שֶׁהָלַךְ אֵצֶל חַטָּאוֹת — חַטָּאת, וְזֶה שֶׁהָלַךְ אֵצֶל עוֹלוֹת — עוֹלָה. חָזַר לָאֶמְצַע — הָאֶמְצָעִיִּים יָמוּתוּ, אֵלּוּ יִקְרְבוּ חַטָּאוֹת, וְאֵלּוּ יִקְרְבוּ עוֹלוֹת. חָזַר (אוֹ שֶׁפָּרַח) מִן הָאֶמְצַע לַצְּדָדִין — הֲרֵי כֻּלָּן יָמוּתוּ. אֵין מְבִיאִין תּוֹרִין כְּנֶגֶד בְּנֵי יוֹנָה, וְלֹא בְּנֵי יוֹנָה כְּנֶגֶד תּוֹרִין. כֵּיצַד? הָאִשָּׁה שֶׁהֵבִיאָה חַטָּאתָהּ תּוֹר וְעוֹלָתָהּ בֶּן יוֹנָה — תִּכְפֹּל וְתָבִיא עוֹלָתָהּ תּוֹר. עוֹלָתָהּ תּוֹר וְחַטָּאתָהּ בֶּן יוֹנָה — תִּכְפֹּל וְתָבִיא עוֹלָתָהּ בֶּן יוֹנָה. בֶּן עַזַּאי אוֹמֵר: הוֹלְכִין אַחַר הָרִאשׁוֹן. הָאִשָּׁה שֶׁהֵבִיאָה חַטָּאתָהּ, וָמֵתָה — יָבִיאוּ הַיּוֹרְשִׁין עוֹלָתָהּ; עוֹלָתָהּ, וָמֵתָה — לֹא יָבִיאוּ הַיּוֹרְשִׁין חַטָּאתָהּ.",
+"title": "Mishnah Kinnim"
+},
+{
+"ref": "Leviticus 12",
+"anchorRef": "Kiddushin 13b:2",
+"type": "",
+"category": "Tanakh",
+"sourceHeRef": "ויקרא י״ב",
+"he": [
+"וַיְדַבֵּ֥ר יְהֹוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃",
+"דַּבֵּ֞ר אֶל־בְּנֵ֤י יִשְׂרָאֵל֙ לֵאמֹ֔ר אִשָּׁה֙ כִּ֣י תַזְרִ֔יעַ וְיָלְדָ֖ה זָכָ֑ר וְטָֽמְאָה֙ שִׁבְעַ֣ת יָמִ֔ים כִּימֵ֛י נִדַּ֥ת דְּוֺתָ֖הּ תִּטְמָֽא׃",
+"וּבַיּ֖וֹם הַשְּׁמִינִ֑י יִמּ֖וֹל בְּשַׂ֥ר עׇרְלָתֽוֹ׃",
+"וּשְׁלֹשִׁ֥ים יוֹם֙ וּשְׁלֹ֣שֶׁת יָמִ֔ים תֵּשֵׁ֖ב בִּדְמֵ֣י טׇהֳרָ֑הֿ בְּכׇל־קֹ֣דֶשׁ לֹֽא־תִגָּ֗ע וְאֶל־הַמִּקְדָּשׁ֙ לֹ֣א תָבֹ֔א עַד־מְלֹ֖את יְמֵ֥י טׇהֳרָֽהּ׃",
+"וְאִם־נְקֵבָ֣ה תֵלֵ֔ד וְטָמְאָ֥ה שְׁבֻעַ֖יִם כְּנִדָּתָ֑הּ וְשִׁשִּׁ֥ים יוֹם֙ וְשֵׁ֣שֶׁת יָמִ֔ים תֵּשֵׁ֖ב עַל־דְּמֵ֥י טׇהֳרָֽהֿ׃",
+"וּבִמְלֹ֣את&thinsp;<b>׀</b> יְמֵ֣י טׇהֳרָ֗הּ לְבֵן֮ א֣וֹ לְבַת֒ תָּבִ֞יא כֶּ֤בֶשׂ בֶּן־שְׁנָתוֹ֙ לְעֹלָ֔ה וּבֶן־יוֹנָ֥ה אוֹ־תֹ֖ר לְחַטָּ֑את אֶל־פֶּ֥תַח אֹֽהֶל־מוֹעֵ֖ד אֶל־הַכֹּהֵֽן׃",
+"וְהִקְרִיב֞וֹ לִפְנֵ֤י יְהֹוָה֙ וְכִפֶּ֣ר עָלֶ֔יהָ וְטָהֲרָ֖הֿ מִמְּקֹ֣ר דָּמֶ֑יהָ זֹ֤את תּוֹרַת֙ הַיֹּלֶ֔דֶת לַזָּכָ֖ר א֥וֹ לַנְּקֵבָֽה׃",
+"וְאִם־לֹ֨א תִמְצָ֣א יָדָהּ֮ דֵּ֣י שֶׂה֒ וְלָקְחָ֣ה שְׁתֵּֽי־תֹרִ֗ים א֤וֹ שְׁנֵי֙ בְּנֵ֣י יוֹנָ֔ה אֶחָ֥ד לְעֹלָ֖ה וְאֶחָ֣ד לְחַטָּ֑את וְכִפֶּ֥ר עָלֶ֛יהָ הַכֹּהֵ֖ן וְטָהֵֽרָה׃&nbsp;<span class=\"mam-spi-pe\">{פ}</span><br>"
+],
+"title": "Leviticus"
+},
+{
+"ref": "Rashi on Kiddushin 13b:3:1",
+"anchorRef": "Kiddushin 13b:3",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "רש\"י על קידושין י״ג ב:ג׳:א׳",
+"he": "קסבר - הא דאמור רבנן נכסי משתעבדי על חוב המוטל על המת:",
+"title": "Rashi"
+},
+{
+"ref": "Rashi on Kiddushin 13b:3:2",
+"anchorRef": "Kiddushin 13b:3",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "רש\"י על קידושין י״ג ב:ג׳:ב׳",
+"he": "לאו דאורייתא היא - לומר דנכסוהי דאינש ערבין ביה ומשתעבדים מדין ערב ויהיו מלוה על פה ומלוה של שטר שוין אלא מלוה בשטר שהוא שיעבדו דכתב ליה נכסי אחראין לך משתעבדי מלוה על פה לא משתעבדי:",
+"title": "Rashi"
+},
+{
+"ref": "Rashi on Kiddushin 13b:3:3",
+"anchorRef": "Kiddushin 13b:3",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "רש\"י על קידושין י״ג ב:ג׳:ג׳",
+"he": "ור' אסי אמר כו' - והא נמי לנקוטינהו לשמעתיה אמרוהו התם:",
+"title": "Rashi"
+},
+{
+"ref": "Mishneh Torah, Offerings for Those with Incomplete Atonement 1:13",
+"anchorRef": "Kiddushin 13b:3",
+"type": "ein mishpat / ner mitsvah",
+"category": "Halakhah",
+"sourceHeRef": "משנה תורה, הלכות מחוסרי כפרה א׳:י״ג",
+"he": "הָאִשָּׁה שֶׁהֵבִיאָה חַטָּאתָהּ וּמֵתָה יָבִיאוּ הַיּוֹרְשִׁים עוֹלָתָהּ. אַף עַל פִּי שֶׁלֹּא הִפְרִישָׁה אוֹתָהּ מֵחַיִּים כְּבָר נִשְׁתַּעַבְּדוּ נְכָסֶיהָ לַקָּרְבָּן. וְהַשִּׁעְבּוּד דִּין תּוֹרָה הוּא:\n",
+"title": "Mishneh Torah, Offerings for Those with Incomplete Atonement"
+},
+{
+"ref": "Steinsaltz on Kiddushin 13b:3",
+"anchorRef": "Kiddushin 13b:3",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "ביאור שטיינזלץ על קידושין י״ג ב:ג׳",
+"he": " ומסיקים:  <b>אלמא קסבר</b> <small>[מכאן ש</small>הוא <small>סבור]</small> כי <b>שיעבודא לאו דאורייתא</b> <small>[שיעבוד</small> נכסים <small>אינו מן התורה],</small> שאין אומרים שמכיון שהיתה עליה חובה להקריב גם עולה נשתעבדו לכך נכסיה, וחובה זו מוטלת איפוא על הנכסים אף לאחר מותה של האשה, גם אם לא הופרשה העולה על ידי האשה בפועל. ועל שיטה זו יש חולקים, <b>אמר רב אסי אמר ר' יוחנן: אף על גב</b> <small>[אף על פי]</small> <b>שלא הפרישה</b> את העולה <b>מחיים.</b> ומכאן מסיקים <b>אלמא קסבר</b> <small>[מכאן</small> שהוא <small>סבור]:</small> <b>שיעבודא הוה דאורייתא</b> <small>[שיעבוד הוא מן התורה].</small>",
+"title": "Steinsaltz"
+},
+{
+"ref": "Rashi on Kiddushin 13b:4:1",
+"anchorRef": "Kiddushin 13b:4",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "רש\"י על קידושין י״ג ב:ד׳:א׳",
+"he": "הא פליגי בה חדא זימנא - הני אמוראי גופייהו שמואל ורבי יוחנן:",
+"title": "Rashi"
+},
+{
+"ref": "Rashi on Kiddushin 13b:4:2",
+"anchorRef": "Kiddushin 13b:4",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "רש\"י על קידושין י״ג ב:ד׳:ב׳",
+"he": "אינה גובה מן היורשין - דשיעבודא לאו דאורייתא וכ\"ש מן הלקוחות אבל מלוה בשטר הוא עצמו שיעבדו דכתב ליה כל נכסיי דאית לי אחראין לשטרא דנן:",
+"title": "Rashi"
+},
+{
+"ref": "Steinsaltz on Kiddushin 13b:4",
+"anchorRef": "Kiddushin 13b:4",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "ביאור שטיינזלץ על קידושין י״ג ב:ד׳",
+"he": "ותוהים: <b>והא פליגי</b> <small>[והרי</small> כבר <small>נחלקו]</small> חכמים אלו <b>בה,</b> בבעיה זו, <b>חדא זימנא</b> <small>[פעם אחת],</small> ש<b>רב ושמואל דאמרי תרוייהו</b> <small>[שאמרו שניהם]:</small> <b>מלוה</b> <b>על פה</b> שאין עימו שטר שיעבוד קרקעות, אם מת הלווה — <b>אינה גובה</b> את החוב <b>מן היורשין ולא מן הלקוחות,</b> אף שברור שהיה מלוה, ואין החייבים מכחישים זאת. <b>ו</b><b>ר' יוחנן וריש לקיש דאמרי תרוייהו</b> <small>[שאמרו שניהם]:</small> <b>מלוה על פה גובה בין מן היורשין, בין מן הלקוחות.</b> משמע שנחלקו כבר אותם חכמים בשאלה האם השיעבוד עצמו, בלי שטר, הוא מן התורה או לא, ומדוע נשנית המחלוקת פעמיים?",
+"title": "Steinsaltz"
+},
+{
+"ref": "Rashi on Kiddushin 13b:5:1",
+"anchorRef": "Kiddushin 13b:5",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "רש\"י על קידושין י״ג ב:ה׳:א׳",
+"he": "דלאו מלוה הכתובה בתורה - לא הוטל עליו חובה מאת המלך אלא מעסקי מעשה עצמו: ",
+"title": "Rashi"
+},
+{
+"ref": "Rashi on Kiddushin 13b:5:2",
+"anchorRef": "Kiddushin 13b:5",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "רש\"י על קידושין י״ג ב:ה׳:ב׳",
+"he": "אבל בהך - דיולדת דמצות המלך היא עליה אימר חמירא ככתובה בשטר:",
+"title": "Rashi"
+},
+{
+"ref": "Tosafot on Kiddushin 13b:5:1",
+"anchorRef": "Kiddushin 13b:5",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "תוספות על קידושין י״ג ב:ה׳:א׳",
+"he": "מלוה הכתובה בתורה. פי' כגון קרבנות ופדיון הבן וערכין ונזקין שלא היו יודעים עניני נתינות הללו אם לא שנתחייבה התורה בפירוש אבל מלוה כגון שלוה לו מעות בלא שטר אע\"ג דכתיב האיש אשר אתה נושה בו לא חשיב כתובה בתורה כיון שאין צריך לפרש בתורה שיעור הנתינה דפשיטא מה שהוא לוה צריך לפרוע:",
+"title": "Tosafot"
+},
+{
+"ref": "Steinsaltz on Kiddushin 13b:5",
+"anchorRef": "Kiddushin 13b:5",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "ביאור שטיינזלץ על קידושין י״ג ב:ה׳",
+"he": " ומשיבים:  <b>צריכא</b> <small>[נצרך]</small> הדבר להיאמר בשני המקרים; <b>דאי איתמר בהא</b> <small>[שאילו</small> היה <small>נאמר</small> רק <small>בזו],</small> בענין הלוואה, היינו אומרים: <b>בהך קאמר</b> <small>[בזו</small> בלבד <small>אומר]</small> <b>שמואל</b> שאין כאן שיעבוד, <b>משום</b> ש<b>לא מלוה כתובה בתורה היא,</b> שהרי ההלוואה הזו לא היתה אלא הסכם פרטי בין שני אנשים, <b>אבל בהך</b> <small>[בההיא],</small> בענין חובת היולדת בקרבן עולה — <b>אימא מודה להו</b> <small>[אמור</small> ש<small>מודה</small> הוא <small>להם],</small> <b>לר' יוחנן ולריש לקיש,</b> שכיון שהתחייבות זו שצריכה להביא עולה כתובה בתורה — יש לומר שהיא יוצרת שיעבוד אף שלא נכתבה בשטר.",
+"title": "Steinsaltz"
+},
+{
+"ref": "Steinsaltz on Kiddushin 13b:6",
+"anchorRef": "Kiddushin 13b:6",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "ביאור שטיינזלץ על קידושין י״ג ב:ו׳",
+"he": " ולהיפך, <b>ואי אשמעינן בהא</b> <small>[ואם</small> היה <small>משמיע לנו</small> רק <small>בזו],</small> בענין קרבן עולה של יולדת, היינו אומרים כי דווקא <b>בהא קאמר</b> <small>[בזו אומר]</small> <b>ר' יוחנן</b> שהשיעבוד מן התורה, ומדוע — ש<b>מלוה כתובה בתורה ככתובה בשטר דמיא</b> <small>[</small>היא <small>נחשבת],</small> <b>אבל בהך</b> <small>[בזו],</small> במלוה פרטי — <b>אימא מודה ליה</b> <small>[אמור</small> ש<small>מודה לו]</small> <b>לשמואל</b> שאין השיעבוד מן התורה, על כן <b>צריכא</b> <small>[צריך]</small> שתיאמר מחלוקתם בשני המקרים.",
+"title": "Steinsaltz"
+},
+{
+"ref": "Rashi on Kiddushin 13b:7:1",
+"anchorRef": "Kiddushin 13b:7",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "רש\"י על קידושין י״ג ב:ז׳:א׳",
+"he": "דלית ליה קלא - ואיהו דאפסיד אנפשיה ואף על גב דשיעבודא דאורייתא עבוד רבנן תקנתא ללוקח דלא הוה ידע:",
+"title": "Rashi"
+},
+{
+"ref": "Tosafot on Kiddushin 13b:7:1",
+"anchorRef": "Kiddushin 13b:7",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "תוספות על קידושין י״ג ב:ז׳:א׳",
+"he": "אמר רב פפא הילכתא מלוה על פה גובה מן היורשין דשיעבודא דאורייתא ואינו גובה מן הלקוחות דלית ליה קלא. תימה דבשילהי גט פשוט (ב\"ב דף קעו.) קאמר רב פפא גופיה מלוה על פה גובה מן היורשים שלא תנעול דלת בפני לווין ואינו גובה מן הלקוחות דשיעבודא לאו דאורייתא ואומר ר\"ח דהכא מיירי במלוה הכתובה בתורה כגון נזקין וערכין וקרבן דאמר לעיל דשיעבודא דאורייתא דלא שייך טעמא דנעילת דלת דלענין יורשים עשאום כמלוה בשטר ולענין לקוחות לא עשאום כמלוה בשטר אבל התם במלוה על פה שאינה כתובה בתורה כגון שהלוהו מעות בלא שטר:",
+"title": "Tosafot"
+},
+{
+"ref": "Mishneh Torah, Creditor and Debtor 11:4",
+"anchorRef": "Kiddushin 13b:7",
+"type": "ein mishpat / ner mitsvah",
+"category": "Halakhah",
+"sourceHeRef": "משנה תורה, הלכות מלווה ולווה י״א:ד׳",
+"he": "כָּל מִלְוֶה בִּשְׁטָר גּוֹבֶה אוֹתָהּ מִן הַיּוֹרְשִׁין וּמִן הַלָּקוֹחוֹת כְּמוֹ שֶׁיִּתְבָּאֵר. וּמִלְוֶה עַל פֶּה גּוֹבֶה אוֹתָהּ מִן הַיּוֹרְשִׁין וְאֵינוֹ גּוֹבֶה אוֹתָהּ מִן הַלָּקוֹחוֹת לְפִי שֶׁאֵין לָהּ קוֹל לְפִיכָךְ לֹא יִטְרֹף בָּהּ. אֲבָל מִלְוֶה שֶׁבִּשְׁטָר קוֹל יֵשׁ לָהּ וְהַלּוֹקֵחַ הִפְסִיד עַל עַצְמוֹ שֶׁלֹּא שָׁאַל עַד שֶׁיָּדַע שֶׁנְּכָסָיו שֶׁל זֶה מְשֻׁעְבָּדִין בַּמִּלְוֶה שֶׁעָלָיו. שֶׁכָּל נִכְסֵי הַלּוֶֹה תַּחַת שִׁעְבּוּד הַמַּלְוֶה מִן הַתּוֹרָה: \n",
+"title": "Mishneh Torah, Creditor and Debtor"
+},
+{
+"ref": "Sefer Mitzvot Gadol, Positive Commandments 94",
+"anchorRef": "Kiddushin 13b:7",
+"type": "ein mishpat / ner mitsvah",
+"category": "Halakhah",
+"sourceHeRef": "ספר מצוות גדול, עשין צ״ד",
+"he": [
+"הממשכן (א) חבירו בב״ד או מדעת הלוה ומשכנו דבר שהוא צריך לו הרי זה מצוה להחזיר לו העבוט בעת שהוא צורך לו וכדפרש בפרק המקבל [בבא מציעא דף קי״ג וקי״ד כל הסוגיא] שמחזיר לו הכר לישן עליו. ועל כסות לילה אומר הכתוב לא תשכב בעבוטו כלומר אל תשכב ועבוטו אצלך כמו שנתבאר בסמל״ת [ל״ת קפ״ז] ובכלים שעושין מלאכה ביום כגון המחרישה או לבוש יום אומר הכתוב עד בוא השמש תשיבנו לו מלמד שמחזירו כל היום כתב מורי שבספר הישר מפרש [וכן בתוספות שם בד״ה מהו] בד״א שלקחן בשביל בטחון חובו שלא ידחנו זה אבל אם נטלו בתורת גביה אינו מחזיר [שם] תניא רבי מאיר אומר אם כן שמחזיר לו המשכון בעת שהוא צריך לו ולוקח בעת שהוא צריך לו מה יועיל המשכון כדי שלא ישמט החוב בשביעית ולא יעשה מטלטלין אצל בניו אלא יפרע מן המשכון מיד אחר שמת הלוה בד״א שמשכנו שלא בשעת הלואתו אבל משכנו בשעת הלואתו אינו חייב להחזיר לו כלל כדאיתא בפ׳ המקבל. [שם] שנינו בפ׳ האומנין (בבא מציעא דף פ׳) אבא שאול אומר מי שהיה בידו משכונות של עני אם היה שכרו יותר על פחתו כגון קורדום ומסר גדול וכיוצא בהם הרי מותר להשכירן ומנכה שכרו מחובו תמיד מפני שזה כמשיב אבידה ואינו צריך רשות בעלים ואמר שמואל [בדף פ״ב] שהלכה כמותו:",
+"<b>אחר שהתחלנו במצות עשה של הלואה נבאר משפטי הלואה על הסדר ונתחיל בזו דגרסינן בפ׳ שבועת הדיינין (שבועות דף מ״א):</b>",
+"אמר רב יהודא אמר רב אסי המלוה חבירו בעדים אין צריך לפורעו בעדים ובפ׳ חזקת הבתים (בבא בתרא דף מ״ה) בשמעתא דאומן מסקינן כמו כן דהמפקיד אצל חבירו בעדים אין צריך להחזירה לו בעדים לפיכך אם טען אחר כך פרעתי נשבע שבועת היסת ויפטר, [בפרק כל הנשבעין דף מ״ה] אבל המלוה את חבירו בשטר צריך לפורעו בעדים לפיכך אם אמר פרעתי שטר זה אינו נאמן אלא אומר לו הבא עדים או עמוד ושלם לו את חובו. לפיכך האומר לעדים היו עלי עדים שאני חייב לזה מנה אין כותבין עדותו ונותנין למלוה שלא יחזירו מלוה על פה שתהיה עדות בשטר עד שיאמר הלוה כתבו שטר וחתמו ותנו לו [בפרק זה בורר דף כ״ט]. ואע״פ שאמר להם כך צריכין להמלך בו אחר שחתמו בשטר ואחר כך נותנין את השטר ביד המלוה כדאיתא בפרק אע״פ [כתובות דף נ״ה והסוגיא בתוס׳ שם בד״ה כתובו] והטעם הוא משום דרגלים לדבר מדלא הקנה לו מיד בקניין חליפין שמע מינה שאין דעתו להקנות לו מיד עד שימלכו בו עדיין. ועוד אומר רבינו יעקב שכל מתנה צריך לימלך פעם שניה כשלא קנו כדגרסינן בירושלמי [פרק הזהב ומביאו באלפסי שם] דאמר ליה רב לרבי חייא בריה כי אמינא לך הב ליה מידי פלניא אי איניש מסכינא הב ליה מיד אי עתירא הוא אימליך בי תנינות, [בדף נ״ה דלעיל ובפרק חזקת הבתים (בבא בתרא דף מ׳)] קנו מידו שהוא חייב לו מנה הרי אלו כותבין ונותנין אע״פ שלא אמר להם כתבו שסתם קניין לכתיבה עומד ואינן צריכין לימלך בו, [בפרק המגרש דף פ״ו משמעות כל הסוגיא] לוה שכתב שטר בכתב ידו והעיד בו עדים ונתנו למלוה הר״ז שטר כשר. וכן אם כתב שטר אע״פ שאין בו עדים ונתנו למלוה בפני עדים הרי זה מלוה בשטר ויקראו אותו העדים שנמסר בפניהם כרבי אלעזר דאמר עידי מסירה כרתי ויש מהגאונים שהורו שצריך לומר לעדים שמסרו בפניהם חתמו והעידו שנמסר בפניכם [שם וכן פסק האשירי שם והאריך בראיות]. הוציא עליו כתב ידו שהוא חייב לו ואין שם עדים אע״פ שהוחזק כתב ידו בב״ד הרי זה כמלוה על פה לכל דבר כדאמר רבי יוחנן בפ׳ גט פשוט (בבא בתרא דף קע״ו). ואם טען שפרע ישבע היסת ויפטר ואינו גובה בכתב זה לא מן היורש ולא מן הלקוחות כך פסק רב אלפס [שם]. [וכן בתוס׳ דכתובות דף כ״א בד״ה הוציא] ומורי רבי יהודא כתב שר״י חולק על זה שהרי מניין לנו לחלק בזה כי לעולם אינו רגיל לפרוע אם לא יחזיר השטר לו בין כך ובין כך ואינה נחשבת כמלוה על פה אלא לעניין שלא תגבה מן הלקוחות שכל מלוה שבשטר גובה אותה מן היורשין וגובה אותה מן הלקוחות כמו שיתבאר [לקמן] ואמר רב פפא [בדף קע״ז דלעיל] הילכתא מלוה על פה גובה אותה מן היורשין ואינו גובה אותה מן הלקוחות לפי שאין לה קול לפיכך לא יטרוף בה. [במימרא דעולא שם דף ע״ה] אבל מלוה בשטר קול יש לה. והלוקח הפסיד על עצמו שלא חקר עד שידע שנכסיו של זה משועבדים במלוה שעליו שכל נכסי הלוה משועבדים תחת שיעבוד המלוה מה״ת [מימרא דרב בפ׳ חזקת הבתים (בבא בתרא דף מ״א) והטעם בדף מ״ב] המוכר שדהו בעדים ויצאה מתחת ידי הלוקח אע״פ שאין שום שטר ביד הלוקח הר״ז חוזר וטורף מנכסים משועבדים כמו שיתבאר [לקמן] שכל המוכר בפרהסיא מוכר וקול יש לו. [בפרק הניזקין דף נ״ח ובפרק לא יחפור (בבא בתרא דף כ״ג) ומבואר בתוס׳ בפרק גט פשוט (בבא בתרא דף קע״ד) בד״ה מקמי] אמרינן בירושלמי וגם בתלמוד שלנו שאומר טוענין ליורש מוכיח כן שאין הלואה על פה נגבית מן היורשין אלא באחד משלשה דברים אלו. [בפרק גט פשוט דף קע״ד] שיהא חייב מודה בדבר וציוה בחליו שיש לפלוני חוב עליו עדיין. או שהייתה ההלואה לזמן ולא הגיע הזמן לפרעה דאמר ריש לקיש בב״ב [דף ה׳] חזקה היא שאין אדם פורע תוך זמנו וגרסינן שם והלכתא כריש לקיש ואפילו מיתמי ואינו מחלק בין יתומים גדולים ליתומים קטנים. [בדף קע״ד דלעיל] או שנדוהו עד שיתן ומת בנדויו לכל אלו גובין מן היורשין בלא שבועה. [בפרק מי שהיה נשוי דף צ״א ומה שכתב במטלטלין שהניח היינו כדעת המיימוני פי״א דמלוה ולוה] מצוה על היתומין לפרוע חוב אביהם במטלטלין שהניח ואם לא רצה היורש לפרוע אין כופין אותו כי מטלטלין דיתמי לבעל חוב לא משתעבדי כדמוכח בפ׳ מי שהיה נשוי [דף כ״א] גבי ההיא דשביק קטינא דארעא. ופסק רב נחמן בפ׳ הכותב (כתובות דף פ״ד) שאם תפשן בעל חוב מחיי׳ גובה מהן. [שם] טען שמחיים תפשן והיורש טוען שאחר מיתה תפשן על היורש להביא ראי׳ או ישבע המלוה שכך וכך הוא חיי׳ לו ויכול לטעון עד כדי דמיהם וכולל בשבועתו שמחיי׳ תפשן. [שם דף פ״ה] היתה תפישה זו בשטרות וטען שהן בידו משכון על חובו ומחיים תפשן על המלוה להביא ראיה שמחיים תפשן ואם לא הביא ראיה יחזיר ליורשיו מפני שאינו טוען לקנות גופן אלא לראיה שבהן. [בפרק מי שהיה נשוי דף צ״ב] יתומין שגבו קרקע בחוב שהיה לאביהן אצל אחרים יש לבעל חוב של אביהם לחזור ולגבותו מהן שקרקע זו של אביהם היא. [וכן הוא במיימוני דלעיל] כבר תקנו הגאונים אחרונים כולם שיהא בעל חוב גובה ממטלטלין מן היורשין וכן דנין ישראל בכל בתי דינין שבעולם אבל במערב היו כותבין בשטרי חובות שיש לו לגבות מהקרקע ומהמטלטלין בין בחייו בין לאחר מותו ונמצא גובה על תנאי זה יותר מן התקנה וסייג גדול עשו בדבר שמא לא ידע הלוה בתקנ׳ זו ונמצא ממון יתומין יוצא שלא כדין שאין כח בתקנת חכמים האחרונים לחייב בה את היתומין. אמר רבי יוחנן במסכת ערכין בפ׳ שום היתומים [ערכין דף כ״ב ומה שכתב ואפי׳ היה בו כל תנאי שבעולם מלשון המיימוני דלעיל ריש פרק י״ב] אין נפרעין מהיורשין אלא אם כן היו גדולים אבל יורשין קטנים אין נפרעין מהם שטר חוב ואפי׳ הי׳ בו כל תנאי שבעולם לא יפרע בו המלוה כלום עד שיגדילו היתומים שמא יש להם ראי׳ ששוברין בה את השטר אא״כ היתה מלוה ריבית של גוי והריבית אוכלת בנכסיהן מעמידין אפוטרופוס ונזקקין ב״ד לנכסיהן ומוכרי׳ ופורעין החוב [שם] וכן אשה שתבעה כתובתה בין אלמנה בין גרושה מעמידין להם אפוטרופוס ונזקקין ב״ד להן משום חן האשה ומפרש בירושלמי כדי שתהי׳ לה כלום שתנשא בו האשה לאחר [פרק הניזקין דף מ״ו ע״ד ובפרק כל הנשבעין דף ל״ח ע״א ובתוס׳ פ׳ הכותב (כתובות דף פ״ד) בד״ה לכתובת]. לפיכך אם קפצה האשה ונשאת ואחר כך תבעה כתובתה מנכסי יתומין אין נזקקין לה עד שיגדלו היתומים שהרי נשאת. ואף תוך הזמן סובר רבי יוחנן דאין נזקקין מדהוצרך לתרץ שם [בדף כ״ב דלעיל] תירוצים דחוקים אליבא דרבי יוחנן ואינו מתרץ הכא במאי עסקינן תוך הזמן אמנם מזה אין הלכה כרבי יוחנן אלא כריש לקיש שסובר בב״ב [דף ה׳] דתוך הזמן נזקקין. ומה שאין רבא פוסק בפ׳ החולץ (יבמות דף ל״ו) הלכה כריש לקיש בארבע זהו מפני שחולק רבא בב״ב [בד״ה דלעיל] על ריש לקיש אבל אנו סוברים כריש לקיש בארבע כך פסק רבינו יצחק בר רבי אברהם [וכן פסק המיימוני ריש פרק י״ד דמלוה ולוה וכל הבעיא בהג״ה שם רפי״ב] עוד שם [בפ׳ שום היתומים דף כ״ב וכ״ג כל הסוגיא וכן הוא במיימוני דלעיל ומבואר במ״מ] אמר רבא הילכתא אין נזקקין לנכסי יתומין ואם צוה המורישן ואמר תנו מנה לפלוני או תנו שדה לפלוני נזקקין אחר שמעמידין אפוטרופו׳ לטעון טענתם. אמר תנו מנה זה לפלוני או שדה זה לפלוני נותנין ואין צריך להעמי׳ להם אפוטרופוס נמצאת קרקע שאינה שלהן אלא טען הטוען שהיא גזל ביד מורישן נזקקין להם ומעמידין להן אפוטרופוס לטעון ולדון ואם נמצאת גזולה מחזירין אותה לבעלה וכן אמר רבי אושעיא בפרק הגוזל בתרא (בבא קמא דף קי״ב) קטן שתקף בעבדיו וירד לתוך שדה חברו וכבשה אין אומרים נמתין לו עד שיגדיל אלא מוציאין אותו מידו וכשיגדיל אם יש לו עדים יביא עדים עוד מסקינן שם [בדף קי״ב] שקרקע שהיא בחזקת קטנים שנפלה להם מאבותיהם ובא אחד וטען שהיא לקוחה בידו ממורישן ויש לו עדים שהחזיק בה ואכלה שלש שנים שני חזקה בחיי אביהם אין מוציאין אותה מידם עד שיגדילו שאין מקבלין עדים אלא בפני בעל דין והקטן כאילו אינו עומד כאן חשוב. אבל אם לא הי׳ לקטן חזקת אבות יכול אחר לטעון לקוחה היא בידי כמו שמוכיח במעשה דרבה בר שרשום בפרק חזקת הבתים (בבא בתרא דף ל״ב), [כך בשמע בדף קי״ב דלעיל] אבל אם הוציא השטר שלקוחה היא בידו מקיים השטר שלא בפני בעל דין מפני שמן התורה אין צריך שום קיום דחזקה דעדים החתומים על השטר כמי שנחקרה עדותן בבית דין ומוציאין אותה מידם אחר שמעמידין להם אפוטרופוס. שנינו בפרק שום היתומין [דף כ״א] ומפרש לה בגמ׳ [שם] כשנזקקין בית דין לנכסי יתומין שמין הקרקע ואחר כך מכריזין עליה שלשים יום רצופין או ששים שני וחמשי ושני ומכריזין בבקר ובערב בשעת הכנסת פועלי׳ ובשעת הוצאת פועלים וכל מי שרוצה לקנות יוליך הפועלים לבקר לו ובשעה שמכריזין מציינין השדה במצרניה ומודיעין כמה היא יפה ובכמה היא שומה ומפני מה רוצים למוכרה אם להגבות לבע״ה או לכתובת אשה לפי שיש מי שרוצה לתת לבעל חוב שסובר בלבו שיקל מן המעות ויש מי שרוצה להגבות לאשה שיפרענה על יד על יד. אמרינן בפרק אלמנה ניזונת [כתובות דף ק׳ וע״ש בתוס׳] העבדים והשטרות והמטלטלין אין מכריזין עליהן ומפרש עולא העבדים שמא ישמעו ויברחו והשטרות והמטלטלין שמא יגנבו לפיכך שמין אותם בבית דין ומוכרין מיד ואם השוק קרוב למדינה אומר שם שמוליכין אותן לשוק. מלוה שבא ליפרע בשטר שבידו שלא בפני לוה אם יכולין בית דין לשלוח אליו ולהודיעו מהרה עד שיעמוד עמו בדין בית דין שולחין לו ומודיעין לו ואם אי אפשר להודיעו במהרה אומר למלוה שישבע ויטול מנכסיו בין קרקעות בין מטלטלין ואין חוששין לשובר ודין זה מפרש רב נחמן בפ׳ הכותב [דף כ״ח ובתו׳ שם מביא הירושלמי דלקמן] שמה שנפרעין לאדם שלא בפניו תקנת חכמים היא שלא יהא כל אחד ואחד נוטל מעותיו של חברו והולך ויושב לו במדינה אחרת ונמצא נועל דלת בפני לווין ובירושלמי מפרש [שם] וכי נפרעין לאדם שלא בפניו א״ר ירמיה כשריבית אוכלת בהן ומסקי׳ דמשלחין בתריה תרתי או תלת אגרין אי אתי טבות ואי לא מחלטין לנכסי ופסק רב אלפס [שם בביאור יותר] אע״ג דמשמע לשון הירושלמי דפשיטא ליה שאין נפרעין לאדם שלא בפניו מ״מ לא עדיף ירושלמי מתלמודינו דקאמר ר׳ יצחק נפחא [בדף פ״ח דלעיל] דדווקא כתובת אשה אבל ב״ח לא ודחאה ר״נ הלכך אם א״א להודיעו עבדינן כר״נ וכן כתב רב היי גאון בשערים שלו, [מהמיימוני ר״פ י״ג דמלוה ולוה] שלש ראיות צריך להביא בב״ד ואח״כ יפרע שלא בפניו ראי׳ ראשונה לקיים השטר שבידו ראי׳ שניה שבעל חובו במדינה אחרת ואינו מצוי בכאן לעמוד עמו בדין ראיה שלישית שנכסים אלו של פלוני הלוה הם [גם זה שם] מלוה שבא לב״ד והביא משכונו בידו ואמר זה משכונו של פלוני הוא ואני רוצה למוכרו ולהפרע חובי אין ב״ד נזקקין למחות בו עד שיבא לוה ויטעון שאם רצה לומר לקוח הוא בידי נאמן אלא משיאין לו עצה למוכרו בפני עדים כדי שידע הלוה בכמה נמכר. שנינו בפרק שבועת הדיינין (שבועות דף מ״ג) המלוה חברו על המשכון ואבד המשכון או נגנב בלי אונס שהמלוה חייב בדמי המשכון כסתם משנה בפ׳ האומנין (בבא מציעא דף פ׳) המלוה על המשכון שומר שכר. אמר המלוה סלע הלויתיך עליו ושני דינרים הי׳ שוה והלוה אומר סלע הלויתני וסלע היה שוה הרי המלוה נשבע תחילה שבועת שומרין שאינו ברשותו והלוה נשבע היסת שהי׳ שוה כנגד החוב ונפטר כך מסיק רב אשי בפרק המפקיד [בבא מציעא דף ל״ה וע״ש בתוס׳ בד״ה שמא]. והא דאמר שמואל [בפרק שבועת הדיינין דף מ״ג] מי שהלוה לחברו אלף זוז והניח לו קתא דמגלא במשכון לשם משכון קבלו לשם פירעון לא קבלו ויגבה כל חובו כשיגיע הזמן אבד קתא דמגלא אבד אלפא זוזי דכיון דלשם משכון קבלו כל כמה שלא יחזיר המשכון לא יגבה שום דבר מעמידה שם כשפירש שהוא מקבל באחריות כל החוב בגניבה ואבידה והמשנה מדברת בסתם וכן פי׳ ר״ח [בתו׳ שם בד״ה מתניתין כל הסוגיא] ופוסקין רבינו יעקב ורבינו יצחק בן אחותו כשמואל שהרי רב נחמן ונהרדעי סוברין [שם] כמותו ולא מצינו שום אמורא שיחלוק עליו. ומה שאומר בסוף פ׳ האומנין [בבא מציעא דף פ״ב וגם בתוס׳ שם כל הסוגיא בד״ה לא] דכ״ע לית להו דשמואל ומסיק שם דרב יוסף דאמר שומר אבידה כשומר שכר דמי ככ״ע ורבה דאמר כשומר חנם דמי כתנאי ומיתוקם נמי דרבה כרבי אליעזר דשמותי הוא [בנידה דף ז׳ ומבואר בתוס׳ שם]. משם אין ראיה שהרי פוסק רבי׳ יצחק [בתו׳ פרק הכונס (בבא קמא דף נ״ו) בד״ה בההיא וכן בתוס׳ פרק אלו מציאות (בבא מציעא דף כ״ט) בד״ה׳ והוי] שהל׳ כרבה שהל׳ כמותו בכ״מ לגבי רב יוסף חוץ משדה עניין ומחצה [סימני הלכות בב״ב פ״ק דף י״ב ובפרק יש נוחלין (בבא בתרא דף קי״ד) ובפרק מי שמת (בבא בתרא דף קמ״ג)] ורבה אמר דר׳ אליעזר ורבי עקיבא בדשמואל קמיפלגי [בפרק האומנין דף פ״א] ואין נוגע מחלוקתן לדברי רבה כלום. לפי זה מיתוקמא מילתא דשמואל כר׳ עקיבא שהלכה כמותו [כדאמר בעירובין דף מ״ו] ובשבועת הדיינין [דף מ״ד] נמי מדמה דר׳ יוחנן דפליג בערבון על רב בפרק הזהב (בבא מציעא דף מ״ח) למילתיה דשמואל משמע שסובר כמותו. ודווקא אבד בגניבה ואבידה אבל באונס ששומר שכר פטור גובה כל חובו ומשלם. וצריך ליתן טעם מאחר שאין הל׳ כרב יוסף מאיזה טעם יחשב מלוה על המשכון שומר שכר וגם מדרבי יצחק שאומר [בפרק האומנין דף פ״ב ובפרק שבועת הדיינין (שבועות דף מ״ד)] שמשכנו שלא בשעת הלואתו שקנוי לו המשכון להיות כשומר שכר שאותו ודאי תפסו לגבות בו והרי הכתוב אומר ולך תהיה צדקה אם אינו קונה משכון צדקה מניין מן הטעם ההוא אין יכול להיות זה במשנתינו דפרק האומנין [בבא מציעא דף פ׳ ופלוגתא דר׳ אליעזר ור״ע בדף פ״א] שאומר הלוהו על המשכון שומר שכר שהרי מדברת בשעת הלואתו. וצ״ל שרבה יפרש דברי ר׳ אליעזר שמחשיב מלוה על המשכון שומר חנם ור׳ עקיבא שאומר שומר שכר מטעם שר׳ אליעזר סובר שלא תפס המשכון לגבות אלא לזכרון הדברים ור׳ עקיבא אומר שתפסו לגבות בו ומשנתינו כר׳ עקיבא ורבי עקיבא מדבר אפי׳ אין המשכון שוה שיעור זוזי כשמואל וכשפירש כאשר ביארנו למעלה ור׳ אליעזר מדבר אפי׳ שוה שיעור זוזי ולכך אין אנו יכולין להעמיד משנתינו שאומרת הלוהו על המשכון שומר שכר אף כר׳ אליעזר ולהעמיד בשוה שיעור זוזי שהרי גם בזה אומר שהוא שומר חנם שלא תפסו לגבות בו אלא לזכרון דברים שלא יוכל לכפור בו וכשאומר התלמוד [שם דף פ״ב וכל הסוגיא בתוספות שם בד״ה נימא] נימא בדלא שוי שיעור זוזי ובדשמואל קא מיפלגי אף בדלא שוה רוצה לומר כאשר בארנו. ואחר מחלוקת דר׳ אליעזר ור׳ עקיבא [בדף פ״א] מסיים אבל הלוהו אלף זוז בשטר והניח לו משכון עליהם פירש רבינו יצחק [בתוס׳ שם בד״ה דברי הכל] וה״ג של אספמיא שהניח המשכון שלא בשעת הלואה. לדברי הכל אבד המשכון אבדו מעותיו שמאחר שיש שטר אם כן לא לזכרון תפסו כי אם לגבות בו. עוד שנינו שם בפרק שבועת הדיינין [שבועות דף מ״ג כל הסוגיא ומבואר בפרק המפקיד (בבא מציעא דף ל״ד) ול״ה] אומר המלוה סלע הלויתיך עליו ושקל היה שוה והלוה אומר סלע הלויתני עליו ושלשה דינרים היה שוה ישבע המלוה תחילה שאינו ברשותו ואחר כך ישבע הלוה כמה היה שוה שהרי הודה במקצת וישלם הדינר. אמר הלוה סלע הלויתני עליו ושתים הי׳ שוה והמלוה אומר סלע הלויתיך עליו וסלע הי׳ שוה ישבע המלוה שאינו ברשותו וכולל בשבועתו שהי׳ המשכון כנגד החוב. אמר הלוה סלע הלויתני עליו ושתים היה שוה והמלוה אומר סלע הלויתיך עליו וחמשה דינרים היה שוה ישבע המלוה שאינו ברשותו ויכלול עמו שלא היה שוה יותר על החמשה דינרים וישלם הדינר. פסק רב אלפס [בשערי שבועות שער ט׳] שאם אמר הלוה סלע הלויתני עליו ושתים היה שוה והמלוה אומר סלע הלויתיך עליו וחצי סלע הי׳ שוה ונמצא זה תובע וזה תובע דין הוא שישבע המלוה שבועת התורה שנאבד המשכון ויגלגל בשבועתו שלא היה שוה יותר ממה שהלוהו וישבע הלוה שאין שוה משכונו פחות מן ההלואה וילמד דבר זה משורש המוציא מחברו עליו הראיה, [כל הסוגיא עד סוף במיימוני פי״ג דמלוה ולוה ומשמעות הירושלמי סוף פ׳ שבועת הדיינין וע״ש באשי׳ ותמצא הכל מבואר] סלע הלויתיך עליו וב׳ דינרים היה שוה והלוה אומר איני יודע דמיו ישבע המלוה שאינו ברשותו וכולל בשבועתו שב׳ דינרים היה שוה וישלם הלוה שאר החוב שהרי הוא יודע בודאי שהוא. חייב לו ואינו יודע אם פרעו אם לא פרעו. סלע הלויתני עליו ושתים היה שוה והמלוה אומר איני יודע דמיו ישבע המלוה שאינו ברשותו ויכלול בשבועתו שאינו יודע שדמיו יתר על החוב אפי׳ פרוטה אחת ויפטר שלא חייב עצמו כלום. אבל אם אמר המלוה אני יודע שהיה שוה יותר מן החוב אבל איני יודע כמה. הר״ז משלם כל מה שטען הלוה בלא שבועה כמי שאמר חמשים יש לך בידי וחמשים איני יודע שהוא מחויב שבועה ואין יכול לישבע ויש לו להחרים על מי שטוען שקר. מסקינן בפ׳ הגוזל אחרון [דף קי״ח ומבואר באלפסי שם דף מ״א] המלוה ניתנה ליתבע בכ״מ כיצד המלוה חברו בישוב ותבעו במדבר אינו יכול לדחותו אלא חייב לפרוע לו בכ״מ שיתבענו. בא הלוה לפורעו במדבר הרשות ביד המלוה אם רצה מקבל ואם לא רצה אומר לו איני נפרע אלא ביישוב והרי הן ברשותו עד שיפרענו ביישוב. למדנו ממשנת פ׳ הכותב (כתובות דף פ״ז) וממשנת פ׳ כל הנשבעין (שבועות דף מ״ה) הפוגם שטרו או שעד אחד שמעיד על שטרו שהוא פרוע והבא ליפרע שלא בפני הלוה לדברי רב נחמן שאומר [בפרק הכותב דף פ״ה] שאין חילוק בין כתובת אשה לבעל חוב והטורף מיד הלוקח ונפרעין מן היורש בין קטן בין גדול לא יפרע אלא בשבועה כעין של תורה כדתני אביי קשישא בפרק שבועת הדיינים (שבועות דף מ״ב) יתומים שאמרו גדולים ואין צ״ל קטנים בין לשבוע׳ בין לזיבורי׳ ופסקינן כוותיה בהניזקין [דף ג׳]. וגרסינן בירושלמי [בפ׳ כל הנשבעים] אמר רבי זירא כולן כעין שבועה של תורה ירדו להם. ואומרים לו כשיתבע השבע ואחר כך תיטול. ואם הי׳ החוב לזמן ותבעו בזמנו נפרע שלא בשבועה כדפסקינן בב״ב [דף ה׳]. עבר זמנו ותבעו לא יגבה אלא בשבועה עוד בפ׳ שבועת הדיינין (שבועות דף מ״א) אמר רב פפא הטוען לחברו לפורעו וטען הלוה שפרע שטר זה או מקצתו ובעל השטר אומר לא פרעת כלום אומרים לו שלם טען הלוה ישבע (מי) שלא פרעתיו משביעין אותו שבועה כעין של תורה כי ההיא דפוגם שטרו דמייתי עלה. וכן פסק רב אלפס [שם] ששבועה זו כעין של תורה וכתב רב אלפס [בשערי שבועות שער י׳] דה״ה בעדות מסויים בקניין שיועיל כמו שטר. [בדף מ״א דלעיל ופי׳ כדעת רש״י שם] ואם הי׳ המלוה ת״ח לא מזדקקינן לי׳ בדיניה פירוש אין משביעין אותו שנראה חשד וגם אין גובין לו מפני שזה אומר לו אישתבע לי דלא פרעתיך. הוציא עליו שטר מקויים והלוה טוען עליו טענה שאם הודה בה בעל השטר היה השטר בטל יש מהגאונים שהורו שחייב בעל השטר להשבע כעין של תורה אף אם לא טען טענת פרעון. ורבינו משה ורבותיו פסקו [בפי״ד דמלוה ולוה] שדווקא בטענ׳ פרעון נשבע המלוה שהרי הלוה הודה בשטר ולפרעון הוא עומד אבל מזוייף ושאר טענות לא כל הימנו לבטל שטר מקויים אלא ישלם ואחר כך יטעון על המלוה כמו שירצה ואם יודה יחזיר לו ואם כפר ישבע היסת. גרסינן בפ׳ יש נוחלין (בבא בתרא דף קכ״ח) שלח ליה רבי אבא לרב יוסף בר חמא מלוה אומר לא נפרעתי כלום ולוה אומר פרעתי מחצה והעדים מעידים שפרעו כולו נשבע הלוה ונותן מחצה שהרי הודה במקצת ואינו כמשיב אבידה שהרי אימת השטר עליו ואין המלוה גובה המחצה אלא מבני חורין שהרי הלקוחות אומרין על העדים נסמוך והרי בטל שטר זה. גרסינן בכתובות [דף י״ט] שאומר רב נחמן במודה בשטר שכתבו שצריך המלוה לקיימו ואם לא קיימו המלוה לוה נאמן לומר פרוע הוא במיגו דמזוייף. בב״מ [דף י״ז] אומר שטר שלוה בו ופרעו אינו חוזר ולוה בו שכבר נמחל שיעבודו. גרסינן בפ׳ חזקת הבתים (בבא בתרא דף ל״ב) המוציא שטר חוב מקויים על חברו ואמר לו הלוה הלא פרעתיך ואמר לו המלוה כן הי׳ אבל החזרתי לך המעות והלויתיך פעם שנייה הר״ז בטל השטר שנפרע והרי הוא כחרש אבל אם אמר החזרתי לך המעות מפני שלא היו טובות עד שתחליפם לא בטל השטר ועדיין שיעבודו קיים, [בפ׳ שבועת הדיינין דף מ״ב] הוציא עליו שטר מקויים שיש לו עליו מנה והלוה אומר והלא פרעתיך בפני פלוני ופלוני ובאו אלו והעידו שפרעו אבל לא הזכיר לו את השטר ואמר לו המלוה כך הוא שפרעת אבל חוב אחר פרעת שהי׳ לי אצלך אמר רב נחמן איתרע שטרא והלכתא כרב נחמן ומדקדק רבינו יעקב [בתו׳ שם בד״ה איתרע וכן באלפסי שם] מדקאמר איתרע שטרא ולא קאמר אבטיל שאינו בטל אלא איתרע שאינו גובה אלא בשבוע׳ ורב היי גאון ורב שרירא גאון אביו מפרשי׳ בטל לגמרי ונתצתם מתרגם ותתרעון. [בגמ׳ שם] בד״א כשהעידו שנתן לו בתורת פרעון אבל ראוהו נותן לו המעות ולא ידעו אם בתורת פקדון או בתורת פרעון או בתורת מתנה אם אמר בעל השטר לא היו דברים מעולם הר״ז הוחזק כפרן ובטל השטר ואם אמר פרעון של חוב אחר הוא הר״ז נאמן ונשבע ונוטל מה שבשטר שהרי לא פרעו בעדים ומתוך שיכול לומר במתנה נתנם לי נאמן לומר פרעון של חוב אחר הוא. [שם] אמר לו הלוה והלא שטר חוב זה דמי שור שלקחתי ממך הוא ואתה גבית דמי בשרו ואמר לו בעל השטר כך הוא אני גביתי את דמיו מחוב אחר שהיה לי אצלך הואיל והודה מעצמו שדמי השור הוא החוב ומדמיו פרע אתרע השטר ואע״פ שאין עליו עדים שפרע מדמיו וישבע הלוה היסת שפרעו לדברי רב היי גאון וכן כל כיוצא בזה ורבי׳ יצחק פי׳ [בתו׳ דלעיל] שבכ״מ שיאמר בתלמוד ריעא ואתרע הוא דלא מיקרע קרעינן ולא אגבויי אגבינן מיניה כדאיתא בפ׳ אלו נערות (כתובות דף ל״ו). הורו הגאונים [וכן במיימוני פי״ד דמלוה ולוה כל הסוגיא עד סוף] שאם הוציא עליו שטר חוב בעד אחד והלוה טען פרעתי הרי זה מחוייב שבועה ואינו יכול לישבע ומשלם. טען ואמר הלוה ישבע שלא פרעתיו הר״ז נשבע. וכן הכופר במלוה על פה בבית דין ובא עד אחד שהעיד שלוה הר״ז ישבע שבועת התורה. חזר ואמר כן לויתי ופרעתי או מחל הר״ז מחוייב שבועה ואינו יכול לישבע ומשלם. וכן הורו מי שטען שפרע השטר ואמר ישבע המלוה ויטול אומרי׳ לו הבא מעותיו ואחר כך ישבע ויטול. אמר אין לי כלום לשלם משביעין אותו תחלה מתקנת הגאוני׳ שאין לו ולכשתגיע ידו יתן לבעל חובו ואז ישביענו שלא פרעו ואחר כך יתן לו. וכן הורו מי שהי׳ לו חוב על חברו בשטר ואבד השטר והרי העדים קיימין אע״פ שקנו מידו וטען שפרע הרי זה נשבע היסת ואפי׳ היה החוב לזמן ועדיין לא הגיע זמנו ליפרע הואיל וכתבו לו שטר ואין בידו השטר והלוה טוען פרעתיך נאמן ונשבע היסת שפרעו שאנו חוששין שמא פרעו ולפיכך קרע השטר או שרפו׳ תניא בבבא מציעא [דף ז׳] שנים שהיו אוחזין בשטר המלוה אומר שלי הוא והוצאתיו להפרע בו ממך והלוה אמר פרעתיו וממני נפל אם היה השטר שיכול לקיימו אמר רב נחמן יחלוקו לדברי הכל הילכך זה ישבע שאין לו בדמים אלו פחות מחציין וזה ישבע שאין לו בהם פחות מחציין ויפרע הלוה מחצה. ואם אינו יכול לקיימו ישבע הלוה היסת שפרעו וילך לו כרבי שהלכה כמותו מחברו שאמר [שם ופסק ההלכה בעירובין דף מ״ו] מודה בשטר שכתבו צריך המלוה לקיימו וגם רב נחמן סובר כן במסכת כתובות [דף י״ט]. גרסינן בפ׳ שבועת הדיינין (שבועות דף מ״א) אמר רב פפא משמיה דרבא המלוה חברו בעדים אין צריך לפורעו בעדים ואם אמר לו אל תפרעני אלא בעדים צריך לפורעו בעדים. ואם אמר לו כך עשיתי פרעתיך בפני פלוני ופלוני והלכו להם למדינת הים נאמן. כך הגירסא בספרי׳ ישנים נושנים [עיין במיימוני פרק ט״ו דמלוה ולוה וכן באשירי שם], [שם ומבואר בתוס׳ בד״ה אזל] ההוא דאמר ליה לחבריה אל תפרעני אלא בפני ראובן ושמעון ואח״כ אמר לו פרעתיך בפני אחרים שהלכו להם במדינת הים. אמר רבא להכי אמר ליה באפי ראובן ושמעון דלא לידחייה לומר פרעתיך בפני אחרים והלכו להם משמע לשון דלא לידחייה שאם באו אחרים והעידו שפרעו אין כאן בית מיחוש, [שם דף מ״ב] התנה המלוה על הלוה שיהי׳ נאמן בכל עת שיאמר שלא פרעו הר״ז נוטל בלא שבועה אע״פ שטען שפרעו. הביא עדים שיפרעו אינו נוטל כלום כדמסיק שם רב פפא נהי דהימניה טפי מנפשיה טפי מסהדי לא מהמניה התנה שיהא המלוה נאמן עליו כשני עדים גובה בלא שבועה אע״פ שהביא מאה עדים שפרעו דתרי כמאה אבל אם אמר לו הרי אתה נאמן עלי כשלשה הואיל וירד עליו למניין אם פרעו בפני ארבע הר״ז פרוע הכי מסיק רב הונא בריה דרב יהושע בפרק שבועת הדיינין [שם], [מהמיימוני פרק ט״ו דמלוה ולוה] זה שהאמין המלוה כשני עדים מה תהיה תקנתו כשיפרע יקרע השטר או יעיד זה על עצמו שלא בפני הלוה שקיבל כל החוב שיש לו אצל פלוני, [גם זה שם] הרי שפרעו וטען המלוה שלא נפרעו פעם שניה מפני התנאי הרי הלוה חוזר ותובע בדין את המלוה ואמר לו כך וכך אתה חייב לי מפני שפרעתיך שני פעמים אם הודה ישלם ואם כפר ישבע שבועת היסת על כך שלא פרעו אלא פעם אחת וכן כל כיוצא בזה. כתב רב היי גאון [וכן באלפסי פ׳ הכותב] שמלוה שכתב ללוה שיהי׳ נאמן לומר פרעתי לבטל כח השטר כתב כן ולא לפוטרו משבועה, [גם זה שם] התנה המלוה שיהיה גובה בין מן הלוה בין מן היורשין בלא שבועה אע״פ שגובה מן היורש בלא שבועה שכל תנאי שבממון תנאו קיים אם בא לגבות מן הלוקח לא יטרוף אלא בשבועה שאין זה מתנה לאבד ממון חברו. החוב באחריות הלוה עד שיפרענו ביד המלוה או ליד שלוחו אמר לו המלוה זרוק לי חובי והפטר וזרקו לו ואבד או נשרף קודם שיגיע ליד המלוה פטור כדאי׳ בגיטין [דף ע״ח]. בגיטין [דף י״ד] ובירושלמי אומר [שם] היה ראובן חייב לשמעון מנה ואמר ללוי הולך לשמעון מנה זה שאני חייב לו אם בא לחזור אינו חוזר והוא חייב באחריותו עד שיגיע המנה ליד שמעון כרב דתניא כוותיה [שם], [שם] החזיר לוי את המנה לראובן שניהם חייבין באחריות לשמעון עד שיגיע ליד שמעון כל חובו. גרסינן בירושלמי [בפ״ג דקידושין ומביאו באלפסי פרק המקבל ודין מעמד שלשתן מבואר לעיל במ״ע פ״ב] ראובן שהיה חייב לשמעון מנה ואמר שמעון לראובן מנה שיש לי בידך תנהו ללוי והיו שלשתן עומדין שם וקבל לוי ונמצא ראובן עני ואין לו מה שיגבה ממנו הרי זה לוי חוזר בחוב על שמעון שזה הטעהו ואם ידע לוי שהוא עני או שהי׳ עשיר באותה שעה והעני אינו יכול לחזור שהרי קיבל ראובן שלא היה לו אצל שמעון כלום והיה ראובן חייב ללוי מנה והמחהו אצל שמעון אע״פ שהמחהו במעמ׳ שלשתן לא קנה ובין שמעון ובין לוי חוזר אם ירצה [מהאלפסי דלעיל וכן במיימוני פ״ו דהלכות מכירה], שנינו בפ׳ כל הנשבעין (שבועות דף מ״ה) חנוני שהי׳ נותן לבע״ה מן החנות כל מה שירצה בתורת הלואה ומקיפו עד שיתקבץ הכל ופורע לו ואמר לו בעה״ב תן לפועלי סלע או לבעל חובי מנה שיש לו אצלי ואני אתן והרי החנוני אומר נתתי והפועל או בעל חוב אומר לא לקחתי הרי הפועל או הבעל חוב נשבע ונוטל מבע״ה חובו וכן החנוני נשבע ונוטל מבעל הבית מה שטען שנתן שהרי אמר לו ליתן. ומפרש בגמ׳ [שם דף מ״ז] שהפועל נשבע במעמד החנוני וכן החנוני במעמד הפועל או בעל חוב כדי שיכלמו זה מזה וכן כל כיוצא בזה. ושבועה זו תקנת חכמים היא בנקיטת חפץ מפני שבאין שניהם ליטול. גרסינן בבבא מציעא [דף כ״א] שטר שהיה ביד שליש והוציאו מתחת ידו בבית דין ואמר פרוע הוא נאמן אע״פ שהשטר מקויים שאילו רצה היה קורעו או שורפו וכן אם מת השליש ונמצא כתב ידו יוצא מתחת יד השליש ששטר זה שמונח אצלו פרוע הוא נאמן אע״פ שאין עדים על הכתב [שם דף כ׳] אבל כתב שיצא מתחת יד המלוה ששטר פלוני פרוע הוא אפי׳ הי׳ בכתב יד המלוה אינו אלא כמשחק. [שם] היו עדים על הכתב ואין עליו קיום שואלין העדים אם אמת הדבר אם לאו. [בדף כ״א] נמצא כתוב בגופו של שטר בין בפניו בין מאחריו בין במקצת בין בכולו שטר זה פרוע דנין על פי הכתב כמו שמפרש שם דאי לאו דפרוע לא הוה מרע לשטריה [בדף כ׳] המוצא שטר בין שטרותיו ואינו יודע מה טיבו אם הלוה הפקידו אצלו או המלוה יהא מונח עד שיבא אליהו, [בפ׳ כל הנשבעין דף מ״ה] מלוה שמת ובא היורש לתבוע ללוה בשטר שעליו ואמר פרעתי לאביך והיורש אומר איני יודע אומר לו עמוד ושלם לו אמר השבע לי הרי נשבע בנקיטת חפץ שלא פיקדו אביו פי׳ להחזיר לו השטר ושלא אמר לו אביו פי׳ שהוא פרוע ושלא מצא בין שטרותיו של אביו ששטר זה פרוע וגובה. וזו היא הנקראת בתלמוד [שם דף מ״ה ובשאר מקומות] שבועת היורשים שנינו בפרק כל הנשבעין [שבועות דף מ״ה ובגמרא דף מ״ח] מת הלוה אחר שמת המלוה ובא היורש להפרע מן היורש לא יפרע עד שישבע שבועת היורשין וגובה. אמר רשב״ג אם צוה המלוה בשעת מיתתו לפני עדים ששטר זה אינו פרוע יפרע היורש בלא שבועה אף מן היורש. רב ושמואל אומר [בדף מ״ח] שאם מת הלוה תחילה ואח״כ מת המלוה אין יורשי המלוה נוטלין מיורשי לוה כלום שבשעה שמת לוה נתחייב המלוה להשבע וכבר מת ואין אדם מוריש ממון שיש עליו שבועה לבניו. ור׳ אלעזר אומר יורשין נשבעין שבועת יורשין וגובין. ובירושלמי [שם] משמע דרבי אלעזר כרבי יוחנן סב״ל דקאמר על מילתיה דרב ושמואל שמע רב יוחנן ואמר יאכל הלה וחדי ומסיק שם [בדף מ״ח דלעיל כל הסוגיא עד סוף] שדנין כרב ושמואל ודיינא דעביד כרבי אלעזר לא מהדרינן עובדא לפיכך אומר שם רב פפא ששטר חוב של יתומין הבאים ליפרע מן היתומים שמת אביהן הלוה תחילה אין קורעין אותו ואין מגבין בו אין גובין בו שאין אדם מוריש ממון שיש עליו שבועה לבניו ואין פורעין אותו שמא יבא דיין שידון כרבי אלעזר ויוציא בו. ואמר רב הונא בריה דרב יהושע לשם אפילו היה שם ערב ומת הלוה תחילה לא יפרעו יורשי המלוה מן הערב שאם תאמר יפרעו מן הערב הרי הערב חוזר ונפרע מיורשי הלוה. אמר רב נחמן הבו דלא להוסיף עלה דההיא דרב ושמואל ואין דנין מדין זה לכל הדומה לו אלא הפוגם שטרו ומת אע״פ שאינו גובה אלא בשבועה אומר רב פפא שם שבניו נשבעין שבועת יורשין וגובין. בפרק הכותב (כתובות דף פ״ח) א״ר זריקא אמר רב יהודא יורש שבא לגבות מן היורש ואמרו יורשי לוה אמר לנו אבא לא לויתי חוב זה הרי יורשי המלוה גובים בלא שבועה שכל האומר לא לויתי כאילו אומר לא פרעתי דמי [שם ובפ׳ שבועת הדיינים (שבועות דף מ״א) ובב״ב ד״ו], [מהמיימוני פרק י״ז דמלוה ולוה] וכן מלוה שבא ליפרע מיורשי לוה ואמרו אמר לנו אבא לא לויתי חוב זה הר״ז גובה בלא שבועה, אמרי׳ בב״ב [דף ז׳] יורש קטן שהיה שטר חוב לאביו ויצא עליו שובר אחר מיתת אביו אין קורעין את השטר ואין מגבין בו עד שיגדלו היתומים שמא שובר זה מזוייף הוא ולפיכך לא הוציאו הלוה בחיי אביו ופירש ר״ח [וכן הוא בהגהת מיימוני פרק י״ז דלעיל] שזה השובר היה מקויים בהנפק שאם לא כן היו טוענין בשביל היתומים שהוא מזוייף. ת״ר בכתובות [דף ק״י] המוציא שטר חוב על חבירו והיה כתוב בבבל מגבהו ממעות בבל הי׳ כתוב בא״י מגבהו ממעות א״י ומוכיח שם דה״ה בכתובה לרשב״ג דאית לי׳ כתובה דאורייתא ופסקינן בהלכות קידושין כמותו [לעיל מ״ע מ״ח] [בברייתא דלעיל] לא היה בשטר שם מקום והוציאו בבבל מגבהו ממעות בבל הוציאו בא״י מגבהו ממעות א״י [מהמיימוני פרק י״ז דלעיל] בא לגבות ממעות המקום שיצא בו השטר וטען הלוה שהמעות שאני חייב לו מכסף שהוא פחות מזה המטבע ישבע המלוה ויטול [סוף ברייתא דלעיל] היה בו מטבע כסף סתם מה שירצה לוה מגבהו. [מהמימוני דלעיל] מכאן אתה לומד ששטר שאין בו מקום שנכתב בו כשר לכל דבר והוא הדין לשטר שאין בו זמן כלל שהוא כשר, אע״פ שעדות זו אי אתה יכול להזימה הא מסקינן בסנהדרין [דף נ׳] שאין מדקדקין בדיני ממונות בדרישה וחקירה כדי שלא תנעול דלת בפני לווין, [בפרק אחד דיני ממונות דף ל״ב] ולפיכך שטרי חוב המאוחרין כשרים אע״פ שאי אתה יכול להזימה, בבבא מציעא [דף ט״ו] מסקינן אחריות טעות סופר הוא בין בשטרי הלואה בין בשטרי מקח וממכר וכל נכסיו משועבדים אע״פ שלא פי׳ [משנה ר״פ הניזקין (גיטין דף מ״ח) ובפרק גט פשוט (בבא בתרא דף קע״ה)] ואם לא מצא בני חורין גובה ממשועבדים מכל הקרקעות שהיו לו בעת שלוה אע״פ שהן עתה מכורין או נתונין [פרק חזקת הבתים דף מ״ד] אבל נכסים הבאין לו לאחר שלוה לא נשתעבדו לבעל חוב ואינו טורפן, [פרק מי שמת דף קנ״ז] ואם התנה עליו שכל נכסים שיקנה יהו משועבדים להפרע מהם וקנה אחר שלוה או מכר או נתן הרי בעל חוב טורף מהן דאלמוה רבנן לשיעבוד זה יותר מקניין לשעבד דבר שלא בא לעולם כדי שלא תנעול דלת בפני לוין [בדף מ״ד דלעיל] בד״א בקרקע אבל במטלטלין אין עליהן אחריות אפילו מטלטלין שהיו לו בשעת שלוה שמכרן לשעתן אין בעל חוב טורף אותן, הקנה לבעל חוב כל המטלטלין אגב קרקע שיש לו להיותו נפרע מן הכל הר״ז טור׳ מאותן המטלטלין והוא שיכתוב לו בשטר חובו הקניתי לך מטלטלין שיש לי אגב קרקע שיש לי דלא כאסמכתא ודלא כטופסי דשטרי כדאיתא בחזקת הבתים [דף מ״ד כל הסוגיא], וכן אם כתב לו שכל הנכסים שאני עתיד לקנות בין קרקעות בין מטלטלין הרי הן משועבדין לך להפרע מהן והמטלטלין קנוין לך אגב הקרקעות להפרע מהן דלא כאסמכתא ודלא כטופסי דשטרי הר״ז טורף אף ממטלטלין שקנה הלוה אחר שלוה שכל תנאי שבממון תנאי קיים, תניא בפ׳ השולח (גיטין דף מ״א) עשה שדהו אפותיקי לבעל חובו או לאשה בכתובתה והוא שיכתוב להן אפה תהא קאי ושטפה הנהר הרי זה גובה משאר נכסים וטורף אותם. [שם] ואם התנה עמו שלא יהא לו פרעון אלא מזה אינו טורף משאר נכסים וכן בפ׳ איזהו נשך [דף מ״ו] פסיק שאינו קונה שדהו באפותיקות אא״כ כתב לו לא יהא לך פרעון אלא מזו. [מהמיימוני פי״ח דמלוה ולוה] וכן אם לוה ממנו ופי׳ שאין לו עליו אחריות הרי זה אינו גובה מנכסים משועבדים לעולם. אמרינן בירושלמי דיבמות פ׳ אלמנה (ומביאו באלפסי פרק השולח ובמיימוני דלעיל] העושה שדהו אפותיקי לבעל חוב או לאשה בכתובתה ומכרה הרי זה מכורה וכשיבא בעל חוב לגבות אם לא ימצא בני חורין יטרוף אותה בד״א כשמכרה לשעתה אבל מכרה ממכר עולם אינה מכורה, [בפרק חזקת הבתים דף מ״ד] עשה עבדו אפותיקי ומכרו בעל חוב גובה ממנו מפני שיש לו קול. [שם] עשה שורו אפותיקי ומכרו אין בע״ח גובה ממנו וכן שאר מטלטלין מפני שאין להן קול, [בפרק השולח דף מ׳ והסוגיא בתו׳ שם בד״ה הקדש] עבד שעשאו רבו אפותיקי ושחררו אע״פ שכתב לו לא יהא לך פרעון אלא מזה יצא לחירות דאמר רבא [שם ובפרק החובל (בבא קמא דף צ׳)] הקדש חמץ ושחרור מפקיעין מידי שיעבוד ורבא לטעמיה דאמר רבא [בפ׳ כל שעה דף ל׳] בעל חוב מכאן ולהבא הוא גובה והקדש שאמר רבא דווקא קדושת הגוף כגון בהמה למזבח אבל קדושת דמים דפקעה על ידי פדיון אמרינן התם [בריש דף ל״א ובפרק שום היתומים דף ל״ג] דאתי מלוה ופריק מן ההקדש בדבר מועט כדי שלא יאמרו הקדש יוצא בלא פדיון, בעל חוב שבא לטרוף אם יש מעות ללוקח יכול לסלקו וליתן לו דמי מה שהוא טורף כרבא דפ׳ מי שהיה נשוי (כתובות דף צ״ב) וחוזר הלוקח ותובע למוכר, [בב״מ דף ט״ו ובפ׳ המקבל (בבא מציעא דף ק״ו)] ואם עשה אותה אפותיקי אינו יכול לסלקו בדמים. [במשנה ריש פרק הניזקין (גיטין דף מ״ח)] כשיורדין בית דין לנכסי הלוה לגבות מהן לא יגבו לבעל חוב אלא מן הבינונית שבקרקעות ואמר עולא בבבא קמא [דף ח׳] ובפרק הניזקין (גיטין דף נ׳) שדין תורה שיגבה בעל חוב מן הזיבורית שנא׳ בחוץ תעמוד והאיש אשר אתה נושה בו יוציא וגו׳, מה דרכו של אדם להוציא פחות שבכלים וכמו כן מסתמא בקרקעו׳ נותן הפחות שהיא הזיבורית אבל תקנו חכמי׳ בבינונית כדי שלא תנעול דלת בפני לווין [במתניתין דלעיל ובגמ׳ דף נ׳] בד״א בבא ליפרע מן הלוה עצמו אבל הבא ליפרע מן היורשין בין קטנים בין גדולים לא יפרע אלא מן הזיבורית [שם] ואין נפרעים מנכסים משעובדים במקום שיש שם נכסים בני חורין ואפי׳ היו בני חורין זיבורית והמשועבדין בינונית או עידית בין שמכרם בין שנתנם. נשתדפו בני חורין הר״ז טורף מן המשועבדים כדמסקינן בפ׳ מי שהיה נשוי (כתובות דף צ״ה) שכיון שנשחתו כאלו אינם גרסינן בנזיקין [דף ח׳ ובפרק מי שהיה נשוי דף נ״ב] אמר רבא ראובן שמכר כל שדותיו לשמעון ומפרש רבי׳ יצחק [בתו׳ שם בד״ה ראובן] אפי׳ בשני שטרות וחזר שמעון ומכר שדה אחד מהן ללוי אפי׳ היא השדה שלקח תחילה בשטר הראשון ובא בעל חוב של ראובן לטרוף רצה מזה גובה רצה מזה גובה ואין יכול לומר לבעל חוב הנחתי לך מקום לגבות הימנו השדה שביד שמעון שקנה באחרונ׳ שהרי יכול שמעון לומר מה טעם אמרו חכמים אין נפרעין מנכסי׳ משועבדי׳ במקום שיש נכסי׳ בני חורין מפני תקנת לוקח ראשון ואי איפשי בתקנה זו ואמר רבא [בדף ח׳ דלעיל] כל האומר אי איפשי בתקנת חכמים שתקנו לטובתי שומעין לו בד״א [שם] כשלקח לוי בינונית אבל אם לקח עידית והניח זיבורית או זיבורית והניח עידית אינו טורף לוי שהרי זה אומר לו מפני זה טרחתי ולקחתי שדה שאין דינך לגבות ממנו וכן אם לקח לוי בינונית והניח אצל שמעון בינונית כמו הבינונית שלקח אינו טורף מלוי שהר״ז אומר לו הנחתי לך מקום לגבות ממנו. שנינו בפ׳ הניזקין (גיטין דף מ״ח) הניזקין שמין להם בעידית ובע״ח בבינונית וכתובת אשה בזיבורית ובב״ק [דף ח׳ כל הסוגיא ועיין שב בתוס׳] תניא מכרן לג׳ בני אדם בבת אחת כולם נכנסו תחת הבעלים והניזקין טורפין בעידית ובעל חוב בבינונית וכתובת אשה בזיבורית מכרן לזה אחר זה כולן טורפין מן האחרון לא הספיק טורפין משלפניו לא הספיק טורפין משלפני פניו אפילו היה האחרון הוא שלקח הזיבורית שהרי הלוקח קודם אומר לטורף הנחתי לך מקום לגבות ממנו מכרן לאחר בזה אחר זה הרי הלוקח נכנס תחת הבעלים בד״א כשלקח עידית באחרונה אבל אם לקח זיבורית באחרונה כולן גובין מן הזיבורית שהרי אומר לטורף כשיבא לגבות מן השדה שלקח תחילה הרי הנחתי לך מקום לגבות ממנו. מסקי׳ בפ׳ מי שהיה נשוי [דף צ״ח וכן הסוגיא במיימוני סוף פ׳ י״ט דמלוה ולוה ע״ש בהשגות] מכר הלוה שדה ללוקח ומכרה לוקח ראשון ללוקח שני וכתב המלוה ללוקח הראשון דין ודברים אין לי עמך וקנו מידו הרי בעל החוב טורף מלוקח שני אותה השדה ולוקח הא׳ טורף אותה מבעל חוב שהרי כתב לו דין ודברים אין לי עמך ולוקח שני טורף אותה מלוקח ראשון שהרי הוא מכרה לו ובעל חוב חוזר וטורף משני וחוזרין חלילה עד שיעשו פשרה ביניהם, וכן האשה בכתובתה [במיימוני דלעיל ריש פרק כ׳ ממשמעות מתניתין וגמ׳ בפ׳ מי שהיה נשוי (כתובות דף צ׳)] מי שיש לו עליו חובות הרבה כל שקדם חובו גובה תחילה בין מן הלוה בין מן הלקוחות ואם קדם אחרון וגבה מוציאין אותו מידו שכל שקדם חובו זכה בד״א בקרקעות שהיו לו בעת שלוה אבל הקרקעות שקנה אחר שלוה מבעלי חובות הרבה אע״פ שכתב לכל אחד מהם שאני עתיד לקנות משועבדים לך אין בהם דין קדימה כדאיתא בפרק מי שמת (בבא בתרא דף קנ״ז), [מיימוני דלעיל] וכל שקדם וגבה זכה אע״פ שהוא אחרון [שם] לוה וכתב לו מה שאני עתיד לקנות משועבד לך ואחר כך קנה שדה וחזר ולוה מאחר הרי השדה משועבדת לראשון והוא קודם לגבות וכן אפילו היו מאה, [מבואר באלפסי פרק מי שהיה נשוי] אין דין קדימה במטלטלין אלא כל שגבה מהן זכה אע״פ שהוא אחרון ואמר רבי יוחנן בגיטין [דף י״ח] קדם אחד משאר בני אדם ותפש מן המטלטלין של זה כדי לזכות מהן לאחד מבעלי חובו לא זכה שכל התופס לבעל חוב במקום שיש עליו חוב לאחרים לא קנה [בתוס׳ שם בד״ה התופס] ואפי׳ במקום שעשאו שליח כמו שמוכיח בפרק הכותב (כתובות דף פ״ד) במעשה דיימר בר חשו אבל אין עליו חוב לאחרים קנה לו וכן אם אמר לו הלוה זכה בחפץ זה לפלוני או תן מנה זה לפלוני זכה לו ואין אחד מבעלי חובותיו יכולין לגבות מאלו המטלטלין שכבר זכה בהם אחר. [דף י״א דלעיל] בעלי חובין הרבה שיצאו בשעה אחת אם החוב לאחד אלף ולאחד אלפים ולאחד שלשת אלפי׳ ונכסי הלוה אלף כולן חולקין בשוה. אבל אם הם אלפים האלף חולקין בשוה ובשאר אלף לפי החשבון כדתנן בפרק מי שהיה נשוי (כתובות דף צ״ג) אין שם אלא מנה חולקות בשוה כך כתב רב היי גאון [והביאו אלפסי שם] [כל הסוגיא מבוארת באלפסי שם ובפרק הכותב וכן במיימוני דלעיל] שטרות שזמן כולם יום אחד או שעה אחת במקום שכותבין שעות כל שקדם אחד מהם וגבה בין קרקע בין מטלטלין זכה באו כולן כאחד לגבות וכן בעלי חובות שכל אחד מהן קדום לזמן חברו שבאו לגבות מן המטלטלין שהרי אין בהן דין קדימה או שבאו לגבות מקרקע שקנה לוה לאחר שלוה מן האחרון שבהן ואין בנכסים כדי שיגבה כל א׳ מהן את חובו מחלקין ביניהם וכעניין זה בארנו בשם רבינו יעקב בהלכות מתנה בב״מ [דף ט״ו] ובפרק מי שמת (בבא בתרא דף קנ״ז) אמר שמואל בעל חוב גובה את השבח שהשביח הלוקח בין שהשביח מחמת הוצאה בין שהשביחו הנכסים מאליהן אלא שאם השביחו מאליהן יטרוף כל השבח ואם השביחו מחמת הוצאה גובה חצי השבח לפי שהשבח בא לאחר שלוה מראובן ולאחר שמכר ללוי ונמצא ראובן ולוי כשני בעלי חובות לשמעון והשבח מנכסים שבאו לו אחר שלוה משניהם שהן חולקין כאחד כמו שבארנו עוד בב״מ [דף ט״ו] ובגיטין [דף מ״ח] אין מוציאין לא את השבח ולא את הפירות שאכל הגזלן ולא מזון האשה והבנות מנכסים משועבדין שאלו דברים שאין להם קצבה [שם דף נ׳]. ומקולי כתובה שלא תטרוף אשה מן השבח בכתובתה כדאיתא בפרק יש בכור (בכורות דף נ״ב). עוד בב״מ [דף ט״ו] כל הפירות שאכל הלוקח אין נטרפין ממנו אבל הפירות המחוברין לקרקע אע״פ שאינם צריכין לקרקע כי אם מעט הרי בעל חוב גובה מהן כמו שגובה מן השבח אבל אין צריכין לקרקע כלל אין בעל חוב גובה מהן כדאיתא בפ׳ נערה (כתובות דף נ׳). [בב״מ דף ט״ו כל הסוגיא ומה שכתב אלא אם כן שבחה מאליה היינו כדעת האלפסי שם והמיימוני בפרק כ״א דמלוה ולוה] מתנה ששבחה מחמת הוצאה אין בעל חוב גובה משבחה כלום אא״כ שבחה מאיליה ואם קיבל הנותן אחריות המתנה הרי הבעל חוב גובה את השבח כדרך שגובין מן הלקוחות ולמה יטרוף בעל חוב חצי השבח מן הלוקח ולא יטרוף ממקבל מתנה כלום מפני שהמוכר כותב ללוקח בשטר המכירה אנא איקו ואשפו ואידכי ואמרוק זביני אילין ועמליהון ושבחיהון וצבי זבינא דנן וקביל עלוהי ופירש ר״ח זבינא הוא הלוקח פי׳ ממחמת תנאי שאמרנו נתרצה הלוקח שיטרפנו בעל חוב אבל מקבל מתנה שאין לו על מי לחזור אין טורף ממנו [בתו׳ שם בד״ה בעל חוב ובתו׳ פרק הגוזל (בבא קמא דף צ״ו) בד״ה הא] אומר רבינו יצחק כי מן היתומים אע״פ שאין להן על מי לחזור טורף מהן דיורש כרעיה דאבוה דתנן במסכת בכורות [דף נ״א] אין הבכור נוטל פי שנים בראוי ולא בשבח ולא האשה בכתובתה ולא הבנות במזונותיהן משמע דאשה בכתובתה מיירי מיתמי דומיא דבכור והבנות במזונותיהן ומקשה [שם דף נ״ב] והא אמר שמואל בעל חוב גובה את השבח ומתרץ מקולי כתובה שנו כאן, וצריך להתישב בההיא דפ׳ המקבל (בבא מציעא דף ק״י) שמשמע שם קצת שיתומי׳ שהשביחו הנכסים אין הבעל חוב גובה מן השבח כלום שאומר שם יתומים אומרים אנו השבחנו ובעל חוב אומר אביכם השביח על היתומים להביא ראיה. ואומר רבינו יצחק שלשם מדבר כגון שאותה קרקע עשה אותה אביהם אפותיקי לבעל חוב וזהו מה שאומר שם על היתומי׳ להביא ראיה מ״ט ארעא כיון דלגוביינא קיימא כמאן דגביא דמיא ואם השביחו יתומים שמין להם את השבח כדין יורד לתוך שדה חברו ונטעה שלא ברשות:",
+"<b>סדר גביית החוב למדנו עיקר הלכותיו מפ׳ הגוזל (בבא קמא דף קי״ב) ומפ׳ גט פשוט [בבא בתרא דף קס״ט ומה שכתב ונתקיים זה פשוט שאומרים לו קיים שטרך כדאיתא בכתובות דף י״ט.] וכן המשפט:</b>",
+"כשיביא המלוה שטרו לב״ד ונתקיים אומר ללוה שלם ואין יורדין לנכסיו תחלה עד שיתבענו אם טעה הדיין והוריד המלוה לנכסי לוה קודם שיתבענו מסלקין אותו כדפסקו שם רבא ורב חנין [בפ׳ גט פשוט דף קע״ד ושם כל הסוגיא מו״ס שם דף קס״ט ובפ׳ הגוזל (בבא קמא דף קי״ב) וכן הוא במיימוני פרק כ״ב דמלוה ולוה] אמר הלוה הריני משלם קבעו לי זמן כדי שאלוה מאחר או אמשכן או אמכור ואביא המעות קובעין לו זמן ל׳ יום ואין מחייבין אותו ליתן משכון שאילו היה שם מטלטלין מיד היו ב״ד גובין מהן. ומתקנת הגאונים אם רצה המלוה להחרים על מי שיש לו מעות או מטלטלין ומפליג אותו בדברים הר״ז מחרים וגם אין מחייבין אותו ליתן ערב. שלמו השלשים ולא הביא בית דין כותבין אדרכתא. וכן אם אמר בתחילה כשתבעו איני משלם כותבין אדרכתא על נכסיו מיד ואין קובעין לו זמן וכן אם אין שם שטר אלא מלוה על פה או שהודה כותבין אדרכתא על נכסים בני חורין שיש לו. טען ואמר שטר זה שנתקיים בפניהם מזוייף הוא ואני אביא ראיה ואבטלנו ועדי במקום פלוני אם נראה לדיינין שיש ממש בדבריו קובעין לו זמן להביא עדיו ואם נראה להם שאינו בא אלא בעלילת דברים אומרים לו שלם ואחר כך אם יש לך ראיה יחזור. ואם טען שהמלוה אלם ולא ירצה להחזיר מניחין על יד שליש קבעו לו זמן להביא ראיה ולבטל השטר והגיע הזמן ולא בא ממתינין לו שני וחמישי ושני ואם לא בא כותבין עליו פתחא ומשמתין אותו וממתינין לו והוא בנדרו תשעים יום שלשים הראשונים שמא הוא טורח ללוות אמצעיים שמא הוא טורח למכור אחרונים שמא הלוקח ממנו טורח להביא מעות. שלמו התשעים יום ולא בא ב״ד כותבין אדרכתא על כל נכסיו ומתירין לו נידויו ואין כותבין אדרכת׳ על נכסיו עד ששולחין ומודיעין לו והוא שיהא קרוב לבית דין בכדי שילך השליח אחריו בשלישי וברביעי יחזור ויעמוד בדין בחמשי יתר על זה אין צריך להודיעו בד״א כשהי׳ כל התשעים יום נשמט ואומר עתה אביא ראי׳ ואבטל השטר אבל אם אמר איני בא לבית דין מיד כותבין אדרכתא על נכסיו בין על הקרקעות בין על מטלטלין. וכן אם היה השטר על הפקדון אין ממתינין לו צ׳ יום אלא כותבין אדרכתא על נכסיו מיד. זה שאמרנו שאם לא בא בסוף צ׳ יום כותבין אדרכתא על נכסיו על הקרקעות אבל על המטלטלין אפי׳ אחר תשעים יום כל זמן שהוא אומר עתה אביא ראי׳ ואבטל השטר אין מורידין מלוה למטלטלין שמא יאכל אותם ויביא זה ראיה ויבטל השטר ולא ימצא מה יטול ואפי׳ הי׳ למלוה קרקע שמא תכסיף או שמא תשתדף. כיצד כותבין האדרכתא אם לנכסים בני חורין הורידוהו אומרים איש פלוני נתחייב לפלוני בדין כך וכך ולא נתן לו מעצמו וכתבנו לו אדרכתא זו על שדה פלונית שלו, [דין השומא והכרזה בפרק שום היתומים (ערכין דף כ״א)] ואחר כך שמין לו שלשה מאותה שדה כנגד חובו ומכריזין עליה כפי מה שיראו עד שיפסקו המוסיפין. ומורידין אותו בחובו לחלק ששמו לו וקורעין שטר החוב אם היה שם שטר. ואם לא היו לו נכסים בני חורין כותבין האדרכתא כך איש פלוני נתחייב לפלוני כך בשטר חוב שהיה בידו ולא נתן לו חובו ולא מצאנו לו נכסים בני חורין וכבר קרענוהו לשטר שהיה לו עליו ונתננו לפלוני רשות לדרוש ולחקור ולהיות ידו נטויה על כל נכסים שימצאו לו וכל קרקעות שמכר מזמן פלוני והלאה יש לו ליפרע ולגבות חובו מן הכל ואחר שכותבין אדרכתא זו הולך המלוה ומחפש אם מצא לו נכסים בני חורין שמין לו מהם ואם מצא משועבדים מאחר זמן שטרו טורף מהן וקורעין האדרכתא וכותבין לו שטר טירפא כיצד כותבין איש פלוני בן פלוני זכה בדין לטרוף בדין בחוב שיש לו על פלוני שהוא כך וכך משדה פלוני שלקחה פלוני בכך וכך מזמן פלוני וכבר קרענו האדרכתא שהיה בידו והרשינוהו לטרוף מזה כך וכך. ואחר שכותבין הטרפא לטרוף מורידין שלשה בקיאין לאותה שדה ושמין לו ממנה כשיעור חובו כפי מה שראוי לו מן הקרן וחצי השבח ומכריזין עליה ל׳ יום כדרך שמכריזין על נכסי יתומין ואח״כ מורידין אותו לנכסי הלוקח בשומא שלו אחר שנשבע המלוה שלא נפרע מן החוב זה כלום כדין כל הבא ליפרע מנכסים משועבדים [שבועה זו בפרק כל הנשבעין (שבועות דף מ״ה) ובפ׳ הכותב (כתובות דף פ״ז)] ואח״כ קורעין שטר הטרפא וכותבין שטר שומא ומפרשין בו בכמה שמאוה מפני ששומא חוזרת לבעלים לעולם. ומאימתי אוכל הטורף פירות שדה זה משיפסקו ימי ההכרזה שכך א״ר בב״מ [דף ל״ה] כל אדרכתא שאין כתוב בה קרענוה לשטר הלואה אינה אדרכתא וכל טרפא שאין כתוב בה קרענוה לאדרכתא אינה טרפא וכל שומא שאין כתוב בה קרענוה לטרפא אינה שומא. לפי הסדר הזה שבארנו פירוש אדרכתא הוא לשון דריכה כמו הדריכוהו מנוחה וכן פירש רבינו שלמה בכל התלמוד [ובכמה מקומות ומהם בפ׳ המפקיד ובפרק הגוזל דלעיל]. אבל רבי׳ שמואל פי׳ בגט פשוט [דף קס״ט] ורב היי בשערים שלו וכן משמע שם שהסדר מדברי רב נחמן שמטא״ש סימן שטר מלוה תחילה ואח״כ קורעין שטר מלוה וכותבין שטר טרפא שילך ויטרוף מקרקעות הלוה בכ״מ שימצאם ואחר שמצא שדותיו קורעין שטר טרפא וכותבין אדרכתא שיהא שליט ודורך על כל נכסים של זה לגבות חובו משדות אלו ואח״כ מורידין בני אדם בקיאין בשומא לשום לו כשיעור חובו ומכריזין עליה ואח״כ קורעין לשטר אדרכתא וכותבין שטר השומא. הורו הגאוני׳ כי ב״ד ששמו לטרוף בנכסי הלוקח וטעו בכל שהוא מכרן בטל שהרי הם כשליח לטורף וללוקח ויש להם רשות לתקן אבל לא לעוות כשליח. וצריך להתישב בדבריהם שהרי בפ׳ האיש מקדש (קידושין דף מ״ב) אמרינן דבשתות דווקא מכרן בטל וכן בפרק אלמנה ניזונית (כתובות דף צ״ט) כבר בארנו ששומא חוזרת לבעלים לעולם כדאי׳ בפ׳ המפקיד (בבא מציעא בדף ל״ה) כל זמן שתשיג ידו של לוה או של נטרף או יורשיהם והביאו לבעל חוב מעותיו מסלקין אותו אלא א״כ מכרה או נתנה או הורישה או שמאה לבעל חובו מדעתו אבל שמאוה ב״ד לבעל חובו של זה המלוה הר״ז חוזרת כך המסקנא שם. בפ׳ גט פשוט (בבא בתרא בדף קע״א) מביא הא דתנן במסכת שבועות [דף מ״ו] שטרי חוב המוקדמין פסולין שהרי טורף בהן לקוחות שלא כדין ולפיכך קנסו אותם חכמים ולא יגבה בשטר מוקדם אלא מבני חורין שמא יטרוף בו מזמן ראשון שהקדימו. שטרי חוב המאוחרין כשרים שהרי הורע כוחו של בעל השטר שאינו טורף אלא מזמן השטר ואע״פ שלא כתבו בו שהוא מאוחר הרי זה כשר. ושנינו בגיטין [דף י״ז] שטר שכתבוהו ביום וחתמוהו בלילה הסמוך לו פסול מפני שהוא מוקדם, [שם דף י״ח] ואם היו עסוקים באותו עניין עד שנכנס הלילה וחתמוהו ואע״פ שקנו ממנו בלילה כשר וכתובות שלנו שנכתבו ביום ונחתמו בלילה הרי האומר שם שכתובה כמעשה בית דין דמיא ואין לחוש לכך אמנם התוספת אינה מעשה בית דין אלא מאחר שקנו ביום כשר ועוד שבעסוקין באותו עניין הכל מודים שם כאשר בארנו. [בפרק גט פשוט דף קס״ז] עוד שם ומפרש לה בב״מ [דף י״ג] כותבין שטר ללוה אע״פ שאין מלוה עמו. ואין כותבין למלוה עד שיהא הלוה עמו בד״א בשטרי אקנייתא פירש רבינו שלמה ששיעבד עצמו בקניין בין ילוה בין לא ילוה אבל לא שטר אחר שמא יכתוב עתה ללות ממנו מניסן ולא ילוה ממנו עד תשרי ונמצא המלוה טורף בשטר זה מניסן שלא כדין שהרי לא הגיע לידו עד תשרי ואין הלכה כאביי שאומר [שם ובפ׳ המפקיד (בבא מציעא דף ל״ה)] עדיו בחיתומיו זכין לו כאשר בארנו בהלכות אבדה [לעיל בסוף מ״ע ע״ד] [בפ׳ גט פשוט דף קס״ב כל הסוגיא] עדים שקנו מיד המוכר או הלוה וכיוצא בהן ונתאחרה כתיבת השטר זמן מרובה צוה רב לסופרי׳ שאם ידעו יום שקנו ממנו בו כותבין בשטר זמן הקנין אע״פ שאינו זמן חתימתן כי מיום הקנין הואיל ולכתיבה עומד יוצא הקול כך פסקו ר״ח ורבינו יצחק [בתוס׳ שם] ודלא כרשב״ם שפי׳ זה הדבר דווקא בשטרי אקנייתא אבל בשאר שטרות יחשב מוקדם ואין נראה ואם לא ידעו יום שקנו בו כותבין זמנו של שטר משעת כתיבה וכן צוה כשתעמדו בשילי כתבו בשילי בתוך השטר אע״פ שנמסרו לכם הדברי׳ בהיני והיני ושילי שני מקומות הן, [שם דף קע״א כל הסוגיא] שטרי מקח וממכר שלא נכתבו בזמנו אפילו הם מאוחרים פסולים שהרי איפשר לטרוף בה שלא כדין כיצד כגון שחזר המוכר וקנה השדה מיד הלוקח קודם שיגיע זמן השטר המאוחר ויוציא הלה השטר המאוחר ויאמר חזרתי ולקחתי ממך פעם שניה ונמצא טורף שלא כדין. ולמה לא נחוש כן לשטר חוב המאוחר שמא יפרענו קודם שיגיע זמנו ויכתוב שובר ויחזור ויוציא השטר המאוחר ויטרוף בו שלא כדין לפי שכל הכותב שטר מאוחר תקנתו שיכתוב שובר סתם שכל זמן שיוציא השטר ישבור אותו זה השובר ואם לא עשה כן וכתב השובר בזמן הפרעון הוא הפסיד על נפשו, [שם דף קכ״ח וקכ״ט כל הסוגיא] מי שאבד שטר המכר ועדיו קיימים כיצד יעשו יכתבו שטר שני ויאמרו בו שטר זה אין גובין בו מנכסים משועבדים ולא מנכסים בני חורין ולא כתבנוהו אלא להעמיד שדה זו ביד פלוני הלוקח כדי שלא יוציאנה מידו המוכר ולא יורשיו שאם לא כתב כן יש לחוש לקנוניא כמו שמפרש שם אבל בשטרי חובות אינו כן כי אע״פ שעדיו קיימים וקנו מידו וחזר בשעתו ואמר שטר שכתבתם לי עתה אבד או נשרף אין כותבין לו שטר שני שמא פרעו או מחלו. שנינו שם [בדף קס״ח] מי שבלה שטר חובו והרי הוא הולך להמחק מעמיד עליו עדים ובא לבית דין והן עושין לו קיום אבל עידי השטר עצמו אין כותבין לו שטר אחר אע״פ שנמחה לפניהם אלא באים לב״ד וב״ד עושין לו קיום ת״ר [שם] כיצד מקיימין שטר זה כותבין שטר אחר ואומרים אנו בית דין פלוני ופלוני ופלוני הוציא פלוני בר פלוני שטר מחוק לפנינו זמנו ביום פלוני ועדיו פלוני ופלוני. אם כתבו והוזקקנו לעדותם של עדים ונמצאת מכוונת גובה בשטר זה שכתבו לו ואין צריך קיום אחר. ואם לא כתבו כן צריך להביא ראיה על העדים הראשונים עד שתתקיים עדותן. [שם] שטר חוב שנתקרע כשר נמחק או נתטשטש אם רישומו ניכר כשר נקרע קרע ב״ד הרי הוא פסול ומפרש אביי [שם] שקרע ב״ד הוא שתי וערב. [שם דף ק״ע] מי שפרע מקצת חובו אם רצה מחליף וכותבין לו בית דין שטר אחר בשאר החוב כזמן ראשון. [בדף קע״א] אבל לא עידי השטר ואם רצה יכתוב שובר כרבי יוסי [בדף ק״ע]. הלכה כרבי יוחנן וריש לקיש שאומר שם [בדף קע״א] הבא לפרוע כל חובו ואמר המלוה אבד לי השטר הרי זה יכתוב לו שובר ויפרע כל חובו ומתקנת הגאונים שיש ללוה להחרים סתם על מי שכובש שטרו וטוען שאבד. אמר רבא שם [בדף קע״ב] מי שהוציא שטר חוב במנה ואמר עשו לי שנים בחמשים חמשים אין עושין שזכות ללוה להיות הכל בשטר אחד שאם יפרענו מקצתו נמצא שטרו פגום וכן אם הוציא שני שטרות בחמשים נ׳ ואמר עשו אותה ק׳ אין עושים לו אלא עושין לו קיום לכל אחד וא׳ שזכות הוא ללוה להיות שנים שלא יכוף אותו בדין בפעם אחת לגבות הכל. אמר רב אשי [שם] הוציא עליו שטר חוב במאה ואמר קרעוהו וכתבו לי שטר אחר בחמשים אין שומעין לו שמא פרע הכל וכתב לו שובר על שטר של מאה. וכשיחזיר ויוציא שטר של חמשים יוציא הלוה שובר עליו ויאמר לו זה שטר אחר הוא. כבר בארנו [לעיל] שבשטרי אקנייתא שנינו בפרק גט פשוט [בבא בתרא דף קס״ז ובגמרא דף קס״ח מבואר כל הסוגיא] שכותבין ללוה אע״פ שאין מלוה עמו וכן כותבין שטר למוכר אע״פ שאין לוקח עמו ושובר לאשה אע״פ שאין בעלה עמה וגט לאיש אע״פ שאין אשתו עמו אבל אין כותבין שטר אירוסין ונישואין ושטרי אריסות וקבלנות ושטרי ברירת הדיינין וכל מעשה בית דין אלא מדעת שניהם וכל השטרות האלו צריכין להזהר בתיקונם כשאר השטרות ומי נותן שכר הסופר בשטרי הלואה נותן הלוה ובשטרי מקח וממכר הלוקח נותן והאשה נותנת שכר הגט והחתן נותן שכר שטר אירוסין או הנישואין והמקבל וכן אריס או השוכר צריך ליתן שכר השטר. אבל שטרי ברירת הדיינין או טענות בעלי דינין שניהם נותנין השכר, [שם דף קס״ז וכן במיימוני פ״ד דמלוה ולוה] בכל השטרות צריכין שיהיו העדים מכירין השמות שבשטר שזהו פלוני בן פלוני וזהו פלוני בן פלוני שמא יבאו שנים ויעשו קנוניא וישנו שמותיהן כשמות אחרים. עוד שם [בדף קמ״ז] אמר רב כל מי שהוחזק שמו בעיר שלשים יום אין חוששין לו שמא שם אחר יש לו אבל מי שלא הוחזק שמו בעיר שלשים יום ואמר כתבו שטר שאני חייב לפלוני כך וכך אין כותבין לו עד שיביא ראיה שזה שמו או הוחזק. כל שטר שיצא לפנינו ויטעון הלוה איני חייב כלום שמא רמאי אחד בא והעלה שמו כשמי מאחר שלא הוחזק שם שנים ששמותיהם שוין אין חוששין לדבריו שחזקה הוא שאין העדים חותמין על השטר אא״כ מכירין אלו הנזכרין בו [כחכמים בפרק יש נוחלין (בבא בתרא דף קל״ח)], [בפרק מי שמת דף קנ״ה ובפ״ב דכתובות דף י״ט] וכן חזקה שאין חותמין על השטר אא״כ נודע להם בודאי שאלו שהעידו על עצמן גדולים. [בגיטין דף י״ט] ואין העדים חותמין על השטר אא״כ יודעין לחתום. עדים שאין יודעין לחתום וקרעו להם נייר חלק וחתמו על הרושם מכין אותו מכת מרדות והשטר פסול כדאי׳ בגיטין [שם] ומשמע שם שזקן שכהו עיניו אין לו לחתום על פי אחרים שיקראו לפניו דדווקא רב נחמן חתם על פי סופרי בית דינו שיראים ממנו ורבינו יצחק אומר [וכן באשירי שם מביאו] שאם היו שנים קוראין יכול לחתום דאין חשוב עד מפי עד כיון שאין מעידין על עיקר המעשה כי אם על הכתיבה. עוד שם [דף קע״ב] שנינו שני יוסף בן שמעון הדרים בעיר אחת אינם יכולין להוציא שטר חוב זה על זה ולא אחר יכול להוציא עליהם ש״ח. נמצא לאחד בין שטרותיו שטרו של יוסף בן שמעון שיש לו עליו פרוע שטרות שניהם פרועים כיצד יעשו ישלשו יוסף בן שמעון בן פלוני ואם שמות זקיניהם שוין יכתבו סימן יחוסם כהונה או לויה או דורות. [שם] שני יוסף בן שמעון הדרים בעיר אחת שהוציא אחד מהם שטר חוב על אחד מבני העיר אינו יכול לדחותו ולומר לו לפלוני ששמו כשמך אני חייב וממנו נפל השטר אלא הרי זה שיצא מתחת ידו גובה ממנו ואין חוששין לנפילה ודבר זה שביארנו כדברי משנתינו [דף קע״ג] שהיא עיקר מן הברייתא [שם] שחולקת עליה בזאת. ומתוך כך פוסק שם [בדף קע״ב] בשטר אחד שיצא לבית דין של רב הונא שהי׳ כתוב בו אני פלוני בן פלוני לויתי ממך מנה ולא הי׳ שם כתוב שם המלוה ופוסק שם רבא שכל מי שיצא שטר זה מתחת ידו גובה בו ואינו יכול לדחותו ולומר של אחר הוא ונפל ממנו:",
+"מסקינן בסוף פרק גט פשוט [בבא בתרא דף קע״ו ומה שפי׳ שעשו אותו ב״ד ערב מלשון המיימוני פכ״ה דמלוה ולוה] שכל ערבים צריכין קניין חוץ מערב בשעת מתן מעות וערב דב״ד שעשו אותו בית דין ערב. וכתב רבינו יעקב [בתוס׳ שם דף קע״ג בד״ה וקבלן ושאר כל הסוגיא גם כן שם] וקבלן כיוצא בהן שאין צריך קניין. פירש רבינו יעקב מדת הערבות מתוך הלכה שבפרק גט פשוט (בבא בתרא דף קע״ג) כי המלוה חברו על ידי ערב אע״פ שהערב נשתעבד למלוה לא יתבע את הערב תחילה אלא תובע הלוה תחלה ואע״פ שאין נכסים ללוה דהיינו קרקעות. ואם הוא רחוק ימתין אותו או ילך לתובעו ולכופו ואין מורידים מלוה לנכסי הערב כי שמא כשיבא הלוה יתן לו למלוה מטלטלין ואם לא יכול לכופו ללות דלא ציית דינא נכנס לביתו של ערב ואחר כך יעשה הערב דין עם הלוה אם יכול להוציא מידו יוציא או ישמתו אותו בבית דין עד שיתן לו. התנה המלוה על הערב ואמר לו על מנת שאפרע ממי שארצה יפרע מן הערב תחילה בד״א כשאין נכסים ללוה דהיינו קרקעות אבל יש קרקע ללוה מאחר שהדבר בלא ספק שיכול להפרע מן הלוה לא יפרע מן הערב. וקבלן אע״פ שיש נכסים ללוה אם ירצה המלוה יפרע מן הקבלן. נשא המלוה ונתן ביד הערב הר״ז נפרע מן הערב ולא מן הלוה שאין למלוה על הלוה כלום כדמסיק בסוף פ׳ גט פשוט (בבא בתרא דף קע״ו). ואם אין לו ממה ליפרע מן הערב חוזר ונפרע מן הלוה מדר׳ נתן דק״ל כמותו בבעל חוב בעלמא [בפ״ב דכתובות דף י״ט ובפרק כל שעה (פסחים דף ל״א)], [בפרק גט פשוט דף קע״ד] איזהו ערב ואיזהו קבלן א״ל תן לו ואני אתן לך וכל שכן תן לו ואני קבלן זהו קבלן שיש למלוה להפרע ממנו תחילה אם ירצה אע״פ שלא פי׳ ואמר ע״מ שאפרע ממי שארצה. אבל אם אמר לו הלוהו ואני פורע הלוהו ואני ערב הלוהו ואני חייב הלוהו ואני נותן הלוהו ואני קבלן תן לו ואני ערב כולן לשון ערבות הן כרבא דבתראה הוא שאומר כן [שם]. ואם כתוב בשטר פלוני ערב קבלן פוסק רבינו יצחק [בתוספות דלעיל] שמועיל [בפרק הניזקין דף מ״ט] ערב של כתובה אע״פ שקנו מידו פטור מלשלם שהרי מצוה עשה ולא חסר ממון ואם האב ערב לכתובת בנו וקנו מידו חייב. וקבלן דכתובה חייב. גרסינן בירושלמי דשבועות [ריש פרק שבועת הפקדון] שנים שלוו בשטר אחד הרי הן ערבי׳ זה לזה אע״פ שלא פירשו. ואני אומר כי הדבר הזה מחלוקת חכמים ורשב״ג דתניא בתוספתא דשביעית [בפ׳ בתרא] חמשה שלוו בשטר אחד כל מי שיש לו קרקע כותב פרוזבול וכל מי שאין לו קרקע אין כותבין לו פרוזבול רשב״ג אומר אפי׳ אחד שיש לו קרקע כותבין. מי שלא פירש קצבת הדבר שערב כגון שאמר לו כל מה שתתן לו תן לו ואני ערב יש מן הגאונים שהורה שנשתעבד הערב בכל מה שיתן אפי׳ דבר גדול ורבינו משה הורה [בפ׳ כ״ה דמלוה ולוה] שאין הערב חייב כלום שכיון שאינו יודע הדבר ששיעבד עצמו לא סמכה דעתו ולא גמר ושיעבד עצמו. מי שאמר לחברו הלוהו ואני ערב לגופו של לוה זה להביאו אליך ולא ערב לעצמו של ממון יש מן הגאונים שהורה שהוא חייב לשלם ויש שהורה שזו אסמכתא בעלמא היא ולא נשתעבד. וכן הורה רבינו משה [בסוף הפרק דלעיל]. שנינו שם [בפרק גט פשוט דף קע״ה] ערב היוצא אחר חיתום שטרות מעשה בא לפני רבי ישמעאל ואמר גובה מנכסים בני חורין מן הערב וכן פוסק שם הלכה [בדף קע״ו] הי׳ הערב בגופו של שטר קודם חתימת העדים אומר רב ורבי יוחנן בגמרא [שם] שאם כתבו פלוני ערב גובה מנכסים בני חורין אבל כתבו ופלוני ערב גובה ממשועבדים שהרי ערבו לוה עם הערב בשטר וערב דמשעבד נפשיה פירש רב אשי [שם דף קע״ג] בההיא הנאה שמאמינו גמר ומשעבד עצמו, [במיימוני פ״ו המלוה ולוה כל הסוגיא ממשמעות ברייתא וגמר׳] ערב שקדם ונתן לבעל חוב את חובו הרי זה חוזר וגובה מן הלוה כל מה שפרע על ידו אע״פ שהייתה מלוה על פה או בלא עדים כלל. בד״א כשאמר לו הלוה בעת שנעשה לו ערב ערבני ושלם. אבל אם אמר לו ערבני ולא הרשהו לשלם ופרע החוב אין הלוה חייב לשלם לו כלל, [כך משמע בפ׳ אין בין המודר (נדרים דף ל״ג) ובכתובות דף ק״ח] וכן הפורע שטר חוב של חברו שלא מדעתו אפי׳ הי׳ החוב על המשכון אין הלוה חייב לו כלום ונוטל משכונו בחנם והרי אבד זה הנותן את מעותיו שמא היה הלוה מפייס המלוה ומוחל לו והכי איתמר בירושלמי בפרק בתרא דכתובות [ובתוספות שם מביאו בד״ה הא מני דף ק״ח] וכן באלפסי שם רבי אבא בר ממל בעי הפורע שטר חוב של חברו שלא מדעתו בפלוגתא דתנן ובני כהנים גדולים שנחלקו במפרנס אשת חברו שלא מדעתו אמר ר׳ יוסי אף בני כהנים גדולים מודים כאן שאבד מעותיו דתמן לא עלתה על דעתו שתמות אשתו ברעב ברם הכא אמר מפייס הוינא ליה ומחיל לי הגע עצמך דהוה גביה משכון מפייס הוינא ליה יהיב לי משכוני׳ עוד שם [בירושלמי דלעיל] ריב״ל אמר אין לך נתפס על חברו וחייב ליתן לו אלא ארנון וגולגולת. רב אמר כל הנתפש על חברו חייב ליתן לו. עניין זה דפורע חוב חברו קורא מבריח ארי בפרק אין בין המודר [נדרים דף ל״ג ובסמל״ת בל״ת רמ״ב מביאו וסוגית ר״י בתוס׳ דלעיל בד״ה חנן ובתוס׳ פרק הכונס בד״ה אי נמי דף נ״ח] ואומר רבינו יצחק שאין דין מבריח ארי אלא בכיוצא בה שאין המבריח ארי מצילו מהפסד ודאי אבל במקום שמצילו מהפסד ודאי כגון משיב אבידה ומציל מן הארי שם לא יפסיד המבריח וכל שכן במקום שמשביח נכסי חברו כגון יורד לתוך שדה חברו ונטעה וכיוצא בזה שאין לו דין מבריח ארי להפסיד לגמרי׳ מעשה היה שמת הלוה וקדם הערב ופרע החוב תחילה קודם שיודיע ליורשי׳ ופסקו שם בפרק גט פשוט (בבא בתרא דף קע״ד) שאם נודע לנו שלא פרע הלוה שטר חובו קודם שימות כגון דשמתיה ומית בשמתיה או שחייב מודה והוא הדין לתוך הזמן לדברי רבינו משה [בפרק כ״ו דמלוה ולוה] הרי זה חוזר וגובה מן היורשין כל מה שפרע היה המלוה גוי מסקינן שם שאין היורשין חייבין לשלם שמא אביהם נתן לזה הערב ככל החוב שהי׳ עליו מפני שהגוי תובע את הערב תחילה ולפיכך פרע זה מדעתו קודם שיודיע ליתומים אבל אם הודיעו שהגוי תבע אותו והרי הוא נותן חייבים לשלם. [במיימוני דלעיל] כל ערב שיבא ליטול מה שפרע בין שבא ליפרע מיורשי הלוה בין מן הלוה עצמו הר״ז צריך להביא ראיה שפרע ואומר שם בפרק גט פשוט (בבא בתרא דף קע״ג) שאין מציאת שטר חוב שעליו ביד הערב ראיה שמא נפל השטר מיד המלוה ולא פרע זה כלום. והא דגרסינן בפרק חזקת הבתים (בבא בתרא דף ל״ב) מעשה בערב שאמר ללוה תן לי מאה זוז שפרעתי למלוה בשבילך וזהו השטר אמר לו פרעתיך וכו׳ אם רצה היה יכול לומר השטר נפל ממנו או שמא היו שם עדים, [במימוני דלעיל] האומר לחברו ערבת לי והלה אומר לא ערבתי או שאומר הערב ללוה אתה הרשיתני לערב אותך ערבתי לך והלה אומר לא הרשיתיך בכל אלו הטענו׳ וכיוצא בהן ישבע הנתבע היסת ויפטר. קטן שערב אחרים הורו הגאונים שאינו חייב לשלם כלל אף כשיגדיל האשה שלותה בשטר או ערבה בשטר ונשאת חייבת לשלם אחר שנשאת ואם היתה מלוה על פה אינה משלמת עד שתגרש או שתתאלמן שרשות בעל כרשות לוקח הוא כדאיתא בבבא בתרא בפרק יש נוחלין [בבא בתרא דף קל״ט וכן פסק האלפסי שם] לרבא וגם לרב אשי במקום שאין פסידא לאחרים ואע״פ שיש כאן פסידא למלוה איהו דאפסיד אנפשיה שלא היה לו להלות בעל פה לאשה העומדה לינשא (ויש פירוש מרבינו שמואל שכתב בו בשם ר״ח דלענין לותה הוי בעל כיורש משום פסידא דמלוה) אמנם אם היו מעות ההלואה עצמן קיימין יחזירו למלוה כך פסקו ר״ח ורבינו תם [וכן המיימוני סוף פרק כ״ו דלעיל]:",
+"גרסינן בבבא בתרא [דף קס״א] אמר רבי יצחק בר יוסף א״ר יוחנן כל המחקין כולן צריך שיכתוב קיומיהן. וצריך שיחזור מענינו של שטר בשיטה אחרונה מאי טעמא אמר רב נחמן [בדף קס״ב] לפי שאין למדין משיטה אחרונה שמא היו העדים מרוחקים מגופו של שטר בכדי שיטה ובא זה המזייף וכתב באותו הריוח שיטה זו. תניא [שם] הרחיק העדים שני שיטין מן הכתב פסול פחות מכאן כשר. אמר רבי חזקיה [שם] משמיה דרבי שבתאי שתי שיטין שאמרו בכתב ידי עדים ולא בכתב ידי סופר שכל המזייף אינו הולך אחר הסופר אלא אחר העדים. וב׳ שיטין אלו הן ואוירן כדמפרש ר״ח ב״א [בדף קס״ג] משמיה דעולא כגון למד על כ׳. [בדף קס״ב] היו העדים מרוחקין מן הכתב יתר על שני שיטין והיה הריוח שבין הכתב והעדים מלא בעדים פסולין או בקרובין אמר חזקיה שהוא כשר. [בדף קס״ג] ואם מלאוהו בשריטות של דיו פסול שמא העדים על השריטה חתמו ולא על גופו של שטר, [שם כל הסוגיא] היה השטר כולו עם עדיו בשיטה אחת הרי זה כשר היה השטר בשיטה ראשונה והעדים בשיטה שנייה פסול שמא אלו העדים מרוחקין היו מן השטר שיטה אחת וחתך כל השטר וכתב זה השטר באותה שיטה ונמצאו כל העדים חתומין עליה. וכן אם הי׳ השטר ושני עדים בשיטה אחת ושני עדים אחרים בשיטה שניה אם אמר נתכוונתי לרבות העדים אין מקיימין שטר זה מעדים שלמטה בשיטה שניה אלא מעדים שלמעלה שמא בשיטה שהיתה בין העדים שלמטה ובין השטר שחתך כתב שטר זה ושני עדיו, [שם כל הסוגיא ומה שכתב או מאחוריו במיימוני פ׳ כ״ז דמלוה ולוה] קיום בית דין וצריך שיהא סמוך לכתב ידי העדים או סמוך לצד השטר או מאחוריו כנגד השטר ואם הי׳ בין הקיום והשטר ריוח שיטה אחת פסול שמא יחתוך השטר שנתקיים ויזייף אותה שיטה ושטר ושני עדיו ונמצא הקיום על שטר מזוייף הרחיק הקיום מן השטר יתר על שני שיטין ומילא כל הריוח שריטות דיו נקודות נקודות והקלף נראה בין הנקודות שעתה אין לחוש שהיה שם שטר ועדיו ומחקו ולמעלה בגליון כתב שטר אחר ועדיו ולפיכך כשר שהרי אינו יכול לזייף ואין חוששים לבית דין שיקיימו קיום על השריטות אלא על גופו של שטר, [שם דף קמ״א] כל המחקי׳ כולן צריך לכתוב קיומיהן בסוף השטר כאשר בארנו (בסמוך). [בדף ק״ס] ויכתב אחר כך והכל שריר וקיים ואין כותבין שתי פעמים שריר וקיים. [בדף קס״א] ואם היה המחק במקום שריר וקים וכשיעור שריר וקים אע״פ שחזר וקיימו פסול שמא מחקו וכתב דבר שזייף וחזר וקיימו בריוח שבין הכתב והעדים. [בדף קס״ג] אמר רב שטר הבא הוא ועדיו על המחק כשר [שם דף קס״ד] ואם תאמר מוחק וחוזר ומוחק אינו דומה נמחק פעם אחת לנמחק שני פעמים ואם תאמר שמא נמחק מקום העדים שני פעמים ואחר שכותב השטר חוזר ומוחקו וכותב כל מה שירצה שהרי הוא ועדיו כולן שוה מפני שנמחק הכל שני פעמים כבר תקנו חכמים שלא יהו העדים חותמין על שטר מחוק אלא אם כן נמחק בפניהם. [שם דף קס״ג] שטר הבא הוא ועדיו על המחק וקיום בית דין מלמטה על הנייר אין מקיימין אותו מעידי קיום אלא מעדים שלמעלה שמא הקיום היה רחוק מן השטר הרבה והיה הריוח מלא שריטות של דיו וחתך גוף השטר ומחק השריטות כתב השטר ועדיו על המחק, [שם דף קס״ד] שטר הבא על הנייר ועדיו על המחק פסול שמא ימחוק השטר ויזייף ונמצא הוא ועדיו על המחק, [שם] ואם כתבו העדים אנחנו העדים חתמנו על המחק והשטר על הנייר כשר וכותבין כן בין עד לעד כדי שלא יוכל לזייף, [שם] שטר הבא על המחק ועדיו על הנייר פסול ואפילו כתבו העדים אנחנו העדים חתמנו על הנייר והשטר על המחק מפני שמוחק אותו פעם שנייה וכותב מה שירצה וכיון שכולו נמחק שתי פעמים אינו ניכר שאילו הי׳ בו מקום הנמחק פעם אחת ומקום נמחק שתי פעמים היה ניכר. [שם] צריך להתבונן בשטר בווי״ן וזייני״ן שלא יהיו דחוקות בין התיבות שמא זייף והוסיף וי״ו ולא יהו מרוחקות שמא מחק אות אחת כגון ה׳ או חית והניח רגלה האחת במקום וי״ו וכן כל כיוצא בזה, [שם דף קס״ז] אמר אביי משלש ועד עשר אין כותבין בסוף שיטה שמא יזייף ויעשה מהשלש שלשים או מן העשר עשרים ואם נזדמן לו בסוף שיטה מחזיר הדיבור בגופו של שטר פעמים רבות עד שיבא באמצע שיטה והוא הדין שיש להזהר שלא לכתוב ב׳ דינרין או ד׳ דינרין פן יעשה מן הבי״ת כ״ף ומן הדלי״ת רי״ש. שנינו שם [בדף קס״ה] כתוב בו מלמטה מאתים ומלמעלה מנה או למעלה מאתים ולמטה מנה הכל הולך אחר התחתון אם כן למה כותבין את העליון שמא תמחק אות אחת מן התחתון וילמד מן העליון ומפרש בברייתא [שם דף קס״ו] כגון שהי׳ כתוב בעליון הנני או ענני ובתחתון חנן או ענן בידוע שהוא שם העליון אבל לא ילמד תחתון מן העליון בשתי אותיות [שם דף קס״ה] כל שטר שיש בו משמעות שתי לשונות שמא כך הוא או שמא כך הוא הלך אחר הפחות שבלשונות ובלבד שיהא האחד תלוי בחבירו כגון שכתב בו מאה שהן מאתים או מאתים שהן מנה או כתוב בו ביחד מנה מאתים כדמוכח מההיא דאסתירא מאה מעי שם בפרק בית כור שסובר שמואל כחכמים שאומרים הלך אחר הפחות שבלשונות [דף ק״ה ובפרק השואל דף ק״ב]. ואם תפס במרובה אין מוציאין אותו מידו אלא בראיה ברורה כדמסיק שם [בדף ק״ה דלעיל וכן פסק האלפסי בפ׳ השואל]:"
+],
+"title": "Sefer Mitzvot Gadol"
+},
+{
+"ref": "Tur, Choshen Mishpat 107",
+"anchorRef": "Kiddushin 13b:7",
+"type": "ein mishpat / ner mitsvah",
+"category": "Halakhah",
+"sourceHeRef": "טור, חושן משפט ק״ז",
+"he": [
+"<b>הלכות גביית חוב מהיתומים </b><br> <i data-commentator=\"Mystery\" data-order=\"1.1\"></i><i data-commentator=\"Beit Yosef\" data-order=\"1.1\"></i><i data-commentator=\"Bach\" data-order=\"1.1\"></i> מצוה על היתומים לפרוע חוב אביהן וכופין אותן בכך כמו שכופין את אביהן: ",
+" <i data-commentator=\"Mystery\" data-order=\"2.1\"></i> בד\"א שהניח להן אביהן אחריות נכסים שאז נשתעבדו אלו הנכסים בחיי אביהם אבל אם לא הניח להן אחריות נכסים מצוה עליהן לפרוע חובות אביהן משום כבוד אביהן: ",
+" <i data-commentator=\"Mystery\" data-order=\"3.1\"></i> אבל אין כופין אותן דמטלטלי דיתמי לא משתעבדי לב\"ח מן התורה <i data-commentator=\"Bach\" data-order=\"2.1\"></i>אפילו הם מופקדים ביד המלוה או <i data-commentator=\"Bach\" data-order=\"3.1\"></i>ביד אחרים <i data-commentator=\"Bach\" data-order=\"4.1\"></i>וטעמא משום דמצות כיבוד היא מצות עשה שמתן שכרה בצדה וכל מצות עשה שמתן שכרה בצדה אין ב\"ד שלמטה מוזהרין עליה <i data-commentator=\"Beit Yosef\" data-order=\"2.1\"></i>אבל אם לא ירשו כלום מאביהן אין חייבין לפרוע חוב אביהן ואפילו מצוה נמי ליכא: ",
+" <i data-commentator=\"Mystery\" data-order=\"4.1\"></i> טען היורש שאביו לא הניח לו ממון ואינו חייב לפרוע חוב אביו משלו כתב רב אלפס בתשובה אם טען המלוה וודאי שאביו הורישו ממון נשבע היורש היסת ונפטר ואם טוען שמא אין עליו אלא חרם סתם כדין כל הבא בטענת שמא אבל אין להשביע משום תקנת הגאונים שתקנו להשביע ללוה שלא תקנוהו אלא על הלוה בעצמו אבל לא תקנו על היורש: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"3.1\"></i><i data-commentator=\"Bach\" data-order=\"5.1\"></i><i data-commentator=\"Mystery\" data-order=\"5.1\"></i> יורש שמכר כל הנכסים ודאי בע\"ח טורף מהלקוחות אפילו אם יש ביד היורש נכסים משלהן לפי שהנכסים שלהן אינם משועבדים לחוב אביהן: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"4.1\"></i><i data-commentator=\"Bach\" data-order=\"6.1\"></i><i data-commentator=\"Mystery\" data-order=\"6.1\"></i> ואם היורש רוצה לסלק המלוה במעות יכול לסלקו מהנכסים שמכר אע\"פ שלא ירש המעות מאביו אלא אם כן עשה אביו נכסים אלו אפותיקי מפורש לבע\"ח אבל אם אין ליורש משל עצמו לא מטלטלי ולא מעות אלא קרקע ורוצה ליתן למלוה כדי לסלקו מן הלקוחות יכול המלוה לומד איני רוצה אלא בנכסים שהניח אביך שהם משועבדים לי ואפילו הם פחותים מנכסי היורש שאין מכריחין לאדם ליטול נכסים שאינו חפץ בהן ולא היה שיעבודו עליהם: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"5.1\"></i><i data-commentator=\"Bach\" data-order=\"7.1\"></i><i data-commentator=\"Mystery\" data-order=\"7.1\"></i> ואם אין בעל חוב יכול לטרוף מהלקוחות כגון שמכרם לעכו\"ם או מלוה על פה או מלוה בשטר ולא שיעבד לו מטלטלי אגב מקרקעי לדברי רב האי גאון שפירש בההוא דיתומים שקדמו ומכרו בנכסים מועטים מה שמכרו מכרו דבתר דתקינו מזוני ממטלטלי דיתמי חייבים לזונם מן הדמים הכא נמי כיון דבעל חוב גבי ממטלטלי דיתמי גבי נמי מהדמים וא\"א הרא\"ש ז\"ל תמה <i data-commentator=\"Darkhei Moshe\" data-order=\"3.1\"></i>על דברי רב האי וכתב כיון דהני זוזי לא אישתעבדו אבנות אלא שעבודייהו אניכסי אבוהון וכיון שמכרו ואין יכולין לטרוף הפסידו מזונותיהם למה הדבר דומה למלוה ע\"פ שיצא על היתומים ומכרו הנכסים שאין ב\"ח גובה מן המעות שבידם ולאו הני זוזי שבק אבוהון ע\"כ נמצא לפי דבריו אין ב\"ח גובה מהמעות שבידם ונ\"ל שאם מכרו קרקע שחייבין לשלם ולא מטעם חוב אביהן אלא מטעם מזיק שיעבודו של חבירו דקי\"ל שהוא חייב ואין לך מזיק גדול מזה שהכניסו למקום שאינו יכול לגבותו: ",
+" <i data-commentator=\"Mystery\" data-order=\"8.1\"></i> ואם ימכרו מטלטלין אין חייבין לשלם שאין שיעבוד ב\"ח על המטלטלין אע\"פ שתקנו הגאונים לגבות ממטלטלי דיתמי היינו דוקא בעוד שהם בידם אבל אם מכרו נוקמיה אדאורייתא ואין חייבין לשלם <i data-commentator=\"Beit Yosef\" data-order=\"6.1\"></i><i data-commentator=\"Bach\" data-order=\"8.1\"></i>ומיהו א\"א הרא\"ש ז\"ל כתב בתשובה שאף אם מכרו קרקע אין חייבין לשלם שאפילו מזיק שיעבודו של חבירו ליכא כי לא קלקלו גוף הקרקע כלום עד כאן אע\"פ שנראה לחלק כמו שכתבתי איני משיב על דבריו: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"7.1\"></i><i data-commentator=\"Mystery\" data-order=\"9.1\"></i> גבו קרקע בחובת אביהן אותו הקרקע משועבד לב\"ח של אביהם כאילו היה גבוי כבר בחיי אביהן: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"8.1\"></i><i data-commentator=\"Bach\" data-order=\"9.1\"></i><i data-commentator=\"Mystery\" data-order=\"10.1\"></i> תפש המלוה מטלטלים מחיים גובה מהם: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"9.1\"></i><i data-commentator=\"Bach\" data-order=\"10.1\"></i><i data-commentator=\"Mystery\" data-order=\"11.1\"></i> טען המלוה שמחיים תפשן והיורש טען שלאחר מיתה תפשן על היורש להביא ראיה <i data-commentator=\"Beit Yosef\" data-order=\"10.1\"></i>או ישבע המלוה שכך וכך הוא חייב לו <i data-commentator=\"Beit Yosef\" data-order=\"11.1\"></i>ויכול לטעון עד כדי דמיהן וכולל בשבועתו שמחיים תפשן: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"12.1\"></i><i data-commentator=\"Mystery\" data-order=\"12.1\"></i> ואם תפס משטרי חובות של הלוה שהיו לו על אחרים ואומר שמחיים תפשן כתבתי למעלה בסימן ס\"ד: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"13.1\"></i><i data-commentator=\"Bach\" data-order=\"11.1\"></i><i data-commentator=\"Mystery\" data-order=\"13.1\"></i> כתב א\"א הרא\"ש ז\"ל האידנא שתקנו הגאונים לגבות מטלטלי דיתמי כל שיעבוד וסמך המלוה על מטלטלי כמו על מקרקעי כופין אף במטלטלי וכן עמא דבר עד כאן <i data-commentator=\"Beit Yosef\" data-order=\"14.1\"></i>וכ\"כ הרמב\"ם כבר תקנו הגאונים האחרונים שיהא בעל חוב גובה מהיתומים ממטלטלי שירשו מאביהן וכן דנין ישראל בכל בתי דינים שבעולם: ",
+" <i data-commentator=\"Mystery\" data-order=\"14.1\"></i> ובמערב כותבין בשטר חוב שיש לו לגבות מהמטלטלין ומן המקרקעי בחייו ובמותו ונמצא גובה בשביל התנאי יתר על התקנה וסייג גדול הוא בדבר שמא לא ידע הלוה בתקנה ונמצא גובה ממון של יתומים שלא כדין שאין כח בתקנת אחרונים לחייב בהן יתומים ע\"כ: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"15.1\"></i><i data-commentator=\"Mystery\" data-order=\"15.1\"></i> וי\"א שתקנת הגאונים לא היתה אלא במלוה בשטר אבל במלוה על פה לא תיקנו שאין בו משום נעילת דלת דלא שכיח ולכך לא תקנו בה שיגבו מטלטלין שירשו מאביהן דאוקמוה אדאורייתא ולא נהגו כן אלא אף במלוה על פה גובין מהן ואפי' קנאם הלוה אחר שלוה ולא כתב דאיקני דיורש במקום אביו קאי: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"16.1\"></i><i data-commentator=\"Mystery\" data-order=\"16.1\"></i> וכן גובין ממלוה שהיה לאביו ביד אחרים בין אם גבו קרקע או מעות: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"17.1\"></i><i data-commentator=\"Mystery\" data-order=\"17.1\"></i> ואם ירשו קרקע ומטלטלין ואינו מפורש בשטר שיגבה ממטלטלין בין בחייו בין במותו והיתומים רוצין שיגבה ממקרקעי ולא ממטלטלי שומעין להן שלא תיקנו להכריחם ממטלטלי אלא כשאין להם קרקע אבל כשיש להם קרקע דינו במקומו עומד שמטלטלין שלהם אינם משועבדים לב\"ח: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"18.1\"></i><i data-commentator=\"Mystery\" data-order=\"18.1\"></i> היה על אביהם חוב של מנה והניח קרקע שוה נ' זוז ומת ובא ב\"ח וטרפו ונתנו לו היורשים נ' זוז סתם ולקחוה ממנו יכול לחזור ולטרפו בשביל נ' זוז הנשארים אלא א\"כ פירשו אלו החמשים זוז שאנו נותנים לך הן בשביל הקרקע ששוו נ' זוז: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"19.1\"></i><i data-commentator=\"Mystery\" data-order=\"19.1\"></i> ירשו האחים קרקעות מאביהן וחלקום ובא הב\"ח לטרוף אם לא ירשו אלא שני שדות ולקח בל אחד שדה אחת אינן יכולין לומר לבעל חוב קח מכל אחד חצי שדה שהן במקום אביהן: ",
+" <i data-commentator=\"Mystery\" data-order=\"20.1\"></i> ואילו היה אביהן קיים ואומר טול מכל אחד ואחד שבשדותי חלק חובך משדה זה וחלק חובך משדה זה אין שומעין לו אלא ב\"ד מגבין לו כל חובו משדה אחת כך כשבא לגבות שדה מהיתומים נוטל שדה אחת מאיזה מהן שירצה אבל אם ירשו ד' שדות וחובו כנגד ב' שדות אינו יכול לומר אקח מאחד שני שדות אלא יקח מכל אחד שדה אחת כיון שיכול ליקח מכל אחד שדה שלמה צריך ליטול מכל אחד ואחד שדה אחת <i data-commentator=\"Beit Yosef\" data-order=\"20.1\"></i>ואם עשאם לו אפותיקי אז ודאי יגבה הכל מאחד מהם לא מיבעיא אם עשאם אפותיקי מפורש שאמר לא יהא לך פרעון אלא מזו שנוטל מאחד הכל אלא אפילו לא עשאו לו אפותיקי מפורש אלא שיעבד כל נכסיו לו וסיים לו קרקע אחד במצריו להיותה תחילה לפרעון אם ירצה גובה הכל מאחד והאידנא דשקיל בעל חוב מהיתומים כתקנת הגאונים אי יהבינן לו מעות או מטלטלי שקיל מכל אחד ואחד כפי מנתיה דיליה: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"21.1\"></i><i data-commentator=\"Mystery\" data-order=\"21.1\"></i> בד\"א שכולם מצויין לפנינו אבל אם אין כולם מצויין לפנינו א\"צ לחזור אחריהם אלא יקח כל חובו מאותו שלפנינו והוא יחזר אחר האחרים: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"22.1\"></i><i data-commentator=\"Bach\" data-order=\"12.1\"></i><i data-commentator=\"Mystery\" data-order=\"22.1\"></i> ירשו קרקעות וחלקום ומכר אחד מהם חלקו או נתנו במתנה ובא בעל חוב אביהם לטרוף מהלוקח שקנה מהיורש ואומר הנחתי לך בני חורין ביד היורש הא' לגבות מהם כתב א\"א הרא\"ש ז\"ל בתשובה שהדין עם הבעל חוב: ",
+" <i data-commentator=\"Mystery\" data-order=\"23.1\"></i> דלא אמרינן אין גובה מנכסים משועבדים במקום שיש בני חורין אלא בששיעבד הלוה נכסיו אבל גבי היורש או לוקח ששיעבדו לא אמרינן הכי הילכך יטול חצי החוב מהלוקח וחצי החוב מהיורש: "
+],
+"title": "Tur"
+},
+{
+"ref": "Shulchan Arukh, Choshen Mishpat 107:1",
+"anchorRef": "Kiddushin 13b:7",
+"type": "ein mishpat / ner mitsvah",
+"category": "Halakhah",
+"sourceHeRef": "שולחן ערוך, חושן משפט ק״ז:א׳",
+"he": "<b>כופין את היתומים לפרוע חוב אביהם. ובו יב סעיפים:</b><br><i data-commentator=\"Me'irat Einayim\" data-order=\"1\"></i><i data-commentator=\"Be'er HaGolah\" data-label=\"א\" data-order=\"1\"></i>מצוה על היורשים לפרוע חוב אביהם <i data-commentator=\"Be'er HaGolah\" data-label=\"ב\" data-order=\"2\"></i>וכופים אותם בכך <i data-commentator=\"Beur HaGra\" data-order=\"1\"></i>כמו שכופים את אביהם <i data-commentator=\"Beur HaGra\" data-order=\"2\"></i>במה ד\"א <i data-commentator=\"Urim VeTumim, Urim\" data-order=\"1\"></i>כשהניח קרקעות <i data-commentator=\"Ketzot HaChoshen\" data-order=\"1\"></i>אבל אם לא הניח אלא מטלטלים <i data-commentator=\"Urim VeTumim, Tumim\" data-order=\"1\"></i><i data-commentator=\"Urim VeTumim, Urim\" data-order=\"2\"></i><i data-commentator=\"Me'irat Einayim\" data-order=\"2\"></i><i data-commentator=\"Siftei Kohen\" data-order=\"1\"></i><i data-commentator=\"Netivot HaMishpat, Beurim\" data-order=\"1\"></i>אין <i data-commentator=\"Urim VeTumim, Urim\" data-order=\"3\"></i>כופין אותם <i data-commentator=\"Urim VeTumim, Tumim\" data-order=\"2\"></i>לפרוע חוב אביהם מהם <i data-commentator=\"Urim VeTumim, Urim\" data-order=\"4\"></i>אבל מצוה עליהם לפרוע חוב אביהם מהם <i data-commentator=\"Urim VeTumim, Urim\" data-order=\"5\"></i>זהו מן הדין <i data-commentator=\"Urim VeTumim, Tumim\" data-order=\"3\"></i><i data-commentator=\"Urim VeTumim, Urim\" data-order=\"6\"></i><i data-commentator=\"Beur HaGra\" data-order=\"3\"></i><i data-commentator=\"Me'irat Einayim\" data-order=\"3\"></i>אבל הגאונים <i data-commentator=\"Urim VeTumim, Tumim\" data-order=\"4\"></i><i data-commentator=\"Ba'er Hetev\" data-order=\"1\"></i>תקנו שיהא בעל חוב גובה <i data-commentator=\"Urim VeTumim, Tumim\" data-order=\"5\"></i>מהיורשי' מטלטלים שהניח אביהם <i data-commentator=\"Be'er HaGolah\" data-label=\"ג\" data-order=\"3\"></i><i data-commentator=\"Beur HaGra\" data-order=\"4\"></i>הילכך האידנא כופין אותם לפרוע חובות אביהם <i data-commentator=\"Beur HaGra\" data-order=\"5\"></i>אפילו היא מלוה על פה <i data-commentator=\"Siftei Kohen\" data-order=\"2\"></i>אף מהמטלטלים שהניח אביהם <i data-commentator=\"Beur HaGra\" data-order=\"6\"></i>אפילו קנאם הלוה אחר שלוה ולא כתב דאקני <small>(ע\"ל סי' קי\"א) </small>דיורש במקום אביו קאי <i data-commentator=\"Be'er HaGolah\" data-label=\"ד\" data-order=\"4\"></i><i data-commentator=\"Ketzot HaChoshen\" data-order=\"2\"></i><i data-commentator=\"Beur HaGra\" data-order=\"7\"></i>וכן חייבים לפרוע <i data-commentator=\"Pithei Teshuva\" data-order=\"1\"></i>חוב אביהם <i data-commentator=\"Urim VeTumim, Urim\" data-order=\"7\"></i><i data-commentator=\"Me'irat Einayim\" data-order=\"4\"></i><i data-commentator=\"Netivot HaMishpat, Beurim\" data-order=\"2\"></i><i data-commentator=\"Siftei Kohen\" data-order=\"3\"></i><i data-commentator=\"Netivot HaMishpat, Hidushim\" data-order=\"1\"></i>ממלוה שהיתה לאביהם <i data-commentator=\"Netivot HaMishpat, Beurim\" data-order=\"3\"></i>ביד אחרים <i data-commentator=\"Urim VeTumim, Urim\" data-order=\"8\"></i><i data-commentator=\"Me'irat Einayim\" data-order=\"5\"></i>בין <i data-commentator=\"Ba'er Hetev\" data-order=\"2\"></i>גבו קרקע <i data-commentator=\"Beur HaGra\" data-order=\"8\"></i>בין גבו מעות <i data-commentator=\"Be'er HaGolah\" data-label=\"ה\" data-order=\"5\"></i><i data-commentator=\"Beur HaGra\" data-order=\"9\"></i>ואם ירשו קרקע ומטלטלים <i data-commentator=\"Ketzot HaChoshen\" data-order=\"3\"></i>ואין מפורש בשטר שיגבה מטלטלי בין בחייו בין במותו והיורשי' רוצים להגבות לבע\"ח קרקע והוא רוצה לגבות מטלטלים <i data-commentator=\"Urim VeTumim, Urim\" data-order=\"9\"></i><i data-commentator=\"Siftei Kohen\" data-order=\"4\"></i><i data-commentator=\"Me'irat Einayim\" data-order=\"6\"></i><i data-commentator=\"Netivot HaMishpat, Beurim\" data-order=\"4\"></i><i data-commentator=\"Netivot HaMishpat, Hidushim\" data-order=\"2\"></i><i data-commentator=\"Be'er HaGolah\" data-label=\"ו\" data-order=\"6\"></i><i data-commentator=\"Pithei Teshuva\" data-order=\"2\"></i>הדין עם <i data-commentator=\"Ba'er Hetev\" data-order=\"3\"></i>היורשים <i data-commentator=\"Be'er HaGolah\" data-label=\"ז\" data-order=\"7\"></i><i data-commentator=\"Me'irat Einayim\" data-order=\"7\"></i><i data-commentator=\"Beur HaGra\" data-order=\"10\"></i>אבל אם לא ירשו כלום מאביהן אין חייבים לפרוע חוב אביהם ואפי' מצוה ליכא: <small>הגה <i data-commentator=\"Beur HaGra\" data-order=\"11\"></i>ירש קצת נכסים אין צריך לפרוע רק מה שירש (ריב\"ש סי' תע\"ח) <i data-commentator=\"Beur HaGra\" data-order=\"12\"></i>ואם אומר איני יורש ואיני משלם עיין לקמן ס\"ס רע\"ח אם שומעין לו: </small>",
+"title": "Shulchan Arukh, Choshen Mishpat"
+},
+{
+"ref": "Tur, Choshen Mishpat 111",
+"anchorRef": "Kiddushin 13b:7",
+"type": "ein mishpat / ner mitsvah",
+"category": "Halakhah",
+"sourceHeRef": "טור, חושן משפט קי״א",
+"he": [
+"<b>הלכות גביית חוב מנכסים משועבדים </b><br> <i data-commentator=\"Mystery\" data-order=\"1.1\"></i><i data-commentator=\"Beit Yosef\" data-order=\"1.1\"></i><i data-commentator=\"Bach\" data-order=\"1.1\"></i> המלוה את חבירו על פה אינו גובה אלא ממה שימצא ביד הלוה אבל אינו טורף לא מהלקוחות שקנו ממנו ולא ממתנות שנתן אבל מכל מה שימצא בידו גובה בין קרקעי בין מטלטלי אפילו קנאו אחר ההלואה: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"2.1\"></i><i data-commentator=\"Mystery\" data-order=\"2.1\"></i> אבל המלוה בשטר <i data-commentator=\"Darkhei Moshe\" data-order=\"1.1\"></i>טורף מהלקוחות ומהמקבל מתנות שקנו ושקבלו ממנו אחר ההלואה <i data-commentator=\"Beit Yosef\" data-order=\"3.1\"></i>אפי' אם אינו <i data-commentator=\"Darkhei Moshe\" data-order=\"2.1\"></i>מפורש בשטר שקבל עליו אחריות: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"4.1\"></i><i data-commentator=\"Mystery\" data-order=\"3.1\"></i> ומיהו אם פירש בפירוש שלא קבל עליו אחריות אינו טורף מהם: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"5.1\"></i><i data-commentator=\"Mystery\" data-order=\"4.1\"></i> ואם קדם המכר או המתנה להלואה אינו טורף מהם ואם יש הוכחה שלא כיון במכר ובמתנה אלא להבריח בעל חוב גובה מהם אע\"פ שקדמו להלואה כמו שכתבתי למעלה בסימן צ\"ט: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"6.1\"></i><i data-commentator=\"Bach\" data-order=\"2.1\"></i><i data-commentator=\"Mystery\" data-order=\"5.1\"></i> וכן אם נתן ללוה על תנאי שלא יחול עליו שום שיעבוד לא חוב ולא כתובה שקדם למתנה ולא יחול עליו להבא כתב א\"א הרא\"ש ז\"ל שהתנאי מועיל ולא יגבה בעל חוב מהם שהנותן יכול להטיל במתנה איזו תנאי שירצה וכמו שיכול להתנות על מנת שלא תמכרנה ולא תמשכננה כך יכול להתנות ע\"מ שלא יגבה בעל חובו אפילו בחוב שנתחייב כבר ואע\"ג דכתב ליה דאקני הרי לא קנה אותו לשיעבוד זה שאינו יכול לקנות אלא מה שהנותן רוצה ליתן לו ואם היה הבעל חוב טורפו א\"כ לא נתקיים התנאי ונתבטל המתנה מעיקרא והדרא למריה ונמצא שהוא לוקח ממון אחרים בחובו הלכך לא יגבוהו ב\"ד ממנו וישאר ביד המקבל אבל אם קנה קרקע והתנה עמו המוכר על מנת שלא יחול עליו שום שיעבוד אינו מועיל ובעל חוב גובה ממנו וראובן שנתן קרקע לבנו והתנה זה התנאי שלא יחול עליו שום שיעבוד ולא היה לו בן אחר ואח\"כ לוה ביאר עוד בתשובה אחרת שהבעל חוב גובה ממנו וזה לשונו התנאי שהתנה ראובן הנותן שלא יחול עליו שום שיעבוד היה קיים מטעם ששייר ראוכן לעצמו כח בקרקע שאם יבא בעל חוב של בנו לגבות הקרקע שתתבטל המתנה למפרע ויחזור הקרקע אל הנותן ואם לא נתקיים התנאי נתבטל המעשה כאילו לא נעשה ואותו כח ששייר ראובן לעצמו בקרקע כשמת ראובן ולא הניח אלא אותו הבן זכה הבן באותו כח ששייר אביו לעצמו וכשבא בעל חוב לטורפה נתבטלה המתנה מכח אותו תנאי וחזר לבן מכח השיור שירש מאביו והוה ליה כלוה ואח\"כ קנה דמשתעבד משום דכתב ליה דאקני הילכך בעל חוב של הבן גובה הקרקע בחובו בין בחוב שלוה אחר מות אביו בין בחוב שלוה בחיי אביו: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"7.1\"></i><i data-commentator=\"Mystery\" data-order=\"6.1\"></i> בד\"א שטורף ממשעבדי כשאינו מוצא ביד הלוה בני חרי לגבות חובו מהם אבל אם מצא ביד הלוה בני חרי לגבות אפילו הם זיבורית לא יטרוף ממשעבדי ל\"ש אם הם לקוחות או מקבלי מתנה: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"8.1\"></i><i data-commentator=\"Bach\" data-order=\"3.1\"></i><i data-commentator=\"Mystery\" data-order=\"7.1\"></i> לפיכך אם נתן הלוה מתנה לאחרים וכתב להם מאתים לפלוני ושלשה מאות לפלוני וארבע מאות לפלוני ואין בנכסיו כדי שיספיק לכולם אין אומרים כל הקודם בשטר זכה אלא חולקים הנכסים לתשעה חלקים ויקח בעל מאתים זוז שני חלקים ובעל שלשה מאות זוז שלשה חלקים ובעל ארבע מאות זוז ד' חלקים ואם יצא עליהם שטר חוב גובה מכולם וכפי החלוקה יפרע כל אחד ואחד מחלקו אבל אם אמר ר' זוז לפלוני ואחריו ג' מאות זוז לפלוני ואחריו ד' מאות זוז לפלוני כל הקודם בשטר זכה לפיכך יצא עליהם שטר חוב גובה מן האחרון ואם אינו מספיק גובה משלפניו ואם אינו מספיק גובה משלפני פניו: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"9.1\"></i><i data-commentator=\"Mystery\" data-order=\"8.1\"></i> ואם מכר הלוה קרקע שיש לו בעירו ויש לו קרקע עוד בעיר אחרת כתב א\"א ז\"ל שבעל חוב <i data-commentator=\"Darkhei Moshe\" data-order=\"5.1\"></i>גובה מן הלוקח ואינו יכול לומר לו הנחתי לך בני חורין כיון שאינו בעירו: ",
+" <i data-commentator=\"Mystery\" data-order=\"9.1\"></i> שגם הלוה בעצמו לא היה יכול להגבות למלוה מנכסיו שיש לו בעיר אחרת ולא עדיף האי מגברא דאתי מחמתיה: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"10.1\"></i><i data-commentator=\"Bach\" data-order=\"4.1\"></i><i data-commentator=\"Mystery\" data-order=\"10.1\"></i> הניחו הלקוחות בני חרי ביד הלוה ונתקלקלו בעל חוב טורף מהלקוחות ודוקא נתקלקלו אבל לא נתקלקלו אלא שאינו יכול לגבות מהם מחמת פשיעתו כגון שסילק שיעבודו מהם ולקח המלוה בקנין שלא יגבה מהם אינו גובה מהלקוחות שיאמרו לו הנחנו לך מקום לגבות ממנו: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"11.1\"></i><i data-commentator=\"Bach\" data-order=\"5.1\"></i><i data-commentator=\"Mystery\" data-order=\"11.1\"></i> ואם יש כאן שנים או ג' לקוחות שקנו ממנו כאחד ואין אחד מהם קודם לחבירו ובא ב\"ח לטרוף כתב רב האי שגובה מאיזה מהם שירצה ואינו צריך ליקח חצי שדה מזה וחצי שדה מזה: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"12.1\"></i><i data-commentator=\"Mystery\" data-order=\"12.1\"></i> ואם הלוקח שקנה מהלוה מוכרו לאחר והאחר לאחר אפילו עד מאה ובא ב\"ח לטרוף מלוקח האחרון כתב א\"א הרא\"ש ז\"ל בתשובה שאינו יכול לומר לו למה לא תבעת חובך מהראשון דשמא לא רצה לתבוע עד עתה שלפעמים הלוה אלים ולפעמים המלוה אדם עשיר ויש לו שטרות הרבה ואינו זוכר לכולם עד שיזדמן לידו ומיהו כשבא לידי שטר ישן אני דורש והוקר על איחור הגבייה לידע אם יש רמאות בדבר: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"13.1\"></i><i data-commentator=\"Mystery\" data-order=\"13.1\"></i> לוה שמכר נכסיו וחתם המלוה על שטר המכירה לא הפסיד בשביל זה זכותו וטורף מהלקוחות שיוכל לומר השני נוח לי והראשון קשה ממנו: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"14.1\"></i><i data-commentator=\"Bach\" data-order=\"6.1\"></i><i data-commentator=\"Mystery\" data-order=\"14.1\"></i> שאלה לא\"א הרא\"ש ז\"ל ששאלת ראובן קנה בית משמעון ולוי היה לו שטר על ביתו של שמעון ולוי היה במעמד כשקנה ראובן הבית ולא הוציא שטרו וגם ראובן סתר הבית ובנה בו ומינה לוי על הבנין ואח\"כ הוציא לוי שטרו תשובה לא אבד זכותו בשתיקתו: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"15.1\"></i><i data-commentator=\"Mystery\" data-order=\"15.1\"></i> לוה שלוה ואחר כך נתן במתנה נכסיו על מנת להחזיר ודאי אין מתנתו כלום שהרי כבר זכה המלוה בנכסיו בשביל חובו שקדם למתנה ואם המתנה קדמה להלואה ונתנה לזמן ידוע זכה המקבל במתנה עד שיגיע זמנה ואם נתנה לו על מנת להחזיר בסתם ולא פירש לו באיזה זמן יחזירנה לו ואח\"כ לוה כשם שהמקבל יכול לעכב המתנה בידו אפילו לזמן מרובה בעל כרחו של נותן לפי שיכול לומר לו אחזירנה לך לאחר זמן ואקיים תנאי וכן יכול לדחותו בכל פעם כך הוא דוחה למלוה הבא מכחו אך המלוה יכול לכופו מדר' נתן לכשירצה להחזירה שלא יחזירנה אלא לו ולא לנותן: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"16.1\"></i><i data-commentator=\"Bach\" data-order=\"7.1\"></i><i data-commentator=\"Mystery\" data-order=\"16.1\"></i> ראובן הלוה לשמעון ע\"פ ושמעון הלוה ליהודה בשטר ומכר יהודה כל נכסיו ובא ראובן לטרוף מהלקוחות שקנו מיהודה מכח שטר שיש לשמעון על יהודה הדין עמו אע\"פ ששמעון היה יכול לטעון לראובן פרעתיך אין הלקוחות שקנו מיהודה יכולין לדחות ולומר פרע אתה משמעון ואין שמעון נאמן בהודאתו עלינו שהוא עושה קנוניא עלינו לפי שסוף סוף צריכין לפרוע לשמעון שהוא מלוה של המוכר שלהם והואיל ויכול שמעון לטרוף מהם גם ראובן שהוא מלוה של שמעון טורף מהם הואיל ושמעון מודה שהוא חייב לו: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"17.1\"></i><i data-commentator=\"Bach\" data-order=\"8.1\"></i><i data-commentator=\"Mystery\" data-order=\"17.1\"></i> לא היה ללוה נכסים אלא שטרי חובות שיש לו על אחרים לא מיבעיא בעודן בידו דפשיטא דהמלוה שלו גובה מהם אפי' לא שיעבד לו מטלטלי אגב קרקעי וא\"צ לעשות בהם שום הקנאה לא כתיבה ולא מסירה אלא גובה אותם מדרבי נתן דכי היכי דבעלי חוביו של לוה משועבדים לו משועבדים גם למלוה שלו <i data-commentator=\"Bach\" data-order=\"9.1\"></i>אלא אפילו מת הלוה ונפלו השטרות לפני היורשין גובה מהם: ",
+" <i data-commentator=\"Bach\" data-order=\"10.1\"></i><i data-commentator=\"Mystery\" data-order=\"18.1\"></i> לא מיבעיא אם נעשו השטרות שיש ללוה על ב\"ח קודם שלוה הוא מהמלוה אלא אפילו נעשו אח\"כ ואפילו קנו בעלי חוביו של לוה נכסים אחר שלוה הלוה מהמלוה שלו גובה מהם ומיורשיהם מדר' נתן: ",
+" <i data-commentator=\"Bach\" data-order=\"11.1\"></i><i data-commentator=\"Mystery\" data-order=\"19.1\"></i> ואם מכר הלוה שטרי חובות או נתנם לאחר או שבעלי חוביו מכרו נכסיהם <i data-commentator=\"Bach\" data-order=\"12.1\"></i>אחר שלוה היא מהמלוה רואים <i data-commentator=\"Bach\" data-order=\"13.1\"></i>אם יש בשטר שיש למלוה על הלוה וכן בשטר שיש ללוה על בעלי חוביו שיעבודא דמטלטלי אגב מקרקעי אז יש בה דין קדימה ונכסיהן של בעלי חוביו של הלוה משועבדים למלוה שלו מכחו כיון שהוא קודם למכירה שמכרו: ",
+" <i data-commentator=\"Bach\" data-order=\"14.1\"></i><i data-commentator=\"Mystery\" data-order=\"20.1\"></i> ואם היו ללוה שני מלוים שהלוו לו ובאו כאחד לגבות מבעלי חוביו שלו רואים אם הלוה הלוה לבעלי חוביו בשטר לאחר שלוה הוא משניהם יחלוקו ואם תפש אחד מהם זכה בתפיסתו ואם חובותיו של הלוה קודם שלוה משניהם <i data-commentator=\"Bach\" data-order=\"15.1\"></i>או קודם שלוה מהאחרון וכתב לראשון אגב זכה בהם הראשון: ",
+" <i data-commentator=\"Beit Yosef\" data-order=\"18.1\"></i><i data-commentator=\"Bach\" data-order=\"16.1\"></i><i data-commentator=\"Mystery\" data-order=\"21.1\"></i> שאלה לא\"א הרא\"ש ראובן היה לו שטר על שמעון ונתנו ללוי בכתיבה ומסירה וכשבא לוי לגבותו הוציא יהודה שטר שהיה לו על ראובן מוקדם לשטר שהיה לו לראובן על שמעון ואמר כי השטר שנתן ראובן ללוי הוא ממונו של ב\"ח וזכה בו מדין קדימה ולוי משיב השטר הוא מטלטלי ואין בו דין קדימה הדין עם יהודה כיון ששטרו מוקדם ושיעבד לו מטלטלי אגב מקרקעי אע\"ג דשאר מטלטלי שנתן ראובן לא הוה גבי מיניה אע\"פ ששיעבד לו מטלטלי אגב מקרקעי היינו משום תקנת השוק דאם לא כן לא היה אדם קונה חפץ מחבירו מפני שיעבוד נושיו אבל בנתינת שטר חוב לא שייך תקנת השוק דמילתא דלא שכיחא היא ועוד שלא יצא השטר מרשות ראובן לגמרי שעדיין נשאר בידו כח למחול השטר הילכך השיב שפיר ממונו לגבות ממנו בעלי חוביו: "
+],
+"title": "Tur"
+},
+{
+"ref": "Shulchan Arukh, Choshen Mishpat 111:1",
+"anchorRef": "Kiddushin 13b:7",
+"type": "ein mishpat / ner mitsvah",
+"category": "Halakhah",
+"sourceHeRef": "שולחן ערוך, חושן משפט קי״א:א׳",
+"he": "<b>דין מלוה בשטר גובה ממשעבדי והמלוה על פה. ובו כד סעיפים:</b><br><i data-commentator=\"Beur HaGra\" data-order=\"1\"></i><i data-commentator=\"Siftei Kohen\" data-order=\"1\"></i><i data-commentator=\"Be'er HaGolah\" data-label=\"א\" data-order=\"1\"></i>המלוה את חבירו על פה אינו גובה אלא ממה שימצא ביד הלוה <i data-commentator=\"Urim VeTumim, Urim\" data-order=\"1\"></i><i data-commentator=\"Me'irat Einayim\" data-order=\"1\"></i><i data-commentator=\"Ketzot HaChoshen\" data-order=\"1\"></i>אבל אינו טורף לא מהלקוחות שקנו ממנו ולא <i data-commentator=\"Ba'er Hetev\" data-order=\"1\"></i>ממתנות שנתן <i data-commentator=\"Be'er HaGolah\" data-label=\"ב\" data-order=\"2\"></i>אבל מכל מה שימצא בידו גובה <i data-commentator=\"Me'irat Einayim\" data-order=\"2\"></i>בין קרקע <i data-commentator=\"Urim VeTumim, Tumim\" data-order=\"1\"></i><i data-commentator=\"Urim VeTumim, Urim\" data-order=\"2\"></i><i data-commentator=\"Beur HaGra\" data-order=\"2\"></i>בין <i data-commentator=\"Urim VeTumim, Urim\" data-order=\"3\"></i>מטלטלים <i data-commentator=\"Beur HaGra\" data-order=\"3\"></i><i data-commentator=\"Be'er HaGolah\" data-label=\"ג\" data-order=\"3\"></i>אפי' קנאם אחר הלואה <i data-commentator=\"Urim VeTumim, Urim\" data-order=\"4\"></i><i data-commentator=\"Siftei Kohen\" data-order=\"2\"></i><i data-commentator=\"Netivot HaMishpat, Beurim\" data-order=\"1\"></i><i data-commentator=\"Be'er HaGolah\" data-label=\"ד\" data-order=\"4\"></i>אבל המלוה <i data-commentator=\"Ba'er Hetev\" data-order=\"2\"></i>בשטר טורף מהלקוחות וממקבלי המתנה שקנו ושקבלו ממנו קרקע אחר הלואה <i data-commentator=\"Urim VeTumim, Urim\" data-order=\"5\"></i><i data-commentator=\"Me'irat Einayim\" data-order=\"3\"></i><i data-commentator=\"Be'er HaGolah\" data-label=\"ה\" data-order=\"5\"></i>אפי' אם אינו מפורש בשטר כן <i data-commentator=\"Be'er HaGolah\" data-label=\"ו\" data-order=\"6\"></i><i data-commentator=\"Beur HaGra\" data-order=\"4\"></i>אבל אם פירש בפירוש שהלוה לו על תנאי שלא יטרוף מהלקוחות ולא ממקבלי מתנה תנאו קיים ואינו טורף מהם.",
+"title": "Shulchan Arukh, Choshen Mishpat"
+},
+{
+"ref": "Steinsaltz on Kiddushin 13b:7",
+"anchorRef": "Kiddushin 13b:7",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "ביאור שטיינזלץ על קידושין י״ג ב:ז׳",
+"he": "<b>אמר רב פפא: הילכתא</b> <small>[הלכה]</small> למעשה היא זו: <b>מלוה על פה גובה מן היורשין, ואינו גובה מן הלקוחות</b> וטעמו של דבר: <b>גובה מן היורשין</b> — משום שאנו מקבלים את השיטה ש<b>שיעבודא דאורייתא</b> <small>[שיעבוד</small> נכסים להלוואה הוא <small>מן התורה],</small> <b>ואינו גובה מן הלקוחות</b> — משום <b>דלית ליה קלא</b> <small>[שאין לו,</small> למלוה על פה <small>קול],</small> שאינו מתפרסם ברבים ואין אנשים נזהרים מלקנות מנכסיו של הלווה ולכן אין לחייב את הלקוחות להתחשב בשיעבוד שלא היה ידוע לרבים.",
+"title": "Steinsaltz"
+},
+{
+"ref": "Tosafot Ri HaZaken on Kiddushin 13b:1",
+"anchorRef": "Kiddushin 13b:7",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "תוספות ר\"י הזקן על קידושין י״ג ב:א׳",
+"he": "שעבודא דאורייתא. מן התורה משועבדים כל נכסי הלוה למלוה ואפילו במלוה על פה:",
+"title": "Tosafot Ri HaZaken"
+},
+{
+"ref": "Rashi on Kiddushin 13b:8:1",
+"anchorRef": "Kiddushin 13b:8",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "רש\"י על קידושין י״ג ב:ח׳:א׳",
+"he": "דכתיב וכתב לה ספר כריתות - וגו' והיתה לאיש אחר:",
+"title": "Rashi"
+},
+{
+"ref": "Steinsaltz on Kiddushin 13b:8",
+"anchorRef": "Kiddushin 13b:8",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "ביאור שטיינזלץ על קידושין י״ג ב:ח׳",
+"he": "<big>ב</big> שנינו במשנה שהאשה <b>קונה את עצמה בגט ובמיתת הבעל.</b> ושואלים: <b>בשלמא</b> <small>[נניח]</small> <b>גט</b> — <b>דכתיב</b> <small>[ש</small>כן <small>נאמר]:</small> בתורה במפורש <b>\"וכתב לה ספר כריתת...</b> והלכה והיתה לאיש אחר<b>\"</b> (דברים כד א–ב), משמע שהגט מתיר לאשה להינשא למי שתרצה לאחר הגירושין, ",
+"title": "Steinsaltz"
+},
+{
+"ref": "Rashi on Kiddushin 13b:9:1",
+"anchorRef": "Kiddushin 13b:9",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "רש\"י על קידושין י״ג ב:ט׳:א׳",
+"he": "והוא שרי לה - כשאינו בעולם נפטרה הימנו שהרי בו היתה קשורה:",
+"title": "Rashi"
+},
+{
+"ref": "Tosafot on Kiddushin 13b:9:1",
+"anchorRef": "Kiddushin 13b:9",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "תוספות על קידושין י״ג ב:ט׳:א׳",
+"he": "אלא מיתת בעל מנ\"ל - תימה דבפרק ד' מיתות (סנהדרין דף נד.) מצריכין קרא באשת אב ובשאר עריות שאסורות בין מחיים בין לאחר מיתה ובפ' הבא על יבמתו (יבמות דף נה.) מצריך קרא ביבמה שיש לה בנים דאסורה לאחר מיתת הבעל והכא מצריך קרא להתיר אשת איש לאחר מיתת בעלה וי\"ל דאחרי שראינו שהתיר הכתוב אשת איש לאחר מיתת בעלה כדדרשינן בשמעתין איצטריך קראי דהתם לאסור עריות לאחר מיתה דלא נילף מאשת איש שהתיר הכתוב:",
+"title": "Tosafot"
+},
+{
+"ref": "Steinsaltz on Kiddushin 13b:9",
+"anchorRef": "Kiddushin 13b:9",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "ביאור שטיינזלץ על קידושין י״ג ב:ט׳",
+"he": "<b>אלא מיתת הבעל מנלן</b> <small>[מנין לנו]</small> שמתירה את האשה? ומשיבים: דבר זה <b>סברא הוא: הוא,</b> הבעל, <b>אסרה</b> לכל אדם <b>והוא שרתה</b> <small>[התיר אותה],</small> שכיון שאינו קיים עוד בעולם, אין מי שיאסרנה.",
+"title": "Steinsaltz"
+},
+{
+"ref": "Chidushei Halachot on Kiddushin 13b:6",
+"anchorRef": "Kiddushin 13b:11",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "חדושי הלכות על קידושין י״ג ב:ו׳",
+"he": "<b>בד\"ה</b> מדאמר רחמנא כו' וי\"ל א\"כ ה\"ל למכתב כו' אלמנה וגרושה וגו' בפרשת יבמין עכ\"ל כיון דבחד קרא כתיבי ה\"ל למכתב כולהו בפרשת יבמין אגב אלמנה דלא שריא לכ\"ע בלא יבמין אלא לכ\"ע דיבמין אבל גרושה וחללה ודאי דאשכחן שפיר דשריא לכ\"ע אף בלא יבמין ואין להקשות דהיאך איכא לאשכוחי דאחיו מאביו של כ\"ג ישא גרושה וחללה דאסור בהן דדוחק להעמיד שנשאן באיסור י\"ל כגון דאביו של כ\"ג נשא אחת מפסולי כהונה והוליד אחיו של כ\"ג ממנה דה\"ל אח זה של כהן [גדול] חלל ושרי בגרושה וחללה וכשמת נפלה לפני אחיו כ\"ג וק\"ל:",
+"title": "Chidushei Halachot"
+},
+{
+"ref": "Deuteronomy 20:7",
+"anchorRef": "Kiddushin 13b:15",
+"type": "",
+"category": "Tanakh",
+"sourceHeRef": "דברים כ׳:ז׳",
+"he": "וּמִֽי־הָאִ֞ישׁ אֲשֶׁר־אֵרַ֤שׂ אִשָּׁה֙ וְלֹ֣א לְקָחָ֔הּ יֵלֵ֖ךְ וְיָשֹׁ֣ב לְבֵית֑וֹ פֶּן־יָמוּת֙ בַּמִּלְחָמָ֔ה וְאִ֥ישׁ אַחֵ֖ר יִקָּחֶֽנָּה׃",
+"title": "Deuteronomy"
+},
+{
+"ref": "Deuteronomy 24:3",
+"anchorRef": "Kiddushin 13b:16",
+"type": "",
+"category": "Tanakh",
+"sourceHeRef": "דברים כ״ד:ג׳",
+"he": "וּשְׂנֵאָהּ֮ הָאִ֣ישׁ הָאַחֲרוֹן֒ וְכָ֨תַב לָ֜הּ סֵ֤פֶר כְּרִיתֻת֙ וְנָתַ֣ן בְּיָדָ֔הּ וְשִׁלְּחָ֖הּ מִבֵּית֑וֹ א֣וֹ כִ֤י יָמוּת֙ הָאִ֣ישׁ הָאַחֲר֔וֹן אֲשֶׁר־לְקָחָ֥הּ ל֖וֹ לְאִשָּֽׁה׃",
+"title": "Deuteronomy"
+},
+{
+"ref": "Bava Kamma 104b:16",
+"anchorRef": "Kiddushin 13b:4",
+"type": "mesorat hashas",
+"category": "Talmud",
+"sourceHeRef": "בבא קמא ק״ד ב:ט״ז",
+"he": "וְכִי אִיכָּא אַחְרָיוּת נְכָסִים מַאי הָוֵי? מִלְוָה עַל פֶּה הִיא, וּמִלְוָה עַל פֶּה אֵינוֹ גּוֹבֶה לֹא מִן הַיּוֹרְשִׁין וְלֹא מִן הַלָּקוֹחוֹת!",
+"title": "Bava Kamma"
+},
+{
+"ref": "Bava Batra 157a:11",
+"anchorRef": "Kiddushin 13b:4",
+"type": "mesorat hashas",
+"category": "Talmud",
+"sourceHeRef": "בבא בתרא קנ״ז א:י״א",
+"he": "אֲמַר לְהוּ רַב נַחְמָן, זְעֵירָא חַבְרִין תַּרְגְּמַהּ: מִצְוָה עַל הַיְּתוֹמִים לִפְרוֹעַ חוֹבַת אֲבִיהֶן. מַתְקֵיף לַהּ רַב אָשֵׁי: מִלְוֶה עַל פֶּה הוּא, וְרַב וּשְׁמוּאֵל דְּאָמְרִי תַּרְוַיְיהוּ: מִלְוֶה עַל פֶּה – אֵינוֹ גּוֹבֶה לֹא מִן הַיּוֹרְשִׁין וְלֹא מִן הַלָּקוֹחוֹת!",
+"title": "Bava Batra"
+},
+{
+"ref": "Bava Batra 175a:3",
+"anchorRef": "Kiddushin 13b:4",
+"type": "mesorat hashas",
+"category": "Talmud",
+"sourceHeRef": "בבא בתרא קע״ה א:ג׳",
+"he": "מִכְּלָל דְּרַב וּשְׁמוּאֵל – דְּלָא נָקֵיט שְׁטָרָא; אָמַר ״תְּנוּ״ – נוֹתְנִין?! מִלְוֶה עַל פֶּה הֲוָה, וְרַב וּשְׁמוּאֵל דְּאָמְרִי תַּרְוַיְיהוּ: מִלְוֶה עַל פֶּה – אֵינוֹ גּוֹבֶה לֹא מִן הַיּוֹרְשִׁין וְלֹא מִן הַלָּקוֹחוֹת!",
+"title": "Bava Batra"
+},
+{
+"ref": "Bava Batra 42a:3",
+"anchorRef": "Kiddushin 13b:4",
+"type": "mesorat hashas",
+"category": "Talmud",
+"sourceHeRef": "בבא בתרא מ״ב א:ג׳",
+"he": "וְכִי תֵּימָא: רַב תַּנָּא הוּא וּפָלֵיג, וְהָא רַב וּשְׁמוּאֵל דְּאָמְרִי תַּרְוַיְיהוּ: מִלְוֶה עַל פֶּה – אֵינוֹ גּוֹבֶה לֹא מִן הַיּוֹרְשִׁים וְלֹא מִן הַלָּקוֹחוֹת!",
+"title": "Bava Batra"
+},
+{
+"ref": "Chidushei Halachot on Kiddushin 13b:2",
+"anchorRef": "Kiddushin 13b:5",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "חדושי הלכות על קידושין י״ג ב:ב׳",
+"he": "<b>תוס'</b> בד\"ה מלוה הכתובה כו' שלא היו יודעים כו' אם לא שנתחייבה התורה כו' עכ\"ל מת\"י דקשה להו לפירש\"י דהא ערכין קרי ליה התם מלוה הכתובה בתורה אע\"ג דע\"י מעשיו באו עכ\"ל ודו\"ק:",
+"title": "Chidushei Halachot"
+},
+{
+"ref": "Chidushei Halachot on Kiddushin 13b:3",
+"anchorRef": "Kiddushin 13b:7",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "חדושי הלכות על קידושין י״ג ב:ג׳",
+"he": "<b>בד\"ה</b> אמר רב פפא כו' דלענין יורשים עשאום כמלוה בשטר כו' עכ\"ל הלשון מגומגם קצת דמאי עשאום דהא לענין יורשים מדינא אוקמא אדאורייתא כיון דשיעבודא דאורייתא ולענין לקוחות עבוד רבנן תקנתא משום דלית ליה קלא וק\"ל:",
+"title": "Chidushei Halachot"
+},
+{
+"ref": "Deuteronomy 24:1",
+"anchorRef": "Kiddushin 13b:8",
+"type": "",
+"category": "Tanakh",
+"sourceHeRef": "דברים כ״ד:א׳",
+"he": "כִּֽי־יִקַּ֥ח אִ֛ישׁ אִשָּׁ֖ה וּבְעָלָ֑הּ וְהָיָ֞ה אִם־לֹ֧א תִמְצָא־חֵ֣ן בְּעֵינָ֗יו כִּי־מָ֤צָא בָהּ֙ עֶרְוַ֣ת דָּבָ֔ר וְכָ֨תַב לָ֜הּ סֵ֤פֶר כְּרִיתֻת֙ וְנָתַ֣ן בְּיָדָ֔הּ וְשִׁלְּחָ֖הּ מִבֵּיתֽוֹ׃",
+"title": "Deuteronomy"
+},
+{
+"ref": "Chidushei Halachot on Kiddushin 13b:4",
+"anchorRef": "Kiddushin 13b:9",
+"type": "commentary",
+"category": "Commentary",
+"sourceHeRef": "חדושי הלכות על קידושין י״ג ב:ד׳",
+"he": "<b>בד\"ה</b> אלא מיתת כו' וי\"ל דאחרי שראינו שהתיר הכתוב א\"א כו' אצטריך קראי כו' עכ\"ל לכאורה ה\"ה בהיפך אחרי שראינו שאסר הכתוב בעריות אצטריך הכא להתיר בא\"א וכן מוכח קצת בשמעתין מהא דפריך והא עריות דאסר להו ולא שרי להו ואין להקשות דהיאך נילף מעריות לאיסורא והא ה\"ל שני כתובים ואין מלמדין די\"ל דאיכא בהו שום צריכותא וכה\"ג כתבו התוספות בפרק מי שאחזו בד\"ה וגמרינן מינייהו כו' ע\"ש אבל הוא דחוק והנראה דר\"ל דסוגיא דהכא מעיקרא לא אסיק אדעתיה שיש שום קרא להיתר בא\"א ושום קרא לאיסור בעריות ולכך פריך הכא אי סברא הוא להתיר בא\"א והא עריות דאסרינן להו מסברא עד דמסיק מקרא דפן ימות וגו' גמרינן להיתר והשתא אחרי שראינו להיתר הכא בא\"א קמצריך התם קראי לאיסורא דלא נילף מא\"א כו' ואין להקשות לפי האמת דהתם דכתיבי קראי בעריות נימא מדאיצטריך קרא בעריות לאיסורא נימא בא\"א מותר ול\"ל קרא להתיר בא\"א דקושטא דכן הוא וקרא דגבי א\"א פן ימות וגו' לאו יתירא הוא אלא ממילא משתמע מיניה א\"א להיתרא ותו לא מידי וק\"ל:",
+"title": "Chidushei Halachot"
+}
+]
+}
