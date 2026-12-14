@@ -340,8 +340,10 @@
   var KIND = { r: 'רש"י', t: 'תוספות', g: 'גמרא' };
   var lastTap = null;                       // what the reader last touched, for a mistake report
 
-  function abbrOf(t) {
+  function abbrOf(t, kind, i) {
     var core = t.replace(/^[(\[]+/, '').replace(/[.,:;)\]]+$/, '');
+    var own = study.ax && study.ax[kind] && study.ax[kind][i];   // what it means in this place
+    if (own) return [core, own];
     return study.abbr && study.abbr[core] ? [core, study.abbr[core]] : null;
   }
   function skel(t) { return t.replace(/[^א-ת]/g, '').replace(/ך/g, 'כ').replace(/ם/g, 'מ').replace(/ן/g, 'נ').replace(/ף/g, 'פ').replace(/ץ/g, 'צ'); }
@@ -392,8 +394,8 @@
     });
     var h = '<h3>' + esc(raw.replace(/[.:]$/, '')) + '</h3>';
     if (gw[2]) h += '<div class="exp">' + esc(gw[2]) + '</div>';
-    else { var ab = abbrOf(raw); if (ab) h += '<div class="exp">' + esc(ab[1]) + '</div>'; else if (gw[1] && !opts.nikud) h += '<div class="exp">' + esc(gw[1].replace(/[.,:;?!]+$/, '')) + '</div>'; }
-    var lx = study.lex && study.lex[skel(raw)];
+    else { var ab = abbrOf(raw, 'g', i); if (ab) h += '<div class="exp">' + esc(ab[1]) + '</div>'; else if (gw[1] && !opts.nikud) h += '<div class="exp">' + esc(gw[1].replace(/[.,:;?!]+$/, '')) + '</div>'; }
+    var lx = study.lex && (!study.lx || study.lx.indexOf(i) >= 0) && study.lex[skel(raw)];   // only where this passage bears the meaning out
     if (lx && lx.length) h += '<div class="lex"><b>' + esc(lx[0][0]) + '</b> ' + esc(lx[0][1]) + ' <small>(Jastrow)</small></div>';
     var kEl = e.closest('[data-k]');
     if (kEl) { var k = kEl.getAttribute('data-k'); h += '<p><span class="chipk k-' + k + '">' + esc(meta.cats[k].he) + ' · ' + esc(meta.cats[k].en) + '</span></p>'; flashChip(k); }
@@ -417,7 +419,7 @@
     lastTap = { kind: kind, text: dhText(kind, c) || words(kind, cm.a, Math.min(cm.b, cm.a + 6)) };
     var h = '<h3><small style="font-size:15px;opacity:.6">' + KIND[kind] + ' · </small>' + esc(dhText(kind, c) || '…') + '</h3>';
     if (tapped != null && wordEl[kind][tapped]) {
-      var ab = abbrOf(wordEl[kind][tapped].textContent);
+      var ab = abbrOf(wordEl[kind][tapped].textContent, kind, tapped);
       if (ab) h += '<p class="hs"><b>' + esc(ab[0]) + '</b> — ' + esc(ab[1]) + '</p>';
     }
     if (cm.g) {
@@ -431,7 +433,7 @@
       h += '<p>This is the end of a comment that begins on the amud before.</p>';
     }
     var abs = {}, list = '';
-    for (var i = cm.a; i < cm.b; i++) if (wordEl[kind][i]) { var a2 = abbrOf(wordEl[kind][i].textContent); if (a2 && !abs[a2[0]]) { abs[a2[0]] = 1; list += '<b>' + esc(a2[0]) + '</b> ' + esc(a2[1]) + ' · '; } }
+    for (var i = cm.a; i < cm.b; i++) if (wordEl[kind][i]) { var a2 = abbrOf(wordEl[kind][i].textContent, kind, i); if (a2 && !abs[a2[0] + a2[1]]) { abs[a2[0] + a2[1]] = 1; list += '<b>' + esc(a2[0]) + '</b> ' + esc(a2[1]) + ' · '; } }
     if (list) h += '<h4>Abbreviations in this comment</h4><p class="hs">' + list.replace(/ · $/, '') + '</p>';
     openSheet(h);
   }
@@ -547,7 +549,7 @@
     var has = !!study;
     ['lnikud', 'lmargin'].forEach(function (id) {
       $(id).classList.toggle('off', !has);
-      $(id).querySelector('small').textContent = has ? '' : '(on the pages marked ✦)';
+      $(id).querySelector('small').textContent = has ? '' : '(not on this page yet)';
     });
     var mk = ls('daf-mark');
     $('mmark').textContent = mk === cur ? '★ Bookmarked here — tap to remove' : '☆ Bookmark this daf';
@@ -684,10 +686,11 @@
 
   Promise.all([fetch('data/index.json').then(function (r) { return r.json(); }), fontsReady]).then(function (res) {
     meta = res[0];
+    var allStudy = meta.pages.every(function (p) { return p.s; });   // mark pages only while some lack the tap layer
     meta.pages.forEach(function (p) {
       var o = document.createElement('option');
       o.value = p.page;
-      o.textContent = 'דף ' + p.daf + (p.amud === 'a' ? '.' : ':') + (p.s ? ' ✦' : '');
+      o.textContent = 'דף ' + p.daf + (p.amud === 'a' ? '.' : ':') + (allStudy || !p.s ? '' : ' ✦');
       pick.appendChild(o);
     });
     // open where the reader stopped last time
@@ -712,8 +715,10 @@
       document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') check(); });
       setInterval(check, 3600000);
       return sw.ready;
-    }).then(function () {
+    }).then(function (reg) {
       if (note) note.textContent = 'Saved on this device. It will open without a connection.';
+      // the pages are saved first; what a tap on a word opens is fetched after, in the background
+      if (reg && reg.active) reg.active.postMessage('fill');
     }).catch(function () {});
   }
 })();

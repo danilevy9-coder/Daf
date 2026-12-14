@@ -35,20 +35,24 @@ To add more dapim: `python3 build/make.py public 2 82` (needs `fonttools`).
 Text with line breaks: HebrewBooks.org via the talmud.dev feed (their terms apply).
 Fonts: Mekorot Vilna (GPL v2), Mekorot Rashi (LPPL). See `public/credits.html`.
 
-## Study layer (dapim 12–13)
+## Study layer (the whole masechta)
 
 Pages listed in `build/study_pages.txt` get a study file, `public/data/study/<page>.json`, built by
 `build/study.py` from Sefaria data kept in `sefaria/`:
 
-    python3 -I scripts/fetch_sefaria.py sefaria 11b 12a 12b 13a 13b 14a   # the pages and one either side
-    python3 -I scripts/fetch_lexicon.py 12a 12b 13a 13b                   # Jastrow, a few minutes
+    python3 -I scripts/fetch_sefaria.py sefaria 2a 2b 3a …                # every page; saved as sefaria/<page>.json.gz
+    python3 -I scripts/fetch_lexicon.py 2a 2b 3a …                       # Jastrow; about half an hour for the masechta
     python3 -I build/make.py public 2 82                                  # builds everything, study files included
 
 It holds, for each page: every Gemara word matched to Sefaria's vocalised text (nikud, punctuation,
 abbreviations spelled out), the passages with their English, each Rashi and Tosafos comment tied to
 the Gemara words it explains, references that can be followed, the margin notes (Ein Mishpat,
 Mesoras HaShas, Torah Or, Tosafos Ri HaZaken) and Rif, Rosh, Maharsha and Maharshal.
-`build/abbr.py` spells out the abbreviations of Rashi and Tosafos; add to it when adding pages.
+`build/abbr.py` spells out the abbreviations of Rashi and Tosafos: a list, plus rules for prefixes
+(ו ד ב ל כ ש מ ה), numbers, references (פ"ה מ"א inside brackets is a perek and a mishnah) and
+Tosafos (ר"י, פ"ה). A word meaning from Jastrow is shown only where the English of that same
+passage uses the word, since Jastrow lists every sense a spelling can have.
+Offline: the service worker saves the pages first and the study files after, one by one.
 To add a daf: fetch it and its neighbours, add it to `study_pages.txt`, rebuild, and read the report
 that `python3 -I build/study.py public <page>` prints for comments it could not place.
 

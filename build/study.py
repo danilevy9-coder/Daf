@@ -13,7 +13,7 @@
 import json,os,re,sys,difflib,functools
 HERE=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.join(HERE,'..')
 sys.path.insert(0,HERE)
-from abbr import ABBR, MASECHTOS, BOOKS
+from abbr import ABBR, MASECHTOS, BOOKS, expand
 
 # Comments whose opening words differ too much from the Gemara's for the matcher: page, text, opening words -> Gemara words
 FIX={"13a r חמסן":"ובחמס","13b r ור' אסי אמר כו'":"ורב אסי אמר"}
@@ -151,8 +151,17 @@ def comments(d,kind):
     for n,bg in enumerate(d['bigs']):
         if bg['k']!=kind: continue
         near=[c for c in out if not c.get('cont') and W[c['a']]['st']=='rb' and abs(d['lines'][W[c['a']]['li']]['y']-bg['y'])<12]
-        if near: near[0]['dh']=[bg['t']]+near[0]['dh']; near[0]['big']=n
+        if near: near[0]['dh']=[bg['t']]+near[0]['dh']; near[0]['big']=n; continue
+        # a heading of one word: the large word is all of it, and the comment's own words follow in the lines
+        first={}
+        for i,w in enumerate(W): first.setdefault(w['li'],i)
+        cand=sorted((abs(d['lines'][li]['y']-bg['y']),i) for li,i in first.items() if d['lines'][li]['k']==kind)
+        if cand and cand[0][0]<40:
+            i=cand[0][1]; at=[c for c in out if c['a']==i and not c.get('cont')]
+            if at: at[0]['dh']=[bg['t']]+at[0]['dh']; at[0]['big']=n
+            else: out.append({'a':i,'dh':[bg['t']],'big':n}); out.sort(key=lambda c:c['a'])
         else: print('   note: a large first word found no comment',kind,bg['t'])
+    for c,nx in zip(out,out[1:]+[None]): c['b']=nx['a'] if nx else len(W)
     return W,out
 
 def sef_comments(pool,title):
@@ -436,27 +445,59 @@ def back_of_book(sef,gw):
             out.append({'s':he_title,'r':ref,'seg':sg,'w':first.get(sg,0),'h':clean_he(he),'u':'https://www.sefaria.org/'+l['ref'].replace(' ','_')})
     return out
 
+def abbr_words(st,kind,W,done=None):
+    """Spell out the abbreviations. Most mean one thing on a page; where a word means something
+    else in its place (inside a reference, in Tosafos), it is kept for that word alone."""
+    ax=st['ax'].setdefault(kind,{}); depth=0; prev=''
+    for i,w in enumerate(W):
+        t=w['t']
+        opens=t.startswith(('(','[')); inref=depth>0 or opens
+        core=t.strip('.,:;()[]')
+        if is_abbr(core) and not (done and done[i]):
+            e=expand(core,kind,prev,inref)
+            if e:
+                if core not in st['abbr']: st['abbr'][core]=e
+                elif st['abbr'][core]!=e: ax[str(i)]=e
+        if opens: depth=1
+        if re.search(r'[)\]]',t): depth=0
+        prev=core
+STOP=set('you i we me my a an the of to in on at by or and is it be as he she his her its for with one not no that this who whom which what there their they them from into out up off any all are was were has have had been being will would shall may can'.split())
+def stem(w):
+    w=w.lower()
+    for suf in ('ing','ed','es','s','e'):
+        if w.endswith(suf) and len(w)-len(suf)>=3: return w[:-len(suf)]
+    return w
+_ens={}
+def en_stems(t):
+    if t not in _ens:
+        if len(_ens)>400: _ens.clear()
+        _ens[t]=set(stem(w) for w in re.findall(r"[A-Za-z]+",re.sub(r'<[^>]+>',' ',t)))
+    return _ens[t]
+_sef={}
+def sef_load(p):
+    import gzip
+    if p not in _sef:
+        with gzip.open(os.path.join(ROOT,'sefaria',p+'.json.gz'),'rt',encoding='utf8') as fh: _sef[p]=json.load(fh)
+        if len(_sef)>6: _sef.pop(next(iter(_sef)))
+    return _sef[p]
 def build(out,page,report=True):
     d=json.load(open(os.path.join(out,'data',page+'.json'),encoding='utf8'))
-    S=lambda p:json.load(open(os.path.join(ROOT,'sefaria',p+'.json'),encoding='utf8'))
+    S=sef_load
     sef=S(page)
     idx=json.load(open(os.path.join(out,'data','index.json'),encoding='utf8'))
     names=[p['page'] for p in idx['pages']]; i=names.index(page)
-    pool=[(p,S(p)) for p in names[max(0,i-1):i+2] if os.path.exists(os.path.join(ROOT,'sefaria',p+'.json'))]
+    pool=[(p,S(p)) for p in names[max(0,i-1):i+2] if os.path.exists(os.path.join(ROOT,'sefaria',p+'.json.gz'))]
     G,gw,stats=gemara_layer(d,sef)
-    st={'page':page,'gw':gw,'segs':[{'he':re.sub(r'<[^>]+>','',h),'en':clean_en(e)} for h,e in zip(sef['he'],sef['en'])],'com':{},'refs':{},'abbr':{}}
+    st={'page':page,'gw':gw,'segs':[{'he':re.sub(r'<[^>]+>','',h),'en':clean_en(e)} for h,e in zip(sef['he'],sef['en'])],'com':{},'refs':{},'abbr':{},'ax':{}}
     reps={}
     for kind,title in(('r','Rashi'),('t','Tosafot')):
         W,C,rep=link_comments(page,d,kind,title,pool,G,gw)
         st['com'][kind]=C; reps[kind]=rep
         st['refs'][kind]=find_refs(W)
-        for w in W:
-            core=w['t'].strip('.,:;()[]')
-            if is_abbr(core) and core in ABBR: st['abbr'][core]=ABBR[core]
+        abbr_words(st,kind,W)
     st['refs']['g']=find_refs(G)
-    for g,x in zip(G,gw):                      # Gemara abbreviations Sefaria did not spell out
-        core=g['t'].strip('.,:;()[]')
-        if is_abbr(core) and not x[2] and core in ABBR: st['abbr'][core]=ABBR[core]
+    abbr_words(st,'g',G,[x[2] for x in gw])    # Gemara abbreviations Sefaria did not spell out
+    st['ax']={k:v for k,v in st['ax'].items() if v}
     st['notes']=margin(page,sef,G,gw,d)
     st['back']=back_of_book(sef,gw)
     st['src']={'he':sef['heVersion'],'en':sef['enVersion'],'license':sef['enLicense']}
@@ -466,9 +507,10 @@ def build(out,page,report=True):
         # the word as Sefaria points it here, so that a different word of the same spelling is not shown.
         L=json.load(open(lex,encoding='utf8')); st['lex']={}
         vow=lambda t:re.sub('[^\u05b0-\u05bc\u05c1\u05c2\u05d0-\u05ea]','',t)
-        for g,x in zip(G,gw):
+        lexp={}; st['lx']=[]
+        for wi,(g,x) in enumerate(zip(G,gw)):
             k=skel(g['t'])
-            if len(k)<3 or k in st['lex'] or not L.get(k) or not x[1] or is_abbr(g['t']): continue
+            if len(k)<3 or not L.get(k) or not x[1] or is_abbr(g['t']): continue
             v=vow(x[1]); cuts=[0]+[m.start() for m in re.finditer('[\u05d0-\u05ea]',v)][1:3]
             best=[]
             for head,gloss in L[k]:
@@ -476,13 +518,24 @@ def build(out,page,report=True):
                 h=vow(re.sub(r'\s+[IVX]+$','',head))
                 sim=max(difflib.SequenceMatcher(None,h,v[c:]).ratio() for c in cuts)
                 if sim>=0.9: best.append((sim,head,gloss))
-            # show a meaning only where it is not in doubt: one entry fits, and Jastrow does not
-            # number it as one of several words spelled alike
-            if len(best)==1 and not re.search(r'[IVX\u00b2\u00b3\u2074*]',best[0][1]) and 'same' not in best[0][2] and len(best[0][2])>3:
-                gl=[x.strip() for x in best[0][2].split(';')]
-                gl=[x for x in gl if not re.search('[\u02bf\u0103\u1e6d?]|^(v|emph|fem|Part.*|Imperat|Chald|halakhah|bram|locale|pak|yaba\w+|est qui|Gufa)$',x) and not ('\u2019' in x and ' ' not in x) and len(x)>1]
-                gl=[x for n,x in enumerate(gl) if x.lower() not in [y.lower() for y in gl[:n]]][:3]
-                if gl and k not in LEX_SKIP: st['lex'][k]=[[best[0][1],'; '.join(gl)]]
+            # Show a meaning only where it is not in doubt: one entry fits, Jastrow does not number it
+            # as one of several words spelled alike, and the English of this very passage uses the
+            # same word. Jastrow lists every sense a spelling can have (לביאה is also a lioness);
+            # the translation of the passage says which one is meant here.
+            if len(best)==1 and not re.search(r'[IVX²³⁴*]',best[0][1]) and 'same' not in best[0][2] and len(best[0][2])>3 and k not in LEX_SKIP:
+                en=en_stems(st['segs'][x[0]]['en']) if x[0] is not None and 0<=x[0]<len(st['segs']) else set()
+                ok=[]
+                for piece in re.split(r'[;,]',best[0][2]):
+                    piece=piece.strip()
+                    if re.search(r'[ʿăṭ?…]',piece) or len(piece)<2 or re.match(r'^(v|emph|fem|masc|Part.*|Imperat.*|Chald|const.*|adj|pl|plene|denom|halakhah|bram|locale|pak|yaba\w+|est qui|Gufa)$',piece,re.I): continue
+                    ws=[stem(w) for w in re.findall(r"[A-Za-z]+",piece) if w.lower() not in STOP]
+                    if ws and all(w in en for w in ws) and piece.lower() not in [o.lower() for o in ok]: ok.append(piece)
+                if ok:
+                    e=lexp.setdefault(k,[best[0][1],[]])
+                    for o in ok:
+                        if o not in e[1]: e[1].append(o)
+                    st['lx'].append(wi)
+        st['lex']={k:[[h,'; '.join(g[:3])]] for k,(h,g) in lexp.items()}
     os.makedirs(os.path.join(out,'data','study'),exist_ok=True)
     json.dump(st,open(os.path.join(out,'data','study',page+'.json'),'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
     if report:
