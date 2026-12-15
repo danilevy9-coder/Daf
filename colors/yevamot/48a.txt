@@ -1,0 +1,14 @@
+tannaic   | ומותר בה
+statement | אמר רבא
+verse     | כל עבד
+question  | עבד איש ולא
+answer    | אלא עבד
+question  | ורבנן אמר
+answer    | אמר עולא
+question  | ואלא הכתיב
+answer    | ההוא מיבעי
+verse     | כל עבד
+back      | עבד איש ולא
+question  | מתקיף לה
+answer    | כי תניא
+tannaic   | תנו רבנן

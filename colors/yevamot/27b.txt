@@ -1,0 +1,15 @@
+inquiry   | בעלת הגט
+proof     | אמר רב
+statement | אמר רב
+question  | מ"ט שכל
+answer    | שכל יבמה
+question  | ורב לית
+answer    | ה"מ היכא
+question  | איתיביה ר'
+answer    | א"ל אחיות
+question  | ולימא ליה
+answer    | חולצות קתני
+question  | ולימא ליה
+answer    | הרי אלו
+question  | ולימא דחליץ
+answer    | חולצות

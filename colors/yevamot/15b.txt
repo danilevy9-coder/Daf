@@ -1,0 +1,7 @@
+answer    | הרואה אומר
+proof     | ת"ש דא"ר
+rejection | ונהי נמי
+question  | קבעו מיניה
+answer    | תרתי קא
+question  | למאי נפקא
+answer    | למיפשט ולד

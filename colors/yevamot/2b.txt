@@ -1,0 +1,5 @@
+tannaic   | ואשת אחיו
+question  | גמ' מכדי
+answer    | וכ"ת תנא
+question  | אי הכי
+answer    | אלא בתו

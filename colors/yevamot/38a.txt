@@ -1,0 +1,5 @@
+rejection | דרכי חד
+statement | ספק ויבם
+tannaic   | מתני' שומרת
+question  | גמ' מ"ש
+answer    | אמר עולא

@@ -1,0 +1,11 @@
+statement | מנו רב
+question  | והא אמר
+answer    | כי איתמר
+question  | והאמרי נהרדעי
+answer    | אלא כי
+statement | אמר רבינא
+ruling    | והלכתא עובד
+story     | רבא אכשריה
+statement | אמר רב
+story     | ההוא דהוו
+statement | אמר רב חמא

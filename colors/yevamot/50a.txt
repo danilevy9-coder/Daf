@@ -1,0 +1,7 @@
+tannaic   | אלו שני
+verse     | והוספתי על
+tannaic   | אמר להם
+verse     | לבית דוד כתיב
+back      | כתיב אי
+none      | הדרן עלך
+tannaic   | רבן גמליאל

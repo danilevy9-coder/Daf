@@ -1,0 +1,6 @@
+statement | מ"ט דר"ג
+question  | איתיביה אביי
+answer    | אלא אמר
+tannaic   | ת"ר כיצד
+question  | לימא תיהוי
+answer    | אמר לך

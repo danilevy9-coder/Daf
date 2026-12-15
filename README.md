@@ -7,15 +7,28 @@ Built so far, one masechta at a time:
 
 | Masechta | Pages | Tap layer | Colours |
 |---|---|---|---|
-| Yevamos (`yevamot`) | 2a–122b | all | not yet |
+| Yevamos (`yevamot`) | 2a–122b | all | 2a–53b (first pass) |
 | Kesuvos (`ketubot`) | 2a–112b | all | all (first pass) |
 | Nedarim | 2a–91b | all | all (first pass) |
 | Nazir | 2a–66b | all | all (first pass) |
 | Sotah | 2a–49b | all | all (first pass) |
 | Gittin | 2a–90b | all | all (first pass) |
 | Kiddushin | 2a–82b | all | all (first pass) |
+| Bava Kamma (`bavakamma`) | 2a–119b | all | not yet |
+| Bava Metzia (`bavametzia`) | 2a–119a | all | not yet |
+| Bava Basra (`bavabatra`) | 2a–176b | all | not yet |
+| Sanhedrin | 2a–113b | all | not yet |
+| Makkos (`makkot`) | 2a–24b | all | not yet |
+| Shevuos (`shevuot`) | 2a–49b | all | not yet |
+| Avodah Zarah (`avodahzarah`) | 2a–76b | all | not yet |
 
 Nedarim: the source has only the Gemara and Rashi laid out line for line, so the page shows those two and leaves the Ran's column empty; the Ran is in the tap panel. Nazir 33b has no Gemara on the page (it is all Tosafos).
+
+Horayos is not published: its pages are set differently in the print (Rashi on both sides and a block of Tosafos under the Gemara) and the layout does not handle that yet.
+
+Pages known to be imperfect: Bava Basra 13a and 62b (pages with a diagram: the Gemara's lines are set closer than they should be); Bava Kamma 5a, 5b, 41b and 99a, Sanhedrin 48b and Shevuos 36b (a line or two of a commentary runs into its neighbour). The marginal commentaries of the print (Rabbeinu Chananel and the like) are not included.
+
+Where the source broke a commentary line in the wrong place and that was noticed, the break was corrected from the scan of the print (`build/fixes.json`). A short line followed by an over-long one is the sign; not every such pair is a mistake (a line beside a large opening word is short in the print too), so each was checked by eye, and others remain unchecked.
 
 ## Layout of the repository
 

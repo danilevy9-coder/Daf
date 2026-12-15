@@ -1,0 +1,6 @@
+answer    | וסימניך מת
+question  | אלא לרבי
+answer    | רב אדא
+question  | א"ל רבינא
+answer    | א"ל א]
+tannaic   | דתני לוי

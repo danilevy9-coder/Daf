@@ -1,0 +1,14 @@
+story     | באורתא אמר
+statement | איתמר קדשה
+story     | הוה עובדא
+question  | ספק בן
+answer    | אמר ליה נשי
+question  | א"ל נשי
+answer    | א"ל הכי
+question  | אי כל
+answer    | אלא אימא
+tannaic   | ת"ר ראשון
+question  | מאי קאמר
+answer    | אמר אביי
+statement | וקמיפלגי בדרבי
+answer    | אביי סבר

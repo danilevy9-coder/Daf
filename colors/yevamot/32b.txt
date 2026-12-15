@@ -1,0 +1,6 @@
+answer    | אמר ר'
+question  | תינח היכא
+answer    | אלא אמר
+question  | מאי נפקא
+answer    | לקברו בין
+statement | ובפלוגתא דאיתמר

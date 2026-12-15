@@ -1,0 +1,16 @@
+proof     | שיהו חולצות
+rejection | אמר רב
+proof     | ת"ש דא"ר
+rejection | אימא ואשיאנה
+question  | והא תאבני
+answer    | לאפוקי מדרבי
+proof     | ת"ש מעשה
+rejection | ותסברא רבן
+question  | הא מדקתני
+answer    | הכיר בה
+question  | מתיב רב
+answer    | ר' עקיבא
+question  | מתיב מר
+answer    | התם הרואה
+question  | מתיב מר
+answer    | התם

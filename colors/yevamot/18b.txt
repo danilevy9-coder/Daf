@@ -1,0 +1,15 @@
+question  | שומרת יבם
+answer    | א"ל דאי
+question  | (א"ל) קשיא
+answer    | דלמא אמוראי
+statement | אמר רב
+answer    | וצריכי דאי
+tannaic   | מתני' שני
+statement | גמ' אמר
+answer    | ממאי מדקתני
+question  | בשלמא יבם
+answer    | קסבר יש
+question  | מתקיף לה
+tannaic   | מאי היא
+verse     | ומת אחד מהם יבמה
+tannaic   | מי שעליה
