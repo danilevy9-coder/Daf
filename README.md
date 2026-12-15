@@ -8,6 +8,7 @@ Built so far, one masechta at a time:
 | Masechta | Pages | Tap layer | Colours |
 |---|---|---|---|
 | Kiddushin | 2a–82b | all | all (first pass) |
+| Kesuvos (`ketubot`) | 2a–112b | all | not yet |
 | Gittin | 2a–90b | all | not yet |
 
 ## Layout of the repository
@@ -51,7 +52,8 @@ Built so far, one masechta at a time:
 
 Layout cases the print has and the code knows: a top block of four wide rows; a perek that ends in
 the first rows of a commentary; a page with Rashi alone set down one side, or down both sides of
-the Gemara; a half-width line that runs on under the Gemara.
+the Gemara; a half-width line that runs on under the Gemara; closing lines of one commentary that
+run the full width below the end of the other.
 
 ## The tap layer
 

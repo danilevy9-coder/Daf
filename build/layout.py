@@ -118,11 +118,18 @@ def layout(page):
         if rows(rcls,roff) & rows(tcls,toff) and wd['rashi'][key]+wd['tosafot'][key]>W: wd['rashi' if nr<=nt else 'tosafot'][key]-=over
     rashi_right = amud=='a'
     info={}
+    # A commentary's closing lines that run the full width of the page stand below the last row of
+    # the other commentary (and its catchword), however many rows its own column had.
+    ends={'rashi':roff+len(R)+(1 if (r['rashi']['cw'] and R) else 0),'tosafot':toff+len(T)+(1 if (r['tosafot']['cw'] and T) else 0)}
+    down={}
+    for kind,cls,off,ocls,other in (('rashi',rcls,roff,tcls,'tosafot'),('tosafot',tcls,toff,rcls,'rashi')):
+        ff=next((i for i,c in enumerate(cls) if c=='F'),None)
+        down[kind]=max(0,ends[other]-(off+ff)) if ff is not None and 'F' not in ocls and ocls else 0
     for kind,L,cls,off,right in(('rashi',R,rcls,roff,rashi_right),('tosafot',T,tcls,toff,not rashi_right)):
         info[kind]={'cls':cls,'off':off,'n':len(L),'end':off+len(L),'endc':off+len(L)+(1 if (r[kind]['cw'] and L) else 0)}
         i=0
         while i<len(L):
-            l=L[i]; x0,x1=side_x(cls[i],right,wd[kind]); y=Y0+(off+i)*P
+            l=L[i]; x0,x1=side_x(cls[i],right,wd[kind]); y=Y0+(off+i+(down[kind] if cls[i]=='F' else 0))*P
             runs=[(('bigi' if (s_=='big' and n_>0) else s_),t_) for n_,(s_,t_) in enumerate(l['runs'])]
             if runs[0][0]=='big':
                 word=runs[0][1].strip(); bw=VB.w(word)*BIGF*sS; gap=0.28*sS
@@ -144,7 +151,7 @@ def layout(page):
             i+=1
         if r[kind]['cw'] and L:
             x0,x1=side_x(cls[-1],right,wd[kind])
-            cws.append({'k':kk[kind],'x':x0+0.08*(x1-x0),'y':Y0+(off+len(L))*P,'t':r[kind]['cw']})
+            cws.append({'k':kk[kind],'x':x0+0.08*(x1-x0),'y':Y0+(off+len(L)+(down[kind] if cls[-1]=='F' else 0))*P,'t':r[kind]['cw']})
     # gemara
     L=M
     if (info['rashi']['n']==0) != (info['tosafot']['n']==0):

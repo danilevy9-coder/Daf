@@ -203,6 +203,7 @@
       s = fitList[i][1];
       s.style.wordSpacing = '';
       s.style.transform = '';
+      s.style.fontSize = '';
     }
     // the scale the page is really shown at just now (on paper it is set by the print style sheet)
     var live = page.offsetWidth ? page.getBoundingClientRect().width / page.offsetWidth : scale;
@@ -220,8 +221,15 @@
         // a long line: narrow the letters a touch (up to 4%), then tighten the word
         // spaces, and only narrow further if it still does not fit
         var take = gaps ? Math.min(tight, Math.max(0, (w * 0.96 - l.w) / (0.96 * gaps))) : 0;
-        if (take) sp.style.wordSpacing = (-take) + 'px';
-        sp.style.transform = 'scaleX(' + (l.w / (w - take * gaps)) + ')';
+        var k = l.w / (w - take * gaps);
+        if (k < 0.88) {
+          // far too long for its measure: the print set such a line (a bracketed addition to
+          // Tosafos, as a rule) in smaller type, and so do we, rather than squeeze its letters
+          sp.style.fontSize = (l.w / w * 100) + '%';
+        } else {
+          if (take) sp.style.wordSpacing = (-take) + 'px';
+          sp.style.transform = 'scaleX(' + k + ')';
+        }
       } else if (l.j && gaps) {
         sp.style.wordSpacing = ((l.w - w) / gaps) + 'px';
       }
