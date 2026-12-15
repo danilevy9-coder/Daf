@@ -1,0 +1,6 @@
+proof     | שמע אביה
+inquiry   | בעי רבא
+proof     | ת"ש דא"ר
+inquiry   | בעי רבה
+proof     | ת"ש דאמר
+inquiry   | בעי רבה

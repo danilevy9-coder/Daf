@@ -1,0 +1,5 @@
+tannaic   | נערה שלא
+statement | גמ' א"ר
+tannaic   | מתני' קונם
+tannaic   | גמ' תניא
+story     | ההוא גברא

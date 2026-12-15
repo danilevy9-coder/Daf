@@ -1,0 +1,3 @@
+answer    | ואלא דאמרה
+question  | אי הכי
+answer    | אלא דאמרה

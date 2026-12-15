@@ -1,0 +1,6 @@
+question  | תנן אמר
+answer    | שקנה לעצמו ע"י
+question  | תפשוט דבעי
+answer    | אמר רב
+proof     | תניא נמי
+question  | מאי

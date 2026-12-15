@@ -1,0 +1,6 @@
+inquiry   | כגון דאתפיס
+proof     | ת"ש אמר
+rejection | מי קתני
+proof     | ת"ש אמר
+rejection | לא הא
+proof     | ת"ש אמרו

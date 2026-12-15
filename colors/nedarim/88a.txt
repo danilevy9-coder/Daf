@@ -1,0 +1,10 @@
+answer    | אמר רבא
+verse     | ואשר יבא
+back      | כל דבר
+verse     | בבלי דעת
+back      | כל דבר
+tannaic   | מתני' המדיר
+statement | גמ' אמר
+verse     | מה שתרצי עשי לא
+statement | לא קנה
+question  | מתקיף לה

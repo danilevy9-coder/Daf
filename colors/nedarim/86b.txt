@@ -1,0 +1,5 @@
+answer    | אלא אמר
+question  | אי הכי
+answer    | תני ועוד
+tannaic   | מתני' נדרה
+question  | גמ' למימרא

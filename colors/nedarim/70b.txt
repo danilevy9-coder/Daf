@@ -1,0 +1,7 @@
+answer    | מקיש קודמי
+question  | אימא ה"מ
+answer    | אי בנדרים
+question  | בזה יפה
+answer    | תני בוגרת
+question  | מ"מ קשיא
+answer    | איבעית אימא

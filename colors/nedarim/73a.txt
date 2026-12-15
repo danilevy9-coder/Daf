@@ -1,0 +1,7 @@
+rejection | הכא נמי
+question  | לכי שמע
+answer    | הוא סבר
+inquiry   | בעי רמי
+proof     | אמר רבא
+inquiry   | איבעיא להו
+proof     | אמר רבינא

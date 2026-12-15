@@ -1,0 +1,7 @@
+answer    | ולאו ממילא
+question  | אימא אב
+answer    | א"כ ואסרה
+question  | אימא אב
+answer    | א"כ בית
+question  | אימא אם
+answer    | ומיניה ארוס

@@ -1,0 +1,7 @@
+question  | הרי זו
+answer    | אמר רב
+question  | א"ל אביי
+answer    | אלא אמר
+question  | מיתיבי האשה
+answer    | ואלא מאי
+question  | איתיביה האשה

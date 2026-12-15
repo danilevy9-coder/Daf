@@ -1,0 +1,7 @@
+tannaic   | אמר רבי
+question  | גמ' נדרי
+answer    | אמרי הלין
+question  | והא תנן
+answer    | אמרי הלין
+tannaic   | אם ארחץ
+question  | היכי קאמר

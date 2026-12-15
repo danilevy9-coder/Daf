@@ -1,0 +1,5 @@
+question  | כמאן אזלא
+answer    | אמר רבא
+question  | איתיביה רבינא
+answer    | אלא אמר
+tannaic   | מתני' ונדר

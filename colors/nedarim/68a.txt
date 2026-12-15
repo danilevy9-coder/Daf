@@ -1,0 +1,7 @@
+statement | דבי רבי
+question  | ולתנא דבי
+answer    | מוקים לאידך
+question  | ורבא האי
+answer    | מיבעי ליה
+inquiry   | איבעיא להו
+proof     | תא שמע

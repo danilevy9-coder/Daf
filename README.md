@@ -9,7 +9,7 @@ Built so far, one masechta at a time:
 |---|---|---|---|
 | Yevamos (`yevamot`) | 2a–122b | all | not yet |
 | Kesuvos (`ketubot`) | 2a–112b | all | all (first pass) |
-| Nedarim | 2a–91b | all | 2b–66b (first pass) |
+| Nedarim | 2a–91b | all | all (first pass) |
 | Nazir | 2a–66b | all | all (first pass) |
 | Sotah | 2a–49b | all | all (first pass) |
 | Gittin | 2a–90b | all | all (first pass) |

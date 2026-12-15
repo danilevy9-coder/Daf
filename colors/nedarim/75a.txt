@@ -1,0 +1,7 @@
+question  | תניא כוותיה
+answer    | דקתני בין
+question  | מאי וכשאר
+answer    | אמר רבא
+statement | אמר רב
+tannaic   | מתני' האומר
+inquiry   | גמ' איבעיא

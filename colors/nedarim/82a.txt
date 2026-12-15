@@ -1,0 +1,7 @@
+proof     | יפר חלקו
+rejection | לרבנן תבעי
+statement | אמר שמואל
+question  | תנן פירות
+answer    | הכא נמי
+question  | לא היתה
+answer    | אלא רישא

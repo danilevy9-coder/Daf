@@ -1,0 +1,5 @@
+answer    | ומתני' רבי
+statement | אמר רב
+inquiry   | ואיכא דאמרי
+answer    | א"ל מפר
+question  | איתיביה האשה

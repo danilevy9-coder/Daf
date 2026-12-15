@@ -1,0 +1,6 @@
+question  | דרבי סבר
+rejection | לא דכולי
+answer    | רבא אמר
+tannaic   | מתני' קונם
+statement | גמ' אמר
+question  | למימרא דקסבר

@@ -1,0 +1,6 @@
+question  | איתיביה רבא
+answer    | אימא לך
+tannaic   | יכולה ליהנות
+question  | ולא קתני
+answer    | אמר רב
+tannaic   | דתנן ר"א

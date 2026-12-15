@@ -1,0 +1,5 @@
+tannaic   | מתני' שומרת
+question  | גמ' בשלמא
+answer    | אמר ר'
+question  | ולר' אליעזר
+answer    | הכא במאי

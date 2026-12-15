@@ -1,0 +1,4 @@
+tannaic   | מתני' בוגרת
+statement | גמ' אמר
+tannaic   | דתנן נותנין
+question  | א"ל אביי

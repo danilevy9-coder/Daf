@@ -1,0 +1,7 @@
+question  | הרי זו
+answer    | אלא אמר
+question  | אמר ליה
+answer    | אלא אמר
+question  | וכי אמרה
+answer    | דאמרה לכי
+question  | השתא מיהת

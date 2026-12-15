@@ -1,0 +1,5 @@
+story     | אהלויי דהוו
+verse     | כי נאפו
+question  | פשיטא מהו
+answer    | מהו דתימא
+none      | הדרן עלך
