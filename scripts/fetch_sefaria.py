@@ -14,12 +14,14 @@ def get(url):
             return json.loads(urllib.request.urlopen(req,timeout=90).read())
         except Exception as e:
             print('retry',a,url,e,flush=True); time.sleep(3+3*a)
-    raise SystemExit('failed '+url)
+    raise RuntimeError('failed '+url)
 for p in pages:
     f=os.path.join(out,p+'.json.gz')
     if os.path.exists(f): continue
     ref=name.replace(' ','_')+'.'+p
-    he=get(f'https://www.sefaria.org/api/v3/texts/{ref}?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Vocalized%20Aramaic&return_format=text_only')
+    try: he=get(f'https://www.sefaria.org/api/v3/texts/{ref}?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Vocalized%20Aramaic&return_format=text_only')
+    except RuntimeError as e:
+        print(p,'SKIPPED (no text on Sefaria)',flush=True); continue
     en=get(f'https://www.sefaria.org/api/v3/texts/{ref}?version=english%7CWilliam%20Davidson%20Edition%20-%20English')
     links=[]
     for l in get(f'https://www.sefaria.org/api/links/{ref}?with_text=1'):

@@ -70,12 +70,32 @@ def parse(h,kind):
 def width(line,kind):
     S=STY['main' if kind=='main' else 'side']
     return sum(S[s][0].w(t)*S[s][1] for s,t in line['runs'])
+_TAG=re.compile(r'<span class="([^"]*)">|</span>')
+def mend(h):
+    """A heading tag left open in the source (the next heading opens before it is closed) would set
+    everything after it as a heading. If the heading's closing full stop is there, close it after
+    that; otherwise the tag is a slip and is dropped."""
+    for _ in range(40):
+        st=[]; bad=None
+        for m in _TAG.finditer(h):
+            if m.group(0)=='</span>':
+                if st: st.pop()
+            else:
+                if st and st[-1][1]=='five' and m.group(1)=='five': bad=(st[-1][0],m.start()); break
+                st.append((m,m.group(1)))
+        if not bad: return h
+        o,nxt=bad; body=h[o.end():nxt]
+        k=re.match(r'[^<]*?\.[ \t]*(\r?\n)?',body)
+        if k and len(k.group(0).split())<=9: cut=o.end()+k.end(); h=h[:cut]+'</span>'+h[cut:]
+        else: h=h[:o.start()]+h[o.end():]
+    return h
 def load(p):
     d=json.load(open(conf.raw(p))); r={}
     for k,kind in (('mainText','main'),('rashi','rashi'),('tosafot','tosafot')):
         h=d.get(k,{}).get('hebrew','') if isinstance(d.get(k),dict) else ''
         for a,b in FIXES.get(conf.M['slug'],{}).get(p,{}).get(kind,[]):
             if b not in h: h=h.replace(a,b,1)
+        h=mend(h)
         L,cw=parse(h,kind)
         for l in L: l['w']=width(l,kind)
         r[kind]={'lines':L,'cw':cw}

@@ -275,7 +275,7 @@ def gem(s):
 def there(en,p):
     """A page of the Talmud as a place on this site, if the site has it: this masechta, or another one."""
     m=conf.by_en(en.replace('_',' '))
-    if not m or not conf.built(m) or p not in conf.pages(m): return None
+    if not m or not conf.built(m) or m['slug'] in conf.HOLD or p not in conf.pages(m): return None
     return {'p':p} if m is conf.M else {'m':m['slug'],'p':p}
 def parse_ref(txt):
     """'לקמן דף מו.' -> page in this masechta; 'גיטין דף כ:' or 'שמות כא' -> Sefaria."""

@@ -46,7 +46,7 @@ def main(out,slugs):
     shas=[]
     for m in conf.SHAS:
         f=os.path.join(out,'data',m['slug'],'index.json')
-        if not os.path.exists(f): continue
+        if not os.path.exists(f) or m['slug'] in conf.HOLD: continue
         pg=json.load(open(f,encoding='utf8'))['pages']
         shas.append({'slug':m['slug'],'he':m['he'],'en':m['en'],'n':len(pg),'c':sum(1 for p in pg if p.get('c')),'s':sum(1 for p in pg if p.get('s'))})
     json.dump({'masechtos':shas},open(os.path.join(out,'data','shas.json'),'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
@@ -127,6 +127,7 @@ def write_sw(out):
             if n=='sw.js': continue
             full=os.path.join(root,n); rel=os.path.relpath(full,out).replace(os.sep,'/'); body=open(full,'rb').read()
             parts=rel.split('/')
+            if parts[0]=='data' and len(parts)>=2 and parts[1] in conf.HOLD: continue   # not published yet
             if parts[0]=='data' and len(parts)>=3 and parts[-1]!='index.json':
                 slug=parts[1]; st=sets.setdefault(slug,{'first':[],'more':[]}); st['more' if parts[2]=='study' else 'first'].append(rel)
                 h=hm.setdefault(slug,hashlib.sha256()); h.update(rel.encode()); h.update(body)

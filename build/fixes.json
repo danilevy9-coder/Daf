@@ -37,5 +37,41 @@
     ]
    ]
   }
+ },
+ "yevamot": {
+  "112b": {
+   "rashi": [
+    [
+     "<span class=\"five\">חרש. <span class=\"five\">כשם שכונס",
+     "<span class=\"five\">חרש. </span><span class=\"five\">כשם שכונס"
+    ]
+   ]
+  }
+ },
+ "sotah": {
+  "27b": {
+   "rashi": [
+    [
+     "<span class=\"five\">כשם. <span class=\"five\">כך בודקין",
+     "<span class=\"five\">כשם. </span><span class=\"five\">כך בודקין"
+    ]
+   ]
+  },
+  "43a": {
+   "rashi": [
+    [
+     "<span class=\"five\">אף הבונה בית\r\n<span class=\"five\">לבינים",
+     "<span class=\"five\">אף הבונה בית\r\n</span><span class=\"five\">לבינים"
+    ]
+   ]
+  },
+  "47a": {
+   "rashi": [
+    [
+     "<span class=\"five\">אכסניא\r\n<span class=\"five\">זו יפה",
+     "<span class=\"five\">אכסניא\r\n</span><span class=\"five\">זו יפה"
+    ]
+   ]
+  }
  }
 }

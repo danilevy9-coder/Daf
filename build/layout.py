@@ -85,12 +85,17 @@ def layout(page):
     # column opens with its own wide lines, and that is how the second one is found.
     for one,other in (('rashi','tosafot'),('tosafot','rashi')):
         L1=r[one]['lines']
-        if L1 and not r[other]['lines'] and L1[0]['w']>17.0:
+        L2=r[other]['lines']
+        if L1 and len(L2)<=3 and L1[0]['w']>17.0:
             m=next((i for i in range(5,len(L1)-1) if L1[i]['w']>17.0 and L1[i+1]['w']>17.0 and L1[i-1]['w']<=17.0),None)
             # (wide lines at the foot of a single column are not a second column: narrow lines must follow them)
             if m and sum(1 for l in L1[m+4:m+10] if l['w']<=17.0)>=3 and all(l['w']<=17.0 for l in L1[m+4:m+7]):
-                r[other]={'lines':L1[m:],'cw':r[one]['cw']}; r[one]={'lines':L1[:m],'cw':None}
-                kk[other]=kk[one]
+                # (a few lines of the other commentary, when there are any, stand at the foot of that column)
+                if L2:
+                    r[other]={'lines':[dict(l,k=kk[one]) for l in L1[m:]]+L2,'cw':r[other]['cw']}
+                else:
+                    r[other]={'lines':L1[m:],'cw':r[one]['cw']}; kk[other]=kk[one]
+                r[one]={'lines':L1[:m],'cw':None}
     out=[]; bigs=[]; cws=[]
     R=r['rashi']['lines']; T=r['tosafot']['lines']; M=r['main']['lines']
     rcls,roff=classify_side(R); tcls,toff=classify_side(T)
@@ -139,15 +144,15 @@ def layout(page):
                 drop = nxt is not None and cls[i+1]==cls[i] and nxt['runs'][0][0]!='big' and nxt['w']*sS <= (x1-x0)-bw*0.80
                 if drop and rest:
                     bx = x1-bw if True else x0
-                    bigs.append({'x':x1-bw,'y':y,'w':bw,'h':2*P,'t':word,'k':kk[kind]})
+                    bigs.append({'x':x1-bw,'y':y,'w':bw,'h':2*P,'t':word,'k':l.get('k',kk[kind])})
                     tw=(x1-x0)-bw-gap
-                    out.append(mk(kk[kind],x0,y,tw,rest,restw,cls[i]))
-                    nl=L[i+1]; out.append(mk(kk[kind],x0,y+P,tw,nl['runs'],nl['w']*sS,cls[i+1]))
+                    out.append(mk(l.get('k',kk[kind]),x0,y,tw,rest,restw,cls[i]))
+                    nl=L[i+1]; out.append(mk(nl.get('k',kk[kind]),x0,y+P,tw,nl['runs'],nl['w']*sS,cls[i+1]))
                     i+=2; continue
                 else:
                     runs=[('bigi',runs[0][1])]+rest
             nat=sum(( VB.w(t)*1.45 if s=='bigi' else STY['side'][s][0].w(t)*STY['side'][s][1]) for s,t in runs)*sS
-            out.append(mk(kk[kind],x0,y,x1-x0,runs,nat,cls[i]))
+            out.append(mk(l.get('k',kk[kind]),x0,y,x1-x0,runs,nat,cls[i]))
             i+=1
         if r[kind]['cw'] and L:
             x0,x1=side_x(cls[-1],right,wd[kind])
@@ -254,7 +259,10 @@ def _single(page,r,out,bigs,cws,info,wd,gapN,sM,rashi_right,warn,f):
     body=[it for it in out if it['k']==kind[0] and it['y']>=Y0+4*P-1 and it['w']<0.9*W]
     cw=max([it['w'] for it in body],default=A*W)
     M=r['main']['lines']; gcls,_=seg([l['w'] for l in M],C_MAIN)
-    start=4 if ci['cls'] and ci['cls'][0]=='TF' else 0
+    lacks=conf.M.get('lacks')   # a masechta whose second commentary is not in the source: its place is left empty
+    start=4 if ci['cls'] and (ci['cls'][0]=='TF' or (lacks and ci['cls'][0]=='TH')) else 0
+    wN=_q([l['w']*sM for j,l in enumerate(M) if gcls[j]=='N'],.92,(1-2*A-2*G)*W)
+    wH=min(W,_q([l['w']*sM for j,l in enumerate(M) if gcls[j]=='H'],.92,(1-A-G)*W,1))
     y=Y0+(start+0.55)*P if start else Y0
     full_from=None
     for j,c in enumerate(ci['cls']):
@@ -267,6 +275,15 @@ def _single(page,r,out,bigs,cws,info,wd,gapN,sM,rashi_right,warn,f):
             y=max(y,need); xl,xr=0,W
         else:
             xl,xr=(0,W-cw-gapN) if right else (cw+gapN,W)
+            if lacks:
+                # the Gemara keeps its own measure beside the commentary; a wider line reaches over the
+                # commentary's column once that has ended, as in the print
+                ww=wN if c=='N' else wH
+                foot=Y0+ci['endc']*P+0.1*P
+                if c!='N' and 0<foot-y<1.6*P: y=foot      # (wait for the commentary's catchword row)
+                over = c!='N' and y>=Y0+ci['endc']*P-0.2*P
+                if right: xr=W if over else W-cw-gapN; xl=max(0,xr-ww)
+                else: xl=0 if over else cw+gapN; xr=min(W,xl+ww)
             if full_from is not None and y>Y0+full_from*P-0.2*P:
                 xl,xr=0,W
         runs=l['runs']
