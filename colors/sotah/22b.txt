@@ -1,0 +1,5 @@
+question  | ועד כמה
+tannaic   | ומכות פרושין
+statement | אמרו ליה
+story     | אמר לה
+tannaic   | מתני' ר"ש

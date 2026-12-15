@@ -1,0 +1,13 @@
+question  | לאו אתה
+answer    | איידי דקתני
+question  | ומי איכא
+answer    | אלא מחוורתא
+question  | מנהני מילי
+answer    | אמר קרא
+verse     | איש כי
+question  | אי הכי
+answer    | לאסור איסר מבעי
+tannaic   | האומר לאשתו
+statement | אמר אביי
+tannaic   | והתניא הנודר
+statement | ואמר רבי

@@ -1,0 +1,6 @@
+question  | מיתיבי איזוהי
+answer    | ההוא דאמר
+tannaic   | מתני' קונם
+statement | גמ' אלמא
+question  | לימא מתני'
+answer    | אמר אביי

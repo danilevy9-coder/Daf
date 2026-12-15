@@ -1,0 +1,5 @@
+answer    | ואמר הריני
+question  | אי הכי
+answer    | אלא כגון
+question  | וב"ה סברי
+answer    | לטעמייהו דב"ש

@@ -1,0 +1,5 @@
+statement | והכא במאי
+question  | ותרתי בפסולי
+answer    | מהו דתימא
+none      | הדרן עלך
+tannaic   | אלו נאמרין

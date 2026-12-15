@@ -1,0 +1,4 @@
+story     | תפשוט דבעי
+statement | איתמר נמי
+tannaic   | מתני' הנודר
+statement | גמ' רב

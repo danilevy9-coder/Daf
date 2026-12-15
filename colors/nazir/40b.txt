@@ -1,0 +1,16 @@
+question  | אין קרבנו
+answer    | אמר ליה ההוא
+tannaic   | דתנן ואינו
+question  | מאי טעמייהו
+answer    | דתניא זקנו
+verse     | ופאת זקנם
+back      | יכול אפילו
+verse     | זקנו ומנלן
+question  | ומנלן דבתער
+tannaic   | דתניא ופאת
+verse     | ולא תשחית
+tannaic   | יכול ליקטו
+verse     | ופאת זקנם
+back      | הא כיצד
+question  | ממאי דילמא
+answer    | אמרי אי

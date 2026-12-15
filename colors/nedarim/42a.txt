@@ -1,0 +1,5 @@
+tannaic   | מתני' המודר
+statement | גמ' רב
+question  | לימא בהא
+rejection | ותיסברא מי
+tannaic   | האומר לבנו

@@ -1,0 +1,5 @@
+question  | לא אם
+answer    | מתקיף לה
+question  | לימא כתנאי
+rejection | אמרי לא
+question  | לימא הני

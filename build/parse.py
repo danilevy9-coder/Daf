@@ -32,7 +32,10 @@ def parse(h,kind):
             close,tag,c=m.group(1),m.group(2),m.group(3)
             if close:
                 if stack: stack.pop()
-            else: stack.append(c or 'div')
+            else:
+                stack.append(c or 'div')
+                # a new paragraph that opens in the middle of a source line: remembered, see unmerge()
+                if tag=='div' and kind!='main' and any(x[1].strip() for x in lines[-1]): lines[-1].append(('brk','\x00'))
             continue
         c=next((x for x in reversed(stack) if x!='div'),None)
         txt=html.unescape(tok)
@@ -67,6 +70,37 @@ def parse(h,kind):
     if out and out[-1]['lead'] and len(''.join(r[1] for r in out[-1]['runs']).split())<=2:
         cw=''.join(r[1] for r in out.pop()['runs'])
     return out,cw
+def unmerge(L,kind):
+    """In some masechtos the source runs a new paragraph of the commentary on from the end of the
+    one before, where the print starts it on a new line. Such a line is far wider than the lines
+    around it: it is cut at the paragraph boundary when both halves then fit."""
+    plain=lambda l: {'runs':[r for r in l['runs'] if r[0]!='brk']}
+    has=lambda l: any(r[0]=='brk' for r in l['runs'])
+    ws=[width(plain(l),kind) for l in L]; out=[]
+    for i,l in enumerate(L):
+        if not has(l): out.append(l); continue
+        # the lines around it show how wide a line is here; the four lines of the top block are a
+        # group of their own
+        lo,hi=(0,4) if len(out)<4 and i<4 else (max(4,i-3) if len(out)>=4 and i<4 else 4,len(L))
+        med=lambda v: sorted(v)[len(v)//2] if v else 0
+        before=[ws[j] for j in range(i-1,lo-1,-1) if not has(L[j])][:3]; after=[ws[j] for j in range(i+1,hi) if not has(L[j])][:3]
+        if len(out)>=4 and i<4: before=[]          # (earlier cuts have already filled the top block)
+        ref=max(med(before),med(after)); best=None
+        if ref and ws[i]>1.3*ref:
+            for k,r in enumerate(l['runs']):
+                if r[0]!='brk': continue
+                a_=[x for x in l['runs'][:k] if x[0]!='brk']; b_=[x for x in l['runs'][k+1:] if x[0]!='brk']
+                if not ''.join(x[1] for x in a_).strip() or not ''.join(x[1] for x in b_).strip(): continue
+                if not ''.join(x[1] for x in a_).rstrip().endswith(':'): continue      # the paragraph before must have ended
+                m=max(width({'runs':a_},kind),width({'runs':b_},kind))
+                lim=17.0 if ref<17 else 29.5 if ref<29.5 else 1.2*ref      # the widest a line of that kind is set
+                if m<=lim and (best is None or m<best[0]): best=(m,a_,b_)
+        if best:
+            _,a_,b_=best
+            a_[-1]=(a_[-1][0],a_[-1][1].rstrip()); b_[0]=(b_[0][0],b_[0][1].lstrip())
+            out.append({'runs':[x for x in a_ if x[1]],'lead':l['lead']}); out.append({'runs':[x for x in b_ if x[1]],'lead':False})
+        else: out.append({'runs':plain(l)['runs'],'lead':l['lead']})
+    return out
 def width(line,kind):
     S=STY['main' if kind=='main' else 'side']
     return sum(S[s][0].w(t)*S[s][1] for s,t in line['runs'])
@@ -97,6 +131,7 @@ def load(p):
             if b not in h: h=h.replace(a,b,1)
         h=mend(h)
         L,cw=parse(h,kind)
+        L=unmerge(L,kind)
         for l in L: l['w']=width(l,kind)
         r[kind]={'lines':L,'cw':cw}
     return r

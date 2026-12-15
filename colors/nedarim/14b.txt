@@ -1,0 +1,5 @@
+tannaic   | תניא הנודר
+question  | קתני במה
+answer    | אמר רב
+tannaic   | מתני' קונם
+statement | גמ' איתמר

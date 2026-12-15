@@ -1,0 +1,13 @@
+question  | שהרי עשה
+answer    | אלא לר'
+question  | ורבי ישמעאל ממאי
+answer    | אמר לך
+statement | אמר רב
+verse     | והבשר אשר
+proof     | ודאי טמא
+statement | ואיצטריך דרב
+tannaic   | בו ביום
+question  | ומאחר דאין
+answer    | אמר רב
+question  | איכא למיפרך
+answer    | תיתי

@@ -1,0 +1,15 @@
+statement | אלא ויקריא
+verse     | חזון ישעיהו
+back      | מלכים מדוד
+verse     | למנצח על
+statement | א"ר יוחנן
+verse     | עדות ביהוסף
+statement | יהודה שקדש
+verse     | ולא יסף עוד לדעתה וכתיב
+back      | וכתיב התם
+verse     | קול גדול
+tannaic   | אבשלום נתגאה
+verse     | וכאבשלום לא
+tannaic   | תנא אבן
+verse     | ויקרא אבשלום
+statement | [שקל ספסירא

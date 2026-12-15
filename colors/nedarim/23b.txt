@@ -1,0 +1,4 @@
+answer    | חסורי מיחסרא
+statement | רב הונא
+inquiry   | איבעיא להו
+proof     | ת"ש דתנן

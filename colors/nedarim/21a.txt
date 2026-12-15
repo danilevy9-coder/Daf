@@ -1,0 +1,7 @@
+tannaic   | שניהם רוצין
+tannaic   | גמ' ארבעה
+question  | אמר ליה
+answer    | לעולם אין
+inquiry   | אמר ליה
+proof     | אמר ליה
+rejection | אמר ליה

@@ -1,0 +1,7 @@
+answer    | קא משמע
+inquiry   | איבעיא להו
+proof     | ת"ש כיצד
+inquiry   | בעי רבה
+answer    | תיקו הדרן
+none      | הדרן עלך
+tannaic   | בית שמאי

@@ -1,0 +1,26 @@
+statement | כחנייתן עברו
+verse     | וייטב בעיני
+statement | אמר ריש
+verse     | ויחפרו לנו את הארץ וכתיב
+back      | וכתיב התם
+verse     | וחפרה הלבנה
+statement | ואלה שמותם
+verse     | נחבי בן
+back      | נחבי שהחביא
+verse     | ויקרא משה
+back      | יה יושיעך
+verse     | ועבדי כלב
+statement | ושם אחימן
+question  | [מאי נבנתה]
+verse     | ובני חם
+answer    | אלא שהיתה
+statement | ואין לך מעולה
+verse     | כגן ה'
+back      | ואין לך
+verse     | כי היו
+back      | ואפילו הכי
+question  | וחברון טרשים
+verse     | ויהי מקץ
+question  | ואמר רב
+answer    | מינה איידי
+statement | וישובו מתור

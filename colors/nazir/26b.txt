@@ -1,0 +1,3 @@
+proof     | תניא כוותיה
+statement | א"ר הונא
+question  | א"ל רב

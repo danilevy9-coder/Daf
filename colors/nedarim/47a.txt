@@ -1,0 +1,4 @@
+inquiry   | האומר לחבירו
+proof     | אמר רבא
+tannaic   | תנן התם
+inquiry   | בעי רמי

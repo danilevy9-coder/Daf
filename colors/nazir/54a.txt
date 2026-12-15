@@ -1,0 +1,7 @@
+tannaic   | דאמר מר
+question  | האי אבר
+answer    | אמר לך
+tannaic   | ומזה בשלישי
+inquiry   | איבעיא להו
+proof     | תא שמע
+tannaic   | מתני' אבל

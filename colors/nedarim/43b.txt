@@ -1,0 +1,5 @@
+question  | אבל אם
+answer    | הוא מותיב
+question  | מתיב רבא
+answer    | אלא אמר
+tannaic   | תניא המפקיר

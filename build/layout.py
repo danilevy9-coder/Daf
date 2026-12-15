@@ -24,7 +24,8 @@ def seg(ws,C):
     n=len(ws); best=None
     def cost(c,w):
         typ,mx=C[c]
-        if w>mx: return 1e6
+        # a line a little over the widest of its kind is a tight line, not the start of a wider block
+        if w>mx: return 4.0 if (c=='N' and C is C_SIDE and w<=mx*1.1) else 1e6
         return max(0,(0.75*typ-w)/typ)
     pre={c:[0] for c in C}
     for c in C:

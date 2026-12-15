@@ -1,0 +1,13 @@
+tannaic   | ב"ש אומרים
+inquiry   | בעי רמי
+proof     | אמר רבא
+rejection | א"ר זירא
+proof     | א"ל רבינא
+rejection | מידי איריא
+tannaic   | ועל מלא
+question  | וכמה שיעורו
+answer    | חזקיה אמר
+question  | תנן מלא
+answer    | אמרי מלא
+question  | אמר ליה
+answer    | תיקו

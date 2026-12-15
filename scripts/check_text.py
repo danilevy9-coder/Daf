@@ -37,9 +37,19 @@ for p in pages:
             probs.append((p,k,tag,rt[max(0,i1-2):i2+2],bt[max(0,j1-2):j2+2]))
         # line-by-line: every built line must equal a raw line, apart from removed big/catch words
         Rset=R[:]; ri=0
+        rest=None    # the second half of a source line that the build set as two lines (see parse.unmerge)
         for i,b in enumerate(B):
+            if rest is not None:
+                if b.split()==rest or (rest[-len(b.split()):]==b.split() and all(bigw[w]>0 for w in rest[:-len(b.split())])): rest=None; continue
+                rest=None
             # find raw line that ends with same last word and starts with the same first word (after removing bigs)
             ok=False
+            if k!='g':
+                for j in range(ri,min(ri+3,len(R))):
+                    rw=R[j].split(); bw=b.split()
+                    if len(bw)<len(rw) and rw[:len(bw)]==bw and rw!=bw: ok=True; rest=rw[len(bw):]; ri=j+1; break
+                    if rw==bw: break
+                if ok: continue
             for j in range(ri,min(ri+3,len(R))):
                 rw=R[j].split(); bw=b.split()
                 if rw==bw or (rw[-len(bw):]==bw and all(bigw[w]>0 for w in rw[:-len(bw)])) : ok=True; ri=j+1; break

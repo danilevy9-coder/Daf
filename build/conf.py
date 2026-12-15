@@ -46,7 +46,7 @@ SHAS=[
    (2,'a','הורו בית דין','ראשון'),(6,'b','הורה כהן משיח','שני'),(9,'b','כהן משיח','שלישי')]},
 ]
 # Masechtos being prepared: built here, but not listed on the site or saved on a reader's device.
-HOLD={'yevamot','nedarim','nazir','bavakamma','bavametzia','bavabatra','sanhedrin','makkot','shevuot','avodahzarah','horayot'}
+HOLD=set() if os.environ.get('ALL') else set(os.environ['HOLD'].split(',')) if 'HOLD' in os.environ else {'horayot'}
 M=None
 def use(slug):
     global M

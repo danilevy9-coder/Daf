@@ -1,0 +1,41 @@
+tannaic   | ככתבו ובמדינה
+tannaic   | גמ' תנו
+verse     | כה תברכו ונאמר
+back      | ונאמר להלן
+verse     | אלה יעמדו
+tannaic   | מה להלן
+verse     | כה עד
+back      | עד שיאמרו
+verse     | כה תברכו ונאמר
+back      | ונאמר להלן
+verse     | אלה יעמדו
+back      | מה להלן
+verse     | לשרתו ולברך
+back      | מה משרת
+verse     | כה תברכו ונאמר
+back      | ונאמר להלן
+verse     | וישא אהרן
+back      | מה להלן
+verse     | הוא ובניו
+back      | מקיש בניו
+verse     | כל הימים
+back      | ואיתקש ברכה
+verse     | ושמו את
+back      | שמי המיוחד
+verse     | ושמו את
+back      | ונאמר להלן
+verse     | לשום את
+tannaic   | מה להלן
+verse     | בכל המקום
+back      | בכל מקום
+verse     | אמור להם
+back      | לכולהו תניא
+verse     | אמור להם
+back      | כאדם האומר
+verse     | אמור להם
+back      | כאדם שאומר
+statement | אמר אביי
+verse     | אמור להם
+back      | לשנים ואמר
+verse     | אמור להם
+back      | אמירה

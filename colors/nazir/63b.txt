@@ -1,0 +1,4 @@
+proof     | אמר רבא
+question  | ועדיין תיבעי
+answer    | אמר לך
+tannaic   | ת"ר המוצא

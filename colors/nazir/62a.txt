@@ -1,0 +1,21 @@
+question  | יכול לא
+verse     | איש האיתמר
+back      | האיתמר א"ר
+verse     | איש כי יפליא נדר בערכך והתניא
+question  | והתניא גבי
+verse     | איש איש
+question  | לרבות את
+answer    | לאיתויי מופלא סמוך לאיש דעובד
+question  | כוכבים הניחא
+verse     | איש שפיר
+question  | שפיר אלא
+verse     | איש אפי'
+back      | אפי' תינוק
+answer    | א"ר אדא
+question  | אלא כי
+answer    | לאיתויי ידים
+question  | אלא לרבא
+answer    | אלא כי
+question  | הניחא לרבי
+answer    | אלא מיבעי
+verse     | איש כי

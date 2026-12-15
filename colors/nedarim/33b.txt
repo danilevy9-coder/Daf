@@ -1,0 +1,4 @@
+answer    | דברי חנן
+question  | מאי חנן
+tannaic   | דתנן מי
+statement | רבא לא

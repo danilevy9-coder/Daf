@@ -1,0 +1,7 @@
+rejection | מי דמי
+answer    | תבעי אמר
+statement | אמר רב
+story     | ההוא דאתא
+tannaic   | תניא ר'
+none      | (סימן אסי
+story     | ההוא דאתא

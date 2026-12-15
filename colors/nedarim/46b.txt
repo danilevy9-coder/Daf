@@ -1,0 +1,7 @@
+statement | מחלוקת שיש
+question  | א"ל רב
+answer    | אלא אמר
+ruling    | אמר רב הונא
+tannaic   | המודר הנאה
+statement | אמר רב
+question  | היכי דמי

@@ -1,0 +1,7 @@
+question  | היינו דאיצטריך
+answer    | אמר רב
+question  | פשיטא לא
+answer    | לא צריכא
+question  | הניחא למ"ד
+answer    | אפי' למ"ד
+story     | יתיב ר'

@@ -1,0 +1,6 @@
+inquiry   | או דילמא
+proof     | אמר רב
+rejection | אמר רבא
+proof     | אלא ת"ש
+rejection | הכא נמי
+tannaic   | מתני' הריני

@@ -1,0 +1,4 @@
+question  | תנן מקום
+answer    | אחדא קתני
+statement | איכא דמתני
+question  | תנן מקום

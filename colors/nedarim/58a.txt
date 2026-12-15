@@ -1,0 +1,5 @@
+proof     | כל דבר
+rejection | ודלמא הא
+proof     | אלא מן
+rejection | ודלמא במדוכנין
+proof     | אלא מן

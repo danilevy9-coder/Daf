@@ -1,0 +1,5 @@
+question  | א"ל רב
+answer    | א"ל רבא
+question  | א"ל אביי
+answer    | הכא במאי
+question  | אי הכי

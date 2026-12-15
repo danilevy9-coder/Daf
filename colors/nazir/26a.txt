@@ -1,0 +1,3 @@
+question  | שהפרישו מעות
+answer    | תנא נזיר
+statement | אמר רב

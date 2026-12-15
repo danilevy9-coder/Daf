@@ -1,0 +1,16 @@
+question  | מתיב רב
+verse     | זאת תהיה
+proof     | תנן הכהנים
+rejection | אמרי שאני
+verse     | לא יחשב
+rejection | מכל מקום
+statement | גופא א"ר
+question  | אלא מעתה
+answer    | אשתו שוטה היכי
+question  | אלא מעתה
+answer    | אמר רבי
+proof     | וממאי מדתנן
+question  | אלא למה
+answer    | כדי לזרזן
+proof     | תניא נמי
+tannaic   | ותורם את

@@ -1,0 +1,21 @@
+tannaic   | אזלא ודלדלה
+statement | (גמ') אמר
+tannaic   | ועל האירוס
+question  | מאי אירוס
+answer    | א"ר אלעזר
+story     | רבה בר
+question  | בפולמוס של
+answer    | אמר רבה
+tannaic   | תניא נמי
+question  | מאי חופת
+answer    | זהורית המוזהבות
+tannaic   | תניא נמי
+question  | איני והאמר
+answer    | לשון יוונית לחוד
+question  | וחכמת יוונית מי
+verse     | עיני עוללה
+back      | אלף ילדים
+answer    | שאני של
+tannaic   | דתניא מספר
+statement | אמר ליה
+none      | הדרן עלך

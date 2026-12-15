@@ -9,7 +9,7 @@
 #   com    every Rashi and Tosafos comment: its words, and the Gemara words it explains
 #   refs   references in brackets that can be followed
 #   notes  the margin: Ein Mishpat, Mesoras HaShas, Torah Or, Tosafos Ri HaZaken
-#   back   Rif, Rosh, Maharsha, Maharshal
+#   back   Ran (Nedarim, where it is printed on the page but is not in the page source), Rif, Rosh, Maharsha, Maharshal
 import json,os,re,sys,difflib,functools
 HERE=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.join(HERE,'..')
 sys.path.insert(0,HERE)
@@ -434,7 +434,7 @@ def margin(page,sef,G,gw,d):
     notes.sort(key=lambda n:(n['w'],{'ein':0,'mes':1,'tor':2,'riz':3}[n['k']]))
     return notes
 
-BACK=[('Rif','רי"ף'),('Rosh','רא"ש'),('Chidushei Halachot','מהרש"א'),('Chidushei Agadot','מהרש"א — חידושי אגדות'),('Yam shel Shelomoh','מהרש"ל — ים של שלמה')]
+BACK=[('Ran','ר"ן'),('Rif','רי"ף'),('Rosh','רא"ש'),('Chidushei Halachot','מהרש"א'),('Chidushei Agadot','מהרש"א — חידושי אגדות'),('Yam shel Shelomoh','מהרש"ל — ים של שלמה')]
 def back_of_book(sef,gw):
     first={}
     for i,x in enumerate(gw): first.setdefault(x[0],i)

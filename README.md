@@ -7,10 +7,15 @@ Built so far, one masechta at a time:
 
 | Masechta | Pages | Tap layer | Colours |
 |---|---|---|---|
-| Kiddushin | 2a–82b | all | all (first pass) |
+| Yevamos (`yevamot`) | 2a–122b | all | not yet |
 | Kesuvos (`ketubot`) | 2a–112b | all | all (first pass) |
-| Sotah | 2a–49b | all | not yet |
+| Nedarim | 2a–91b | all | 2b–66b (first pass) |
+| Nazir | 2a–66b | all | all (first pass) |
+| Sotah | 2a–49b | all | all (first pass) |
 | Gittin | 2a–90b | all | all (first pass) |
+| Kiddushin | 2a–82b | all | all (first pass) |
+
+Nedarim: the source has only the Gemara and Rashi laid out line for line, so the page shows those two and leaves the Ran's column empty; the Ran is in the tap panel. Nazir 33b has no Gemara on the page (it is all Tosafos).
 
 ## Layout of the repository
 

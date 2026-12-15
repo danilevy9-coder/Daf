@@ -1,0 +1,7 @@
+statement | לפתוח ראשון
+verse     | מנדה בלו
+statement | וא"ר יהודה
+story     | רב אשי
+answer    | רוב עצים
+tannaic   | מתני' עד
+tannaic   | גמ' תניא

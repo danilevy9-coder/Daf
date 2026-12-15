@@ -1,0 +1,7 @@
+story     | ההוא גברא
+question  | אמר ליה
+answer    | זימנין אמר
+tannaic   | תנן אמרו
+question  | כל לאיתויי
+answer    | לא לאתויי
+none      | הדרן עלך

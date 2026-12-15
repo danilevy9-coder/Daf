@@ -1,0 +1,6 @@
+statement | ורבא אמר
+verse     | פלוני ופלוני
+back      | כולם מותרין
+verse     | כולכם אסורין
+statement | ב"ש סברי
+question  | איתיביה רב

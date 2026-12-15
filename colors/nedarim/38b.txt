@@ -1,0 +1,12 @@
+tannaic   | נפשה וגופה
+question  | גמ' אמר
+answer    | לעולם בשנכסי
+proof     | תניא נמי
+statement | אמר רבי
+question  | מאי ניהו
+answer    | הכא תרגימו
+tannaic   | ולא יזון
+question  | מאי טעמא
+tannaic   | עבדיו ושפחותיו
+tannaic   | מתני' המודר
+tannaic   | גמ'

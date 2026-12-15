@@ -1,0 +1,15 @@
+tannaic   | משנה ראשונה
+tannaic   | גמ' שלשה
+statement | גפן עצמו
+tannaic   | דתניא רבי
+statement | איכא דאמרי
+question  | במאי קמיפלגי
+answer    | ר"א דריש
+verse     | מחרצנים ועד זג לומר
+answer    | לומר לך
+tannaic   | אמר מר
+question  | פרי עינבי
+answer    | אמר רב
+tannaic   | אמר מר
+verse     | מחרצנים ועד
+tannaic   | לומר לך

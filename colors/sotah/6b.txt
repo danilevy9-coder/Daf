@@ -1,0 +1,6 @@
+question  | האומרת טמאה
+answer    | אמר רב
+question  | מתקיף לה
+answer    | שזינתה מפירחי
+question  | מתיב רב
+answer    | עדים זוממין

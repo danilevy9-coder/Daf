@@ -1,0 +1,4 @@
+answer    | על כל
+verse     | על כל
+tannaic   | מתני' על
+tannaic   | גמ' תנו

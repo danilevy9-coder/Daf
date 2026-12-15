@@ -1,0 +1,13 @@
+answer    | וכל כך
+tannaic   | תנו רבנן
+verse     | קומו וברכו
+tannaic   | ומנין שעל
+verse     | ויברכו שם
+tannaic   | על כל ברכה וברכה
+tannaic   | מתני' ברכות
+statement | גמ' שמעת
+rejection | אמר אביי
+question  | וכ"ג עומד
+verse     | ויבא המלך
+answer    | כדאמר רב
+question  | א] מיתיבי

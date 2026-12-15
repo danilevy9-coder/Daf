@@ -1,0 +1,4 @@
+answer    | ואי כתב
+question  | ור"א דאתי
+answer    | יליף מגדילים
+tannaic   | דתניא לא

@@ -1,0 +1,9 @@
+tannaic   | תניא חולין
+question  | רישא מני
+answer    | ואמר רבי
+question  | האי תנא
+answer    | סבר לה כותיה
+statement | רב אשי
+tannaic   | טהור וטמא
+inquiry   | בעי רמי
+proof     | אמר רבא

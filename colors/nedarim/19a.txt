@@ -1,0 +1,7 @@
+answer    | כל שכן
+question  | אמר ליה
+answer    | אמר ליה
+question  | אלא אי
+answer    | אלא הא
+tannaic   | דתניא הריני
+question  | ורמי דרבי

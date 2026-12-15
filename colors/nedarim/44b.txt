@@ -1,0 +1,4 @@
+question  | ודלמא אתי
+answer    | דאמרי' ליה
+question  | מיתיבי המפקיר
+answer    | אמר לך

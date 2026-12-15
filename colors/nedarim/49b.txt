@@ -1,0 +1,4 @@
+statement | כמאן מצלינן
+tannaic   | ומותר בעבה
+statement | מתני' דלא
+story     | רבא אכליה

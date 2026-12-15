@@ -1,0 +1,14 @@
+answer    | י קא"ר
+question  | והא קתני
+answer    | תני נדב
+question  | מאי שנא
+answer    | כהלל הזקן
+tannaic   | דתניא אמרו
+question  | הניחא נדבה
+answer    | סבר לה
+tannaic   | דתניא אמר
+verse     | איש כי
+question  | מתקיף לה
+answer    | א"ל ר'
+question  | אי הכי
+answer    | נזיר טהור לא

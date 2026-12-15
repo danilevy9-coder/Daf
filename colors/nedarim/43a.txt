@@ -1,0 +1,7 @@
+question  | גמ' בשלמא
+answer    | א"ר יוסי
+tannaic   | מתני' אמר
+statement | גמ' אמר
+question  | מ"ט דר'
+answer    | קסבר הפקר
+question  | מתיב ר'

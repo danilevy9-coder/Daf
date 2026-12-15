@@ -1,0 +1,7 @@
+proof     | והא נותר
+rejection | אמר ליה
+proof     | אמר ליה
+rejection | לא מיבעיא
+question  | מיתיבי איזהו
+answer    | דשמואל הכי
+proof     | אמר רבינא

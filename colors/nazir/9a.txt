@@ -1,0 +1,5 @@
+tannaic   | הריני נזיר
+question  | גמ' הריני
+answer    | ב"ש סברי
+question  | ובית שמאי
+answer    | אלא ב"ש

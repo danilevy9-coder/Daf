@@ -1,0 +1,15 @@
+statement | ושטיח בחוסר
+tannaic   | תנא בלא
+statement | אמר אביי
+story     | רב יוסף חלש
+statement | וא"ר אלכסנדרי
+verse     | והיה כל
+statement | רב אמר
+verse     | למשפטיך עמדו
+story     | רבה בר
+statement | אמר שמואל
+question  | לאפוקי מאי
+answer    | לאפוקי הא
+question  | בשלמא חולי
+answer    | משום דרב
+statement | אמר רבא

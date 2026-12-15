@@ -1,0 +1,12 @@
+tannaic   | ואינו חייב
+verse     | וענבים לחים
+back      | מה אכילה
+answer    | לאיתויי חמרא
+statement | אמר אביי
+question  | מתיב רב
+answer    | תנא ושייר
+question  | מאי שייר
+answer    | שייר לא
+question  | אי משום
+answer    | אלא אמר
+question  | והא

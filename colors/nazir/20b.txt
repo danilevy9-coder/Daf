@@ -1,0 +1,6 @@
+question  | הא למה
+answer    | השתא יש
+statement | אמרי במערבא
+none      | הדרן עלך
+tannaic   | מי שאמר הריני
+story     | גמ' יתיב

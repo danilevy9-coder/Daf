@@ -1,0 +1,5 @@
+statement | זעירי אמר
+question  | כמאן כר'
+answer    | אין הכי
+statement | יתיב רב
+question  | איתיביה אביי

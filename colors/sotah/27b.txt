@@ -1,0 +1,6 @@
+answer    | והעמיד הכהן
+verse     | ואמרה האשה
+back      | כך הוא
+none      | הדרן עלך
+tannaic   | כשם שהמים
+question  | גמ' אותו

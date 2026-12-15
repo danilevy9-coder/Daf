@@ -1,0 +1,7 @@
+question  | מה ימי
+tannaic   | מתני' אמר
+question  | גמ' ורבי
+tannaic   | דתניא אמר
+answer    | הוי משום
+statement | אמרו שמע
+tannaic   | מתני' אר"ע

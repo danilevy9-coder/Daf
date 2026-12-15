@@ -1,0 +1,6 @@
+tannaic   | לאחר הפסח
+inquiry   | גמ' האומר
+question  | מאן נינהו
+answer    | דא"ר אבהו
+rejection | דלמא לחומרא
+proof     | אלא מן

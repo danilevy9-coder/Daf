@@ -1,0 +1,4 @@
+question  | והתניא עד
+answer    | הא דפשיטא
+tannaic   | מתני' ר'
+none      | הדרן עלך

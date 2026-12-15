@@ -1,0 +1,5 @@
+question  | אין נדר
+answer    | אמר לך
+question  | והאמר רבה
+answer    | רב הונא
+question  | מיתיבי מי

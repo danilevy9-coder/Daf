@@ -1,0 +1,6 @@
+inquiry   | כסיפא ליה
+answer    | תיבעי מתני'
+tannaic   | מתני' הריני
+inquiry   | גמ' בעי
+question  | ותיבעי ליה
+answer    | חדא מגו

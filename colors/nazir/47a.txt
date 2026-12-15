@@ -1,0 +1,7 @@
+tannaic   | מתני' מי
+question  | גמ' קתני
+answer    | אמר רב
+proof     | הכי נמי
+none      | הדרן עלך
+tannaic   | כהן גדול
+statement | גמ' בשלמא

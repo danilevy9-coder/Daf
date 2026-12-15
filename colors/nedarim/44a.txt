@@ -1,0 +1,7 @@
+tannaic   | אמר תהא
+question  | רישא רבנן
+answer    | אמר עולא
+question  | אי הכי
+answer    | שאני שנה
+question  | אי הכי
+answer    | אמר רבה

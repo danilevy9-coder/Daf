@@ -1,0 +1,15 @@
+answer    | מטבול יום
+question  | מה לטבול
+answer    | כלי חרש
+question  | מה לכלי
+answer    | טבול יום
+question  | ודור אחר
+answer    | ורבן יוחנן
+tannaic   | תניא אמר
+question  | שלישי לקודש מן התורה מנלן
+verse     | והבשר אשר
+answer    | מי לא
+statement | אמר ר'
+tannaic   | דתניא אבא
+question  | מתקיף לה
+answer    | אי סלקא

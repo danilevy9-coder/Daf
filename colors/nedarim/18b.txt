@@ -1,0 +1,5 @@
+tannaic   | מתני' סתם
+question  | גמ' והתנן
+answer    | אמר ר'
+tannaic   | דתניא המקדיש
+answer    | מאן דאמר

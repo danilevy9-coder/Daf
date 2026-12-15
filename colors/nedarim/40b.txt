@@ -1,0 +1,3 @@
+statement | אלא פרת
+verse     | ואתה בן
+back      | זו נר

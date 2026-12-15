@@ -1,0 +1,5 @@
+statement | צא וקדש
+question  | איתיביה ר"ל
+answer    | אמר ליה
+statement | אמר רבא
+question  | תנן הריני

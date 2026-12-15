@@ -1,0 +1,4 @@
+tannaic   | גמ' תנא
+answer    | אמרת תגלחת
+question  | והא בעי
+answer    | רבי שמעון

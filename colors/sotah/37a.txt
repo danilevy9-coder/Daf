@@ -1,0 +1,17 @@
+tannaic   | שבטו של
+verse     | שם בנימין
+back      | והיו שרי
+verse     | שרי יהודה רגמתם
+tannaic   | לפיכך זכה
+verse     | ובין כתפיו
+tannaic   | אמר לו
+verse     | היתה יהודה
+tannaic   | מה טעם
+answer    | מאי על
+verse     | על בסמוך אתה
+back      | בסמוך אתה
+verse     | על בסמוך
+back      | בסמוך או
+verse     | על בסמוך
+back      | בסמוך הפכו
+tannaic   | הפכו פניהם

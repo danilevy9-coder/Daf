@@ -1,0 +1,7 @@
+proof     | קונם שאיני
+rejection | לעולם רבי
+proof     | ת"ש האומר
+rejection | לא לעולם
+proof     | אמר ליה
+rejection | לעולם ר"א
+proof     | ת"ש יתר

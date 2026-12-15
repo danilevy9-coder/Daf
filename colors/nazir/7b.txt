@@ -1,0 +1,4 @@
+answer    | ואי תנא
+tannaic   | מתני' הריני
+statement | גמ' אמר
+tannaic   | דתנן לא

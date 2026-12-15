@@ -1,0 +1,5 @@
+answer    | וב"ה סברי
+statement | מעוברת חבירו
+verse     | ונקתה ונזרעה
+statement | מי שדרכה
+question  | מיתיבי המקנא

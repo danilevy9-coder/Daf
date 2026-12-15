@@ -1,0 +1,6 @@
+tannaic   | האומרת טמאה
+tannaic   | גמ' ת"ר
+question  | איקרי כאן
+answer    | אמר יהודה
+question  | הניחא לר"א
+answer    | דעבדי להו

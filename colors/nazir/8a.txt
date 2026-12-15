@@ -1,0 +1,6 @@
+tannaic   | מתני' הריני
+question  | גמ' רואין
+answer    | אמר חזקיה
+tannaic   | דתניא הריני
+answer    | רבי יוחנן
+question  | אמאי לא

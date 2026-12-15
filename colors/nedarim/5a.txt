@@ -1,0 +1,7 @@
+answer    | אבל אמר
+question  | תנן הריני
+answer    | אלא הכי
+question  | והא מתניתין
+answer    | אלא מעיקרא
+question  | אי הכי
+answer    | אלא הכי

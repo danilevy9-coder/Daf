@@ -1,0 +1,15 @@
+tannaic   | ת"ר והשקה
+verse     | והשקה שאם
+back      | שאם נמחקה
+verse     | ואחר ישקה
+back      | מה ת"ל
+verse     | והשקה אלא
+tannaic   | אלא לאחר
+question  | עד שלא נמחקה
+answer    | אמר רב
+question  | עד שלא
+answer    | תלתא קראי
+question  | וסבר ר"ע
+answer    | אלא עד
+question  | וליטעמיך תיקשי
+answer    | לא קשיא

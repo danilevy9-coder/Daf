@@ -1,0 +1,3 @@
+statement | אמר רבא
+inquiry   | בעא מיניה
+answer    | א"ל פשיטא

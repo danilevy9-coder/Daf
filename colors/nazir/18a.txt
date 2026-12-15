@@ -1,0 +1,14 @@
+rejection | דאי ס"ד
+answer    | לא תגלחת
+proof     | ת"ש וטמא
+verse     | וטמא ראש נזרו במי
+back      | במי שהיה
+question  | מאן תנא
+answer    | א"ר חסדא
+question  | מאי רבי
+tannaic   | ר' יוסי בר'
+statement | אמר רב
+question  | מאי טעמא
+answer    | אמר קרא
+verse     | וכפר עליו
+back      | והדר וקדש

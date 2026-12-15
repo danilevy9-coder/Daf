@@ -1,0 +1,7 @@
+tannaic   | תלמוד לומר
+verse     | להרע או
+tannaic   | מה הטבה
+answer    | חד קרא
+tannaic   | מתני' יש
+statement | גמ' אמר
+question  | ולרב הונא

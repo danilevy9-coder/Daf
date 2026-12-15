@@ -1,0 +1,7 @@
+tannaic   | אם אבדו
+answer    | אלא גבי
+question  | ולמאן דאמר
+answer    | קסבר בנות
+question  | ולמ"ד שכר
+answer    | קסבר (שכר)
+statement | דא"ר איקא

@@ -1,0 +1,14 @@
+question  | בשלמא לדידי
+answer    | אמר ליה
+question  | אמר ליה
+answer    | בתר דשני
+tannaic   | לכדתניא משרת
+question  | אמר ליה
+answer    | אלא רבי
+tannaic   | דתניא רבי
+question  | אמר ליה
+answer    | יליף מבשר
+question  | מאי חידושיה
+answer    | אלא דאי
+question  | ורבי עקיבא
+answer    | אלא

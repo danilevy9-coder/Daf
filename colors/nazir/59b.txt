@@ -1,0 +1,5 @@
+tannaic   | מתני' מת
+question  | גמ' ולייתי
+answer    | אמר רב
+statement | אמר רב
+tannaic   | מתני' נזיר

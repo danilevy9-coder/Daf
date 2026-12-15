@@ -1,0 +1,3 @@
+inquiry   | את"ל נזירות
+answer    | פשוט מינייהו
+statement | נטמא בימי

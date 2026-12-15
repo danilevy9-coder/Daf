@@ -6,7 +6,7 @@
 import gzip,json,os,sys,time,urllib.request
 name=sys.argv[1]; out=sys.argv[2]; pages=sys.argv[3:]
 os.makedirs(out,exist_ok=True)
-KEEP={'Rashi','Tosafot','Rif','Rosh','Chidushei Halachot','Chidushei Agadot','Yam shel Shelomoh','Tosafot Ri HaZaken'}
+KEEP={'Rashi','Tosafot','Ran','Rif','Rosh','Chidushei Halachot','Chidushei Agadot','Yam shel Shelomoh','Tosafot Ri HaZaken'}
 def get(url):
     for a in range(4):
         try:
