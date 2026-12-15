@@ -29,8 +29,8 @@ Categories are defined in `build/colors.py` (and their colours in `public/style.
 
 ## Checks
 
-- `python3 -I scripts/check_colors.py 9a 9b …` — every segment is found.
-- `python3 -I scripts/lint_colors.py head|markers|long|kw` — text left uncoloured at the top of a page,
+- `python3 -I scripts/check_colors.py <masechta> 9a 9b …` — every segment is found.
+- `python3 -I scripts/lint_colors.py <masechta> head|markers|long|kw` — text left uncoloured at the top of a page,
   a מתני' / גמ' that does not start a segment, runs that are suspiciously long, and
   telltale words (מיתיבי, ת"ר, איבעיא להו …) sitting inside the wrong colour.
 - `python3 -I scripts/check_text.py` — compares every line of every built page with the source text.

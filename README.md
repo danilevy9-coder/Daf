@@ -1,60 +1,85 @@
-# Kiddushin — Vilna page as live text
+# Daf — the Vilna page as live text
 
-Static site. Each amud of Masechta Kiddushin is drawn in the Vilna page shape
-with the printed line breaks: every line of Gemara, Rashi and Tosafos starts
-and ends on the same word as the print.
+Static site. Each amud is drawn in the Vilna page shape with the printed line breaks: every line
+of Gemara, Rashi and Tosafos starts and ends on the same word as the print.
 
-Built: the whole masechta, 2a–82b.
+Built so far, one masechta at a time:
 
-## Layout
+| Masechta | Pages | Tap layer | Colours |
+|---|---|---|---|
+| Kiddushin | 2a–82b | all | all (first pass) |
+| Gittin | 2a–90b | all | not yet |
+
+## Layout of the repository
 
 - `public/` — the site Vercel serves (no build step).
-  - `data/<page>.json` — one file per amud: every line with its position, width and text.
-  - `app.js` — draws a page and stretches each line to its width.
+  - `data/shas.json` — the masechtos the site has.
+  - `data/<masechta>/index.json` — its pages and type sizes.
+  - `data/<masechta>/<page>.json` — one file per amud: every line with its position, width and text.
+  - `data/<masechta>/study/<page>.json` — what a tap on a word opens (see below).
+  - `app.js` — draws a page and stretches each line to its width. Addresses are `#gittin/12a`;
+    an old address such as `#12a` still opens Kiddushin.
 - `build/` — Python scripts that make the data files.
+  - `conf.py` lists the masechtos (name, first and last page, where each perek ends).
   - `parse.py` reads the raw page text and measures line widths with the fonts.
   - `layout.py` sorts lines into narrow / half / full width and places them.
-  - `make.py <out> <first daf> <last daf>` writes `data/`.
-- `raw/` — the source text per amud as fetched (`scripts/fetch.py`).
-- `scripts/fetch_scans.sh` downloads the Romm Vilna page images Sefaria publishes, for checking the layout by eye (not committed).
+  - `make.py <out> [masechta ...]` writes `data/` and the service worker. With no masechta it builds all.
+    `NOSTUDY=1` builds the pages alone.
+  - `fixes.json` holds corrections to slips in the source text or its markup, by masechta.
+- `raw/<masechta>/` — the source text per amud as fetched.
+- `colors/<masechta>/` — the colour coding (see `colors/README.md`).
+- `sefaria/<masechta>/` — the study data per amud; `sefaria/lexicon.json` is shared.
 
-To add more dapim: `python3 build/make.py public 2 82` (needs `fonttools`).
+## Adding a masechta
 
-## Colour coding
+1. Add it to `SHAS` in `build/conf.py` (in the order of the Shas), with the amud on which each perek ends.
+2. `python3 -I scripts/fetch.py <masechta>` — the page text.
+3. `NOSTUDY=1 python3 -I build/make.py public <masechta>` — the pages. Read every `WARN` line:
+   - `overlaps` or `gemara compress`: the layout misread the page; look at it beside the print
+     (`scripts/fetch_scans.sh` downloads the Romm Vilna page images Sefaria publishes).
+   - `nearly all set as headings`: an unclosed tag in the source; mend it in `fixes.json`.
+4. `python3 -I scripts/check_text.py <masechta>` — must say `PROBLEMS 0`: every built line equals a source line.
+5. The tap layer:
 
-`colors/<page>.txt` marks each passage of the Gemara as a question, answer, tannaic source and so on. See `colors/README.md`. Done for perek 1, 2a–41a (first pass, needs review).
+       python3 -I scripts/fetch_sefaria.py <Sefaria name> sefaria/<masechta> 2a 2b 3a …   # about an hour
+       python3 -I scripts/fetch_lexicon.py <masechta>                                      # Jastrow, about 15 minutes
+       python3 -I build/make.py public <masechta>
 
-## Offline
+   `python3 -I build/study.py <out> <masechta> [pages]` prints, page by page, how the words and the
+   comments matched.
+6. Colours are written by hand, a file per amud.
 
-`build/make.py` also writes `public/sw.js`, a service worker that keeps every file on the device, so the site opens without a connection once it has been visited (on iPhone: Safari, Share, Add to Home Screen).
+Layout cases the print has and the code knows: a top block of four wide rows; a perek that ends in
+the first rows of a commentary; a page with Rashi alone set down one side, or down both sides of
+the Gemara; a half-width line that runs on under the Gemara.
 
-`build/fixes.json` holds corrections to typos found in the source text.
+## The tap layer
 
-## Sources
+A study file holds, for its page: every Gemara word matched to Sefaria's vocalised text (nikud,
+punctuation, abbreviations spelled out), the passages with their English, each Rashi and Tosafos
+comment tied to the Gemara words it explains, references that can be followed (to another page of
+the site where it has the masechta, otherwise to Sefaria), the margin notes (Ein Mishpat, Mesoras
+HaShas, Torah Or, Tosafos Ri HaZaken) and Rif, Rosh, Maharsha and Maharshal.
 
-Text with line breaks: HebrewBooks.org via the talmud.dev feed (their terms apply).
-Fonts: Mekorot Vilna (GPL v2), Mekorot Rashi (LPPL). See `public/credits.html`.
-
-## Study layer (the whole masechta)
-
-Pages listed in `build/study_pages.txt` get a study file, `public/data/study/<page>.json`, built by
-`build/study.py` from Sefaria data kept in `sefaria/`:
-
-    python3 -I scripts/fetch_sefaria.py sefaria 2a 2b 3a …                # every page; saved as sefaria/<page>.json.gz
-    python3 -I scripts/fetch_lexicon.py 2a 2b 3a …                       # Jastrow; about half an hour for the masechta
-    python3 -I build/make.py public 2 82                                  # builds everything, study files included
-
-It holds, for each page: every Gemara word matched to Sefaria's vocalised text (nikud, punctuation,
-abbreviations spelled out), the passages with their English, each Rashi and Tosafos comment tied to
-the Gemara words it explains, references that can be followed, the margin notes (Ein Mishpat,
-Mesoras HaShas, Torah Or, Tosafos Ri HaZaken) and Rif, Rosh, Maharsha and Maharshal.
 `build/abbr.py` spells out the abbreviations of Rashi and Tosafos: a list, plus rules for prefixes
 (ו ד ב ל כ ש מ ה), numbers, references (פ"ה מ"א inside brackets is a perek and a mishnah) and
 Tosafos (ר"י, פ"ה). A word meaning from Jastrow is shown only where the English of that same
 passage uses the word, since Jastrow lists every sense a spelling can have.
-Offline: the service worker saves the pages first and the study files after, one by one.
-To add a daf: fetch it and its neighbours, add it to `study_pages.txt`, rebuild, and read the report
-that `python3 -I build/study.py public <page>` prints for comments it could not place.
 
-The reader also has search over the whole masechta, a bookmark, night mode, printing one daf to a
-sheet, and a form for reporting a mistake. None of these needs the study layer.
+## Offline
+
+`build/make.py` writes `public/sw.js`. The reader itself is saved when the site is first opened.
+Each masechta is saved when it is first opened, pages first and then the study files, into a cache
+named by its contents, so a new version of the site does not fetch again a masechta that has not
+changed. On iPhone: Safari, Share, Add to Home Screen.
+
+## The reader
+
+Search over the open masechta, a bookmark, night mode, printing one daf to a sheet, and a form for
+reporting a mistake. None of these needs the tap layer.
+
+## Sources
+
+Text with line breaks: HebrewBooks.org via the talmud.dev feed (their terms apply).
+Fonts: Mekorot Vilna (GPL v2), Mekorot Rashi (LPPL). Study data: Sefaria; the vocalised text and
+the English are the William Davidson Talmud (Koren Steinsaltz), CC BY-NC. See `public/credits.html`.

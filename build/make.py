@@ -1,87 +1,118 @@
 import sys,json,os
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+import conf
 import layout as LY
 import colors as CL
-HEB={1:'א',2:'ב',3:'ג',4:'ד',5:'ה',6:'ו',7:'ז',8:'ח',9:'ט',10:'י',20:'כ',30:'ל',40:'מ',50:'נ',60:'ס',70:'ע',80:'פ'}
 def heb(n):
-    if n==15: return 'טו'
-    if n==16: return 'טז'
-    t=(n//10)*10; u=n%10
-    return (HEB[t] if t else '')+(HEB[u] if u else '')
-PEREK=[(2,'a','האשה נקנית','ראשון'),(41,'a','האיש מקדש','שני'),(58,'b','האומר','שלישי'),(69,'a','עשרה יוחסין','רביעי')]
-def perek(d,s):
-    cur=PEREK[0]
-    for p in PEREK:
-        if (d,s)>(p[0],p[1]): cur=p
-    return cur
-def main(out,first,last):
-    allp=[f"{d}{s}" for d in range(2,83) for s in "ab"]
-    ss,sm=LY.setsizes(allp)
-    pages=[f"{d}{s}" for d in range(first,last+1) for s in "ab"]
+    """A daf number in letters: 15 is טו, 121 is קכא."""
+    out=''
+    for v,c in ((400,'ת'),(300,'ש'),(200,'ר'),(100,'ק')):
+        while n>=v: out+=c; n-=v
+    if n==15: return out+'טו'
+    if n==16: return out+'טז'
+    return out+('','י','כ','ל','מ','נ','ס','ע','פ','צ')[n//10]+('','א','ב','ג','ד','ה','ו','ז','ח','ט')[n%10]
+def build_one(out,slug):
+    m=conf.use(slug); pages=conf.pages()
+    ss,sm=LY.setsizes(pages)
+    os.makedirs(conf.data(out),exist_ok=True)
     idx=[]
     for p in pages:
-        L=LY.layout(p); d=int(p[:-1]); s=p[-1]; pk=perek(d,s)
-        cfile=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','colors',p+'.txt')
+        L=LY.layout(p); d=int(p[:-1]); s=p[-1]; pk=conf.perek(p)
+        cfile=conf.colors(p)
         cats=CL.apply(L['lines'],cfile) if os.path.exists(cfile) else []
         doc={'page':p,'daf':heb(d),'amud':s,'perek':pk[2],'perekNum':pk[3],'h':L['h'],'f':L['f'],'lines':L['lines'],'bigs':L['bigs'],'cws':L['cws']}
         if cats: doc['cats']=cats
         if L.get('box'): doc['box']=L['box']
-        json.dump(doc,open(os.path.join(out,'data',p+'.json'),'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
+        json.dump(doc,open(conf.data(out,p+'.json'),'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
         idx.append({'page':p,'daf':heb(d),'amud':s,**({'c':1} if cats else {})})
-        if L['warn']: print('WARN',p,L['warn'])
-    sf=os.path.join(os.path.dirname(os.path.abspath(__file__)),'study_pages.txt')
-    sp=[p for p in (open(sf).read().split() if os.path.exists(sf) else []) if p in pages]
+        if L['warn']: print('WARN',slug,p,L['warn'])
+        for k in 'rt':        # an unclosed tag in the source makes a whole commentary read as headings
+            rb=sum(len(r[1]) for l in L['lines'] if l['k']==k for r in l['r'] if r[0]=='rb'); n=sum(len(r[1]) for l in L['lines'] if l['k']==k for r in l['r'])
+            if n and rb>0.4*n: print('WARN',slug,p,k,'is nearly all set as headings: look at the source markup')
+    sp=[p for p in pages if os.path.exists(conf.sef(p))]     # these pages carry the study layer (build/study.py)
     for e in idx:
-        if e['page'] in sp: e['s']=1          # these pages carry the study layer (build/study.py)
-    meta={'masechta':'קידושין','pages':idx,'cats':{k:{'he':v[0],'en':v[1]} for k,v in CL.CATS.items()},'geom':{'W':LY.W,'MX':LY.MX,'P':LY.P,'GP':LY.GP,'sSide':round(ss,3),'sMain':round(sm,3),'bigF':LY.BIGF,'spSide':0.172,'spMain':0.25}}
-    json.dump(meta,open(os.path.join(out,'data','index.json'),'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
-    print('wrote',len(pages),'pages; sizes',ss,sm)
-    if sp:
+        if e['page'] in sp: e['s']=1
+    meta={'slug':slug,'masechta':m['he'],'en':m['en'],'pages':idx,'cats':{k:{'he':v[0],'en':v[1]} for k,v in CL.CATS.items()},'geom':{'W':LY.W,'MX':LY.MX,'P':LY.P,'GP':LY.GP,'sSide':round(ss,3),'sMain':round(sm,3),'bigF':LY.BIGF,'spSide':0.172,'spMain':0.25}}
+    json.dump(meta,open(conf.data(out,'index.json'),'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
+    print(slug,': wrote',len(pages),'pages; sizes',ss,sm)
+    if sp and not os.environ.get('NOSTUDY'):          # NOSTUDY=1 builds the pages alone
         import study
         for p in sp: study.build(out,p,report=False)
-        print('study layer:',' '.join(sp))
+        print(slug,': study layer on',len(sp),'pages')
+def main(out,slugs):
+    for m in conf.SHAS:
+        if conf.built(m) and (not slugs or m['slug'] in slugs): build_one(out,m['slug'])
+    # the list of masechtos the site has, in the order of the Shas
+    shas=[]
+    for m in conf.SHAS:
+        f=os.path.join(out,'data',m['slug'],'index.json')
+        if not os.path.exists(f): continue
+        pg=json.load(open(f,encoding='utf8'))['pages']
+        shas.append({'slug':m['slug'],'he':m['he'],'en':m['en'],'n':len(pg),'c':sum(1 for p in pg if p.get('c')),'s':sum(1 for p in pg if p.get('s'))})
+    json.dump({'masechtos':shas},open(os.path.join(out,'data','shas.json'),'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
     write_sw(out)
-SW='''/* Generated by build/make.py. Keeps a copy of the whole site on the device. */
-const VERSION = '__VERSION__';
-const FILES = __FILES__;     // the pages themselves: all of these, or the new version is not taken up
-const MORE = __MORE__;       // what a tap on a word opens: fetched after, one by one, so a weak signal cannot spoil the rest
+SW='''/* Generated by build/make.py. Keeps the site on the device.
+   The reader itself (pages of code, fonts, the lists) is one cache, saved when the site is first opened.
+   Each masechta is a cache of its own, saved when the reader first opens that masechta, and named by
+   its contents, so a new version of the site does not fetch again a masechta that has not changed. */
+const SHELL = '__SHELL__';
+const FILES = __FILES__;
+const SETS = __SETS__;       // masechta: { v: cache name, first: its pages, more: what a tap on a word opens }
+const KEEP = [SHELL].concat(Object.keys(SETS).map((k) => SETS[k].v));
 self.addEventListener('install', (e) => {
   // fetch every file afresh, never from the browser's own cache
-  e.waitUntil(caches.open(VERSION).then((c) => c.addAll(FILES.map((u) => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(SHELL).then((c) => c.addAll(FILES.map((u) => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', (e) => {
   e.waitUntil(caches.keys().then((ks) => {
-    const old = ks.filter((k) => k !== VERSION);
+    const old = ks.filter((k) => KEEP.indexOf(k) < 0);
+    // an earlier reader was on this device if any cache but a masechta's own is being retired
+    const hadShell = old.some((k) => !/^daf-m-/.test(k));
     return Promise.all(old.map((k) => caches.delete(k))).then(() => self.clients.claim()).then(() => {
-      // An earlier copy was on this device, and the page on screen was drawn from it.
-      // Load it again so the reader sees the new version now, not on the visit after next.
+      // The page on screen was drawn from the earlier copy. Load it again so the reader sees the
+      // new version now, not on the visit after next.
       // (Not waited for: the reload needs this worker to have finished starting.)
-      if (old.length) self.clients.matchAll({ type: 'window' }).then((cs) => cs.forEach((c) => { c.navigate(c.url).catch(() => {}); }));
+      if (hadShell) self.clients.matchAll({ type: 'window' }).then((cs) => cs.forEach((c) => { c.navigate(c.url).catch(() => {}); }));
     });
   }).catch(() => {}));
 });
-let filling = null;
-function fill() {
-  if (filling) return filling;
-  filling = caches.open(VERSION).then(async (c) => {
+const filling = {};
+function tell(msg) { return self.clients.matchAll({ type: 'window' }).then((cs) => cs.forEach((c) => c.postMessage(msg))).catch(() => {}); }
+function fill(slug) {
+  const set = SETS[slug];
+  if (!set) return Promise.resolve();
+  // asked again (the page was opened again): say so once more when it is all there
+  if (filling[slug]) return filling[slug].then(() => { if (filling[slug]) tell({ slug: slug, filled: true }); });
+  filling[slug] = caches.open(set.v).then(async (c) => {
     const have = new Set((await c.keys()).map((r) => new URL(r.url).pathname));
-    const todo = MORE.filter((u) => !have.has(new URL(u, self.registration.scope).pathname));
+    const want = (list) => list.filter((u) => !have.has(new URL(u, self.registration.scope).pathname));
     let failed = 0;
-    const one = async () => { for (let u = todo.pop(); u; u = todo.pop()) { try { const r = await fetch(new Request(u, { cache: 'reload' })); if (r.ok) await c.put(u, r); else failed++; } catch (x) { failed++; } } };
-    await Promise.all([one(), one(), one(), one()]);
-    if (failed) filling = null;          // try again on the next visit
-  }).catch(() => { filling = null; });
-  return filling;
+    const run = async (todo) => {
+      const one = async () => { for (let u = todo.pop(); u; u = todo.pop()) { try { const r = await fetch(new Request(u, { cache: 'reload' })); if (r.ok) await c.put(u, r); else failed++; } catch (x) { failed++; } } };
+      await Promise.all([one(), one(), one(), one()]);
+    };
+    const a = want(set.first), b = want(set.more);
+    if (a.length + b.length) tell({ slug: slug, left: a.length + b.length });
+    await run(a);                        // the pages first, so the masechta opens offline as soon as may be
+    await run(b);
+    if (failed) filling[slug] = null;    // try again on the next visit
+    else tell({ slug: slug, filled: true });
+  }).catch(() => { filling[slug] = null; });
+  return filling[slug];
 }
-self.addEventListener('message', (e) => { if (e.data === 'fill') e.waitUntil(fill()); });
+self.addEventListener('message', (e) => { if (e.data && e.data.fill) e.waitUntil(fill(e.data.fill)); });
 self.addEventListener('fetch', (e) => {
-  const req = e.request;
-  if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
+  const req = e.request, url = new URL(req.url);
+  if (req.method !== 'GET' || url.origin !== location.origin) return;
   e.respondWith(
     caches.match(req, { ignoreSearch: true }).then((hit) => {
       if (hit) return hit;
       return fetch(req).then((res) => {
-        if (res.ok && res.type === 'basic') { const copy = res.clone(); caches.open(VERSION).then((c) => c.put(req, copy)).catch(() => {}); }
+        if (res.ok && res.type === 'basic') {
+          // keep what was read, in the cache of the masechta it belongs to
+          const m = /\\/data\\/([a-z-]+)\\//.exec(url.pathname), set = m && SETS[m[1]];
+          const copy = res.clone(); caches.open(set ? set.v : SHELL).then((c) => c.put(req, copy)).catch(() => {});
+        }
         return res;
       }).catch(() => (req.mode === 'navigate' ? caches.match('./') : Response.error()));
     })
@@ -90,14 +121,21 @@ self.addEventListener('fetch', (e) => {
 '''
 def write_sw(out):
     import hashlib
-    files=[]; h=hashlib.sha256()
+    shell=[]; sets={}; hs=hashlib.sha256(); hm={}
     for root,_,names in os.walk(out):
         for n in sorted(names):
             if n=='sw.js': continue
-            full=os.path.join(root,n); rel=os.path.relpath(full,out).replace(os.sep,'/')
-            files.append(rel); h.update(rel.encode()); h.update(open(full,'rb').read())
-    files=sorted(files); urls=['./']+[f for f in files if f!='index.html' and not f.startswith('data/study/')]
-    more=[f for f in files if f.startswith('data/study/')]
-    open(os.path.join(out,'sw.js'),'w',encoding='utf8').write(SW.replace('__VERSION__','daf-'+h.hexdigest()[:12]).replace('__FILES__',json.dumps(urls,ensure_ascii=False)).replace('__MORE__',json.dumps(more,ensure_ascii=False)))
-    print('service worker:',len(urls),'files, and',len(more),'fetched after')
-if __name__=='__main__': main(sys.argv[1],int(sys.argv[2]),int(sys.argv[3]))
+            full=os.path.join(root,n); rel=os.path.relpath(full,out).replace(os.sep,'/'); body=open(full,'rb').read()
+            parts=rel.split('/')
+            if parts[0]=='data' and len(parts)>=3 and parts[-1]!='index.json':
+                slug=parts[1]; st=sets.setdefault(slug,{'first':[],'more':[]}); st['more' if parts[2]=='study' else 'first'].append(rel)
+                h=hm.setdefault(slug,hashlib.sha256()); h.update(rel.encode()); h.update(body)
+            else:
+                shell.append(rel); hs.update(rel.encode()); hs.update(body)
+    for slug,st in sets.items():
+        st['first'].sort(); st['more'].sort(); st['v']='daf-m-'+slug+'-'+hm[slug].hexdigest()[:12]
+    hs.update(SW.encode())
+    urls=['./']+[f for f in sorted(shell) if f!='index.html']
+    open(os.path.join(out,'sw.js'),'w',encoding='utf8').write(SW.replace('__SHELL__','daf-'+hs.hexdigest()[:12]).replace('__FILES__',json.dumps(urls,ensure_ascii=False)).replace('__SETS__',json.dumps(sets,ensure_ascii=False,sort_keys=True)))
+    print('service worker:',len(urls),'files for the reader;',', '.join(f"{k} {len(v['first'])}+{len(v['more'])}" for k,v in sorted(sets.items())))
+if __name__=='__main__': main(sys.argv[1],sys.argv[2:])      # usage: make.py <out> [masechta ...]

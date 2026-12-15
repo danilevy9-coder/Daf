@@ -1,6 +1,7 @@
 import sys,json,re,statistics
 import os
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+import conf
 from parse import load,STY,VB,RASHI,VILNA
 W=925.0; MX=30.0; Y0=64.0; P=22.86; GP=1.133*P
 A=0.2757; G=0.0243; H=0.4897
@@ -45,6 +46,20 @@ def classify_side(lines):
         tc=['F' if full else 'H']*k
         body,c=seg(ws[k:],C_SIDE)
         return ['T'+x for x in tc]+body,0
+    if ws[0]>17.0:
+        # A perek ends in the first rows: its last comment is set wide, a short closing line and the
+        # הדרן follow, and the next perek's first comment begins in the narrow column before the
+        # Gemara has started. The wide lines and what closes them are the top block; the rest is not.
+        text=lambda l: ''.join(t for s,t in l['runs']).strip()
+        k=min(4,n); tc=[]
+        for i in range(k):
+            t=text(lines[i])
+            top = ws[i]>17.0 or t.startswith('הדרן עלך') or (i>0 and tc[i-1]=='TH' and not text(lines[i-1]).endswith(':') and not text(lines[i-1]).startswith('הדרן עלך'))
+            if tc and tc[-1]=='N': top=False
+            tc.append('TH' if top else 'N')
+        if 'N' in tc and all(w<=17.0 for w,c in zip(ws[:k],tc) if c=='N'):
+            body,c=seg(ws[k:],C_SIDE)
+            return tc+body,0
     body,c=seg(ws,C_SIDE)
     return body,4
 def _meas(lines,cls,want,size):
@@ -64,6 +79,18 @@ def side_x(c,right,wd):
     return (W-w,W) if right else (0,w)
 def layout(page):
     amud=page[-1]; r=load(page); warn=[]
+    kk={'rashi':'r','tosafot':'t'}
+    # A page with one commentary only, where the print runs it down both sides of the Gemara: first
+    # the column on its own side, then the column where the other commentary would stand. Each
+    # column opens with its own wide lines, and that is how the second one is found.
+    for one,other in (('rashi','tosafot'),('tosafot','rashi')):
+        L1=r[one]['lines']
+        if L1 and not r[other]['lines'] and L1[0]['w']>17.0:
+            m=next((i for i in range(5,len(L1)-1) if L1[i]['w']>17.0 and L1[i+1]['w']>17.0 and L1[i-1]['w']<=17.0),None)
+            # (wide lines at the foot of a single column are not a second column: narrow lines must follow them)
+            if m and sum(1 for l in L1[m+4:m+10] if l['w']<=17.0)>=3 and all(l['w']<=17.0 for l in L1[m+4:m+7]):
+                r[other]={'lines':L1[m:],'cw':r[one]['cw']}; r[one]={'lines':L1[:m],'cw':None}
+                kk[other]=kk[one]
     out=[]; bigs=[]; cws=[]
     R=r['rashi']['lines']; T=r['tosafot']['lines']; M=r['main']['lines']
     rcls,roff=classify_side(R); tcls,toff=classify_side(T)
@@ -82,6 +109,13 @@ def layout(page):
         return (max(0.35*W,min(W,a_)) if a_ and minn>=3 else H*W, max(0.35*W,min(W,b_)) if b_ and minn>=3 else H*W)
     wd['rashi']['T'],wd['tosafot']['T']=half('TH',2)
     wd['rashi']['H'],wd['tosafot']['H']=half('H',3)
+    for key in ('T','H'):
+        # where only one side had enough lines to be measured, the two halves can come out wider
+        # than the page: the side that was not measured gives way
+        over=wd['rashi'][key]+wd['tosafot'][key]-(W-gapH); c_='TH' if key=='T' else 'H'
+        nr=sum(1 for c in rcls if c==c_); nt=sum(1 for c in tcls if c==c_)
+        rows=lambda cls,off: {off+i for i,c in enumerate(cls) if c==c_}
+        if rows(rcls,roff) & rows(tcls,toff) and wd['rashi'][key]+wd['tosafot'][key]>W: wd['rashi' if nr<=nt else 'tosafot'][key]-=over
     rashi_right = amud=='a'
     info={}
     for kind,L,cls,off,right in(('rashi',R,rcls,roff,rashi_right),('tosafot',T,tcls,toff,not rashi_right)):
@@ -98,19 +132,19 @@ def layout(page):
                 drop = nxt is not None and cls[i+1]==cls[i] and nxt['runs'][0][0]!='big' and nxt['w']*sS <= (x1-x0)-bw*0.80
                 if drop and rest:
                     bx = x1-bw if True else x0
-                    bigs.append({'x':x1-bw,'y':y,'w':bw,'h':2*P,'t':word,'k':kind[0]})
+                    bigs.append({'x':x1-bw,'y':y,'w':bw,'h':2*P,'t':word,'k':kk[kind]})
                     tw=(x1-x0)-bw-gap
-                    out.append(mk(kind[0],x0,y,tw,rest,restw,cls[i]))
-                    nl=L[i+1]; out.append(mk(kind[0],x0,y+P,tw,nl['runs'],nl['w']*sS,cls[i+1]))
+                    out.append(mk(kk[kind],x0,y,tw,rest,restw,cls[i]))
+                    nl=L[i+1]; out.append(mk(kk[kind],x0,y+P,tw,nl['runs'],nl['w']*sS,cls[i+1]))
                     i+=2; continue
                 else:
                     runs=[('bigi',runs[0][1])]+rest
             nat=sum(( VB.w(t)*1.45 if s=='bigi' else STY['side'][s][0].w(t)*STY['side'][s][1]) for s,t in runs)*sS
-            out.append(mk(kind[0],x0,y,x1-x0,runs,nat,cls[i]))
+            out.append(mk(kk[kind],x0,y,x1-x0,runs,nat,cls[i]))
             i+=1
         if r[kind]['cw'] and L:
             x0,x1=side_x(cls[-1],right,wd[kind])
-            cws.append({'k':kind[0],'x':x0+0.08*(x1-x0),'y':Y0+(off+len(L))*P,'t':r[kind]['cw']})
+            cws.append({'k':kk[kind],'x':x0+0.08*(x1-x0),'y':Y0+(off+len(L))*P,'t':r[kind]['cw']})
     # gemara
     L=M
     if (info['rashi']['n']==0) != (info['tosafot']['n']==0):
@@ -181,10 +215,23 @@ def layout(page):
             x0,y0,x1,y1,k1=rects[a_]; u0,v0,u1,v1,k2=rects[b_]
             if k1!=k2 and x0<u1-2 and u0<x1-2 and y0<v1-2 and v0<y1-2: ov+=1
     if ov: warn.append(f'overlaps {ov}')
+    # A half-width line that is too long for its half, standing where the other commentary is still
+    # in its narrow column (or has ended) and the Gemara is over: it takes the room that is free.
+    for it in out:
+        if it['k']=='g' or it.get('_c')!='H' or it['_q']<=1.04: continue
+        row=[o for o in out if o is not it and abs(o['y']-it['y'])<0.5*P and o['k']!='g']
+        if any(o['k']=='g' and o['y']-GP*0.8<it['y']<o['y']+GP*0.8 for o in out): continue
+        if any(o.get('_c')!='N' for o in row): continue
+        free=W-gapN-max([o['w'] for o in row]+[0])
+        nat=it['_q']*it['w']; w=min(free,nat)
+        if w>it['w']:
+            if it['x']>1: it['x']=round(W-w,1)
+            it['w']=round(w,1); it['_q']=nat/w
     # fill report
     rep={'gap':0,'squeezed':0,'stretched':0,'ok':0}
     for it in out:
-        q_=it.pop('_q')
+        it.pop('_c',None)
+        it.pop('_c',None); q_=it.pop('_q')
         if not it['j']: rep['gap']+=1
         elif q_>1.03: rep['squeezed']+=1
         elif q_<0.88: rep['stretched']+=1
@@ -237,7 +284,7 @@ def _single(page,r,out,bigs,cws,info,wd,gapN,sM,rashi_right,warn,f):
     for c_ in cws: height=max(height,c_['y']+2*P)
     rep={'gap':0,'squeezed':0,'stretched':0,'ok':0}
     for it in out:
-        q_=it.pop('_q')
+        it.pop('_c',None); q_=it.pop('_q')
         if not it['j']: rep['gap']+=1
         elif q_>1.03: rep['squeezed']+=1
         elif q_<0.88: rep['stretched']+=1
@@ -253,17 +300,17 @@ def mk(k,x,y,w,runs,nat,cls):
     text=''.join(t for s,t in runs).rstrip()
     ratio=nat/w
     if text.lstrip().startswith('הדרן עלך'):
-        return {'k':k,'x':round(x,1),'y':round(y,1),'w':round(w,1),'j':0,'a':'c','r':[[s,t] for s,t in runs],'_q':ratio}
+        return {'k':k,'x':round(x,1),'y':round(y,1),'w':round(w,1),'j':0,'a':'c','r':[[s,t] for s,t in runs],'_q':ratio,'_c':cls}
     if 'שייך לע"' in text and len(text.split())<=4:   # the printers' small note that a comment belongs to the other side
-        return {'k':k,'x':round(x,1),'y':round(y,1),'w':round(w,1),'j':0,'a':'c','r':[['sm',t] for s,t in runs],'_q':ratio}
+        return {'k':k,'x':round(x,1),'y':round(y,1),'w':round(w,1),'j':0,'a':'c','r':[['sm',t] for s,t in runs],'_q':ratio,'_c':cls}
     # a short line stays short only where a passage really ends; every other line fills its column
     j=1 if (ratio>=0.80 or (not text.endswith(':') and ratio>=0.60)) else 0
-    return {'k':k,'x':round(x,1),'y':round(y,1),'w':round(w,1),'j':j,'r':[[s,t] for s,t in runs],'_q':ratio}
+    return {'k':k,'x':round(x,1),'y':round(y,1),'w':round(w,1),'j':j,'r':[[s,t] for s,t in runs],'_q':ratio,'_c':cls}
 if __name__=='__main__':
-    allp=[f"{d}{s}" for d in range(2,83) for s in "ab"]
-    print('sizes',setsizes(allp))
+    conf.use(sys.argv[1])                     # usage: layout.py <masechta> [pages]
+    print('sizes',setsizes(conf.pages()))
     import collections
     tot=collections.Counter()
-    for p in sys.argv[1:]:
+    for p in sys.argv[2:] or conf.pages():
         L=layout(p); tot.update(L['rep']); print(p,'f',L['f'],'cols',L['cols'],L['rep'],L['warn'])
     print('TOTAL',dict(tot))

@@ -3,8 +3,9 @@ import sys,os,re,json,collections
 S=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')
 sys.path.insert(0,S+'/build')
 import layout as LY, colors as CL
-pages=[f"{d}{s}" for d in range(2,83) for s in "ab"]
-LY.setsizes(pages)
+import conf
+conf.use(sys.argv[1]); pages=[p for p in conf.pages() if os.path.exists(conf.colors(p))]     # usage: lint_colors.py <masechta> head|markers|long|kw
+LY.setsizes(conf.pages())
 def segs(p):
     L=LY.layout(p); g=[l for l in L['lines'] if l['k']=='g']
     words=[]  # (text, style, line)
@@ -12,7 +13,7 @@ def segs(p):
         for st,tx in [(r[0],r[1]) for r in l['r']]:
             for t in tx.split(): words.append((t,st,li+1))
     wn=[CL.norm(w[0]) for w in words]
-    S_=CL.read(f'{S}/colors/{p}.txt'); pos=0; starts=[]
+    S_=CL.read(conf.colors(p)); pos=0; starts=[]
     for cat,anc in S_:
         for j in range(pos,len(wn)-len(anc)+1):
             if wn[j:j+len(anc)]==anc: break
@@ -28,7 +29,7 @@ def segs(p):
         out.append((cat,s,e))
     return words,out,L
 if __name__=='__main__':
-    mode=sys.argv[1]
+    mode=sys.argv[2]
     stats=collections.defaultdict(list)
     for p in pages:
         words,sg,L=segs(p)

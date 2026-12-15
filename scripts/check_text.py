@@ -2,16 +2,17 @@
 # Only catchwords that had no room on the page should be reported.
 import json,re,html,os,sys,collections,difflib
 S=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')
-pages=[f"{d}{s}" for d in range(2,83) for s in "ab"]
+sys.path.insert(0,S+'/build'); import conf
+conf.use(sys.argv[1]); slug=sys.argv[1]; pages=conf.pages()       # usage: check_text.py <masechta>
 kmap={'mainText':'g','rashi':'r','tosafot':'t'}
-fixes=json.load(open(S+'/build/fixes.json'))
+fixes=json.load(open(S+'/build/fixes.json')).get(slug,{})
 def rawlines(h):
     h=re.sub(r'<[^>]+>','',re.sub(r'(?<![<\w/])span class="[^"]*">','',h))
     return [t for t in (re.sub(r'\s+',' ',ln).strip() for ln in html.unescape(h).split('\n')) if t]
 probs=[]; odd=[]; chars=collections.Counter(); cwbad=[]
 allcw={}
 for p in pages:
-    d=json.load(open(S+f'/public/data/{p}.json')); raw=json.load(open(S+f'/raw/{p}.json'))
+    d=json.load(open(S+f'/public/data/{slug}/{p}.json')); raw=json.load(open(S+f'/raw/{slug}/{p}.json'))
     allcw[p]=d['cws']
     bigw=collections.Counter()
     def addbig(o):

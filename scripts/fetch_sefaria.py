@@ -1,10 +1,11 @@
-# usage: fetch_sefaria.py <out dir> 12a 12b ...
+# usage: fetch_sefaria.py <Sefaria name of the masechta> <out dir> 12a 12b ...   e.g. Gittin sefaria/gittin 2a 2b
 # Study data from Sefaria's public API, trimmed to what the site uses:
 # the vocalised and punctuated Aramaic, the English, and the links that stand
 # for the notes on a Vilna page (Ein Mishpat, Mesoras HaShas, verses) and the
 # commentaries printed with it.
 import gzip,json,os,sys,time,urllib.request
-out=sys.argv[1]; pages=sys.argv[2:]
+name=sys.argv[1]; out=sys.argv[2]; pages=sys.argv[3:]
+os.makedirs(out,exist_ok=True)
 KEEP={'Rashi','Tosafot','Rif','Rosh','Chidushei Halachot','Chidushei Agadot','Yam shel Shelomoh','Tosafot Ri HaZaken'}
 def get(url):
     for a in range(4):
@@ -17,7 +18,7 @@ def get(url):
 for p in pages:
     f=os.path.join(out,p+'.json.gz')
     if os.path.exists(f): continue
-    ref='Kiddushin.'+p
+    ref=name.replace(' ','_')+'.'+p
     he=get(f'https://www.sefaria.org/api/v3/texts/{ref}?version=hebrew%7CWilliam%20Davidson%20Edition%20-%20Vocalized%20Aramaic&return_format=text_only')
     en=get(f'https://www.sefaria.org/api/v3/texts/{ref}?version=english%7CWilliam%20Davidson%20Edition%20-%20English')
     links=[]

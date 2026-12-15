@@ -1,6 +1,6 @@
 import json,re,html
 from fontTools.ttLib import TTFont
-import os
+import os,conf
 FD=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','public','fonts','')
 class Font:
     def __init__(s,f):
@@ -71,10 +71,10 @@ def width(line,kind):
     S=STY['main' if kind=='main' else 'side']
     return sum(S[s][0].w(t)*S[s][1] for s,t in line['runs'])
 def load(p):
-    d=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','raw',p+'.json'))); r={}
+    d=json.load(open(conf.raw(p))); r={}
     for k,kind in (('mainText','main'),('rashi','rashi'),('tosafot','tosafot')):
         h=d.get(k,{}).get('hebrew','') if isinstance(d.get(k),dict) else ''
-        for a,b in FIXES.get(p,{}).get(kind,[]):
+        for a,b in FIXES.get(conf.M['slug'],{}).get(p,{}).get(kind,[]):
             if b not in h: h=h.replace(a,b,1)
         L,cw=parse(h,kind)
         for l in L: l['w']=width(l,kind)

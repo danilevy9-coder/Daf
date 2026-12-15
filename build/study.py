@@ -13,10 +13,11 @@
 import json,os,re,sys,difflib,functools
 HERE=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.join(HERE,'..')
 sys.path.insert(0,HERE)
+import conf
 from abbr import ABBR, MASECHTOS, BOOKS, expand
 
 # Comments whose opening words differ too much from the Gemara's for the matcher: page, text, opening words -> Gemara words
-FIX={"13a r חמסן":"ובחמס","13b r ור' אסי אמר כו'":"ורב אסי אמר"}
+FIX={"kiddushin 13a r חמסן":"ובחמס","kiddushin 13b r ור' אסי אמר כו'":"ורב אסי אמר"}
 # Words whose one fitting Jastrow entry is still the wrong word here (read through the list when adding pages)
 LEX_SKIP=set('למימר דמר אננ דתננ וקא אנא באידית אחא יתר היא סבר אתא'.split())
 NIK=re.compile('[֑-ֽֿ-ׇ]')
@@ -247,7 +248,7 @@ def link_comments(page,d,kind,title,pool,G,gw):
                 else: off=s['pg']; how='other page'
             if off is None:
                 f=find_target(gsk,want,lo if lo is not None else 0,hi if hi is not None else len(G),after)
-                fx=FIX.get(f"{page} {kind} {' '.join(c['dh']).rstrip('.')}")
+                fx=FIX.get(f"{conf.M['slug']} {page} {kind} {' '.join(c['dh']).rstrip('.')}")
                 if fx:
                     fw=[skel(x) for x in fx.split()]
                     at=[k for k in range(len(gsk)) if gsk[k:k+len(fw)]==fw]
@@ -271,6 +272,11 @@ GEM={c:v for c,v in zip('אבגדהוזחטיכלמנסעפצקרשת',[1,2,3,4,
 def gem(s):
     s=s.replace('"','').replace("'",'')
     return sum(GEM.get(ch,0) for ch in s) if s and all(ch in GEM for ch in s) else 0
+def there(en,p):
+    """A page of the Talmud as a place on this site, if the site has it: this masechta, or another one."""
+    m=conf.by_en(en.replace('_',' '))
+    if not m or not conf.built(m) or p not in conf.pages(m): return None
+    return {'p':p} if m is conf.M else {'m':m['slug'],'p':p}
 def parse_ref(txt):
     """'לקמן דף מו.' -> page in this masechta; 'גיטין דף כ:' or 'שמות כא' -> Sefaria."""
     t=re.sub(r'[()\[\]]','',txt).strip()
@@ -283,7 +289,7 @@ def parse_ref(txt):
             if not name or name in('שם',): return {'p':f'{dafl}{am}'} if not name else None
             if name in MASECHTOS:
                 en=MASECHTOS[name]
-                return {'p':f'{dafl}{am}'} if en=='Kiddushin' else {'u':f'https://www.sefaria.org/{en}.{dafl}{am}'}
+                return there(en,f'{dafl}{am}') or {'u':f'https://www.sefaria.org/{en}.{dafl}{am}'}
     m=re.match(r'^(.+?)\s+([א-ת]{1,3})$',t)
     if m and m.group(1) in BOOKS and gem(m.group(2)):
         return {'u':f'https://www.sefaria.org/{BOOKS[m.group(1)]}.{gem(m.group(2))}'}
@@ -392,15 +398,16 @@ def margin(page,sef,G,gw,d):
         sg=seg_of(l['anchorRef'])
         if 'mesorat' in l['type']:
             t=short_ref(l)
-            mk=re.match(r'^Kiddushin (\d+)([ab])',l['ref'])
+            mk=re.match('^'+conf.M['en']+r' (\d+)([ab])',l['ref'])
             if mk:                                          # the print says above or below, not the masechta's name
-                here=(int(page[:-1]),page[-1]); there=(int(mk.group(1)),mk.group(2))
-                t=('לקמן ' if there>here else 'לעיל ')+t.replace('קידושין ','')
+                here=(int(page[:-1]),page[-1]); there_=(int(mk.group(1)),mk.group(2))
+                t=('לקמן ' if there_>here else 'לעיל ')+t.replace(conf.M['he']+' ','')
             if (sg,t) in seen: continue
             seen.add((sg,t))
             o={'k':'mes','t':t,'w':at(sg),'seg':sg}
-            m=re.match(r'^Kiddushin (\d+[ab])',l['ref'])
-            if m: o['p']=m.group(1)
+            m=re.match(r'^([A-Z][A-Za-z ]+?) (\d+[ab])',l['ref'])
+            on=there(m.group(1),m.group(2)) if m else None
+            if on: o.update(on)
             else: o['u']='https://www.sefaria.org/'+l['ref'].replace(' ','_')
             he=l['he'] if isinstance(l['he'],str) else ' '.join(x for x in l['he'] if isinstance(x,str))
             if he and len(he)<1500: o['h']=clean_he(he)
@@ -476,17 +483,18 @@ def en_stems(t):
 _sef={}
 def sef_load(p):
     import gzip
-    if p not in _sef:
-        with gzip.open(os.path.join(ROOT,'sefaria',p+'.json.gz'),'rt',encoding='utf8') as fh: _sef[p]=json.load(fh)
+    f=conf.sef(p)
+    if f not in _sef:
+        with gzip.open(f,'rt',encoding='utf8') as fh: _sef[f]=json.load(fh)
         if len(_sef)>6: _sef.pop(next(iter(_sef)))
-    return _sef[p]
+    return _sef[f]
 def build(out,page,report=True):
-    d=json.load(open(os.path.join(out,'data',page+'.json'),encoding='utf8'))
+    d=json.load(open(conf.data(out,page+'.json'),encoding='utf8'))
     S=sef_load
     sef=S(page)
-    idx=json.load(open(os.path.join(out,'data','index.json'),encoding='utf8'))
+    idx=json.load(open(conf.data(out,'index.json'),encoding='utf8'))
     names=[p['page'] for p in idx['pages']]; i=names.index(page)
-    pool=[(p,S(p)) for p in names[max(0,i-1):i+2] if os.path.exists(os.path.join(ROOT,'sefaria',p+'.json.gz'))]
+    pool=[(p,S(p)) for p in names[max(0,i-1):i+2] if os.path.exists(conf.sef(p))]
     G,gw,stats=gemara_layer(d,sef)
     st={'page':page,'gw':gw,'segs':[{'he':re.sub(r'<[^>]+>','',h),'en':clean_en(e)} for h,e in zip(sef['he'],sef['en'])],'com':{},'refs':{},'abbr':{},'ax':{}}
     reps={}
@@ -536,8 +544,8 @@ def build(out,page,report=True):
                         if o not in e[1]: e[1].append(o)
                     st['lx'].append(wi)
         st['lex']={k:[[h,'; '.join(g[:3])]] for k,(h,g) in lexp.items()}
-    os.makedirs(os.path.join(out,'data','study'),exist_ok=True)
-    json.dump(st,open(os.path.join(out,'data','study',page+'.json'),'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
+    os.makedirs(conf.data(out,'study'),exist_ok=True)
+    json.dump(st,open(conf.data(out,'study',page+'.json'),'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
     if report:
         print(f"== {page}: {len(G)} Gemara words {stats}; passages {len(st['segs'])}; notes {len(st['notes'])}; back {len(st['back'])}")
         for kind in 'rt':
@@ -547,9 +555,9 @@ def build(out,page,report=True):
     return st,G,reps,d
 
 if __name__=='__main__':
-    out=sys.argv[1]; pages=sys.argv[2:]
+    out=sys.argv[1]; conf.use(sys.argv[2]); pages=sys.argv[3:] or [p for p in conf.pages() if os.path.exists(conf.sef(p))]   # usage: study.py <out> <masechta> [pages]
     for p in pages: build(out,p)
-    f=os.path.join(out,'data','index.json'); idx=json.load(open(f,encoding='utf8'))
+    f=conf.data(out,'index.json'); idx=json.load(open(f,encoding='utf8'))
     for p in idx['pages']:
         if p['page'] in pages: p['s']=1
     json.dump(idx,open(f,'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))

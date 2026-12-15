@@ -1,8 +1,9 @@
-/* Kiddushin — Vilna page viewer. Each line is placed at a fixed position and
+/* Vilna page viewer, one masechta at a time. Each line is placed at a fixed position and
    width (computed at build time) and its word spacing is stretched to fill
    that width, so every line starts and ends on the same word as the print.
 
-   Pages marked `s` in the index also carry a study layer (data/study/<page>.json):
+   The site's masechtos are listed in data/shas.json; each has its own folder, data/<masechta>/.
+   Pages marked `s` in a masechta's index also carry a study layer (data/<masechta>/study/<page>.json):
    every word can be tapped, Rashi and Tosafos are tied to the words they explain,
    and the margin notes and the commentaries from the back of the volume are shown. */
 (function () {
@@ -10,7 +11,19 @@
   var $ = function (id) { return document.getElementById(id); };
   var page = $('page'), wrap = $('wrap'), pick = $('pick'), prevBtn = $('prev'), nextBtn = $('next');
   var key = $('key'), sheet = $('sheet'), sheetb = $('sheetb'), back = $('back'), menu = $('menu');
+  var mpick = $('mpick');
+  var shas = [], metas = {}, M = null;   // the masechtos, their indexes once loaded, and the one open now
   var meta = null, cur = null, doc = null, study = null, scale = 1, cache = {}, scache = {};
+  var OLD = 'kiddushin';                 // links and bookmarks from before there was a second masechta
+  // a place is written masechta/page, as in the address: gittin/12a
+  function parseLoc(v) {
+    v = (v || '').replace(/^#/, '');
+    var m = /^(?:([a-z-]+)\/)?(\d+[ab])$/.exec(v);
+    return m ? { m: m[1] || OLD, p: m[2] } : null;
+  }
+  function here() { return M + '/' + cur; }
+  function masName(slug) { for (var i = 0; i < shas.length; i++) if (shas[i].slug === slug) return shas[i].he; return ''; }
+  function placeName(v) { var l = parseLoc(v); return l ? (l.m === M ? '' : masName(l.m) + ' ') + pageName(l.p) : v; }
   var MG = 150;                       // width of a margin strip when the margin notes are shown
 
   function ls(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
@@ -247,34 +260,37 @@
     return -1;
   }
   function getPage(p) {
-    if (cache[p]) return Promise.resolve(cache[p]);
-    return fetch('data/' + p + '.json').then(function (r) {
+    var k = M + '/' + p;
+    if (cache[k]) return Promise.resolve(cache[k]);
+    return fetch('data/' + k + '.json').then(function (r) {
       if (!r.ok) throw new Error('missing page');
       return r.json();
-    }).then(function (d) { cache[p] = d; return d; });
+    }).then(function (d) { cache[k] = d; return d; });
   }
   function getStudy(p) {
     var i = index(p);
     if (i < 0 || !meta.pages[i].s) return Promise.resolve(null);
-    if (scache[p]) return Promise.resolve(scache[p]);
-    return fetch('data/study/' + p + '.json').then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (d) { if (d) scache[p] = d; return d; }).catch(function () { return null; });
+    var k = M + '/' + p;
+    if (scache[k]) return Promise.resolve(scache[k]);
+    return fetch('data/' + M + '/study/' + p + '.json').then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) { if (d) scache[k] = d; return d; }).catch(function () { return null; });
   }
   var pendingFind = null;
   function show(p, push) {
     var i = index(p);
     if (i < 0) { p = meta.pages[0].page; i = 0; }
     cur = p;
+    var m0 = M;
     pick.value = p;
     prevBtn.disabled = i === 0;
     nextBtn.disabled = i === meta.pages.length - 1;
-    if (push !== false && location.hash !== '#' + p) history.replaceState(null, '', '#' + p);
+    if (push !== false && location.hash !== '#' + here()) history.replaceState(null, '', '#' + here());
     page.classList.add('loading');
     closeSheet();
     Promise.all([getPage(p), getStudy(p)]).then(function (res) {
-      if (cur !== p) return;
+      if (cur !== p || M !== m0) return;
       doc = res[0]; study = res[1];
-      lset('daf-last', p);
+      lset('daf-last', here()); lset('daf-at-' + M, here());
       drawKey();
       draw();
       rescale();
@@ -282,7 +298,7 @@
       drawBack();
       syncMenu();
       page.classList.remove('loading');
-      if (pendingFind && pendingFind.page === p) { var pf = pendingFind; pendingFind = null; setTimeout(function () { showFound(pf); }, 60); }
+      if (pendingFind && pendingFind.page === p && pendingFind.m === M) { var pf = pendingFind; pendingFind = null; setTimeout(function () { showFound(pf); }, 60); }
       else window.scrollTo(0, 0);
       // warm the neighbours
       if (meta.pages[i + 1]) getPage(meta.pages[i + 1].page).catch(function () {});
@@ -316,7 +332,7 @@
   }
   var rawG = null;
   function rawWord(i) {
-    if (!rawG || rawG.p !== cur) { rawG = { p: cur, w: [] }; doc.lines.forEach(function (l) { if (l.k === 'g') l.r.forEach(function (r) { r[1].split(' ').forEach(function (t) { if (t) rawG.w.push(t); }); }); }); }
+    if (!rawG || rawG.p !== here()) { rawG = { p: here(), w: [] }; doc.lines.forEach(function (l) { if (l.k === 'g') l.r.forEach(function (r) { r[1].split(' ').forEach(function (t) { if (t) rawG.w.push(t); }); }); }); }
     return rawG.w[i];
   }
   function dhText(kind, c) {
@@ -428,7 +444,7 @@
       h += '<h4>Explains these words of the Gemara</h4><div class="row"><button class="pill" data-goto="' + cm.g[0] + '">' + esc(words('g', cm.g[0], cm.g[1])) + ' ←</button></div>';
       h += passageHtml(seg);
     } else if (cm.p) {
-      h += '<h4>Explains the Gemara on another amud</h4><div class="row"><a class="pill" href="#' + cm.p + '">' + esc(pageName(cm.p)) + ' ←</a></div>';
+      h += '<h4>Explains the Gemara on another amud</h4><div class="row"><a class="pill" href="#' + M + '/' + cm.p + '">' + esc(pageName(cm.p)) + ' ←</a></div>';
     } else if (!cm.n) {
       h += '<p>This is the end of a comment that begins on the amud before.</p>';
     }
@@ -449,7 +465,7 @@
     } else if (n.k === 'mes') {
       h += '<h3><small style="font-size:15px;opacity:.6">מסורת הש"ס · </small>' + esc(n.t) + '</h3>';
       if (n.h) h += '<div class="he">' + esc(n.h) + '</div>';
-      h += n.p ? '<div class="row"><a class="pill" href="#' + n.p + '">' + esc(pageName(n.p)) + ' ←</a></div>' : '<p><a href="' + n.u + '" target="_blank" rel="noopener">Open on Sefaria</a></p>';
+      h += n.p ? '<div class="row"><a class="pill" href="#' + (n.m || M) + '/' + n.p + '">' + esc(placeName((n.m || M) + '/' + n.p)) + ' ←</a></div>' : '<p><a href="' + n.u + '" target="_blank" rel="noopener">Open on Sefaria</a></p>';
     } else if (n.k === 'tor') {
       h += '<h3><small style="font-size:15px;opacity:.6">תורה אור · </small>' + esc(n.t) + '</h3><div class="he">' + esc(n.h) + '</div><p><a href="' + n.u + '" target="_blank" rel="noopener">Open on Sefaria</a></p>';
     } else {
@@ -487,7 +503,7 @@
 
   function followRef(kind, ri) {
     var r = study.refs[kind][ri][2];
-    if (r.p) { if (index(r.p) >= 0) show(r.p); }
+    if (r.p) go(r.m || M, r.p);
     else if (r.u) window.open(r.u, '_blank', 'noopener');
   }
 
@@ -552,9 +568,10 @@
       $(id).querySelector('small').textContent = has ? '' : '(not on this page yet)';
     });
     var mk = ls('daf-mark');
-    $('mmark').textContent = mk === cur ? '★ Bookmarked here — tap to remove' : '☆ Bookmark this daf';
-    $('mgo').hidden = !mk || mk === cur;
-    if (mk) $('mgo').textContent = '→ Go to my bookmark: ' + pageName(mk);
+    var ml = parseLoc(mk), at = !!ml && ml.m === M && ml.p === cur;
+    $('mmark').textContent = at ? '★ Bookmarked here — tap to remove' : '☆ Bookmark this daf';
+    $('mgo').hidden = !ml || at;
+    if (ml) $('mgo').textContent = '→ Go to my bookmark: ' + masName(ml.m) + ' ' + pageName(ml.p);
   }
   function toggleMenu(open) {
     var o = open == null ? menu.hidden : open;
@@ -567,8 +584,8 @@
   $('ocolor').addEventListener('change', function () { document.body.classList.toggle('nocolor', !this.checked); lset('daf-nocolor', this.checked ? '' : '1'); });
   $('onikud').addEventListener('change', function () { opts.nikud = this.checked; lset('daf-nikud', opts.nikud ? '1' : ''); closeSheet(); redraw(); });
   $('omargin').addEventListener('change', function () { opts.margin = this.checked; lset('daf-margin', opts.margin ? '1' : ''); closeSheet(); redraw(); });
-  $('mmark').addEventListener('click', function () { lset('daf-mark', ls('daf-mark') === cur ? '' : cur); syncMenu(); });
-  $('mgo').addEventListener('click', function () { var mk = ls('daf-mark'); if (mk) { toggleMenu(false); show(mk); } });
+  $('mmark').addEventListener('click', function () { var ml = parseLoc(ls('daf-mark')); lset('daf-mark', ml && ml.m === M && ml.p === cur ? '' : here()); syncMenu(); });
+  $('mgo').addEventListener('click', function () { var ml = parseLoc(ls('daf-mark')); if (ml) { toggleMenu(false); go(ml.m, ml.p); } });
 
   // Printing: one daf to one sheet of paper, in its colours. The sizing is done in the print style sheet.
   $('mprint').addEventListener('click', function () { toggleMenu(false); closeSheet(); clearMarks(); setTimeout(function () { window.print(); }, 120); });
@@ -580,10 +597,10 @@
       '<p>' + esc(where) + '</p><p style="font-size:13px;opacity:.7">Tap the word or line first and it is added here.</p>' +
       '<textarea id="rtext" placeholder="What is wrong?"></textarea>' +
       '<div class="act"><button class="go" id="rsend">Send</button><button id="rcopy">Copy</button></div><p id="rmsg" style="font-size:13px"></p>');
-    var body = function () { return 'Kiddushin ' + cur + ' (' + where + ')\n' + $('rtext').value + '\n' + location.href; };
+    var body = function () { return meta.en + ' ' + cur + ' (' + where + ')\n' + $('rtext').value + '\n' + location.href; };
     $('rsend').addEventListener('click', function () {
-      if (navigator.share) navigator.share({ title: 'Daf — mistake on ' + cur, text: body() }).catch(function () {});
-      else location.href = 'mailto:?subject=' + encodeURIComponent('Daf — mistake on Kiddushin ' + cur) + '&body=' + encodeURIComponent(body());
+      if (navigator.share) navigator.share({ title: 'Daf — mistake on ' + meta.en + ' ' + cur, text: body() }).catch(function () {});
+      else location.href = 'mailto:?subject=' + encodeURIComponent('Daf — mistake on ' + meta.en + ' ' + cur) + '&body=' + encodeURIComponent(body());
     });
     $('rcopy').addEventListener('click', function () {
       var done = function () { $('rmsg').textContent = 'Copied.'; };
@@ -592,13 +609,15 @@
   });
 
   /* ---------- search across the masechta ---------- */
-  var sIdx = null, sBusy = false, search = $('search'), sq = $('sq'), sres = $('sres'), sstat = $('sstat');
+  var sIdx = null, sFor = null, sBusy = false, search = $('search'), sq = $('sq'), sres = $('sres'), sstat = $('sstat');
   function norm(s) { return s.replace(/[^א-ת ]/g, '').replace(/\s+/g, ' ').trim(); }
   function buildSearch() {
+    if (sFor !== M) { sIdx = null; sFor = M; }           // the search is of the masechta that is open
     if (sIdx || sBusy) return Promise.resolve();
     sBusy = true; sstat.textContent = 'Reading the masechta…';
-    var names = meta.pages.map(function (p) { return p.page; }), out = [], at = 0;
+    var names = meta.pages.map(function (p) { return p.page; }), out = [], at = 0, m0 = M;
     function next() {
+      if (M !== m0) { sBusy = false; return; }
       if (at >= names.length) { sIdx = out; sBusy = false; return; }
       var batch = names.slice(at, at + 12); at += 12;
       return Promise.all(batch.map(function (p) { return getPage(p).catch(function () { return null; }); })).then(function (ds) {
@@ -633,7 +652,7 @@
         if (hits.length < 250) {
           var li = 0; while (li + 1 < e.starts.length && e.starts[li + 1] <= pos) li++;
           var endLi = li; while (endLi + 1 < e.starts.length && e.starts[endLi + 1] < pos + q.length) endLi++;
-          hits.push({ page: e.p, k: e.k, li: li, end: endLi, text: e.raws.slice(li, endLi + 1).join(' ') });
+          hits.push({ m: M, page: e.p, k: e.k, li: li, end: endLi, text: e.raws.slice(li, endLi + 1).join(' ') });
         }
         from = pos + q.length;
       }
@@ -666,16 +685,21 @@
   prevBtn.addEventListener('click', function () { step(-1); });
   nextBtn.addEventListener('click', function () { step(1); });
   pick.addEventListener('change', function () { show(pick.value); });
+  mpick.addEventListener('change', function () {
+    // back to where the reader was in that masechta, or its first page
+    var was = parseLoc(ls('daf-at-' + mpick.value));
+    go(mpick.value, was ? was.p : null);
+  });
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') { search.hidden = true; toggleMenu(false); closeSheet(); return; }
-    if (e.target === pick || e.target === sq || (e.target.tagName === 'TEXTAREA')) return;
+    if (e.target === pick || e.target === mpick || e.target === sq || (e.target.tagName === 'TEXTAREA')) return;
     if (e.key === 'ArrowLeft') step(1);      // Hebrew book: next page is to the left
     if (e.key === 'ArrowRight') step(-1);
   });
   window.addEventListener('resize', function () { if (doc) { rescale(); } });
   window.addEventListener('hashchange', function () {
-    var p = location.hash.slice(1);
-    if (p && p !== cur) show(p, false);
+    var l = parseLoc(location.hash);
+    if (l && (l.m !== M || l.p !== cur)) go(l.m, l.p, false);
   });
 
   var fontsReady = document.fonts && document.fonts.load ? Promise.all([
@@ -684,29 +708,73 @@
     document.fonts.load('27px "Mekorot Vilna Bold"', 'א')
   ]).catch(function () {}) : Promise.resolve();
 
-  Promise.all([fetch('data/index.json').then(function (r) { return r.json(); }), fontsReady]).then(function (res) {
-    meta = res[0];
-    var allStudy = meta.pages.every(function (p) { return p.s; });   // mark pages only while some lack the tap layer
-    meta.pages.forEach(function (p) {
+  function getMeta(slug) {
+    if (metas[slug]) return Promise.resolve(metas[slug]);
+    return fetch('data/' + slug + '/index.json').then(function (r) { if (!r.ok) throw new Error('no masechta'); return r.json(); })
+      .then(function (d) { metas[slug] = d; return d; });
+  }
+  // Open a masechta at a page. The page list, the sizes and the search all belong to the masechta.
+  function go(slug, p, push) {
+    if (!shas.some(function (x) { return x.slug === slug; })) slug = shas[0].slug;
+    if (slug === M) { show(p || meta.pages[0].page, push); return Promise.resolve(); }
+    return getMeta(slug).then(function (d) {
+      M = slug; meta = d;
+      sres.innerHTML = ''; sstat.textContent = '';
+      if (note) note.textContent = '';
+      mpick.value = slug;
+      document.title = d.masechta + ' — צורת הדף';
+      sq.placeholder = 'חיפוש במסכת ' + d.masechta;
+      var allStudy = d.pages.every(function (x) { return x.s; });   // mark pages only while some lack the tap layer
+      pick.innerHTML = '';
+      d.pages.forEach(function (x) {
+        var o = document.createElement('option');
+        o.value = x.page;
+        o.textContent = 'דף ' + x.daf + (x.amud === 'a' ? '.' : ':') + (allStudy || !x.s ? '' : ' ✦');
+        pick.appendChild(o);
+      });
+      show(p || d.pages[0].page, push);
+      keepOffline(slug);
+    }).catch(function () {
+      page.innerHTML = '<div id="err">This masechta could not be loaded. Check your connection and try again.</div>';
+    });
+  }
+
+  Promise.all([fetch('data/shas.json').then(function (r) { return r.json(); }), fontsReady]).then(function (res) {
+    shas = res[0].masechtos;
+    shas.forEach(function (x) {
       var o = document.createElement('option');
-      o.value = p.page;
-      o.textContent = 'דף ' + p.daf + (p.amud === 'a' ? '.' : ':') + (allStudy || !p.s ? '' : ' ✦');
-      pick.appendChild(o);
+      o.value = x.slug; o.textContent = x.he;
+      mpick.appendChild(o);
     });
     // open where the reader stopped last time
-    show(location.hash.slice(1) || ls('daf-last') || meta.pages[0].page);
+    var l = parseLoc(location.hash) || parseLoc(ls('daf-last')) || { m: OLD, p: null };
+    return go(l.m, l.p);
+  }).then(function () {
     document.documentElement.setAttribute('data-ready', '1');
   }).catch(function () {
     page.innerHTML = '<div id="err">The site data could not be loaded. Check your connection and try again.</div>';
   });
 
-  // offline: a service worker keeps a copy of every page on the device
-  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
-    var note = $('offline'), sw = navigator.serviceWorker, had = !!sw.controller, reloading = false;
+  // Offline: a service worker keeps the site on the device. The reader itself is saved at once;
+  // each masechta is saved when it is first opened, pages first and then what a tap opens.
+  var note = $('offline'), swOn = 'serviceWorker' in navigator && location.protocol !== 'file:', wantOff = null;
+  function keepOffline(slug) {
+    wantOff = slug;
+    if (!swOn) return;
+    navigator.serviceWorker.ready.then(function (reg) { if (reg.active) reg.active.postMessage({ fill: slug }); }).catch(function () {});
+  }
+  if (swOn) {
+    var sw = navigator.serviceWorker, had = !!sw.controller, reloading = false;
     // when a newer copy of the site takes over, show it at once
     sw.addEventListener('controllerchange', function () {
       if (!had || reloading) return;
       reloading = true; location.reload();
+    });
+    sw.addEventListener('message', function (e) {
+      var d = e.data || {};
+      if (!note || d.slug !== M) return;
+      if (d.filled) note.textContent = masName(d.slug) + ' is saved on this device. It will open without a connection.';
+      else if (d.left) note.textContent = 'Saving ' + masName(d.slug) + ' on this device…';
     });
     sw.register('sw.js', { updateViaCache: 'none' }).then(function (reg) {
       // an app left open on the home screen is never loaded afresh, so look for a new version
@@ -715,10 +783,6 @@
       document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') check(); });
       setInterval(check, 3600000);
       return sw.ready;
-    }).then(function (reg) {
-      if (note) note.textContent = 'Saved on this device. It will open without a connection.';
-      // the pages are saved first; what a tap on a word opens is fetched after, in the background
-      if (reg && reg.active) reg.active.postMessage('fill');
-    }).catch(function () {});
+    }).then(function () { if (wantOff) keepOffline(wantOff); }).catch(function () {});
   }
 })();

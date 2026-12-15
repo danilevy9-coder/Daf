@@ -1,19 +1,31 @@
 {
- "_note": "Corrections to typos in the source text. Each entry: [text as fetched, corrected text].",
- "9b": {
-  "main": [
-   [
-    "ציאה בעינן לשמה אף",
-    "יציאה בעינן לשמה אף"
+ "_note": "Corrections to slips in the source text or its markup. Each entry: [text as fetched, corrected text]. Grouped by masechta.",
+ "kiddushin": {
+  "9b": {
+   "main": [
+    [
+     "ציאה בעינן לשמה אף",
+     "יציאה בעינן לשמה אף"
+    ]
    ]
-  ]
+  },
+  "20a": {
+   "tosafot": [
+    [
+     "שסופה ליעקר:\r\n[0] ד\"ז",
+     "שסופה ליעקר:\r\nד\"ז"
+    ]
+   ]
+  }
  },
- "20a": {
-  "tosafot": [
-   [
-    "שסופה ליעקר:\r\n[0] ד\"ז",
-    "שסופה ליעקר:\r\nד\"ז"
+ "gittin": {
+  "62b": {
+   "rashi": [
+    [
+     "<span class=\"five\">התקבל: <span class=\"five\">רצה לחזור.",
+     "<span class=\"five\">התקבל: </span><span class=\"five\">רצה לחזור."
+    ]
    ]
-  ]
+  }
  }
 }
