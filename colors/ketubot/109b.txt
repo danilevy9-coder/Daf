@@ -1,0 +1,7 @@
+tannaic   | אבל הדיינין
+statement | אמר אביי
+story     | ההוא דעשאה
+tannaic   | מתני' מי
+question  | גמ' מ"ט
+answer    | אמר רב
+story     | ההוא דאמר

@@ -1,0 +1,15 @@
+answer    | אי אפשי
+question  | מאי כגון
+answer    | כדרב הונא
+question  | אמר ליה
+answer    | אמר לי'
+story     | ההוא שכיב
+tannaic   | והיא בתוך
+statement | אמר עולא
+question  | והא היא
+answer    | והיא כמי שבתוך חצרה
+question  | לימא בהא
+answer    | לא דכולי
+story     | ההוא גברא
+question  | במאי עסקינן
+answer    | לא צריכא

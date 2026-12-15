@@ -1,0 +1,6 @@
+tannaic   | סוקלין אותה
+question  | למימרא דכל
+answer    | אלא או
+question  | אמר ליה
+answer    | אלא אמר
+tannaic   | רבי שמעון

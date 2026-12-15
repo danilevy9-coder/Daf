@@ -8,8 +8,8 @@ Built so far, one masechta at a time:
 | Masechta | Pages | Tap layer | Colours |
 |---|---|---|---|
 | Kiddushin | 2a–82b | all | all (first pass) |
-| Kesuvos (`ketubot`) | 2a–112b | all | not yet |
-| Gittin | 2a–90b | all | not yet |
+| Kesuvos (`ketubot`) | 2a–112b | all | all (first pass) |
+| Gittin | 2a–90b | all | all (first pass) |
 
 ## Layout of the repository
 

@@ -1,0 +1,11 @@
+statement | האומר פתח
+question  | ואמאי ספק
+answer    | לא צריכא
+question  | מאי קמ"ל
+answer    | מהו דתימא
+question  | ומי אמר
+answer    | הא לא
+question  | קינוי וסתירה אין
+answer    | ולטעמיך קינוי
+question  | וכי תימא
+answer    | התם אונס

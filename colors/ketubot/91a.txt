@@ -1,0 +1,16 @@
+answer    | והכא בדינר
+question  | ומי מצית
+answer    | אלא הכא
+question  | אי הכי
+verse     | אם יש
+question  | כיון שיש
+answer    | אלא בפחות
+question  | והא ר"ש
+answer    | אלא כי
+statement | אמר מר
+question  | בשלמא אי
+answer    | אי אשמעינן הכי
+tannaic   | מתני' מי
+tannaic   | גמ' ת"ר
+inquiry   | פשיטא מרובין
+proof     | ת"ש דניכסי

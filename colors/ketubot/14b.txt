@@ -1,0 +1,8 @@
+tannaic   | שמעתי כל
+question  | הא חלל
+answer    | א"ר יוחנן
+tannaic   | תני חדא
+answer    | לא קשיא
+tannaic   | מתני' א"ר
+question  | גמ' אמר
+answer    | אמר ליה הכי

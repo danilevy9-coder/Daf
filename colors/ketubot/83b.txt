@@ -1,0 +1,23 @@
+statement | בעורר אבל
+ruling    | אמר אמימר
+question  | אמר ליה
+answer    | אמר ליה
+question  | אם כן
+answer    | אמר אביי
+question  | ואימא מפירי
+answer    | אמר אביי
+question  | ואימא מירושה
+answer    | אמר אביי
+tannaic   | רבי יהודה
+inquiry   | איבעיא להו
+verse     | פירי פירות דוקא עד
+back      | דוקא עד
+verse     | עד עולם דוקא
+back      | דוקא פירי
+answer    | צריכא דאי
+inquiry   | איבעיא להו
+answer    | פשיטא דמכל
+question  | וליטעמיך הא
+answer    | אלא בדשיירא
+statement | רבן שמעון
+question  | מאי הלכה

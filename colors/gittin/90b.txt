@@ -1,0 +1,13 @@
+tannaic   | ופרומה משני
+question  | עם בני אדם ס"ד
+answer    | אלא במקום
+tannaic   | זו מצוה
+verse     | כי מצא
+back      | והלכה והיתה
+verse     | ושנאה האיש
+back      | ואם לאו
+verse     | או כי
+tannaic   | כדאי הוא
+statement | כי שנא
+verse     | וזאת שנית
+none      | הדרן עלך

@@ -1,0 +1,5 @@
+statement | יניח אצבעו
+question  | מאי טעמא
+answer    | אלא מה
+tannaic   | תנא דבי
+inquiry   | איבעיא להו

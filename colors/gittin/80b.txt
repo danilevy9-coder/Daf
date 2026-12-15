@@ -1,0 +1,17 @@
+statement | זו דברי
+story     | ההוא גיטא
+question  | ומאי שנא
+answer    | התם זילא
+statement | אמר ר'
+proof     | אמר רב אשי
+tannaic   | כל עריות
+question  | לימא תיהוי
+answer    | לא נישאו
+statement | ואיכא דאמרי
+proof     | לימא מסייע
+rejection | לא נישאו
+statement | הכונס את
+tannaic   | כתב הסופר
+question  | היכי דמי
+answer    | אמר רב
+question  | תנן לא

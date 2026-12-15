@@ -1,0 +1,7 @@
+answer    | ואסקיניה ואתו
+question  | מתקיף לה
+answer    | אלא אמר
+tannaic   | דתניא אין
+tannaic   | מתני' האשה
+statement | גמ' אמר
+question  | מתיב רבא

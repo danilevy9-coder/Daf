@@ -1,0 +1,16 @@
+inquiry   | תלה ליה
+answer    | בין מכרו
+question  | ורב אי
+answer    | רב תרוייהו
+statement | ורבי יוחנן
+inquiry   | איבעיא להו
+proof     | ת"ש דאתמר
+rejection | ודלמא לעולם
+question  | אמר ליה
+answer    | אמר ליה
+statement | אמר אמימר
+question  | אמר ליה
+statement | רב אשי אמר
+inquiry   | והשתא דאמרת
+proof     | תא שמע
+story     | שלח ליה

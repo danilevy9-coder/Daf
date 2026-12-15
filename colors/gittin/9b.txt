@@ -1,0 +1,11 @@
+tannaic   | עולים בערכאות
+question  | בשלמא לרבנן
+answer    | למעוטי הא דתניא
+tannaic   | עדים שאין
+question  | קרייה מאן
+answer    | חסורי מחסרא
+question  | ותו ליכא
+answer    | כי קתני
+question  | והאיכא לשמה
+answer    | כי קתני
+question  | והא ערכאות

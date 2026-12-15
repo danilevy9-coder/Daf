@@ -1,0 +1,14 @@
+answer    | דסתם יהודה
+question  | וליתני מודה
+answer    | אם יש
+question  | וליתני מודה
+answer    | אליבא דמאן
+tannaic   | דתניא רבי
+question  | ור' אליעזר
+answer    | אמר רב
+question  | והאמר מר
+answer    | מאי קטן
+question  | אי הכי
+answer    | טענת אחרים והודאת
+question  | כולהי טענתא
+answer    | אלא הכא

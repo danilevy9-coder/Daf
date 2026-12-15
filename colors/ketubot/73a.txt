@@ -1,0 +1,4 @@
+statement | לא תימא
+question  | הא פליגי
+answer    | צריכא דאי
+proof     | תנן כנסה

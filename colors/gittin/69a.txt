@@ -1,0 +1,6 @@
+statement | לברוקתי ליתי
+question  | אמר ליה
+answer    | אמר ליה
+question  | אמר מר
+answer    | ליתי שבעה
+statement | לככא אמר

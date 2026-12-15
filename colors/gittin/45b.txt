@@ -1,0 +1,17 @@
+tannaic   | מפני תיקון
+question  | גמ' אמר
+answer    | דילמא לגנוז
+statement | אמר רב
+question  | ספר תורה שכתבו עובד
+answer    | לא קשיא
+question  | ורשב"ג עיבוד
+tannaic   | דתניא ציפן
+answer    | אמר רבה
+question  | לסורו כ"ש
+answer    | אמר רב
+tannaic   | תנו רבנן
+question  | מאי טרפעיק
+answer    | אמר רב
+story     | ההיא טייעתא
+tannaic   | מתני' המוציא
+statement | גמ' א"ר

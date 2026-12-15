@@ -1,0 +1,13 @@
+question  | חזקה אין
+answer    | אמר רב
+question  | אמר ליה
+answer    | אלא טעמא
+statement | גופא אמר
+question  | א"ל רב
+answer    | אמר ליה כי
+statement | א"ר יהודה
+question  | דקאמר מאן
+answer    | (סימן בא"ש)
+verse     | ונתן לאשר
+answer    | רב אשי
+verse     | אל תשכן

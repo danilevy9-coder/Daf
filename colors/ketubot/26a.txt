@@ -1,0 +1,16 @@
+answer    | במסיח לפי
+tannaic   | תניא ר"ש
+question  | מעשר ראשון דלוי
+answer    | כר"א בן
+question  | אימור דאר"א
+answer    | אין בתר
+question  | ודלמא איקרו
+answer    | אמר רב
+tannaic   | והחולק בבית
+question  | אי בבית
+answer    | אמר רב
+question  | פשיטא מהו
+answer    | מהו דתימא
+tannaic   | רבי יהודה
+question  | אין מעלין
+answer    | אלא הכא

@@ -1,0 +1,12 @@
+question  | בשלמא לרבא
+tannaic   | ת"ר הרי
+statement | איכא דאמרי
+tannaic   | ורמינהו הרי
+question  | קשיא דרבי
+answer    | דרבי מאיר אדרבי מאיר לא
+tannaic   | תנו רבנן
+question  | אהייא אילימא
+answer    | מהו דתימא
+tannaic   | מתני' הרי
+question  | גמ' למימרא
+tannaic   | ורמינהי אנטיפרס

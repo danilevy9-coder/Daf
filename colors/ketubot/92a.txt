@@ -1,0 +1,6 @@
+statement | ואתא בעל
+question  | א"ל רבא
+statement | ומודה רבא
+question  | מאי טעמא
+answer    | בעל חוב
+statement | אמר רמי

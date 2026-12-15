@@ -1,0 +1,6 @@
+answer    | כגון שנמצאת
+statement | אמר רב
+story     | אקלע ר"נ
+rejection | מי דמי
+statement | ולא אמרן
+question  | לימא רב

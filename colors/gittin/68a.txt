@@ -1,0 +1,10 @@
+story     | איגניב לן
+statement | עשיתי לי
+question  | שידה ושידתין למאי
+story     | דכתיב והבית
+verse     | והבית בהבנותו
+story     | אמר להו היכא
+verse     | לץ היין
+back      | וכתיב זנות
+verse     | זנות ויין
+story     | לא אישתי

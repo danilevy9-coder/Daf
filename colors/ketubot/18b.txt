@@ -1,0 +1,7 @@
+answer    | ובכולה בעי
+tannaic   | מתני' העדים
+statement | גמ' אמר
+question  | אמר ליה
+answer    | אלא כי
+tannaic   | תנו רבנן
+question  | בשלמא לרבנן

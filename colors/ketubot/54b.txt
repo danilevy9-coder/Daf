@@ -1,0 +1,7 @@
+story     | ארבע מאה
+statement | אמר רבי
+none      | הדרן עלך
+tannaic   | אף על
+question  | גמ' פשיטא
+answer    | מהו דתימא
+statement | [אם רצה

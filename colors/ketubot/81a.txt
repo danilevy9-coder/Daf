@@ -1,0 +1,12 @@
+proof     | יורשיה יורשי
+question  | אמר רבא
+answer    | אמר ליה
+question  | אמר ליה
+tannaic   | דתנן מתו
+question  | או שותות והביא
+answer    | אלא מתוך
+question  | בית שמאי
+answer    | קסברי בית
+question  | והא בעינן
+answer    | אמר רב
+question  | שלח ליה

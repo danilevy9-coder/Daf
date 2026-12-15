@@ -1,0 +1,15 @@
+statement | משום נדר
+tannaic   | תניא כלישנא
+statement | אמר רבי יהושע
+verse     | ולא הכום
+answer    | ורבנן התם
+question  | וכמה רבים
+answer    | רב נחמן
+verse     | עדה רבי
+tannaic   | רבי מאיר
+verse     | צריך אלא
+tannaic   | אלא מפני
+question  | במאי קמיפלגי
+answer    | ר"מ סבר
+question  | א"ר יוסי
+answer    | חסורי מיחסרא

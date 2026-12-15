@@ -1,0 +1,19 @@
+answer    | יכול למימר
+question  | הא מדקתני
+answer    | אלא כולה
+question  | אמרי ליה
+answer    | ביושבת תחת
+question  | ודלמא סמוך
+answer    | איהו הוא
+question  | אלמנה מן
+answer    | אלא במקום
+question  | אמר ליה
+proof     | דיקא נמי
+question  | ואלא מדתני
+answer    | מתה אינו יורשה איצטריכא
+question  | א"ל רב
+answer    | דקרעינן ליה וכתבינן
+tannaic   | מתני' שני
+question  | גמ' אי
+answer    | לאו אתמר
+tannaic   | ת"ר הוציאה

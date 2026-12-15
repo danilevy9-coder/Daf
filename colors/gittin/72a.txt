@@ -1,0 +1,16 @@
+question  | ר' יוסי
+answer    | אלא מחוורתא
+tannaic   | תניא כוותיה
+statement | ישמעו לאפוקי
+tannaic   | מתני' זה
+question  | גמ' אלמא
+answer    | אמר אביי
+tannaic   | זה גיטך
+statement | אמר רב
+question  | והא לא
+answer    | לא אמר כלום דאסירא
+question  | והא מדסיפא
+answer    | מתני' כרבנן
+question  | אי רבי
+story     | והא רבה
+answer    | אלא מספקא

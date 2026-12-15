@@ -1,0 +1,16 @@
+question  | כל חדא
+answer    | הכי קאמר
+statement | מסייע ליה
+question  | עישור אחד סלקא
+answer    | אלא נוטלות
+tannaic   | ת"ר הבנות
+ruling    | אמר רב
+question  | איתיביה רבא
+answer    | לא קשיא
+proof     | הכי נמי
+statement | אמר ליה
+question  | מי אמר
+answer    | לא קשיא
+statement | אמר רב
+question  | מאי אינה
+answer    | אלא מאי

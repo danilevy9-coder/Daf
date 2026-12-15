@@ -1,0 +1,7 @@
+answer    | לפי שאין
+question  | מאי בינייהו
+answer    | איכא בינייהו
+question  | ולרבה דאמר
+answer    | עד אחד
+question  | אימור דאמרינן
+answer    | רוב בקיאין

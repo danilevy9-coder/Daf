@@ -1,0 +1,19 @@
+answer    | דמדליא ובסים
+story     | ההוא יומא
+question  | על משכבך
+answer    | מסייע ליה
+statement | אמר ר' אלעזר
+tannaic   | מתני' כל
+question  | גמ' אמר
+answer    | אמר ליה לפום
+inquiry   | איבעיא להו
+answer    | תיקו וחכמים
+tannaic   | וחכמים אומרים
+question  | אמר ליה
+answer    | אמר ליה
+statement | אמר רב
+question  | מתיב רב
+answer    | הוא מותיב
+question  | והאמר ר'
+answer    | הכא נמי
+statement | אמר רב

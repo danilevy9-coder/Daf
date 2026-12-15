@@ -1,0 +1,7 @@
+tannaic   | אלו נערות
+question  | גמ' הני
+answer    | הכי קאמר
+question  | נערה אין
+answer    | אמר רב
+tannaic   | דתניא קטנה
+answer    | אימא

@@ -1,0 +1,5 @@
+story     | סוף סוף
+tannaic   | תנו רבנן
+ruling    | אע"ג דקיימא
+tannaic   | מתני' לא
+question  | גמ' מני

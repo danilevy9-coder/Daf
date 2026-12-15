@@ -1,0 +1,15 @@
+tannaic   | רבי יהודה
+statement | גמ' פשיטא
+inquiry   | אמר לה לאשה
+proof     | א"ל רבינא
+question  | מאי אונו
+answer    | אמר רב
+tannaic   | ר' יהודה
+verse     | ודן דיהוי
+question  | במאי קמיפלגי
+answer    | ידים שאין
+statement | אמר אביי
+inquiry   | איבעיא להו
+proof     | תא שמע
+rejection | ולטעמיך כולהו
+statement | מיומא דנן

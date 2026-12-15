@@ -1,0 +1,10 @@
+statement | ממאנת והולכת
+tannaic   | תנו רבנן
+answer    | חכם עוקר
+question  | והתניא אצל
+answer    | אמר רבא
+question  | מאי היא
+tannaic   | דתנן המוציא
+statement | אמר רבי
+question  | מאי טעמא
+answer    | דכתיב

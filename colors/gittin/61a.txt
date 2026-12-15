@@ -1,0 +1,14 @@
+statement | כולי עלמא
+tannaic   | מציאת חרש
+statement | אמר רב
+question  | למאי נפקא
+answer    | להוציאו בדיינין
+tannaic   | עני המנקף
+story     | רב כהנא
+tannaic   | אין ממחין
+tannaic   | מתני' משאלת
+question  | גמ' מאי
+answer    | אמר אביי
+question  | והא מדקתני
+answer    | רישא וסיפא
+tannaic   | ורמינהו

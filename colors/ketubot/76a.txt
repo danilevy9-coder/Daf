@@ -1,0 +1,5 @@
+answer    | חדא במקום
+question  | איתיביה רב
+answer    | הכא במאי
+statement | א"ר יהודה
+question  | הי כלה

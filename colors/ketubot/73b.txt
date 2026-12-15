@@ -1,0 +1,17 @@
+rejection | לא קידשה
+question  | אבל קידשה
+answer    | הכי נמי קאמר
+question  | כתובה הוא
+answer    | אמר רבה
+statement | אמר רבה
+question  | אמר (ליה)
+answer    | אלא [אי
+question  | איתיביה אביי
+answer    | לא טעות
+question  | פחות משוה פרוטה בהדיא
+answer    | פרושי קא
+question  | במאי קא
+answer    | מר סבר
+question  | איתיביה הריני
+answer    | התם בהא
+question  | איתיביה מודים

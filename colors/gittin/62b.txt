@@ -1,0 +1,17 @@
+tannaic   | האומר התקבל
+question  | גמ' א"ל
+answer    | לא לעולם
+question  | תנן האשה
+answer    | לא אקבלה
+question  | ת"ש לפיכך
+answer    | דילמא בהילך
+inquiry   | פשיטא איש
+proof     | ת"ש האומר
+rejection | לא בשני
+proof     | תא שמע
+inquiry   | פשוט מינה
+proof     | אמר רב
+verse     | בפני נכתב
+back      | ואוקימנא בהולכה
+statement | איתמר הבא
+rejection | אמר רב אשי

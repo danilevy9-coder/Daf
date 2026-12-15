@@ -1,0 +1,7 @@
+story     | במאי דפסיק
+statement | א"ר אסי
+story     | רב מניומי
+verse     | שמחו את
+story     | אשקא דריספק
+statement | גדע בחרי
+tannaic   | תניא רבי

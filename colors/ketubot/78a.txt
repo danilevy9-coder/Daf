@@ -1,0 +1,6 @@
+tannaic   | האשה שנפלו
+question  | גמ' מאי
+answer    | אמרי דבי
+question  | אם בזכותו
+answer    | אלא רישא
+inquiry   | א"ר יהודה

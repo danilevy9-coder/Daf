@@ -1,0 +1,7 @@
+answer    | על אפוטרופיא
+question  | אזל רב
+answer    | א"ל אתון
+question  | שעבר מאי
+answer    | א"ר יהודה
+statement | אמר רבה
+tannaic   | מתני' הפוגמת

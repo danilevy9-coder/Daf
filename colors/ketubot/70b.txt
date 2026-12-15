@@ -1,0 +1,37 @@
+answer    | נעשה כאומר
+question  | ואם איתא
+verse     | איני ניזונת ואיני עושה נעשה
+back      | נעשה כמי
+answer    | אלא לא
+question  | אי הכי
+answer    | בדלא ספקה
+question  | אי בדלא
+answer    | א"ר אשי
+question  | הני דברים
+answer    | לא צריכא
+question  | ומאי שנא
+answer    | עד ל' יום לא
+tannaic   | דתנן הגיע
+question  | ומאי שנא
+answer    | עד שלשים יום עביד
+question  | אימר דאמרינן
+answer    | אלא מחוורתא
+tannaic   | עד שלשים
+question  | ופרנס לאו
+answer    | אמר רב
+question  | וכי אמר
+answer    | הכי השתא
+question  | והא אמר
+verse     | כל המכבה
+question  | בדליקה למעוטי
+answer    | לא למעוטי
+question  | מתיב רבה
+answer    | לא מיבעיא
+tannaic   | גופא המודר
+verse     | איש פלוני
+tannaic   | הוא נותן
+verse     | איש פלוני
+back      | הן עושין
+verse     | הרי הן
+back      | והלה נוטל
+statement | אמר רבא

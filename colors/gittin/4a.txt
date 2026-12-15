@@ -1,0 +1,11 @@
+question  | וחתמו ונתנו
+answer    | אלא לעולם
+tannaic   | ר' יהודה פוסל
+question  | ומעיקרא מאי
+answer    | מהדרינן אר"מ
+tannaic   | תנן רבן
+statement | ואמר אביי
+question  | מכלל דת"ק
+answer    | לא רבה
+tannaic   | תנן וחכמים
+question  | מכלל דתנא

@@ -1,0 +1,7 @@
+story     | קיימי משמשא
+verse     | כי רצו
+statement | אמר רבי
+verse     | ועוד בה
+statement | תני רב
+verse     | כי עץ
+none      | הדרן עלך

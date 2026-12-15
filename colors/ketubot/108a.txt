@@ -1,0 +1,5 @@
+tannaic   | שוקל לו
+question  | בשלמא שוקל
+answer    | אמר רב
+question  | בשלמא רבא
+answer    | אמר לך

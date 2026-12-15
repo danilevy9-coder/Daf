@@ -1,0 +1,7 @@
+statement | חיישינן שמא
+question  | היכי דמי
+tannaic   | והא תנן
+answer    | אלא דאמר
+question  | מאי בינייהו
+answer    | איכא בינייהו
+story     | ההוא דאמר

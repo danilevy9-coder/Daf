@@ -1,0 +1,15 @@
+tannaic   | לא רצה
+answer    | אמר ליה
+tannaic   | מתני' הכותב
+statement | גמ' אמר
+tannaic   | מפני התקנה
+question  | מאי תקנה
+answer    | אמר ר'
+tannaic   | ר' יהודה
+verse     | וכתב לה
+question  | והא כי
+verse     | לה אתורף
+back      | אתורף הוא
+answer    | אלא אימא
+verse     | וכתב לה
+back      | לשמה

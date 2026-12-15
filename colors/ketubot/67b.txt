@@ -1,0 +1,25 @@
+tannaic   | שבאו לינשא
+verse     | די מחסורו
+tannaic   | די מחסורו
+verse     | אעשה לו
+tannaic   | תנו רבנן
+question  | ליטרא בשר מאי
+answer    | אמר רב
+story     | ההוא דאתא
+verse     | בעתו מלמד
+back      | מלמד שכל
+tannaic   | תנו רבנן
+question  | לשום מתנה הא
+answer    | אמר רבא
+tannaic   | יש לו
+question  | חוזרין ונפרעין
+answer    | אמר רב
+tannaic   | ר"ש אומר
+story     | מר עוקבא
+question  | ומאי כולי
+answer    | דאמר מר
+verse     | היא מוצאת
+story     | מר עוקבא
+question  | היכי עבד
+answer    | הני מילי
+story     | רבי אבא

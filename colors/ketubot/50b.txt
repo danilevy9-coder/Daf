@@ -1,0 +1,6 @@
+story     | יתיב רב
+statement | אמר רבי
+inquiry   | איבעיא להו
+proof     | תא שמע
+rejection | לא התם
+story     | הוה עובדא

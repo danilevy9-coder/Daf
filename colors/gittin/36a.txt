@@ -1,0 +1,17 @@
+rejection | דמדרינן ליה
+question  | הניחא למאן
+answer    | דמדרינן ליה
+story     | כי ההוא
+tannaic   | והעדים חותמין
+question  | מפני תיקון העולם דאורייתא
+verse     | וכתוב בספר
+answer    | אמר רבה
+tannaic   | כדתניא בראשונה
+question  | ובסימנא לא
+answer    | בדיסקי הלל
+tannaic   | הלל התקין
+question  | ומי איכא
+answer    | אמר אביי
+tannaic   | דתניא רבי
+verse     | וזה דבר
+back      | בשתי שמיטות

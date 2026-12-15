@@ -1,0 +1,11 @@
+tannaic   | מתני' המביא
+tannaic   | גמ' ורמינהו
+question  | הא אמר
+answer    | אמר רבה
+verse     | בשוירי מתא
+answer    | ואמר רב
+story     | עבד רבה
+statement | איכא דאמרי
+question  | רבי זירא
+tannaic   | תנן המביא
+question  | הא

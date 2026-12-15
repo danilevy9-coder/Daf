@@ -1,0 +1,17 @@
+answer    | חייבי עשה
+question  | הניחא לר'
+answer    | איכא בינייהו
+statement | אמר רב
+tannaic   | ולאפוקי מדרבי
+question  | מ"ט דר'
+answer    | אמר אביי
+verse     | אסון בידי
+back      | בידי אדם
+verse     | אסון בידי
+back      | בידי שמים
+question  | מתקיף לה
+answer    | אטו יעקב
+question  | וצינים פחים
+verse     | צינים פחים
+question  | ותו אריא
+answer    | אלא

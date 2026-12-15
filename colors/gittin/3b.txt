@@ -1,0 +1,5 @@
+question  | חתימה לשמה
+tannaic   | דתנן אין
+question  | אי רבי
+tannaic   | דתנן ג'
+question  | ואלא רבי

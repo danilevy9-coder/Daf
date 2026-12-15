@@ -1,0 +1,26 @@
+inquiry   | דלמא מודה
+proof     | אמר ר'
+tannaic   | ויליד בית
+verse     | יליד בית מכל
+back      | מכל מקום
+verse     | קנין כספו
+tannaic   | מה יליד
+proof     | ואי סלקא
+rejection | אין איכא
+question  | והא חזי
+answer    | במנוול ומוכה
+inquiry   | איבעיא להו
+verse     | בן ישראל
+inquiry   | דחזיא לכוליה
+verse     | בן ישראל
+back      | דשייר בקנינו
+proof     | ת"ש המית
+rejection | אמר רב
+question  | אמר רבא
+answer    | אלא אמר
+statement | אמר רבא כשם
+question  | א"ל רב
+statement | הדר אוקים
+question  | ושפחה כנענית
+answer    | אלא מאי
+statement | אמר רב

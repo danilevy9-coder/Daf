@@ -1,0 +1,16 @@
+question  | וסבר רב
+answer    | אלא הלכה
+question  | האי מטעמיה
+answer    | אלא הלכה
+question  | האי כטעמיה
+answer    | אלא הלכה
+question  | ורב סבר ירושת הבעל דרבנן והתנן
+answer    | רב לטעמיה
+tannaic   | מתני' מי
+question  | גמ' למה
+answer    | צריכא דאי
+question  | מאי לכושל
+answer    | רבי יוסי
+tannaic   | כתנאי ר'
+question  | ורבי עקיבא
+answer    | אין הכי

@@ -1,0 +1,4 @@
+inquiry   | נכסי בחזקת
+proof     | ת"ש דתני
+question  | א"ר שימי
+answer    | ממאי דלמא

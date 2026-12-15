@@ -1,0 +1,11 @@
+tannaic   | נשאת ליום
+statement | גמ' אמר
+question  | אמר רב יוסף מריה
+answer    | אלא תלי
+statement | אמר רב
+question  | ותינשא באחד
+answer    | שקדו חכמים
+statement | ועכשיו ששנינו
+inquiry   | ואיכא דבעי
+verse     | נסתחפה שדהו פירסה
+back      | פירסה נדה

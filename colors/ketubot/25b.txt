@@ -1,0 +1,7 @@
+rejection | לאו כולהו
+proof     | ת"ש חזקה
+rejection | לא עדות
+story     | כי ההוא
+statement | רבי ור'
+proof     | תסתיים דר'
+question  | ורבי חייא

@@ -1,0 +1,9 @@
+question  | ואי סלקא
+answer    | ולטעמיך ולותבה
+question  | אלא דרבי
+answer    | דרבי אבא נמי
+story     | ההוא גברא
+statement | אמר רב
+question  | אמר ליה
+story     | שלחוה לקמיה
+question  | מאי טעמא

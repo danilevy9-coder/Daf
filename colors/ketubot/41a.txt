@@ -1,0 +1,22 @@
+tannaic   | מתני' האומר
+question  | גמ' וליתני
+answer    | לא מבעיא
+statement | מתניתין דלא
+tannaic   | רבי שמעון
+question  | אמר ליה
+answer    | דלמא לא
+question  | ניחא ליה לאביה מאי
+answer    | דלמא לא
+question  | ניחא להו לבני משפחה מאי
+answer    | אי אפשר
+statement | האומר גנבתי
+none      | סימן היזיק
+question  | תנן הניזק
+answer    | לא נצרכא
+question  | פחת נבילה
+answer    | חדא בתם
+question  | ת"ש מה
+answer    | תנא ושייר
+question  | מאי שייר
+answer    | שייר חצי
+question  | אי משום

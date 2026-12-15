@@ -1,0 +1,5 @@
+story     | אירכס כתובתה
+statement | כי אתא
+question  | מאי קמ"ל
+answer    | הא קמ"ל
+tannaic   | מתני' נותנין

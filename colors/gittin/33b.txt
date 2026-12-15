@@ -1,0 +1,12 @@
+answer    | לא בטלה
+inquiry   | איבעיא להו
+proof     | ת"ש אמר
+tannaic   | תנו גט
+proof     | והא שנים
+rejection | אמר רב
+proof     | הכי נמי מיסתברא
+rejection | דלמא כר'
+statement | אמר רב
+proof     | אמר רב
+ruling    | ורבא אמר
+question  | ולית ליה

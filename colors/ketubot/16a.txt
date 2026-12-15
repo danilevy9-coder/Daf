@@ -1,0 +1,15 @@
+tannaic   | שהפה שאסר
+question  | גמ' טעמא
+answer    | אפילו תימא
+question  | ודקארי לה
+answer    | כיון דרוב
+proof     | והכי נמי
+rejection | מי סברת
+question  | אהייא אילימא
+answer    | אלא אהא הנושא
+verse     | לא כי
+answer    | ר"ג ור"א
+question  | מכדי האי
+answer    | הכא אין
+question  | וכיון דרוב
+answer    | אמר רבינא
