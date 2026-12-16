@@ -1,0 +1,7 @@
+answer    | ליה אדעת
+ruling    | אמר אמימר
+story     | כי ההוא
+question  | והמטמא למתים
+answer    | התם יצרו
+none      | הדרן עלך
+tannaic   | יש בכור

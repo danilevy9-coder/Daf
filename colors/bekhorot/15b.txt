@@ -1,0 +1,26 @@
+answer    | איכא דאמרי
+tannaic   | וולדן וחלבן
+question  | היכי דמי
+answer    | ולד צבי
+question  | מנא הני
+tannaic   | דתנו רבנן
+question  | ואין לי
+answer    | כשהוא אומר
+verse     | אם זכר
+back      | לרבות ולד
+question  | אותן ולדות
+answer    | לפני פדיונן
+question  | דלאחר פדיונן
+ruling    | אמר רב
+question  | ליקרבינהו מכח
+answer    | אמרי במערבא
+question  | סמוך לפדיונן למימרא
+answer    | אלא אימא
+inquiry   | בעא מיניה
+answer    | א"ל אין
+question  | מאי טעמא
+answer    | אמר ליה
+verse     | אך בכור
+proof     | תניא כוותיה
+tannaic   | קדשים שקדם
+answer    | כללו של דבר דרישא

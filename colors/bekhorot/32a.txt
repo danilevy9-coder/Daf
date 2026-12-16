@@ -1,0 +1,47 @@
+answer    | דבר שאינו
+verse     | שנאמר רק
+verse     | רק בכל
+back      | איזהו דבר
+inquiry   | איבעיא להו
+ruling    | רבי חייא
+answer    | ולא פליגי
+tannaic   | גופא בבכור
+verse     | לא יפדה
+back      | ונמכר במעשר
+verse     | לא יגאל
+tannaic   | ואינו נמכר
+question  | מנא הני
+answer    | אמר רב
+verse     | לא יגאל
+back      | במעשר ונאמר
+verse     | ולא יגאל
+answer    | בחרמים מה
+rejection | אמר ליה
+answer    | לאיי אפנויי
+question  | ולא יגאל דכתב
+answer    | לאפנויי איכא
+rejection | איכא למיפרך
+answer    | אלא לא
+question  | לא יגאל דכתב
+answer    | לאפנויי איכא
+rejection | איכא למיפרך
+answer    | אלא לא
+question  | לא יגאל דכתב
+answer    | לאפנויי ואכתי
+question  | ואכתי במעשר
+answer    | והעברת קרא
+question  | בכור נמי
+answer    | דמעשר מפני
+question  | ומאי חזית
+answer    | דנין גאולה
+question  | מאי נפקא
+answer    | הא תנא
+question  | ולילף בכור
+answer    | מיעט רחמנא
+question  | ואימא הוא
+answer    | מעשר גאולה
+tannaic   | דתניא חרמים
+verse     | כל חרם
+tannaic   | נתנן לכהן
+verse     | כל חרם
+answer    | לא

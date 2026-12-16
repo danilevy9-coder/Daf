@@ -1,0 +1,6 @@
+answer    | מי כתיב
+verse     | מכל החיה
+answer    | מכל הבהמה
+question  | ואימא כשם
+answer    | עז מחתול
+story     | א"ל קיסר

@@ -1,0 +1,5 @@
+question  | לימא קסבר
+answer    | אם תימצי
+tannaic   | אמר רבי
+question  | אני ראיתי
+answer    | איכא בינייהו

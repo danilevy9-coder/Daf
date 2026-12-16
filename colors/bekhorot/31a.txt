@@ -1,0 +1,13 @@
+tannaic   | תנו רבנן
+verse     | שובו בנים
+ruling    | א"ר יצחק
+tannaic   | ת"ר בראשונה
+story     | רב הונא
+answer    | רב יוסף אמר
+tannaic   | תנו רבנן
+question  | כל הבכורות אדם רואה חוץ משל עצמו במאי
+tannaic   | והתנן מיאנה
+answer    | לעולם בחד
+tannaic   | ורואה את
+none      | הדרן עלך
+tannaic   | כל פסולי

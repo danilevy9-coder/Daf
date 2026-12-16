@@ -1,0 +1,9 @@
+question  | אשכחן תירוש
+answer    | ק"ו ומה
+question  | ולרבי יאשיה
+tannaic   | עד שיזרע
+answer    | מייתי לה הכי
+question  | ושני מינין
+answer    | הני דרבנן
+question  | אמר ליה
+verse     | וכל מעשר
