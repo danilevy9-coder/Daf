@@ -1,0 +1,33 @@
+answer    | ויעבירנו ארבע
+question  | אי הכי
+answer    | ראשון הא
+question  | התינח אחר
+answer    | אלא ראשון
+question  | אי הכי
+answer    | אנן לא
+tannaic   | ביום טוב
+proof     | שמע מינה דאיתיה
+question  | דאיתיה מן
+tannaic   | דתניא ולקחתם
+verse     | ולקחתם שתהא
+tannaic   | שתהא לקיחה
+question  | מכדי טלטול
+answer    | אמר רבא
+question  | מ"ט דר'
+verse     | אמר קרא
+verse     | ביום ואפי'
+back      | ואפי' בשבת
+answer    | נפקא ליה
+question  | וסוכה גופה
+tannaic   | דת"ר בסוכות
+verse     | ימים ואפי' לילות או
+tannaic   | ואפי' לילות
+verse     | ימים ונאמר
+back      | ונאמר בלולב
+verse     | ימים מה
+back      | מה להלן
+verse     | ימים ונאמר
+back      | ונאמר במלואים
+verse     | ימים מה
+back      | מה להלן
+verse     | ת"ל

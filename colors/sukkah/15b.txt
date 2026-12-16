@@ -1,0 +1,7 @@
+question  | והא אפשר
+answer    | א"ר אמי
+tannaic   | או בארוכות
+proof     | לימא מסייע
+answer    | כדאמר ר'
+question  | היכא איתמר
+answer    | אהא דתנן

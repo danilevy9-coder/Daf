@@ -1,0 +1,6 @@
+answer    | וקרקע אינה
+question  | סוף סוף
+answer    | לא צריכא
+question  | וליקניוה בשינוי
+answer    | קא סבר
+question  | וליקניוה בשינוי

@@ -1,0 +1,5 @@
+statement | אמרינן פי
+question  | אמר ליה
+answer    | אמר ליה
+question  | לימא אביי
+answer    | אליבא דשמואל

@@ -1,0 +1,8 @@
+tannaic   | שכל מזבח
+statement | אמר רבה
+verse     | חמוקי ירכיך
+statement | חמוקי ירכיך
+tannaic   | תנא דבי
+verse     | אשירה נא
+tannaic   | ויטעהו שורק זה
+verse     | בקדש הסך

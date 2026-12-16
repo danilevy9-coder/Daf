@@ -1,0 +1,19 @@
+answer    | כאן במקדש
+ruling    | א"ר אמי
+question  | כיון דאמר
+answer    | מהו דתימא
+question  | וכמה שיעורה
+answer    | אמר רב
+question  | עלה אחד ובד אחד ס"ד
+answer    | אלא אימא
+story     | אמר אייבו
+answer    | קסבר מנהג
+story     | אייבו וחזקיה
+answer    | קא סבר
+story     | אמר אייבו
+question  | וקשקושי מי
+answer    | אמר רב
+ruling    | אמר אייבו
+story     | אמר רב כהנא בדידי
+tannaic   | מצות לולב
+question  | א"ל

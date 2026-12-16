@@ -1,0 +1,5 @@
+answer    | וכיון דמייתא
+question  | ומי אמר
+tannaic   | והתנן בת
+answer    | ואמר אביי
+tannaic   | דתניא הלוקח

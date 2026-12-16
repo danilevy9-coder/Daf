@@ -1,0 +1,12 @@
+tannaic   | גמ' איתמר
+answer    | רב יהודה
+verse     | ושאבתם מים
+back      | ומאן דתני
+tannaic   | ת"ר החליל
+answer    | אמר רב
+proof     | מנא אמינא
+tannaic   | כלי שרת
+question  | מאי לאו
+answer    | לא דכ"ע
+verse     | רבי דריש כללי ופרטי ועשית
+answer    | כלל ופרט

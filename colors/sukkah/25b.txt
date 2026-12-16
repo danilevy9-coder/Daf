@@ -1,0 +1,23 @@
+tannaic   | ר"ע אומר
+answer    | אלא עוסקין
+verse     | ולא יכלו
+answer    | ביום ההוא אין
+question  | ואי אשמעי'
+statement | גופא א"ר
+verse     | פאר מדאמר
+statement | מדאמר ליה
+verse     | ואחריתה כיום
+ruling    | ואמר רבי
+question  | פשיטא מהו
+answer    | מהו דתימא
+ruling    | וא"ר אבא בר זבדא אמר רב חתן
+question  | מ"ט משום
+answer    | אין שמחה
+question  | וליכלו בסוכה
+answer    | אין שמחה
+question  | וליעבדו חופה
+answer    | אביי אמר
+question  | מאי בינייהו
+answer    | איכא בינייהו
+story     | א"ר זירא
+tannaic   | ת"ר חתן

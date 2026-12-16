@@ -1,0 +1,7 @@
+answer    | דאין מסככין
+ruling    | אמר רב
+question  | זכרים כשרה פשיטא
+answer    | (אמר מר)
+question  | בנקבות פסולה
+answer    | בית קבול
+ruling    | אמר רבה
