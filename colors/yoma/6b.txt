@@ -1,0 +1,5 @@
+answer    | אלא לאו
+proof     | ת"ש דתני
+question  | ועד שאתה
+answer    | אמר רב
+statement | איתמר טומאת

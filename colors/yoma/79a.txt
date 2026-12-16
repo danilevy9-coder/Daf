@@ -1,0 +1,5 @@
+inquiry   | ככותבת שאמרו
+answer    | רב אשי לא
+ruling    | אמר (רבא)
+question  | מיתיבי מעשה
+story     | מעשה והביאו

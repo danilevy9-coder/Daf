@@ -1,0 +1,16 @@
+answer    | וסיפא איצטריכא
+tannaic   | פושטין ומקפלין ומניחין אותן
+proof     | שמעת מינה
+answer    | אמר רב
+question  | הניחא למ"ד
+answer    | אלא לאו
+proof     | ת"ש בגדי
+tannaic   | בגדי כהונה
+proof     | ש"מ ובמדינה
+question  | ובמדינה לא
+tannaic   | יום שבקשו
+answer    | אי בעית
+tannaic   | חזן הכנסת
+proof     | ש"מ חולקין
+answer    | אמר אביי
+tannaic   | וכהן גדול

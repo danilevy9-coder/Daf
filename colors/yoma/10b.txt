@@ -1,0 +1,4 @@
+answer    | דילמא אתי
+question  | א"ל רבא
+answer    | אלא אמר
+question  | מאן תנא

@@ -1,0 +1,27 @@
+answer    | אלא בשעת
+question  | והא איכא
+answer    | אמר רבא
+tannaic   | אמר מר
+question  | מנא לן
+answer    | א"ר פדת
+statement | אמר רב
+question  | דאי ס"ד
+answer    | דילמא מיקרו
+statement | אמר רבא
+question  | דאי ס"ד
+answer    | לא אולם
+tannaic   | בכל יום
+answer    | התורה חסה
+tannaic   | והיום חותה
+question  | מ"ט משום
+answer    | משום חולשא
+tannaic   | בכל יום
+question  | בשלמא הך
+answer    | לא רבנן
+tannaic   | בכל יום היתה
+answer    | מ"ט כדי
+tannaic   | תנא בכל
+statement | א"ר חסדא
+verse     | זהב וזהב טוב דכתיב
+verse     | וזהב הארץ
+back      | זהב אופיר

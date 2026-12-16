@@ -1,0 +1,17 @@
+ruling    | אשם מצורע
+answer    | ר' מאיר דאמר
+question  | מתקיף ליה
+tannaic   | תניא כוותיה
+answer    | ורב חסדא
+question  | ותני תנא
+answer    | אין והתניא
+statement | וא"ר אבינא
+tannaic   | רבי אלעזר
+verse     | ונתן מה
+back      | מה נתינה
+verse     | כי כחטאת
+back      | מה חטאת
+inquiry   | בעא מיניה
+answer    | א"ל וכי
+question  | וכי עדרו
+answer    | אמר לו

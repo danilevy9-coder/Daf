@@ -1,0 +1,5 @@
+question  | ורוצח גופיה
+answer    | סברא היא
+story     | א"ל נקטלך
+verse     | בטרם אצרך
+story     | ההיא עוברה

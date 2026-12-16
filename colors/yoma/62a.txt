@@ -1,0 +1,16 @@
+question  | וכי עדרו
+answer    | מי דמי
+verse     | אותו הכא
+answer    | הכא כתיב
+verse     | אותו איתמר
+statement | איתמר רב
+answer    | בשלמא רב
+question  | אלא רב
+answer    | סבר לה
+question  | הי רבי
+tannaic   | אילימא ר'
+rejection | דילמא בעידנא
+answer    | אלא רבי
+tannaic   | רבי יוסי אומר
+none      | הדרן עלך
+tannaic   | שני שעירי

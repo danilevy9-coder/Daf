@@ -1,0 +1,13 @@
+proof     | אי אמרת
+question  | אלא אי
+answer    | אלא לאו
+proof     | שמע מינה והאמר
+question  | והאמר מר
+answer    | הני מילי
+tannaic   | שכהן גדול
+verse     | והיתה לאהרן
+verse     | מחצה לאהרן
+question  | הא גופה
+answer    | לא שקיל
+question  | רישא וסיפא
+answer    | אמר אביי

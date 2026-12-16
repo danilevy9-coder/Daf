@@ -1,0 +1,20 @@
+tannaic   | לרבות את
+verse     | והניחם שם שלא
+tannaic   | שלא ישתמש
+question  | מאי לאו
+answer    | לא דכולי
+inquiry   | בעי ר'
+proof     | תא שמע
+verse     | והרים ונאמר
+back      | ונאמר להלן
+verse     | והרים מה
+back      | מה להלן
+statement | אמר רב
+answer    | מאי טעמא
+verse     | ואתה ובניך
+answer    | עבודת מתנה ולא
+question  | ורב ההוא
+answer    | ולוי נפקא
+question  | ואימא לכל
+answer    | אין בכלל
+verse     | אמר קרא

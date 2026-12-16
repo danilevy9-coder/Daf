@@ -1,0 +1,20 @@
+question  | ומאי ארבע
+answer    | לרבנן דאמרי
+question  | הא חמש
+answer    | לא קשיא
+question  | אי הכי
+answer    | לעולם חמש
+tannaic   | מתני' מסרו
+question  | גמ' בשלמא
+verse     | והכהן הגדול מאחיו גדלהו
+back      | גדלהו משל
+answer    | אמר רב
+tannaic   | ערב יום
+question  | אף השעירים
+answer    | כיון דעל
+question  | אי הכי
+answer    | פר כיון
+statement | אמר רבינא
+tannaic   | כל שבעת
+question  | ולא כל דברים המביאין לידי טומאה לאתויי
+tannaic   | לאתויי הא

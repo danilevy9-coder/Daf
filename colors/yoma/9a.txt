@@ -1,0 +1,12 @@
+tannaic   | לפי ששלח
+answer    | מעשר ראשון
+question  | אלא מעשר
+answer    | אמר עולא
+question  | מאי פרהדרין
+answer    | פורסי אמר
+statement | אמר רבה
+verse     | יראת ה'
+back      | יראת ה'
+verse     | גלוי עריות דכתיב
+verse     | ועלי זקן
+back      | ואע"ג דאמר

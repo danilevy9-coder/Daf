@@ -1,0 +1,17 @@
+answer    | אמר אביי
+question  | מיתיבי אף
+tannaic   | אף הוא
+answer    | תרגומא אביי
+tannaic   | הילני אמו
+question  | מיתיבי הקורא
+tannaic   | הקורא את
+answer    | אמר אביי
+tannaic   | ואף היא
+question  | שמעת מינה
+statement | אמר ר"ל
+question  | מיתיבי כשהוא
+tannaic   | כשהוא כותב
+answer    | אימא רואה
+question  | מיתיבי כשהוא
+tannaic   | כשהוא כותב
+answer    | התם

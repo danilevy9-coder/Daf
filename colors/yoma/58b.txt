@@ -1,0 +1,21 @@
+tannaic   | מתני' ויצא
+tannaic   | גמ' תנו
+verse     | תלמוד לומר ויצא
+verse     | ויצא אל
+back      | היכן היה
+verse     | תלמוד לומר מזבח
+verse     | מזבח קטרת
+tannaic   | מזבח לפני
+question  | הא כיצד
+answer    | עומד חוץ
+tannaic   | התחיל מחטא
+question  | דכולי עלמא
+answer    | אמר שמואל
+verse     | ויצא אל
+back      | עד דנפיק
+question  | ולרבי עקיבא
+answer    | לימא בדרמי
+question  | ורבי עקיבא
+answer    | אמר לך
+verse     | ויצא אל
+back      | עד דנפיק

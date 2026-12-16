@@ -1,0 +1,21 @@
+answer    | הכל מודים
+question  | אלא לרב
+answer    | כיון דאמר
+tannaic   | תנן רבי
+question  | בשלמא לרבי
+answer    | רבי יהודה אשני שבזוג ראשון
+question  | ואיכא דקא
+tannaic   | ועוד אמר
+question  | בשלמא לרב
+tannaic   | ועוד אמר
+question  | בשלמא נשפך
+answer    | אמרי דבי
+verse     | אמר קרא
+verse     | יעמד חי
+back      | עד מתי
+tannaic   | תנן התם
+question  | מ"ט דר'
+answer    | אמר רבא
+question  | איתיביה אביי
+tannaic   | פר ושעיר
+answer    | א"ל

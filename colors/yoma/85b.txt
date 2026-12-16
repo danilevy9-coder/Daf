@@ -1,0 +1,29 @@
+ruling    | אבל להחיות
+tannaic   | ומה זה
+verse     | את שבתותי
+back      | יכול לכל
+verse     | אך חלק
+tannaic   | חלק רבי
+verse     | כי קודש
+tannaic   | היא מסורה
+verse     | ושמרו בני
+back      | אמרה תורה
+statement | א"ר יהודה
+answer    | דר' ישמעאל
+question  | מאי טעמא
+answer    | חזקה אין
+question  | ואשכחן ודאי ספק מנא
+answer    | ודשמואל ודאי
+statement | אמר רבינא
+tannaic   | מתני' חטאת
+tannaic   | גמ' אשם
+question  | והא כפרה
+answer    | הנך מכפרי
+tannaic   | מיתה ויוה"כ
+question  | עם התשובה אין
+tannaic   | דתניא רבי
+answer    | אפילו תימא
+tannaic   | תשובה מכפרת
+question  | השתא על
+answer    | אמר רב
+question  | ועל לא תעשה גמור

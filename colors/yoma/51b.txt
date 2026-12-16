@@ -1,0 +1,12 @@
+question  | ותיפוק לי
+tannaic   | דתניא אשר
+verse     | אשר לו יכול
+tannaic   | יכול לא
+verse     | אשר לו
+back      | שנה הכתוב
+answer    | וליטעמיך אחיו
+tannaic   | מתני' היה
+question  | גמ' שפיר
+answer    | אמר רב
+question  | ורבי מאיר
+answer    | אי כרבי

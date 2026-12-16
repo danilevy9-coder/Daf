@@ -1,0 +1,6 @@
+inquiry   | חישב בחתיית
+statement | תיקו בעי
+inquiry   | בעי מיניה
+answer    | אמר להו
+question  | ונפשוט להו
+answer    | אי מהתם
