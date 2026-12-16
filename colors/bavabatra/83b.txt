@@ -1,0 +1,13 @@
+inquiry   | בעי רב
+question  | עלה ברשותא
+answer    | ברשותא דידיה
+inquiry   | אלא היה
+answer    | אמר ליה
+question  | כיצד הן
+statement | רב אמר
+answer    | משום דמיזדרע
+question  | מתקיף לה
+answer    | א"ל הנך
+tannaic   | מתני' המוכר
+statement | גמ' אמר
+answer    | משום

@@ -1,0 +1,13 @@
+ruling    | וקדושין מתני'
+tannaic   | מתני' האומר
+statement | גמ' טעמא
+question  | אימא סיפא
+tannaic   | והתניא רבי
+answer    | איבעית אימא
+ruling    | אמר רב
+statement | אמר רבא מאי
+question  | מאי טעמיה
+verse     | אמר קרא
+verse     | והיה ביום
+back      | התורה נתנה
+answer    | ההוא מיבעי

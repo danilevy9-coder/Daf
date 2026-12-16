@@ -1,0 +1,6 @@
+story     | דא"ל לחבריה
+question  | קשיא דרבא
+answer    | דרבא אדרבא לא
+story     | ההוא דאמר
+statement | אמר רבא
+story     | ההוא דאמר

@@ -1,0 +1,4 @@
+statement | היכי נידיינוה
+question  | א"ל אביי
+answer    | התם סהדא
+statement | אלא אי

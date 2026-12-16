@@ -1,0 +1,14 @@
+statement | ומקולי כתובה
+question  | תנן ר'
+tannaic   | אם קבלה
+question  | וכי תימא
+tannaic   | והא תניא
+rejection | תיובתא דכולהו
+question  | אמר ליה
+answer    | א"ל שאני
+statement | איתמר נמי
+inquiry   | בעי רבא
+story     | ההוא דאמר
+question  | אמר ליה מטלטלי
+answer    | מטלטלי ודאי
+story     | ההוא דאמר

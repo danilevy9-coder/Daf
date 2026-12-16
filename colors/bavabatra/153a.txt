@@ -1,0 +1,17 @@
+statement | סבור מיניה
+answer    | אמר להו
+story     | ההוא דקנו
+statement | רב אמר הרי היא כמתנת שכיב מרע מדכתיב
+verse     | במות אחר
+statement | אחר מיתה
+verse     | בחיים סימן
+back      | סימן בעלמא
+verse     | בחיים מחיים
+statement | מחיים קאמר
+verse     | מחיים קנה
+back      | קנה אמר
+question  | אמר ליה
+answer    | מהו דתימא
+story     | ההוא דאתא
+tannaic   | מתני' לא
+story     | גמ' ההוא

@@ -1,0 +1,4 @@
+question  | מנא הני
+answer    | אמר רב
+verse     | ויקם שדה
+statement | אמר רב יהודה

@@ -1,0 +1,7 @@
+statement | איתמר מתנת
+question  | ורמי דרב
+proof     | הוו ידעי
+question  | קשיא דרב
+answer    | דרב אדרב לא
+story     | יתיב רב
+proof     | והא אמר

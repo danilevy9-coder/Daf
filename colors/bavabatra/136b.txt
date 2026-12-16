@@ -1,0 +1,12 @@
+statement | אמר רבי
+question  | והא איפליגו
+statement | רבי יוחנן אמר מביא וקורא קסבר
+answer    | אמר לך
+statement | ורבי שמעון
+question  | איתיביה רבי
+tannaic   | מת שני בחיי
+statement | ואם איתא
+answer    | אמר ליה
+statement | אחריך שאני
+question  | והתניא יחזרו
+tannaic   | יחזרו ליורשי

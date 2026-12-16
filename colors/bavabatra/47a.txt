@@ -1,0 +1,12 @@
+tannaic   | קבלן אמרי
+statement | אמרי לה מעיד כערב
+question  | היכי דמי
+answer    | לא צריכא
+statement | אמר רבא
+question  | היכי דמי
+answer    | כגון דקא
+question  | היכי דמי
+answer    | אמר רבי
+tannaic   | תנו רבנן
+question  | בשלמא בן
+answer    | לא צריכא

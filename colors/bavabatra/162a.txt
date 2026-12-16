@@ -1,0 +1,5 @@
+answer    | אמר רב
+question  | אמר ליה
+answer    | אמר ליה
+tannaic   | הרחיק את
+statement | מאי שנא

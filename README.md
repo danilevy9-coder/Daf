@@ -28,7 +28,7 @@ Built so far, one masechta at a time:
 | Kiddushin | 2a–82b | all | all (first pass) |
 | Bava Kamma | 2a–119b | all | all |
 | Bava Metzia | 2a–119a | all | all |
-| Bava Basra (`bavabatra`) | 2a–176b | all | not yet |
+| Bava Basra (`bavabatra`) | 2a–176b | all | all |
 | Sanhedrin | 2a–113b | all | not yet |
 | Makkos (`makkot`) | 2a–24b | all | not yet |
 | Shevuos (`shevuot`) | 2a–49b | all | not yet |

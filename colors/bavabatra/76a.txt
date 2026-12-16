@@ -1,0 +1,11 @@
+tannaic   | ובשטר אותיות
+question  | אותיות מאן
+answer    | חסורי מחסרא
+tannaic   | רבי נתן
+question  | שטר לספינה
+answer    | אלא לאו
+question  | ספינה במשיכה היינו
+answer    | לא דכולי
+tannaic   | ובפלוגתא דהני
+question  | במאי אוקימתא
+tannaic   | דתניא ספינה

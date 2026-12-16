@@ -1,0 +1,15 @@
+answer    | עד שתהא
+question  | א"ל רב
+answer    | א"ל משום
+tannaic   | הגדילו לא
+statement | א"ר יוחנן
+question  | וליחוש דלמא
+answer    | אלא אמר
+statement | אמר רב נחמן נקיטינן
+question  | מתקיף לה
+answer    | אלא אמר
+question  | ולרב זביד
+answer    | דזבין לחמש
+tannaic   | קנה שלשה
+question  | וכמה א"ר
+answer    | א"ר חייא

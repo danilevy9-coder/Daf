@@ -1,0 +1,5 @@
+tannaic   | שרצו לעשות
+statement | גמ' סברוה
+verse     | גדור חזרה
+tannaic   | חזרה ונפרצה
+verse     | גדור

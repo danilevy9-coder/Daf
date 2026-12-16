@@ -1,0 +1,8 @@
+question  | אי מיפק
+answer    | אלא מיפק
+statement | אמר רבה
+story     | ההיא איתתא
+statement | אמר רב
+question  | אמר ליה
+answer    | אמר ליה
+statement | אמר רב יהודה

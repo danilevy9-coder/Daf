@@ -1,0 +1,7 @@
+tannaic   | שכיב מרע
+statement | רב פפא
+inquiry   | איבעיא להו
+answer    | אמר רבא
+question  | מאי טעמא
+answer    | כל לגבי
+statement | אמר ליה

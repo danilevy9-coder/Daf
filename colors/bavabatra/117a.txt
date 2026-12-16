@@ -1,0 +1,6 @@
+statement | גמ' תנן
+tannaic   | דתניא ר'
+verse     | לשמות מטות
+tannaic   | אלא מה
+verse     | לאלה תחלק הארץ בנחלה אלא
+tannaic   | אלא מה

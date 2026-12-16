@@ -1,0 +1,4 @@
+statement | ואי אמר
+story     | אמרו ליה
+statement | ומודה רב
+inquiry   | איבעיא להו

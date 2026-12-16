@@ -1,0 +1,14 @@
+answer    | אלא אבק
+statement | אמר רב
+question  | בלשון הרע סלקא
+answer    | אלא אבק
+tannaic   | רשב"ג אומר
+question  | ותנא קמא
+answer    | אמר רב
+statement | כי פליגי
+tannaic   | רשב"ג הא
+statement | אלא פשוט
+story     | אמימר אכשר
+question  | א"ל רב
+answer    | א"ל לא
+question  | אלא קשיא

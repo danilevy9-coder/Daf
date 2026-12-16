@@ -1,0 +1,6 @@
+statement | כאן בצווח
+tannaic   | דתניא הכותב
+question  | והוינן בה
+answer    | אמר רבא
+statement | שתק ולבסוף
+tannaic   | תנו רבנן

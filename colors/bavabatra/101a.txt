@@ -1,0 +1,5 @@
+tannaic   | ורחבן ששה
+question  | גמ' הני
+proof     | ותו הא
+answer    | אמר רבי
+question  | והא אמר

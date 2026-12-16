@@ -1,0 +1,13 @@
+story     | אמר ליה
+statement | אמר רבה
+question  | אמר ליה רב
+story     | ההוא דאמר
+statement | אמר רבה
+question  | א"ל רב
+ruling    | אמר רב
+statement | הלכתא כרבה
+story     | ההוא ערבא
+inquiry   | שלחה רב
+answer    | שלח ליה
+statement | והני מילי
+story     | רבא בר

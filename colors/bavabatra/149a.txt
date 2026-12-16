@@ -1,0 +1,7 @@
+inquiry   | יהנה בהן
+statement | אמר רב
+inquiry   | איבעיא להו
+proof     | ת"ש דאיסור
+statement | אמר רבא
+question  | היכי ניקנינהו
+answer    | ולודי איסור

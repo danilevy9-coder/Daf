@@ -1,0 +1,3 @@
+statement | ערב דבית
+ruling    | והלכתא ערב
+none      | הדרן עלך

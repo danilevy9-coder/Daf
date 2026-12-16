@@ -1,0 +1,16 @@
+question  | ליורשו פשיטא
+answer    | לפטור את
+question  | הא נמי
+tannaic   | יש לי אחים
+answer    | התם דלא
+statement | אמר רב
+question  | א"ר יוסף
+statement | אלא אי
+question  | איני והא
+proof     | והא א"ר
+answer    | לא קשיא
+inquiry   | איבעיא להו
+statement | רב מארי
+question  | מאי שנא
+proof     | דאמר רבא
+answer    | בתרי גופי

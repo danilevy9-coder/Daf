@@ -1,0 +1,7 @@
+statement | ומודי מר
+story     | רמי בר
+statement | אמר רבא
+question  | מתקיף לה
+answer    | אלא באוקומי
+story     | ההוא דאמר
+question  | אמר ליה רבא

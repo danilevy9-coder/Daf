@@ -1,0 +1,4 @@
+statement | לאו מי
+question  | מתקיף לה
+answer    | אלא אמר
+statement | פשיטא מכר

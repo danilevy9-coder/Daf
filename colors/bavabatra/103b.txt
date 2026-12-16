@@ -1,0 +1,7 @@
+inquiry   | כשיר מהו
+tannaic   | תנא אם
+inquiry   | בעי רב
+tannaic   | מתני' בית
+inquiry   | גמ' איבעיא
+proof     | תא שמע
+tannaic   | בית כור

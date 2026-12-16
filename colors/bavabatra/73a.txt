@@ -1,0 +1,17 @@
+question  | ולימא מחלוקת
+answer    | הא קמ"ל
+none      | הדרן עלך
+tannaic   | המוכר את הספינה
+statement | גמ' תורן
+verse     | ארז מלבנון
+back      | נס אדרא
+verse     | שש ברקמה
+statement | עוגין תני
+verse     | הלהן תשברנה
+statement | מנהיגין א"ר
+verse     | אלונים מבשן
+back      | ואבע"א מהכא
+tannaic   | ת"ר המוכר
+statement | אמר רבא
+verse     | ואחריתכן בסירות
+story     | אמר רבה

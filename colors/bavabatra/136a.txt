@@ -1,0 +1,17 @@
+answer    | כדאמר רב
+statement | איתמר רב
+tannaic   | מתני' הכותב
+question  | גמ' וכי
+tannaic   | הא תנן
+answer    | התם מספקא
+statement | גופא קני
+tannaic   | רבי יוסי
+story     | רבה בר
+inquiry   | בעא מיניה רבא
+answer    | אמר ליה
+statement | רב פפי
+question  | מתקיף לה
+answer    | שאלונהו לספרי
+statement | רב הונא
+ruling    | אמר רבא
+tannaic   | הכותב נכסיו

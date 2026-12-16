@@ -1,0 +1,6 @@
+question  | אי הכי
+answer    | אי כתיב
+statement | תניא בסבת
+tannaic   | תניא בסבת
+verse     | ולא תסוב נחלה ממטה
+back      | הרי בסבת

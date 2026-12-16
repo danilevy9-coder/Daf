@@ -1,0 +1,4 @@
+tannaic   | חזקת הבתים
+statement | גמ' אמר
+question  | אי מה
+answer    | הכי השתא

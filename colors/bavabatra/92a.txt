@@ -1,0 +1,9 @@
+tannaic   | המוכר פירות
+statement | גמ' איתמר
+question  | וליחזי אי
+answer    | בגברא דזבין
+question  | וליחזי דמי
+answer    | לא צריכא
+question  | אי הכי
+answer    | נפקא מינה לטרחא
+question  | היכי דמי

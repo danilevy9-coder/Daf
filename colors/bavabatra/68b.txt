@@ -1,0 +1,27 @@
+question  | אלא למאן
+rejection | מי סברת
+answer    | מאי שלחין בגי
+statement | אבל בר
+proof     | תא שמע
+question  | מאי לאו
+rejection | מידי איריא
+question  | ומי מצית
+tannaic   | והא קתני
+statement | אבל לא
+question  | מאי שייריה
+answer    | ביזלי מאי
+question  | מאי ביזלי
+answer    | א"ר אבא
+statement | פיסקי בגי הוא
+rejection | איפוך ר'
+question  | ומי מצית
+statement | והא רבי
+tannaic   | דתניא המוכר
+answer    | רבי יהודה
+tannaic   | ולא ביברין
+question  | ורמינהי היו
+answer    | לא קשיא
+question  | והא קא
+tannaic   | ולא את
+answer    | אימא המוקצין
+tannaic   | מתני' המוכר

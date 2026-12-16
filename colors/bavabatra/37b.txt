@@ -1,0 +1,5 @@
+answer    | דקמכחשי בארעא
+statement | מכר אילנות
+question  | מתקיף לה
+answer    | אלא אמר
+statement | א"ר זירא

@@ -1,0 +1,7 @@
+tannaic   | מתני' בסימניו
+statement | גמ' איתמר
+question  | מיתיבי בסימניו
+tannaic   | בסימניו ובמצריו
+statement | והא שום
+answer    | אמר לך
+story     | רב פפא

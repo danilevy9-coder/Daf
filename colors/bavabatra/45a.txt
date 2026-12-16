@@ -1,0 +1,16 @@
+statement | אי דאית
+answer    | לעולם דלית
+statement | לא ניחא
+question  | סוף סוף
+answer    | דאמר להכי
+statement | מכריז רבא
+question  | מאי טעמא
+answer    | מידע ידע
+verse     | אשר פיהם
+tannaic   | אומן אין
+verse     | לא היו
+statement | כי אמר
+question  | אמר ליה אביי
+verse     | החזרתיו לך
+statement | כי אמר
+answer    | אמר ליה רבה

@@ -1,0 +1,7 @@
+statement | כליו של
+answer    | לא פליגי
+proof     | ה"נ מסתברא
+statement | יש לו
+proof     | ת"ש ארבע
+tannaic   | עד שלא
+statement | קתני מיהא

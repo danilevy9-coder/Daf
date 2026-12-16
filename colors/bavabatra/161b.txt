@@ -1,0 +1,7 @@
+answer    | לאו דיעקב
+question  | ודלמא בשמיה
+answer    | לא שביק
+question  | ודלמא סימנא
+answer    | לא חציף
+statement | מר זוטרא
+question  | מאי טעמא

@@ -1,0 +1,6 @@
+question  | אמר אלא
+answer    | א"ל אנא
+tannaic   | מתני' מי
+statement | גמ' אמר
+question  | אמר ליה
+answer    | אמר ליה

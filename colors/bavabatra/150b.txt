@@ -1,0 +1,9 @@
+answer    | אמר ליה
+statement | אמר רבא
+tannaic   | שכיב מרע דתנן
+statement | אשתו דאמר
+tannaic   | בניו דתנן
+statement | מברחת דאמר
+tannaic   | הכותב כל
+story     | כי הא
+statement | שטרא איקרי

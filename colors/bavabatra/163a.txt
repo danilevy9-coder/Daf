@@ -1,0 +1,17 @@
+inquiry   | הן ואוירן
+statement | א"ר נחמן
+answer    | אלא ש"מ
+statement | רבי שבתי
+question  | מ"ט דכל
+answer    | דכל המזייף
+question  | וכמה אמר
+answer    | אמר רב
+statement | רב חייא
+question  | מאי שנא
+answer    | דמטייט ליה
+question  | א"ה בין
+answer    | אמרי סהדי
+question  | בין עדים
+answer    | בי דינא אטיוטא לא
+question  | וליחוש דלמא
+answer    | ואמר רב

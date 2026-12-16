@@ -1,0 +1,7 @@
+answer    | התם עבוד
+statement | איתמר אחין
+ruling    | הלכתא בכל
+statement | אמימר אמר
+ruling    | והלכתא בטלה
+tannaic   | תנו רבנן
+statement | מאן דאמר

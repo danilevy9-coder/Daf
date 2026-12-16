@@ -1,0 +1,6 @@
+tannaic   | לאלו ולאלו
+question  | מאי משמע
+answer    | לשמות מטות
+none      | סימן לרב
+question  | אמר ליה
+verse     | לרב תרבה

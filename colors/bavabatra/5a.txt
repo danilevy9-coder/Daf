@@ -1,0 +1,4 @@
+story     | רוניא אקפיה
+statement | א"ל רב
+tannaic   | מתני' כותל
+statement | גמ' אמר

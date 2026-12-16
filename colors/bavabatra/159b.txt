@@ -1,0 +1,25 @@
+question  | אבל לענין
+proof     | והתניא נפל
+tannaic   | יורשי האב
+question  | מאי לאו
+verse     | תחת אבותיך
+back      | בברכה כתיב
+answer    | לא יורשי
+inquiry   | בעו מיניה
+proof     | אמר להו
+tannaic   | ובן שנשבה
+question  | היכי דמי
+answer    | אלא לאו
+tannaic   | אב שנשבה
+statement | ואם איתא
+answer    | אמר ליה
+statement | אלא לאו
+question  | וטעמא מאי
+answer    | אמר אביי
+story     | ההוא דאמר
+question  | אמר ליה רבא
+statement | המוציא מחבירו
+story     | דההוא דא"ל
+question  | אמר ליה רבא
+answer    | דרבא אדרבא לא
+none      | הדרן עלך

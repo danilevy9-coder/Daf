@@ -1,0 +1,7 @@
+tannaic   | ועמדו קינין
+question  | מאי שנא
+answer    | אלא שתי
+statement | אמר רב
+inquiry   | בעי רב
+story     | ההוא דהוה
+answer    | אמר ליה

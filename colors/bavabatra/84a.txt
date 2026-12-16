@@ -1,0 +1,16 @@
+answer    | דא"ל אילו
+proof     | ותנא תונא
+statement | ואמר רב
+question  | מאי קא
+answer    | מתני' היא
+verse     | רע רע
+tannaic   | שחמתית ונמצאת
+statement | מדקתני לבנה
+question  | מיתיבי ומראהו
+tannaic   | ומראהו עמוק
+answer    | כמראה חמה ולא
+question  | ולמאי דסליק
+answer    | בצפרא דחלפא
+tannaic   | יין ונמצא
+question  | לימא מתניתין
+tannaic   | דתניא

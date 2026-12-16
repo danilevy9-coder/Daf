@@ -1,0 +1,7 @@
+statement | אם איתא
+question  | תנן ר'
+tannaic   | המקדיש את
+statement | ואי סלקא
+answer    | ר"ש דאמר
+question  | כרבנן פשיטא
+answer    | נפקא מינה

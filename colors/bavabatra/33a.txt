@@ -1,0 +1,5 @@
+story     | זוזי אחריני
+answer    | א"ל לקוחה
+story     | קריביה דרב
+answer    | אמר זה
+statement | אביי ורבא

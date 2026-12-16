@@ -1,0 +1,14 @@
+tannaic   | כותבין שטר
+question  | גמ' מאי
+answer    | אמר רב
+story     | יתיב רב
+question  | שם האשה בשובר
+answer    | אמר להו
+question  | וליחוש לשני
+answer    | אמר להו
+question  | וליחוש דלמא
+answer    | אמר להו
+question  | לא איתחזק
+answer    | אמר אביי
+story     | ההוא תברא
+statement | אמר אביי

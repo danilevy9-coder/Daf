@@ -1,0 +1,6 @@
+statement | מאי שנא
+question  | לרב נחמן
+proof     | ועוד הא
+answer    | אמר ליה
+question  | מאי סבתא
+answer    | דההוא דאמר

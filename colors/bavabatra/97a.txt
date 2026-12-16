@@ -1,0 +1,17 @@
+tannaic   | המתמד ונתן
+answer    | הוא הדין
+inquiry   | בעא מיניה
+answer    | אמר ליה
+tannaic   | ת"ר שמרים
+question  | ורמינהי של
+answer    | הקדש אהקדש לא
+statement | א"ר יוחנן
+question  | הכשירן דמאי
+answer    | לא צריכא
+question  | וכיון דקא
+answer    | לא צריכא
+question  | וכיון דקא
+answer    | אמר רב
+statement | אמר רב
+question  | למעוטי מאי
+proof     | אילימא למעוטי

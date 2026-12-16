@@ -1,0 +1,5 @@
+story     | וגנו אפרקיד
+statement | כי אתאי
+verse     | מופר לך
+statement | והוא סבר
+story     | רבי יוחנן

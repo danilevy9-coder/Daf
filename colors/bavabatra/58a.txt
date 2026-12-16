@@ -1,0 +1,6 @@
+statement | למדורה וקדרות
+story     | מטה של
+statement | הכל בפני
+story     | ההוא אמגושא
+verse     | כל דיין
+story     | אמר להו
