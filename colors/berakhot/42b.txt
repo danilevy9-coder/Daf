@@ -1,0 +1,16 @@
+tannaic   | בא להם
+statement | גמ' אמר
+story     | רבה בר מרי איקלע
+inquiry   | איבעיא להו
+statement | רב אמר
+question  | איתיביה רבא
+tannaic   | לאחר המזון
+answer    | א"ל הכי
+tannaic   | ברך על
+inquiry   | איבעיא להו
+statement | תיקו היו
+tannaic   | היו יושבין
+question  | ורמינהו עשרה
+tannaic   | קתני ישבו
+answer    | אמר רב
+story     | כי נח

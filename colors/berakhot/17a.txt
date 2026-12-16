@@ -1,0 +1,12 @@
+statement | בפמליא של
+story     | אמרו עליו
+statement | מרגלא בפומיה
+verse     | ראשית חכמה
+back      | לעושים לא
+verse     | לעושיהם לעושים
+back      | לעושים לשמה
+verse     | ויחזו את
+statement | גדולה הבטחה
+verse     | נשים שאננות
+story     | א"ל רב
+statement | אלופינו מסובלים רב

@@ -1,0 +1,18 @@
+statement | והדר לרישא
+question  | והא אמר
+verse     | ברוך שנתן
+answer    | אמר ליה
+ruling    | אמר רב אידי
+story     | אמר ליה
+verse     | ברוך שנתן
+back      | לאו איתמר
+tannaic   | עד כמה
+question  | למימרא דרבי
+tannaic   | עד כמה
+answer    | אמר רבי
+tannaic   | מתני' כיצד
+statement | גמ' אמר
+question  | תנן בשלשה
+tannaic   | בשלשה והוא
+verse     | ברכו אימא
+answer    | אימא

@@ -1,0 +1,14 @@
+story     | בצר ליה
+tannaic   | דתנן זית
+statement | ואמר רבי
+story     | דהנהו תרי
+tannaic   | תנא ושניהם
+question  | מאי לאו
+answer    | לא דכ"ע
+story     | אמר ר'
+statement | אמר רב חסדא
+inquiry   | בעי רב
+proof     | ת"ש השבת
+ruling    | אמר רב
+statement | ופליגא דר'
+question  | מתקיף לה

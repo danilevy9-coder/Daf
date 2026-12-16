@@ -1,0 +1,23 @@
+question  | אשמעינן טעמא
+answer    | ואיהו דעבד
+ruling    | והלכתא המוציא
+tannaic   | ועל הירקות
+statement | אמר רבנאי
+question  | (ממאי מדקתני
+answer    | מדקתני ירקות
+statement | דרש רב
+verse     | בורא פרי האדמה שלקו
+back      | שלקו שהכל
+question  | בשלמא כל
+answer    | א"ר נחמן
+statement | דרש רב
+tannaic   | דתניא יוצאין
+statement | ולא היא
+question  | וכי מה
+statement | ר' חייא בר אבא דייק
+proof     | ועוד רבי
+question  | אלא אי
+answer    | דילמא בורא
+question  | מתיב רב
+answer    | שאני התם
+story     | אמר ליה
