@@ -1,0 +1,13 @@
+tannaic   | אבל הלכה
+tannaic   | גמ' תניא
+question  | כרבי אליעזר
+answer    | משום דרבי
+ruling    | אי עבדינן
+question  | המקשה כמה
+statement | רבי יהושע
+tannaic   | רבי עקיבא
+statement | רבי יהושע אומר
+question  | א"ר יהושע
+answer    | משום דקילי
+question  | מאי קמ"ל
+statement | ר"א אומר

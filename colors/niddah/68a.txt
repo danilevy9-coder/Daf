@@ -1,0 +1,11 @@
+statement | תסגי אייתי
+question  | דודי חסרת
+statement | אמר ליה
+question  | והא שלח
+answer    | לא קשיא
+tannaic   | מתני' נדה
+answer    | גמ' איתמר
+ruling    | רב אמר
+question  | אהייא אילימא
+answer    | אלא כי
+statement | רב אמר זבה ודאי כיון

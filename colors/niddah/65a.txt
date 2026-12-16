@@ -1,0 +1,11 @@
+tannaic   | עד שתחיה
+question  | אלא דיהיב
+answer    | אלא דיהיב לה אחת
+question  | אלא אי
+answer    | לעולם דיהיב
+question  | מי סברת
+story     | מנימין סקסנאה
+ruling    | אמר רב
+verse     | גם (אנכי
+tannaic   | ראתה ועודה
+question  | תנו רבנן

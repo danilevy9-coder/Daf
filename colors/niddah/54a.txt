@@ -1,0 +1,7 @@
+question  | שוטות נינהו
+answer    | אלא תני
+tannaic   | דתניא יום
+question  | ותשמש נמי
+answer    | אמר רב
+question  | הרי ארביסר
+answer    | אמר רב

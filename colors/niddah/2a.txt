@@ -1,0 +1,4 @@
+tannaic   | אומר כל
+question  | גמ' מאי
+answer    | קסבר העמד
+question  | העמד אשה

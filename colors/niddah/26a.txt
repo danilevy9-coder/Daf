@@ -1,0 +1,24 @@
+question  | גבי בכורות
+answer    | לבא אחריו
+question  | סנדל דתנן
+answer    | שאם תלד
+question  | ולרבי שמעון
+answer    | אמר רבי
+question  | אמרוה רבנן
+answer    | אמר רב
+tannaic   | גבי בכורות
+answer    | רב הונא
+tannaic   | מתני' שליא
+tannaic   | גמ' תנו
+statement | רבי שמעון
+tannaic   | תניא רבי
+ruling    | שליא הא
+question  | כמה יהא
+statement | אמר רבי חנינא
+question  | תרתי חדא
+ruling    | אמר אביי
+question  | ותו ליכא
+answer    | טפח קאמרינן
+question  | והא איכא
+answer    | כי קאמרינן
+question  | והאיכא

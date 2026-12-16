@@ -1,0 +1,23 @@
+statement | אי נמי
+tannaic   | וכן הכתם
+question  | עד שעת
+proof     | תא שמע
+statement | א"ר מאיר
+tannaic   | ר' אחא
+proof     | ש"מ חזקתו
+ruling    | ומטמא בין
+rejection | לא שנו
+question  | שרץ נמי
+tannaic   | מתני' כל
+tannaic   | גמ' קפסיק
+answer    | א"ר יוחנן
+question  | איני והא
+answer    | אמוראי נינהו
+question  | מבין ישראל
+answer    | חסורי מחסרא
+question  | אי הכי
+tannaic   | גרי אריות
+answer    | אלא הכי
+tannaic   | הנמצאין בערי כותים
+tannaic   | מתני' כל
+tannaic   | גמ'
