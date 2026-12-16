@@ -1,0 +1,17 @@
+ruling    | למישתא ביה
+story     | רבינא הוה
+ruling    | אמר רבא
+answer    | מאי טעמא
+ruling    | ליבני נמי
+question  | מתנה פליגי
+answer    | ומאן דשרי
+tannaic   | ת"ר תשמישי
+ruling    | אמר רבא
+question  | פשיטא מהו
+answer    | מהו דתימא
+story     | ההוא בי
+question  | אמרו ליה רבנן
+answer    | אי הכי
+ruling    | אמר מר
+verse     | ונתתם בכלי
+ruling    | (ואמר) רב

@@ -1,0 +1,27 @@
+question  | יכשל בו
+statement | אמר רבי
+verse     | ומרדכי יצא
+statement | ויפול על
+question  | כמה צוארין
+statement | אמר רבי
+question  | מאי מטוב
+statement | אמר רבי בנימין
+question  | תעלא מאי
+statement | אמר רבי בנימין בר יפת אמר רבי אלעזר מלמד
+question  | ומה עשרה
+statement | אמר רב
+verse     | כי נר
+back      | שמחה זה
+verse     | ושמחת בחגך
+verse     | ששון זו
+back      | זו מילה
+verse     | שש אנכי
+statement | ויקר אלו
+verse     | וראו כל
+back      | ותניא רבי
+question  | מאמר אסתר
+statement | אמר רבי
+verse     | אשר באו
+back      | ולבסוף כתיב
+verse     | הבאים עם
+statement | אמר רב

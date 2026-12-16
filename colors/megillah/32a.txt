@@ -1,0 +1,26 @@
+answer    | משום דאפכי
+tannaic   | ת"ר פותח
+question  | מאי טעמא
+answer    | כדעולא דאמר
+ruling    | אמר רבי
+answer    | משום דאפכי
+ruling    | אמר ר'
+statement | ואמר ר' שפטיה א"ר יוחנן עשרה
+question  | שכר כולן סלקא
+answer    | אלא אימא
+statement | ואמר ר'
+verse     | ואזניך תשמענה
+answer    | והני מילי
+statement | ואמר ר'
+verse     | וגם אני
+question  | מתקיף לה
+answer    | אלא כדרב
+verse     | וגם אני
+statement | אמר רבי
+question  | ערום סלקא
+answer    | אלא אימא
+question  | בלא מצות סלקא
+answer    | אלא אמר
+statement | אמר רבי
+tannaic   | וידבר משה
+none      | הדרן עלך
