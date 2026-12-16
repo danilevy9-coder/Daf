@@ -1,0 +1,26 @@
+question  | אשת נביא
+answer    | אלא כדאמר
+statement | דאמר ר'
+verse     | הכי קאמר
+statement | מכאן שבן
+tannaic   | מתני' הסומא
+tannaic   | גמ' ת"ר
+verse     | בלא ראות לרבות
+back      | לרבות את
+question  | מאי טעמא
+verse     | ואשר יבא
+back      | אפילו סומא
+statement | אתא בלא
+question  | ורבי יהודה
+answer    | בבלי דעת
+tannaic   | ר' יוסי
+answer    | מתניתין רבי
+tannaic   | רבי יוסי בר יהודה אומר
+question  | והתניא ר'
+tannaic   | לעולם אינו
+question  | קשיא נפסק
+answer    | נפסק אנפסק לא
+tannaic   | מתני' להיכן
+tannaic   | גמ' תנו
+question  | בעבר הירדן תלת
+answer    | אמר אביי

@@ -1,0 +1,13 @@
+tannaic   | חסר קורטוב
+inquiry   | הא מיבעיא
+statement | רב תני
+inquiry   | או דלמא
+question  | ורב דאמר
+answer    | לרב פפא
+statement | אמר רב
+proof     | תניא נמי
+tannaic   | חבית מליאה
+question  | מאי וכן
+answer    | מהו דתימא
+tannaic   | מתני' מעידין
+none      | גמ'

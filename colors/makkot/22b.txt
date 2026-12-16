@@ -1,0 +1,27 @@
+tannaic   | ואמדו שאין
+question  | גמ' מ"ט
+verse     | אי כתיב
+verse     | ארבעים במספר
+back      | הוה אמינא
+verse     | במספר ארבעים
+back      | מנין שהוא
+statement | אמר רבא
+verse     | ארבעים ואתו
+back      | ואתו רבנן
+tannaic   | רבי יהודה
+question  | מאי טעמא
+verse     | מה המכות
+back      | ורבנן ההוא
+answer    | ההוא בתינוקות
+tannaic   | אין אומדין
+question  | ורמינהו אמדוהו
+tannaic   | אמדוהו לקבל שמונה
+statement | אמר רב
+answer    | לא קשיא
+tannaic   | מתני' עבר
+question  | גמ' והתניא
+tannaic   | אין אומדין
+statement | אמר רב
+answer    | לא קשיא
+tannaic   | מתני' כיצד
+answer    | גמ'

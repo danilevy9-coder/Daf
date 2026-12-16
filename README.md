@@ -30,7 +30,7 @@ Built so far, one masechta at a time:
 | Bava Metzia | 2a–119a | all | all |
 | Bava Basra (`bavabatra`) | 2a–176b | all | all |
 | Sanhedrin | 2a–113b | all | all |
-| Makkos (`makkot`) | 2a–24b | all | not yet |
+| Makkos (`makkot`) | 2a–24b | all | all |
 | Shevuos (`shevuot`) | 2a–49b | all | not yet |
 | Avodah Zarah | 2a–76b | all | not yet |
 | Horayos (`horayot`) | 2a–14a | all | not yet |

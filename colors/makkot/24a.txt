@@ -1,0 +1,34 @@
+answer    | שית מאה
+none      | (סימן דמשמ"ק
+statement | בא דוד
+verse     | מזמור לדוד
+statement | הולך תמים זה
+verse     | התהלך לפני
+statement | פועל צדק
+verse     | כתיב עושה
+story     | אמרו ליה
+verse     | אל תטמאו
+question  | התם נמי
+answer    | אלא לאו
+statement | בא ישעיהו
+verse     | כי ידעתיו
+statement | ודובר מישרים
+verse     | וכתיב הוא
+verse     | הוא מרומים
+statement | [וגו'] בא
+verse     | הגיד לך
+statement | עשות משפט זה
+verse     | כה אמר
+back      | בא עמוס
+verse     | כה אמר
+statement | מתקיף לה
+verse     | וצדיק באמונתו
+statement | אמר ר'
+verse     | [וגו'] משה
+statement | משה אמר פוקד
+verse     | ואבדתם בגוים מתקיף
+question  | מתקיף לה
+verse     | דלמא כאבידה
+verse     | תעיתי כשה
+answer    | אלא מסיפא
+story     | וכבר היה
