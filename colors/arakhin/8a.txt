@@ -1,0 +1,7 @@
+answer    | נתן ארבע
+inquiry   | בעי רב
+answer    | תיקו אין
+question  | אין בערכין
+answer    | הא קמשמע
+tannaic   | מתני' אין
+tannaic   | גמ' ת"ר

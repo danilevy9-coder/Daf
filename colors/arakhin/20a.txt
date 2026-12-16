@@ -1,0 +1,42 @@
+inquiry   | בחד זימנא
+verse     | שני כזה אחר זה דמי אמדוהו
+back      | כזה אחר
+proof     | פשוט מהא
+tannaic   | דמי עלי
+question  | ואי ס"ד
+answer    | אמדוהו מאליו נחית
+tannaic   | מתני' חומר
+tannaic   | גמ' ת"ר
+question  | חומר בערכין
+tannaic   | אמר ערכי
+proof     | ש"מ מלוה
+answer    | שאני הכא
+proof     | ש"מ מלוה
+question  | מלוה הכתובה
+answer    | הב"ע כשעמד
+question  | דכוותה גבי
+answer    | מחוסר אומדנא
+tannaic   | ערך ידי
+question  | והא לא
+answer    | לא אמר כלום לרבנן
+question  | הא אמרה
+answer    | מהו דתימא
+tannaic   | ערך ראשי וערך כבידי נותן
+question  | מ"ט נפשות
+answer    | נפשות קאמר
+tannaic   | זה הכלל
+question  | לוקה אמאי
+answer    | א"ר פפא
+question  | לוקה בערך
+answer    | גזירה חצי
+tannaic   | חצי דמי
+question  | מ"ט נדר
+answer    | נדר בערכך
+tannaic   | זה הכלל
+story     | רבא חלש
+question  | בשלמא ר"מ
+answer    | אמר להו
+question  | האומר ערכו
+answer    | שעמד בדין
+question  | היינו הך
+answer    | סיפא איצטריך

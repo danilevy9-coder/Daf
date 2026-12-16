@@ -1,0 +1,7 @@
+answer    | קדים אתי
+question  | השתא נמי
+answer    | כדאמר רב
+question  | מאי שנא
+answer    | כדאמר רב
+question  | ואכתי איכא
+answer    | איתחזויי איתחזי

@@ -1,0 +1,16 @@
+answer    | מהו דתימא
+tannaic   | מתני' שור
+ruling    | גמ' א"ר
+question  | מיתיבי שור
+tannaic   | שור זה
+question  | מי אלימא
+answer    | ה"נ דקאמר
+question  | והא מדסיפא
+answer    | רישא וסיפא
+question  | והא אין
+answer    | א"ר יהודה
+question  | איכא דאמרי
+answer    | אמר ליה ואלא
+ruling    | ואיכא דמתני
+verse     | הרי שלך
+ruling    | נתצו חייב
