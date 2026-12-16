@@ -1,0 +1,19 @@
+answer    | משום דהוי
+tannaic   | שרשיו גבוהין
+ruling    | רבה אמר מותר להשתמש בהן דכל
+story     | ההוא דיקלא
+ruling    | אמר רב
+question  | פשיטא מהו
+answer    | מהו דתימא
+tannaic   | תנן שרשיו
+question  | היכי דמי
+answer    | לא לעולם
+tannaic   | ת"ר שרשי
+answer    | לא קשיא
+statement | אמר רב
+tannaic   | הניתנין במתנה
+verse     | בל תגרע אלא
+tannaic   | אלא כשהוא
+answer    | לר"א דאמר
+rejection | דילמא לא
+question  | ואי נמי

@@ -1,0 +1,7 @@
+statement | וחד אמר
+question  | מיתיבי וחכמים
+tannaic   | מאי לאו
+ruling    | אמר רב
+tannaic   | מתני' חמשה
+ruling    | גמ' אמר
+story     | פליגי בה

@@ -1,0 +1,16 @@
+question  | או אין
+answer    | אלא ודאי
+proof     | דיקא נמי
+question  | מאי יכנס
+tannaic   | ולא יזקוף
+answer    | א"ל את
+question  | קשיין אהדדי
+answer    | ל"ק הא
+question  | והא איתמר
+tannaic   | לא נחלקו
+answer    | אלא ל"ק
+tannaic   | דתניא עשאה
+answer    | רבי מאיר דקא
+question  | ותיסברא אימר
+answer    | אלא הא
+proof     | דיקא נמי

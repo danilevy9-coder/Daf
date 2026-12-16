@@ -1,0 +1,17 @@
+ruling    | גמ' אמר
+tannaic   | ר"א אומר
+question  | מיתיבי אמר
+tannaic   | אי אתם
+answer    | מאי אין
+proof     | תא שמע
+tannaic   | קתני עיר
+question  | מני אילימא
+answer    | אלא לאו
+rejection | לא תימא
+answer    | ורבי עקיבא
+tannaic   | אין לו
+question  | והא כמערת
+answer    | כמערת צדקיהו ולא
+story     | מר יהודה
+none      | הדרן עלך
+tannaic   | הדר עם

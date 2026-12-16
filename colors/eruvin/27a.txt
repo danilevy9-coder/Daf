@@ -1,0 +1,17 @@
+tannaic   | מפני שיכול
+ruling    | גמ' א"ר
+question  | מדקאמר אפי'
+answer    | התם קאי
+question  | וכללא הוא
+answer    | אלא אמר
+statement | אמר אביי
+question  | ותו ליכא
+answer    | אי דיתיב
+statement | אמר רבינא
+question  | ותו ליכא
+answer    | אלא שמע
+tannaic   | הכל ניקח
+statement | חד מתני אעירוב ל"ש
+question  | מיתיבי העיד
+tannaic   | העיד ר'
+answer    | ואפילו רבי

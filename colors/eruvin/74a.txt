@@ -1,0 +1,7 @@
+ruling    | עד שיהו
+question  | אמר ליה
+answer    | אמר ליה
+ruling    | אמר רב
+story     | יתיב רב
+question  | קבלה מיניה
+proof     | ת"ש דההוא

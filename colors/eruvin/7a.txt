@@ -1,0 +1,15 @@
+answer    | ורבי יהושע
+question  | מ"מ קשיא
+answer    | אמר ר"נ
+statement | דאמר רב
+question  | ולרב אדא
+answer    | אמר רב שיזבי
+tannaic   | דתנן השדרה
+statement | ואמר רב
+answer    | אבל היכא
+question  | והיכא דסתרי
+answer    | ר' עקיבא
+story     | יתיב רב
+question  | השתא סרטיא
+answer    | הכי קאמר
+story     | אמר ליה

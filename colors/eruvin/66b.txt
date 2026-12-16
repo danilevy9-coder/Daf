@@ -1,0 +1,13 @@
+answer    | אלא לאו
+proof     | שמע מינה
+story     | אמר רב
+statement | גופא אמר
+ruling    | אין ביטול
+answer    | וצריכא דאי
+ruling    | אמר אביי
+question  | כיצד נתנו
+ruling    | נתנו עירובן
+question  | נתנו עירובן בחיצונה
+answer    | ליבטיל לבני
+question  | נתנו עירובן
+answer    | ליבטיל לבני

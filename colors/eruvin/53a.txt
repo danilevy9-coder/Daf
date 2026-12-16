@@ -1,0 +1,25 @@
+tannaic   | וגשרים ונפשות
+statement | גמ' רב
+answer    | מאן דתני
+statement | מערת המכפלה
+question  | בשלמא למאן
+answer    | שכפולה בזוגות
+statement | ממרא קרית
+verse     | ויקם מלך
+statement | מ"ד חדש
+verse     | חדש ומאן
+back      | ומאן דאמר
+verse     | וימת וימלוך
+question  | ולמאן דאמר
+verse     | אשר לא
+statement | מאי אשר
+tannaic   | כיצד מאברין
+question  | איני והאמר
+answer    | לב כל אחד ואחד וחכמת כל אחד ואחד גמר
+statement | וא"ר יוחנן
+question  | מידי בקפידא
+answer    | אלא בני
+statement | בני יהודה גמרו
+verse     | יראיך יראוני
+back      | שאול דלא
+verse     | (אל כל)

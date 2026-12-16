@@ -1,0 +1,9 @@
+ruling    | פחות מארבע
+question  | אותו לחי
+answer    | אמר רב
+ruling    | רב הונא
+question  | וקל וחומר
+rejection | מה לחצר
+question  | קסבר רב
+answer    | רב הונא בריה דרב יהושע טעמא
+ruling    | אמר רב

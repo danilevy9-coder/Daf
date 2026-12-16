@@ -1,0 +1,15 @@
+story     | ולמאי דסליק
+question  | בעירבו במאי
+answer    | בשלא עירבו פליגי
+statement | דאמר רב
+question  | ומנא תימרא
+answer    | איסור לא
+question  | ומי חיישינן
+tannaic   | והתנן אשפה
+answer    | אלמא שני
+question  | ורבנן מאי
+ruling    | אמר רב
+story     | מרימר פסיק
+question  | ואי נעיץ
+statement | גופא אמר
+story     | אמר ליה

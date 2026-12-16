@@ -1,0 +1,17 @@
+question  | אלא אדם
+answer    | אדם אאדם נמי
+question  | והא דרבי
+answer    | שלא מדעת
+question  | רב חסדא
+answer    | רב חסדא
+story     | הנהו בני
+tannaic   | מתני' מי
+question  | גמ' מאי
+answer    | אמר רבה
+question  | פשיטא מהו
+answer    | מהו דתימא
+question  | במאי קמיפלגי
+answer    | מר סבר
+question  | א"ל אביי
+answer    | אמר ליה
+question  | ולא שני

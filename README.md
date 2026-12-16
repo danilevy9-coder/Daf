@@ -9,7 +9,7 @@ Built so far, one masechta at a time:
 |---|---|---|---|
 | Berachos | 2a–64a | all | all |
 | Shabbos | 2a–157b | all | all |
-| Eruvin | 2a–105a | all | not yet |
+| Eruvin | 2a–105a | all | all |
 | Pesachim | 2a–121b | all | not yet |
 | Yoma | 2a–88a | all | not yet |
 | Sukkah | 2a–56b | all | not yet |

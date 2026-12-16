@@ -1,0 +1,8 @@
+proof     | תא שמע
+tannaic   | שתי גזוזטראות
+answer    | אמר רב
+tannaic   | סולם קבוע אין
+question  | מ"ט לאו
+answer    | לאו משום
+question  | מתקיף לה
+ruling    | אמר רב

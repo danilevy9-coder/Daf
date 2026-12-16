@@ -1,0 +1,14 @@
+question  | דאי סלקא
+answer    | אמר רב
+tannaic   | מתני' מתנה
+story     | גמ' כי
+question  | קשיא נכרים
+answer    | נכרים אנכרים לא
+tannaic   | ר' יהודה
+statement | אמר רב
+tannaic   | ר' יהודה
+question  | מאי שנא
+answer    | אמר רבי
+question  | אדרבה ליתא
+answer    | לא סלקא
+tannaic   | דתנן הלוקח

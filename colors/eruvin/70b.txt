@@ -1,0 +1,11 @@
+inquiry   | היכא דאי
+answer    | א"ל אני
+question  | איתיביה זה
+tannaic   | כל שהותר
+question  | זה הכלל לאתויי מאי
+answer    | לאתויי מת
+question  | איתיביה אחד
+tannaic   | ואחד מן
+question  | אמאי אוסר
+answer    | ניבטיל מאי
+proof     | תא שמע

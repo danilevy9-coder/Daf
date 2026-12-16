@@ -1,0 +1,4 @@
+statement | סיכך על
+ruling    | אמר רב
+inquiry   | איבעיא להו
+ruling    | והלכתא בעיין

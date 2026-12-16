@@ -1,0 +1,16 @@
+tannaic   | ומודים בשאר
+question  | גמ' מ"ט
+answer    | אמר רב
+question  | לפיכך אם
+answer    | אמר רב
+question  | אי הכי
+answer    | א"ר שמואל
+tannaic   | ומודים בשאר
+ruling    | אמר רב
+tannaic   | אמר רבי
+ruling    | בד"א וכו'
+story     | אמר ליה
+question  | אמר ליה רב
+answer    | התם בחצר
+question  | והאמר רב
+answer    | אלא

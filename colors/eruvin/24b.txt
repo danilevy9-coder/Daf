@@ -1,0 +1,4 @@
+ruling    | אמר אמימר
+rejection | ולאו מילתא
+story     | ההיא רחבה
+ruling    | הלכך טלטולי

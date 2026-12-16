@@ -1,0 +1,26 @@
+question  | מיתיבי אמר
+tannaic   | לא נחלקו
+answer    | למאן דאמר
+question  | להך לישנא דאמר רב נחמן אף
+answer    | אמר לך
+question  | וליפלגי במסיפס
+answer    | כח דהיתרא
+ruling    | אמר רב
+question  | מאי חדרים
+answer    | אלא לאו
+proof     | שמע מינה
+tannaic   | תנא במה
+question  | כמאן אזלא
+tannaic   | חמשה שגבו
+statement | ואיכא דאמרי
+question  | כמאן אזלא
+tannaic   | חמשה שגבו
+answer    | דלא כחד
+tannaic   | מתני' האחין
+proof     | גמ' ש"מ
+rejection | אמר רב
+tannaic   | ת"ר מי
+question  | בית דירה סלקא
+answer    | אלא אימא
+question  | מאי מקום
+answer    | רב אמר

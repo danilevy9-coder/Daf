@@ -1,0 +1,11 @@
+tannaic   | כדי עיסותיכם
+verse     | דכתיב והעומר
+verse     | והעומר עשירית
+tannaic   | מכאן אמרו
+tannaic   | מתני' אנשי
+question  | גמ' פשיטא
+answer    | לזה בזריקה
+inquiry   | לזה בשלשול ולזה בזריקה
+answer    | אמר רב
+tannaic   | תנן אנשי
+question  | קא סלקא

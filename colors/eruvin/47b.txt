@@ -1,0 +1,14 @@
+tannaic   | שאין מן
+ruling    | ואמר ר' יוחנן
+question  | והא אמרת
+answer    | אמר אביי
+ruling    | אמר רב
+question  | למאן אילימא
+answer    | אלא אליבא
+question  | מיתיבי ר"ש
+tannaic   | ונכרי שהביא
+question  | אי אמרת
+answer    | לעולם קסבר
+ruling    | ורב חייא
+story     | הנהו דכרי
+tannaic   | תני רבי

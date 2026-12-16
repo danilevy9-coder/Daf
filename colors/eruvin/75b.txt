@@ -1,0 +1,22 @@
+proof     | תניא נמי
+tannaic   | מן החיצונה ולא
+question  | אמר ליה
+answer    | אמר ליה
+question  | לרבנן נמי
+answer    | דאמרה לתקוני
+question  | לר"ע נמי
+answer    | דאמרה לה
+question  | לימא שמואל
+answer    | אמר לך
+tannaic   | ואם היו
+story     | אמר להו
+statement | אמר רב
+ruling    | לעולם מותרות
+question  | מאי שנא
+answer    | דידע ידע דלא
+ruling    | אמר רב
+question  | חיצון בית
+answer    | חיצון של
+question  | במאי קמיפלגי
+answer    | מר סבר
+ruling    | א"ר נחמן

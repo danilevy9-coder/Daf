@@ -1,0 +1,11 @@
+tannaic   | לא יטייל
+answer    | ולא היא
+statement | גופא אמר
+ruling    | עירב בפת בראשון
+proof     | אמר רב
+tannaic   | מוליכו בראשון
+question  | ורבנן דילמא
+tannaic   | מתני' ר'
+question  | גמ' מאן
+answer    | אמר רב
+tannaic   | ר' יוסי

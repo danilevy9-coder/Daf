@@ -1,0 +1,14 @@
+answer    | ומ"ס לקרבן
+ruling    | אמר אביי
+question  | מתקיף לה
+answer    | אלא אמר
+ruling    | לא שנו
+tannaic   | תניא כוותיה
+verse     | שביתתי במקום פלוני בד"א
+tannaic   | בד"א כשסיים
+question  | לימא תיהוי
+answer    | אמר לך
+tannaic   | תניא כוותיה
+question  | לימא תיהוי
+answer    | רב תנא
+tannaic   | אמר שביתתי

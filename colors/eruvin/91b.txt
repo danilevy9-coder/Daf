@@ -1,0 +1,15 @@
+proof     | ת"ש אנשי
+tannaic   | פחות מכאן
+question  | טעמא דלא
+answer    | הא מני
+proof     | ש"מ ת"ש
+tannaic   | ור"ש מתיר
+question  | טעמא דלא
+answer    | לא עירבו חצירות
+question  | והא לא
+answer    | מאי לא
+tannaic   | ואמרו ליה
+statement | אמר מר
+question  | לימא מסייע
+answer    | משנה יתירא
+question  | אמר ליה
