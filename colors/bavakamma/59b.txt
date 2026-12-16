@@ -1,0 +1,10 @@
+story     | הוה סיים
+tannaic   | ר"ש אומר
+statement | הא דאמר
+tannaic   | דן רב כר"מ דתניא
+statement | ופסק הלכתא
+tannaic   | מתני' המגדיש
+question  | גמ' לימא
+answer    | אמר רב
+tannaic   | מתני' השולח
+statement | גמ' אמר

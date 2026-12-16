@@ -1,0 +1,7 @@
+statement | וריש לקיש
+question  | תהי בה
+answer    | אישתמיטתיה הא
+statement | כל העומד
+tannaic   | כל העומד
+statement | וקיימא לן
+tannaic   | דתניא רבי

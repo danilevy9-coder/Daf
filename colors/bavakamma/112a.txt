@@ -1,0 +1,15 @@
+answer    | לפני יאוש
+statement | רב אדא
+verse     | אל תקח
+back      | אהדר ליה
+tannaic   | ת"ר הגוזל
+question  | משום דאמרי
+answer    | אמר רבא
+tannaic   | תניא אידך
+question  | קטנים מי
+answer    | א"ר פפא
+statement | אמר רבא
+tannaic   | ת"ר והשיב
+verse     | אשר גזל יחזיר
+tannaic   | יחזיר כעין
+story     | בר חמוה

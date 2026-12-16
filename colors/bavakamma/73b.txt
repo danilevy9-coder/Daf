@@ -1,0 +1,12 @@
+answer    | לאו כדיבור
+question  | וסבר ר'
+tannaic   | והתנן הרי
+statement | והוינן בה
+answer    | אמרי תרי
+statement | אמר רבא
+tannaic   | דתניא מעידני
+question  | היכי דמי
+answer    | אלא לאו
+proof     | שמע מינה
+rejection | אמר אביי
+question  | ממאי

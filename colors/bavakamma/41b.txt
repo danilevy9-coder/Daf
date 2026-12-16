@@ -1,0 +1,15 @@
+question  | היכא דבדק
+answer    | אמרי אטו
+question  | והשתא דנפקא
+answer    | להנאת עורו
+question  | ולהנך תנאי
+answer    | נפקא להו
+statement | והאי תנא
+story     | כדתניא שמעון
+tannaic   | ת"ר ובעל
+question  | על פי בעלים מודה
+answer    | קסבר כופרא
+tannaic   | תניא אידך
+question  | הי אמר
+answer    | רב כהנא
+statement | רב כהנא

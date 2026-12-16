@@ -1,0 +1,5 @@
+answer    | לכתוב רחמנא
+statement | אמר רבא
+question  | אלא למאי
+answer    | להלכותיהן קרן
+question  | ולרבי יהודה דמחייב על נזקי טמון

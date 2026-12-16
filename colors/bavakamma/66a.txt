@@ -1,0 +1,11 @@
+answer    | הם ולא
+question  | ובית הלל
+answer    | גם לבית
+question  | לימא תיהוי
+answer    | אמר רבא
+statement | אמר רבה
+verse     | אשר גזל אם
+statement | אם כעין
+tannaic   | תנינא הגוזל
+statement | יאוש אמרי
+question  | איתיביה רב

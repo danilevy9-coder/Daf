@@ -1,0 +1,14 @@
+tannaic   | פטור מדיני
+statement | אלא אמר
+question  | וממאי מדקתני
+answer    | מדקתני תרתי
+statement | ומדמתניתין בתרתי
+question  | בשלמא כדו
+answer    | אמר רב
+question  | ה"ד אי
+answer    | אלא משכחת
+question  | מפקיר נזקיו
+answer    | אמר רב
+statement | רבי אלעזר
+question  | אבל לאחר
+answer    | אלא מאי בשעת

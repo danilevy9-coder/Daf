@@ -1,0 +1,21 @@
+answer    | אבל מועד
+tannaic   | ר"א אומר
+question  | מאי טעמא
+answer    | דאמר קרא
+verse     | ולא ישמרנו
+back      | שוב אין
+question  | א"ל אביי
+verse     | ולא יכסנו
+back      | נמי שוב
+answer    | אלא אמר
+verse     | ולא תשים
+none      | הדרן עלך
+tannaic   | שור שנגח את
+statement | גמ' אמר
+question  | למה לי
+answer    | אצטריך דאפילו
+question  | אמאי וניחזי
+answer    | לא צריכא
+question  | וניחזי אי
+answer    | לא צריכא
+question  | אמרי

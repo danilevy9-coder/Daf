@@ -26,7 +26,7 @@ Built so far, one masechta at a time:
 | Sotah | 2a–49b | all | all (first pass) |
 | Gittin | 2a–90b | all | all (first pass) |
 | Kiddushin | 2a–82b | all | all (first pass) |
-| Bava Kamma | 2a–119b | all | not yet |
+| Bava Kamma | 2a–119b | all | all |
 | Bava Metzia | 2a–119a | all | not yet |
 | Bava Basra (`bavabatra`) | 2a–176b | all | not yet |
 | Sanhedrin | 2a–113b | all | not yet |

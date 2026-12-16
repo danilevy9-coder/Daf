@@ -1,0 +1,26 @@
+statement | בבור ברשותו
+verse     | בעל הבור
+back      | בבור דאית
+question  | אלא מאי
+answer    | זהו בור שפתח
+statement | ורב יוסף
+verse     | כי יפתח
+statement | וכי יכרה
+question  | ואלא מאי
+answer    | זהו בור שפתח
+question  | מיתיבי החופר
+tannaic   | החופר בור
+question  | טעמא דלאושין
+answer    | בשלמא לרבה
+statement | אמר רב
+question  | מיתיבי החופר
+tannaic   | החופר בור
+question  | בשלמא לרבה
+answer    | אמר לך
+tannaic   | ת"ר חפר
+story     | תנו רבנן
+verse     | וסביביו נשערה
+back      | מלמד שהקדוש
+statement | אמר ר'
+verse     | הצור תמים
+statement | א"ר חנא

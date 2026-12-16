@@ -1,0 +1,25 @@
+statement | אין משלחין
+question  | אמרי לשמואל
+story     | כי הא
+question  | א"ל ואלא
+answer    | זיל נקנינהו
+story     | כי הא
+tannaic   | נתן לו
+question  | ויורשין בני
+tannaic   | ורמינהו עדיין
+verse     | אשר גזל
+back      | והוא לא
+answer    | אמר רב
+question  | אי לא
+tannaic   | ועוד תניא
+story     | ויתיב רב
+question  | א"ל רבה
+answer    | יש תלמוד קאמינא
+question  | אלא מאי
+answer    | לא הודה אביו
+question  | ונחייב בנו
+answer    | אמרי בשאין
+question  | אי בשאין
+answer    | לא צריכא
+question  | וכי איכא
+answer    | אמרי

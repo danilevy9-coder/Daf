@@ -1,0 +1,6 @@
+statement | עירוב פרשיות
+verse     | כי הוא
+back      | אמלוה הוא
+question  | ומאי שנא
+answer    | כדרבה דאמר
+tannaic   | תני רמי

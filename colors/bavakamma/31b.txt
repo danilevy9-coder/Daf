@@ -1,0 +1,17 @@
+answer    | ראשון ודאי
+question  | מיתיבי כולן
+tannaic   | כולן חייבין
+question  | מאי לאו
+answer    | לא לבר
+question  | והא כולם
+answer    | אמר רב
+question  | האי מאי
+answer    | אלא אמר
+question  | מ"ט דהוה
+answer    | דהוה ליה
+question  | הניחא לשמואל
+answer    | לעולם כדאמר
+statement | אמר מר
+question  | מחמת ראשון היכי
+answer    | רב פפא
+tannaic   | מתני' זה

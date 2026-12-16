@@ -1,0 +1,6 @@
+question  | דאי ס"ד
+answer    | א"ל רב
+question  | א"ל רב
+answer    | א"ל הכי
+tannaic   | מתני' גנב
+statement | גמ' איתמר

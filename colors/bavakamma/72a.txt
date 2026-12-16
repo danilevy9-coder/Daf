@@ -1,0 +1,10 @@
+statement | דלא אכלי
+question  | ואלא מאי
+answer    | א"ל רישא
+statement | השוחט ונמצאת
+question  | א"ל רב הונא
+answer    | א"ל רב
+question  | אלא קשיא
+answer    | א"ל הכי
+statement | איכא דמתני
+question  | א"ל רב

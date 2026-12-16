@@ -1,0 +1,17 @@
+answer    | אלא לאו
+statement | הוא דאמרינן
+tannaic   | ברייתא דתניא
+question  | ואמר גנבתי אבל לא טבחתי ולא מכרתי ניתני
+answer    | אלא הא
+question  | מאי טעמא
+answer    | תשלומי (ארבע)
+question  | לימא כתנאי
+tannaic   | הוזמו עדי טביחה
+question  | אהייא קאי
+answer    | אלא מילתא
+statement | אמר רב
+question  | והא קיימא
+answer    | הני מילי
+statement | אמר מר
+question  | הן משלמין
+answer    | אמר רבי
