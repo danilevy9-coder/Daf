@@ -1,0 +1,27 @@
+tannaic   | הורצה על
+question  | אם זרק
+answer    | ואיבעית אימא
+story     | בעא מניה
+question  | וטעמא מאי
+answer    | בהמה חציה
+ruling    | אמר רב
+question  | מתיב רב
+tannaic   | עיסת כלבים
+question  | ואמאי והא
+answer    | שאני עיסת
+question  | ומי אית
+statement | רב חסדא אמר לוקה לא
+answer    | אלא לא
+story     | בעו מניה
+question  | והתניא מעשה
+story     | מעשה בשמעון
+answer    | הא חזי
+ruling    | אמר רב
+question  | והא חזי
+answer    | תנאי היא
+verse     | דתניא אך
+verse     | לכל נפש שומע
+back      | שומע אני
+verse     | ומכה נפש
+back      | תלמוד לומר
+verse     | לכם

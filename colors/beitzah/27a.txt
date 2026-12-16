@@ -1,0 +1,17 @@
+tannaic   | גמר בשולייהו
+answer    | אמר ליה
+story     | ר' יהודה
+question  | מאי הוי
+answer    | אמר רב
+proof     | ת"ש דתליא
+answer    | דאמר רבי
+question  | אמרו והא
+answer    | אלא בשיטת
+tannaic   | דתנן השוחט
+question  | א"ל אביי
+answer    | בקנסא פליגי
+statement | אמר רב
+tannaic   | ר' מאיר
+story     | אמי ורדינאה
+question  | איני והא
+answer    | רבי אמי כי

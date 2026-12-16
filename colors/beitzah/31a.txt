@@ -1,0 +1,14 @@
+tannaic   | מתני' מביאין
+ruling    | גמ' אמר
+question  | והא אנן
+answer    | מתניתין יחידאה
+tannaic   | דתניא א"ר
+ruling    | אמר רבא
+question  | ואי אתנח
+inquiry   | איזהו קרפף
+proof     | ת"ש מדקתני
+answer    | מדקתני ר'
+proof     | ש"מ אמר
+ruling    | אמר רב
+tannaic   | מתני' אין
+statement | גמ'

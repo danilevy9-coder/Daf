@@ -1,0 +1,19 @@
+answer    | דבסורא אמרי
+tannaic   | מתני' אומר
+question  | גמ' מאי
+answer    | אמר רב
+question  | אלמא גבי
+tannaic   | דתנן רבי
+question  | קשיא דר'
+answer    | דר' יהודה אדר' יהודה לא
+question  | אלמא גבי
+tannaic   | דתנן רבי
+question  | קשיא דר'
+answer    | דר' יהודה אדר' יהודה ל"ק
+tannaic   | מעשה באבא
+question  | מאי נינהו
+answer    | אמר רב
+story     | אדבריה רב
+ruling    | אמר רב
+question  | והא תנא
+answer    | אמר אביי

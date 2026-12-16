@@ -1,0 +1,7 @@
+tannaic   | הרי אתה
+question  | ואי אמרת
+answer    | לרחוץ ה"נ
+question  | וסבר רב
+tannaic   | והתנן האחין
+answer    | ואמר רב
+tannaic   | מתני' מי
