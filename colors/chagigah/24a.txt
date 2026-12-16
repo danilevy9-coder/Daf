@@ -1,0 +1,15 @@
+answer    | לא נצרכא
+question  | תינח סלת
+answer    | אמר רב
+tannaic   | הרביעי בקדש
+question  | שלישי לקדש מן התורה מנין
+verse     | דכתיב והבשר
+verse     | והבשר אשר
+answer    | מי לא
+tannaic   | רביעי מקל
+ruling    | בחיבורין שנו
+question  | איתיביה אביי
+tannaic   | ר' יוסי
+answer    | אי אמרת
+question  | אלא אי
+answer    | א] איתמר

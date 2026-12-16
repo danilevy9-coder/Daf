@@ -1,0 +1,9 @@
+tannaic   | מאיר היה
+answer    | א"ל אי
+tannaic   | הטובל לחולין
+question  | אימא סיפא
+tannaic   | בגדי עם
+question  | אתאן לר'
+answer    | אין רישא
+statement | רב אחא
+question  | ממאי

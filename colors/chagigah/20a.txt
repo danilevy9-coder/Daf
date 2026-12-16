@@ -1,0 +1,19 @@
+answer    | מדלא קתני
+question  | ודלמא האי
+tannaic   | (דתנן) חולין
+answer    | אלא מסיפא
+tannaic   | א"ר יונתן
+question  | מתקיף לה
+answer    | א"ר ירמיה
+question  | ומי איכא
+answer    | אין והתניא
+tannaic   | הושיט ידו
+question  | הסל טהור תטמא
+answer    | אין כלי
+question  | מכל מקום
+story     | רבי בגד
+question  | בשלמא לרבי
+answer    | לרבי יונתן
+question  | אלא לרבי
+answer    | אמר רבי
+question  | ולא

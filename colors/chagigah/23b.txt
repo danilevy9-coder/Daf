@@ -1,0 +1,17 @@
+answer    | עשאוה כטמא
+question  | אלא מעתה
+tannaic   | אלמה תניא חותכה ומטבילה טעון טבילה טבילה
+answer    | אלא עשאוה
+question  | והתניא מעולם
+tannaic   | מעולם לא
+answer    | אמר אביי
+tannaic   | כדתניא והיושב
+verse     | ת"ל והיושב
+verse     | והיושב על
+tannaic   | מי שמיוחד
+question  | מנה"מ א"ר
+answer    | א"ר חנין
+verse     | כף אחת
+back      | הכתוב עשאו
+question  | מתיב רב
+answer    | ממאי מדקתני

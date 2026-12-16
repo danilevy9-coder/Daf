@@ -1,0 +1,6 @@
+tannaic   | האונן ומחוסר
+question  | גמ' בקדש
+answer    | א"ר אילא
+question  | והא מדסיפא
+tannaic   | ולא כמדת
+answer    | רישא וסיפא

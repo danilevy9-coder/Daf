@@ -1,0 +1,4 @@
+answer    | דקיטרא במיא
+question  | מ"ט חמש
+answer    | חמש קמייתא
+tannaic   | כדתנן עירוב
