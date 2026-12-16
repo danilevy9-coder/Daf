@@ -1,0 +1,14 @@
+question  | מתיב רב
+tannaic   | רבי שמעון
+rejection | לא נחלקו
+question  | ורבי יהודה
+rejection | לא מתעסק
+statement | ר' יהודה
+rejection | לא שנא
+tannaic   | והתניא היו
+question  | [בשתי נשימות
+rejection | לא איתעבד
+tannaic   | נהי דאקדומי
+question  | רבי שמעון
+tannaic   | רבי אלעזר
+ruling    | אמר רבי יד]

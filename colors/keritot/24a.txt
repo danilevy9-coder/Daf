@@ -1,0 +1,16 @@
+statement | במפריש שני
+question  | מאי טעמא
+ruling    | אמר רב
+question  | מ"ט עד
+rejection | דלמא אתו
+question  | מתיב ז]
+answer    | אלא לאו
+ruling    | רבי יוחנן
+question  | ורבי יוחנן
+rejection | לא דמי
+ruling    | אמר רבי
+answer    | אמר רבא
+question  | ומאי שנא
+answer    | עיר הנדחת דרבים
+ruling    | אמר ר"ל
+question  | ומ"ש מהא
