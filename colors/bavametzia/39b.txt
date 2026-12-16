@@ -1,0 +1,4 @@
+statement | ואפילו הגדיל
+story     | ההיא סבתא
+verse     | ויכר יוסף
+story     | א"ל דינא

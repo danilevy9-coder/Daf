@@ -1,0 +1,7 @@
+answer    | הא בבריא
+statement | מתניתין דקתני
+question  | מתקיף לה
+answer    | אלא אמר
+tannaic   | ת"ר מצא
+question  | בזמן שהאשה מודה מיהת
+answer    | אמר רבא

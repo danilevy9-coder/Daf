@@ -1,0 +1,16 @@
+answer    | ימות הגשמים
+tannaic   | ופוסק עמו
+story     | ההוא גברא
+question  | אמר ליה רבינא
+answer    | אמר ליה
+question  | וכי תימא
+proof     | הכי נמי
+question  | מאי מכל
+answer    | אלא כי
+question  | אמר ליה
+answer    | א"ל בתגרא
+tannaic   | מתני' מלוה
+tannaic   | גמ' תנו
+question  | מאי שנא
+answer    | אמר רבא
+tannaic   | תנו רבנן

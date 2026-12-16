@@ -1,0 +1,11 @@
+statement | דאי תנא
+question  | מקח וממכר ולחזי
+answer    | לא צריכא
+question  | לימא מתני'
+rejection | אפילו תימא
+question  | לימא מתני'
+answer    | האי מאי
+rejection | אפי' תימא
+question  | ולרבה בר
+answer    | אפי' תימא
+question  | ולאו קל

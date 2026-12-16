@@ -1,0 +1,6 @@
+story     | ואפילו הכי
+statement | תניא אמר
+story     | כי הוה
+question  | בתורה מאי
+answer    | דכי הוו
+statement | והיינו דאמר

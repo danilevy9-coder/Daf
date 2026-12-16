@@ -1,0 +1,28 @@
+answer    | אבל הני
+statement | צריכא מות
+tannaic   | מות יומת
+verse     | מות יומת
+back      | מ"מ הכה
+verse     | הכה תכה מ"מ
+back      | מ"מ השב
+verse     | השב תשיב מ"מ
+back      | מ"מ חבל
+question  | והני תרי
+answer    | חד לכסות
+tannaic   | פתח תפתח
+verse     | פתח תפתח
+back      | מכל מקום
+verse     | נתן תתן מ"מ
+back      | מ"מ הענק
+question  | ולר' אלעזר
+answer    | דברה תורה
+tannaic   | העבט תעביטנו
+verse     | תעביטנו מ"מ
+back      | מ"מ ולר"ש
+question  | ולר"ש דאמר
+answer    | דברה תורה
+tannaic   | היה בטל
+question  | מאי כפועל
+answer    | אמר אביי
+tannaic   | אם יש
+story     | איסור ורב

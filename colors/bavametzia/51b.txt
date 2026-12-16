@@ -1,0 +1,8 @@
+statement | אבל הכא
+question  | מיתיבי הנושא
+tannaic   | הנושא והנותן
+answer    | אמר אביי
+tannaic   | דתניא במה
+question  | שכרו משלם מהיכא
+answer    | אמר רב
+tannaic   | מתני' כמה

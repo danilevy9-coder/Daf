@@ -1,0 +1,15 @@
+answer    | דשיילינן להו
+question  | ת"ש סמפון
+answer    | עדי קיום
+proof     | הכי נמי
+statement | גופא סמפון
+tannaic   | סמפון שיש
+statement | יוצא מתחת
+none      | הדרן עלך
+tannaic   | אלו מציאות
+tannaic   | גמ' מצא
+statement | א"ר יצחק
+question  | היכי דמי
+answer    | א"ר עוקבא
+inquiry   | בעי רבי
+statement | איתמר

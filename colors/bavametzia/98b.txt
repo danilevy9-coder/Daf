@@ -1,0 +1,8 @@
+statement | שואל חדא
+tannaic   | זה אומר
+question  | ואמאי מה
+answer    | אמר עולא
+tannaic   | זה אומר
+inquiry   | בעי ר'
+tannaic   | מתני' השואל
+statement | גמ'

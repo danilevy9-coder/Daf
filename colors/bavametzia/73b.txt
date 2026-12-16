@@ -1,0 +1,7 @@
+story     | רב מרי
+statement | אמר ליה רבא שפיר
+verse     | לעולם בהם
+tannaic   | יכול אפילו
+verse     | ובאחיכם בני
+statement | אמר רב
+question  | ולרב אשי

@@ -1,0 +1,7 @@
+statement | שמע מינה
+tannaic   | מתני' מצא
+statement | גמ' מאי
+tannaic   | וכל מעשה
+story     | ההוא גיטא
+verse     | בשוירי מתא
+statement | אמר רב

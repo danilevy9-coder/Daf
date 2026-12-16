@@ -1,0 +1,3 @@
+statement | דאמר רבא
+answer    | משכחת לה
+statement | ולרמי בר

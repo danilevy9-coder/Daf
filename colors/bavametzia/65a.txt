@@ -1,0 +1,16 @@
+statement | דניחא ליה
+answer    | אמר ליה
+statement | דאמר רב
+question  | אמר ליה רב
+tannaic   | מתני' מרבין
+question  | גמ' מאי
+answer    | רבה ורב
+statement | אמר רבא
+verse     | כשכיר שנה
+tannaic   | ואם לגורן
+statement | אמר רב
+question  | איתיביה רמי
+answer    | א"ל התם
+statement | אמר רב
+question  | אמר ליה
+statement | זיל בתר

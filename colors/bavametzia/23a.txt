@@ -1,0 +1,21 @@
+answer    | דמדרסא ברשות
+proof     | ת"ש ככרות
+tannaic   | ככרות של
+question  | של בעל הבית מאי
+answer    | כיון דאית
+rejection | ולא שנא
+answer    | אמר לך
+question  | והא איכא
+answer    | נכרים חיישי
+question  | והאיכא בהמה
+answer    | באתרא דלא
+question  | לימא כתנאי
+tannaic   | מצא עיגול
+statement | מכלל דתנא
+question  | מאי לאו
+answer    | אמר רב
+statement | איכא דאמרי
+question  | מאי לאו
+answer    | אמר רב
+statement | אמר רב זביד משמיה דרבא כללא
+ruling    | הלכתא כריכות

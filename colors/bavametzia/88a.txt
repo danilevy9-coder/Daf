@@ -1,0 +1,17 @@
+verse     | עד שיראה
+verse     | בערתי הקדש
+statement | ורבי יוחנן
+verse     | ואכלו בשעריך
+question  | ורבי יוחנן
+verse     | מן הבית
+answer    | אמר לך
+question  | ורבי ינאי
+answer    | ההוא מיבעי
+question  | מתיב רב
+tannaic   | כנפשך כך
+question  | הא לוקח
+answer    | אמר רב
+question  | א"ה בעל
+answer    | בעל הבית עיניו
+question  | ולוקח מדאורייתא
+tannaic   | והתניא מפני

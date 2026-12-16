@@ -1,0 +1,16 @@
+story     | מנין לערום
+verse     | ולא יראה
+story     | אמר ליה
+tannaic   | דתניא ר"ש
+verse     | ואתן צאני
+tannaic   | אתם קרויין
+story     | אמר ליה
+tannaic   | ת"ר ואם
+question  | מאי קאמר אמר רב ששת הכי קאמר המלוה
+answer    | אמר רב
+story     | תני רב
+statement | אמר ר'
+question  | מיתיבי אמר
+tannaic   | וכי מאחר
+question  | למה מחזירין רחמנא
+tannaic   | אלא מאחר

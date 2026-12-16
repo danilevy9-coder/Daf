@@ -1,0 +1,15 @@
+answer    | אהני כתיבה
+statement | ר' יוסי
+tannaic   | דתניא רבי
+story     | נהרבלאי גבו
+question  | א"ל רבינא
+answer    | לא קשיא
+story     | רבינא משבח
+statement | ולא היא
+story     | ההוא גברא
+statement | אמרי נהרדעי
+question  | ולרבא מ"ש
+answer    | התם לא
+story     | ההוא גברא
+question  | אמר ליה רב אחא
+statement | אמרי נהרדעי

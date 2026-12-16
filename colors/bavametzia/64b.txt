@@ -1,0 +1,10 @@
+question  | האי קרוב
+answer    | אמר ליה
+tannaic   | מתני' המלוה
+statement | גמ' אמר
+question  | מאי קמ"ל
+tannaic   | תנינא המלוה
+answer    | אי ממתני'
+statement | איכא דאמרי
+story     | רב יוסף בר חמא
+statement | דאמר התוקף

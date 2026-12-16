@@ -1,0 +1,7 @@
+tannaic   | בשעה שהיתה
+statement | גמ' שמעת
+question  | לימא תהוי
+statement | רב הונא
+answer    | כדאמר רב
+question  | ה"ד עסק
+answer    | כדרבא

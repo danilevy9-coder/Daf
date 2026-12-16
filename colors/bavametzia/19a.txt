@@ -1,0 +1,22 @@
+story     | אירכס ליה
+statement | גופא מצא
+tannaic   | מצא גט
+question  | בזמן שהבעל מודה מיהא
+statement | הניחא למ"ד
+question  | אלא למ"ד
+answer    | כי אתיא
+question  | ומאי שנא
+tannaic   | דתנן מצא
+statement | התם נמי
+answer    | אמרי הכא
+tannaic   | שחרורי עבדים
+question  | בזמן שהרב מודה מיהא
+statement | הניחא למ"ד
+question  | אלא למ"ד
+answer    | דכי אתי
+tannaic   | דייתיקי מתנה
+question  | אלמא אי
+answer    | אמר אביי
+statement | טעמא דלא
+question  | ורמינהו מצא
+answer    | אמר רבי

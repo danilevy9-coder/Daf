@@ -1,0 +1,6 @@
+answer    | דאמר לא
+statement | אמר רבי
+proof     | תניא כוותיה
+tannaic   | מצא שטרי
+statement | תיובתא דרבי
+question  | והא הני
