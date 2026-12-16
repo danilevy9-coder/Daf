@@ -1,0 +1,9 @@
+answer    | רב פפא
+tannaic   | רבי
+question  | ויהיו זבחי
+answer    | מיעט רחמנא
+question  | ה] ויהיו
+answer    | אמר רבינא
+question  | ויהא אשם
+answer    | מיעט רחמנא
+tannaic   | ת"ר חמשה

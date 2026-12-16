@@ -1,0 +1,16 @@
+tannaic   | א] ובלבד
+question  | שמעת מינה
+answer    | דילמא דאי
+tannaic   | ת"ר ב]
+question  | מיתיבי טלית
+tannaic   | טלית אין
+answer    | אמר רב
+question  | שמעת מינה
+answer    | דלמא דאי
+ruling    | איתמר רב
+tannaic   | דתניא רבי
+story     | רב יהודה
+tannaic   | ת"ר כמה
+ruling    | אמר רב
+question  | למימרא דאית
+answer    | לא

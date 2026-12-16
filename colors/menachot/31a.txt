@@ -1,0 +1,9 @@
+answer    | אשידה דתנן
+tannaic   | [השידה] ב"ש
+answer    | רב נחמן
+tannaic   | רבי מאיר
+question  | מכלל דת"ק
+answer    | אימא רבי
+tannaic   | רבי שמעון
+story     | תניא אמר
+question  | פשיטא

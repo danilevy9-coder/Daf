@@ -35,7 +35,7 @@ Built so far, one masechta at a time:
 | Avodah Zarah | 2a–76b | all | all |
 | Horayos | 2a–14a | all | all |
 | Zevachim | 2a–120b | all | all |
-| Menachos (`menachot`) | 2a–110a | all | not yet |
+| Menachos | 2a–110a | all | all |
 | Chullin | 2a–142a | all | not yet |
 | Bechoros (`bekhorot`) | 2a–61a | all | not yet |
 | Arachin (`arakhin`) | 2a–34a | all | not yet |

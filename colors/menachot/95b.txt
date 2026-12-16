@@ -1,0 +1,27 @@
+tannaic   | רבי אליעזר
+verse     | תלמוד לומר
+verse     | וישלחו מן
+tannaic   | בשעה שטמאי
+tannaic   | מתני' אחת
+question  | גמ' הא
+answer    | אמר ב]
+question  | מאי ג]
+answer    | דלמא עשרון
+question  | אלא אי
+answer    | (אלא) אמר
+question  | מאי קושיא
+answer    | דלמא מאי
+question  | והא דרב
+answer    | אי אפייה
+tannaic   | ר' יהודה
+answer    | ושניהן מקרא
+question  | דרך חול קא
+verse     | אף כי
+answer    | רבי שמעון
+question  | לא דרך
+answer    | שלחן הוא
+question  | ומי מצית
+verse     | והכתיב ויתן
+verse     | ויתן לו
+question  | אלא מאי
+answer    | אמר להו לא

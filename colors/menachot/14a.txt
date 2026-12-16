@@ -1,0 +1,17 @@
+question  | אלא אי
+tannaic   | רבי היא
+question  | ורבי אליבא
+answer    | אי אליבא
+question  | אי הכי
+answer    | אי אמרת
+question  | אלא אי
+answer    | ועוד הא
+proof     | ת"ש רבי
+tannaic   | ד] פיגל
+question  | לשפוך שיריים לאיפגולי
+tannaic   | והתנן אלו
+question  | אלא פשיטא
+answer    | ועוד האמר
+question  | להקטיר קומצה לאיפגולי
+tannaic   | והתנן ז]
+answer    | אלא פשיטא

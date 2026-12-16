@@ -1,0 +1,7 @@
+answer    | דעד כאן
+tannaic   | מתני' מצות
+question  | גמ' מ"ט
+answer    | איבעית אימא
+story     | מעשה שבא
+tannaic   | ת"ר כשצרו
+story     | כי מטא

@@ -1,0 +1,7 @@
+tannaic   | א] תנו
+question  | אמר ליה
+answer    | גזירה משום
+question  | ולא יהא
+answer    | כיון דאפשר
+question  | ד] וליבדקוה
+answer    | אדיסקי ליקום

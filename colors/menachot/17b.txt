@@ -1,0 +1,10 @@
+answer    | דלא שנא
+question  | ור"א א"כ
+answer    | א] שמעת
+question  | אמר ליה
+answer    | א"ל תנאי
+tannaic   | דתניא השוחט
+question  | רבי יהודה אליבא
+answer    | אלא אליבא
+question  | ר' אלעזר היינו
+answer    | אלא לאו

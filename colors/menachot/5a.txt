@@ -1,0 +1,16 @@
+answer    | דאמר מר
+question  | מיתיבי אשם
+tannaic   | אשם מצורע
+answer    | תיובתא דרב
+ruling    | א] [א]
+question  | אמר רב
+tannaic   | יש בעופות שהעופות
+question  | ואם איתא
+answer    | כיון דאין
+question  | מתיב רב
+answer    | מאי דעבד
+verse     | זאת תהיה
+question  | י] מתיב
+tannaic   | הקדים חטאתו
+question  | יא] אמאי
+answer    | אלא רב
