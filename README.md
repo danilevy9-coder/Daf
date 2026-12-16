@@ -8,17 +8,17 @@ Built so far, one masechta at a time:
 | Masechta | Pages | Tap layer | Colours |
 |---|---|---|---|
 | Berachos (`berakhot`) | 2a–64a | all | not yet |
-| Shabbos (`shabbat`) | 2a–157b | not yet | not yet |
-| Eruvin | 2a–105a | not yet | not yet |
-| Pesachim | 2a–121b | not yet | not yet |
-| Yoma | 2a–88a | not yet | not yet |
-| Sukkah | 2a–56b | not yet | not yet |
+| Shabbos (`shabbat`) | 2a–157b | all | not yet |
+| Eruvin | 2a–105a | all | not yet |
+| Pesachim | 2a–121b | all | not yet |
+| Yoma | 2a–88a | all | not yet |
+| Sukkah | 2a–56b | all | not yet |
 | Beitzah | 2a–40b | all | not yet |
 | Rosh Hashanah | 2a–35a | all | not yet |
 | Taanis (`taanit`) | 2a–31a | all | not yet |
-| Megillah | 2a–32a | not yet | not yet |
-| Moed Katan | 2a–29a | not yet | not yet |
-| Chagigah | 2a–27a | not yet | not yet |
+| Megillah | 2a–32a | all | not yet |
+| Moed Katan | 2a–29a | all | not yet |
+| Chagigah | 2a–27a | all | not yet |
 | Yevamos (`yevamot`) | 2a–122b | all | 2a–53b (first pass) |
 | Kesuvos (`ketubot`) | 2a–112b | all | all (first pass) |
 | Nedarim | 2a–91b | all | all (first pass) |
@@ -34,15 +34,15 @@ Built so far, one masechta at a time:
 | Shevuos (`shevuot`) | 2a–49b | all | not yet |
 | Avodah Zarah | 2a–76b | all | not yet |
 | Horayos (`horayot`) | 2a–14a | all | not yet |
-| Zevachim | 2a–120b | not yet | not yet |
-| Menachos (`menachot`) | 2a–110a | not yet | not yet |
-| Chullin | 2a–142a | not yet | not yet |
-| Bechoros (`bekhorot`) | 2a–61a | not yet | not yet |
-| Arachin (`arakhin`) | 2a–34a | not yet | not yet |
-| Temurah | 2a–34a | not yet | not yet |
-| Kerisos (`keritot`) | 2a–28b | not yet | not yet |
-| Meilah | 2a–22a | not yet | not yet |
-| Niddah | 2a–73a | not yet | not yet |
+| Zevachim | 2a–120b | all | not yet |
+| Menachos (`menachot`) | 2a–110a | all | not yet |
+| Chullin | 2a–142a | all | not yet |
+| Bechoros (`bekhorot`) | 2a–61a | all | not yet |
+| Arachin (`arakhin`) | 2a–34a | all | not yet |
+| Temurah | 2a–34a | all | not yet |
+| Kerisos (`keritot`) | 2a–28b | all | not yet |
+| Meilah | 2a–22a | all | not yet |
+| Niddah | 2a–73a | all | not yet |
 
 Nedarim: the source has only the Gemara and Rashi laid out line for line, so the page shows those two and leaves the Ran's column empty; the Ran is in the tap panel. Nazir 33b has no Gemara on the page (it is all Tosafos).
 
