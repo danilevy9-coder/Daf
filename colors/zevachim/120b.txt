@@ -1,0 +1,5 @@
+question  | מה עופות
+verse     | ת"ל וזאת
+verse     | וזאת תורת
+back      | לעשות זמן
+none      | הדרן עלך

@@ -1,0 +1,13 @@
+tannaic   | שחט בחוץ
+question  | גמ' האי
+answer    | חיובו הוא
+question  | ר"ש אומר
+answer    | האי כל שאין
+question  | ז] האי
+answer    | אמר זעירי
+tannaic   | ר"ש אומר
+answer    | רבא אמר
+tannaic   | ר"ש אומר
+answer    | השתא דתני
+tannaic   | המולק עוף
+tannaic   | מתני' חטאת

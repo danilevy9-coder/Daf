@@ -1,0 +1,20 @@
+question  | א] מאי
+answer    | ב] אמר
+verse     | וכעצם השמים
+question  | והאיכא שירים
+answer    | שירים לא
+question  | והאיכא שירים
+answer    | בחד מקום
+tannaic   | תניא רבי
+question  | מתקיף לה
+answer    | אמר ליה
+ruling    | אמר רבי
+statement | אמר רב פפא מנא
+question  | מנא אמינא
+tannaic   | דתנן ניתז
+answer    | הא מן
+question  | וליטעמיך מן
+answer    | אשר יזה
+tannaic   | דתנן רבי
+question  | אימר דשמעת
+answer    | אין

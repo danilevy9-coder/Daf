@@ -1,0 +1,16 @@
+question  | האי נמי
+answer    | מי שאיסורו
+question  | ד] א"ל
+verse     | ועוד הכתיב
+answer    | אלא אמר
+question  | אי הכי
+answer    | טמאה לא
+question  | וכי תימא
+answer    | במינה מיהא
+question  | ור"מ האי
+answer    | מיבעי ליה
+question  | ורבי מאיר האי
+answer    | לשיעור אכילה
+question  | ותיפוק לי
+answer    | חד לשיעור
+tannaic   | ת"ר וחלב

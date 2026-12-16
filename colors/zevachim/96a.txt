@@ -1,0 +1,4 @@
+question  | אלא קדירות
+answer    | א"ר זירא
+question  | וכי עושין
+answer    | אלא הא

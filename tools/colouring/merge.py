@@ -10,5 +10,7 @@ for l in sys.stdin:
         if x[-1]=='-': sug[p].pop(x[:-1],None)
         else: sug[p][x[:-1]]=x[-1]
 for p in order:
-    d=sug[p]; d.setdefault('0','S')
+    d=sug[p]
+    if not d: continue
+    d.setdefault('0','S')
     print(p,' '.join(k+d[k] for k in sorted(d,key=int)))

@@ -1,0 +1,33 @@
+question  | גמ' מנא
+answer    | אמר ר"ל
+verse     | הכהן המחטא
+verse     | כהן המחטא
+question  | וכללא הוא
+answer    | ראוי לחיטוי
+question  | הרי קטן
+answer    | ראוי לחיטוי חולק
+question  | הרי בעל
+answer    | בעל מום רחמנא
+question  | ואימא כל
+proof     | מסתברא בעל
+rejection | אדרבה טבול
+answer    | השתא מיהא
+question  | מאי יאכלנה ש"מ
+proof     | ש"מ ראוי
+inquiry   | בעי ר"ל
+proof     | אמר רבה
+inquiry   | בעי רב
+proof     | אמר רבינא
+tannaic   | אונן נוגע
+answer    | א"ר אמי
+question  | וכי טבל
+ruling    | דאמר רבה
+answer    | ד] ל"ק
+tannaic   | היסח הדעת
+ruling    | דא"ר יוסטאי
+answer    | לא קשיא
+question  | טמא שרץ
+answer    | א"ר ירמיה
+question  | ומי איכא
+answer    | אין והתניא
+tannaic   | והתניא עודהו

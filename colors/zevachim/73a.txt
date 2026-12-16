@@ -1,0 +1,5 @@
+answer    | כל דבר
+tannaic   | דתניא ליטרא
+answer    | רב אשי
+question  | ונמשוך ב]
+answer    | הוה ד]

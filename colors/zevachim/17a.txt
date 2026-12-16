@@ -1,0 +1,15 @@
+question  | אלא איכא
+tannaic   | טבול יום
+question  | מנלן דתניא
+tannaic   | דתניא רבי
+verse     | ת"ל קדושים
+tannaic   | אם אינו
+question  | אימא תנהו
+answer    | דגמר חילול
+question  | אמר רבה
+answer    | צריכי דאי
+ruling    | בטבול יום
+question  | מחדא לא
+answer    | לא לכתוב במחוסר
+question  | אלא לא
+answer    | ו] סוף

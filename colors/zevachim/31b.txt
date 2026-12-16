@@ -1,0 +1,17 @@
+answer    | א] הא
+proof     | ש"מ בעי
+inquiry   | בעי רבא
+answer    | אמר אביי
+question  | והא הקטרה
+answer    | דלמא בהיסק
+tannaic   | לאכול כחצי
+question  | טעמא
+answer    | את שדרכו לאכול אין
+tannaic   | דתנן השוחט
+answer    | אביי אמר
+question  | מאי קמ"ל
+answer    | אי דבר
+question  | השתא ומה
+answer    | לאכול ולהקטיר איצטריך
+none      | הדרן עלך
+tannaic   | כל הפסולין

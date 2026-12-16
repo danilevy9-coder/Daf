@@ -1,0 +1,21 @@
+question  | לדברי ר'
+answer    | עד כאן
+statement | איתמר תודה
+question  | מנא אמינא
+tannaic   | דתניא ובשר
+verse     | ובשר זבח
+tannaic   | שלמים לשם
+question  | מאי לאו
+rejection | לא דידיה
+question  | אבל דחבריה
+answer    | שלמים לשם תודה דידיה
+statement | אמר רבא
+question  | מאי טעמא
+verse     | ושחט אותה
+ruling    | לשם עולה
+statement | ואמר רבא
+ruling    | על מי שמחוייב עולה
+question  | מאי טעמא
+verse     | וכפר עליו
+statement | ואמר רבא
+question  | ואמר רבא

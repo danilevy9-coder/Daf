@@ -1,0 +1,11 @@
+answer    | לאמטוייה אמר
+question  | אמר ליה
+tannaic   | דתנן ר"א
+ruling    | ואמר רבא
+question  | איתיביה אביי
+tannaic   | קבלו ג]
+answer    | א"ל אי
+none      | הדרן עלך
+tannaic   | כל הזבחים ו]
+question  | גמ' זר
+answer    | אלא הכי

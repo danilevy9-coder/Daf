@@ -1,0 +1,22 @@
+tannaic   | רבי יוסי
+question  | כל הניטל בפנים לינתן בחוץ מאי
+answer    | אילימא שירים
+verse     | אל יסוד
+question  | ותו כל
+answer    | אילימא גחלים
+verse     | ולקח מלא
+answer    | אלא כל
+question  | ומאי קסבר
+answer    | אי קסבר
+question  | ואי נמי
+answer    | שית בעי
+question  | אלא לאו
+answer    | והני ארבע
+tannaic   | דתניא ר"י
+question  | ט] סוף
+answer    | ארבע אמות בר
+question  | ונוקמה כרבי
+answer    | משום דרבי
+tannaic   | דתניא רבי
+verse     | ונתת את
+back      | וגומר יב]

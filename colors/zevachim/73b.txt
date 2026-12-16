@@ -1,0 +1,12 @@
+answer    | וכל קבוע
+question  | אלא ניכבשינהו
+ruling    | אמר רבא
+question  | א"ל ההוא
+answer    | משום שמא
+question  | ד] בעשרה
+answer    | אלא אמר
+ruling    | אמר רבא השתא
+question  | איתיביה רב
+tannaic   | במה דברים
+answer    | ז] אלא
+question  | הרי שחוטין
