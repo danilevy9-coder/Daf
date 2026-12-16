@@ -5,9 +5,10 @@
 // wants more than that: an address for every amud, the words of the amud in the page before any
 // program runs, and plain links from one page to the next. So for every amud in public/data this
 // writes public/<masechta>/<amud>/index.html (the reader's own page, with that amud's text, title,
-// description and links already in it), for every masechta public/<masechta>/index.html (a list of
-// its amudim by perek), and the front page, sitemap.xml and robots.txt. Nothing here is typed by
-// hand, so a masechta added to public/data has its pages the next time this runs.
+// description and links already in it, and — where the study file has it — that amud's Steinsaltz
+// English in a collapsed section below the daf), for every masechta public/<masechta>/index.html
+// (a list of its amudim by perek), and the front page, sitemap.xml and robots.txt. Nothing here is
+// typed by hand, so a masechta added to public/data has its pages the next time this runs.
 //
 // The amud and masechta pages and the sitemap are not kept in the repository (.gitignore). The front
 // page is, because the service worker's version is worked out from it (build/make.py).
@@ -111,8 +112,34 @@ function words(doc) {
 
 const crumbs = (items) => ld({ '@context': 'https://schema.org', '@type': 'BreadcrumbList',
   itemListElement: items.map((x, i) => ({ '@type': 'ListItem', position: i + 1, name: x[0], item: x[1] })) });
+
+// The same sentences app.js writes when the reader moves to another amud. Only b, i and br are kept,
+// which is all the study build leaves in a passage's English. An amud with no study file, or no
+// English in it, gets no section.
+const EN_ATTR = 'English from the William Davidson Talmud (Koren Steinsaltz), CC BY-NC, via Sefaria. <a href="/credits.html">Credits</a>';
+function englishInner(segs) {
+  if (!Array.isArray(segs) || !segs.length) return '';
+  let ps = '';
+  for (const s of segs) {
+    const t = String((s && s.en) || '').replace(/<(?!\/?(?:b|i|br)\b)[^>]*>/gi, '').trim();
+    if (t) ps += '<p>' + t + '</p>';
+  }
+  if (!ps) return '';
+  return '<details><summary>English (Steinsaltz)</summary><div class="enbody">' + ps + '</div><p class="enattr">' + EN_ATTR + '</p></details>';
+}
+function englishSection(slug, page) {
+  const f = path.join(DATA, slug, 'study', page + '.json');
+  if (!fs.existsSync(f)) return '';
+  let segs;
+  try { segs = JSON.parse(fs.readFileSync(f, 'utf8')).segs; }
+  catch (e) { return ''; }
+  const inner = englishInner(segs);
+  if (!inner) return '';
+  return '<section id="english" lang="en" dir="ltr" data-at="' + slug + '/' + page + '">' + inner + '</section>';
+}
+
 const sitemap = [];
-let count = 0;
+let count = 0, withEn = 0;
 
 /* ---------- an amud ---------- */
 const perMas = new Map();
@@ -134,11 +161,13 @@ all.forEach(({ m, pg }, i) => {
   const pager = link(all[i - 1], true) +
     '<span id="pmid"><h1 id="ptitle">' + esc(name) + '</h1><a id="amas" href="/' + m.slug + '/">כל דפי מסכת ' + esc(m.he) + '</a></span>' +
     link(all[i + 1], false);
+  const english = englishSection(m.slug, pg.page);
+  if (english) withEn++;
   put(path.join(m.slug, pg.page, 'index.html'), fill(shell, {
     title: esc(name + ' – ' + NAME), desc: esc(desc), url, ogtype: 'article',
     ld: crumbs([[NAME, SITE + '/'], ['מסכת ' + m.he, SITE + '/' + m.slug + '/'], [name, url]]),
     static: '<article class="static">\n' + (perek ? '<p class="sperek">' + esc(perek) + '</p>\n' : '') + w.html + '</article>',
-    pager, intro: '', shasnav: SHASNAV,
+    pager, intro: '', shasnav: SHASNAV, english,
   }));
   sitemap.push([url, mod]);
   count++;
@@ -231,4 +260,4 @@ if (STAMP) {
   for (const k of keys) o[k] = seen[k];
   fs.writeFileSync(lockFile, JSON.stringify(o).replace(/\],/g, '],\n') + '\n');
 }
-console.log('prerender:', count, 'amudim,', shas.length, 'masechtos,', urls.length, 'addresses in the sitemap' + (STAMP ? '; dates of change saved' : ''));
+console.log('prerender:', count, 'amudim,', withEn, 'with English,', shas.length, 'masechtos,', urls.length, 'addresses in the sitemap' + (STAMP ? '; dates of change saved' : ''));
