@@ -1,0 +1,7 @@
+answer    | ומשפייה אמר
+question  | אמר ליה
+answer    | שאני התם
+ruling    | אמר רב
+question  | היכי דמי
+answer    | אי בכלי
+story     | רב מרי

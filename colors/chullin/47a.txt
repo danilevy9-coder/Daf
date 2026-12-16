@@ -1,0 +1,5 @@
+ruling    | ואמר רבא
+story     | ההוא יתירתא
+ruling    | והני מילי
+story     | ההוא ביני
+ruling    | והני מילי

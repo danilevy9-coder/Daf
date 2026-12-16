@@ -1,0 +1,22 @@
+ruling    | חלב שהבשר
+question  | איני והאמר
+answer    | אמר אביי
+story     | אמר ר'
+ruling    | אמר רבי
+question  | אמר רב ספרא
+answer    | אמר רבא
+question  | משה מי
+ruling    | חתכיה ומלחיה
+question  | למאי נפקא
+ruling    | אמר רב
+story     | רב יהודה בר
+ruling    | לא אסרה
+question  | איני והאמר
+tannaic   | תנא קרום
+question  | היכי דמי
+answer    | אלא דכוליה
+ruling    | גופא אמר
+tannaic   | תנא קרום
+question  | והתניא חייבין
+answer    | טחול אטחול
+ruling    | ביעי חשילתא

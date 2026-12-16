@@ -1,0 +1,14 @@
+tannaic   | היה בקי
+question  | עורב ותו
+tannaic   | והתניא עורב
+answer    | אלא עורב
+ruling    | אמר אמימר
+story     | א"ל רב
+question  | מאי איכא
+answer    | ליתנהו בישוב
+ruling    | אמר רב
+answer    | כי פליגי בדחיורא
+question  | בשלמא למ"ד
+answer    | לאפוקי דבתי
+ruling    | אמר רחבה
+question  | מתיב רב

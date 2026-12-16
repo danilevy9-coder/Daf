@@ -1,0 +1,16 @@
+question  | במאי קמיפלגי
+answer    | בראשו ארוך
+question  | והא לא
+answer    | כללא קמא אשר
+tannaic   | אמר מר
+verse     | ת"ל למינהו
+verse     | למינהו עד
+back      | עד שיהו
+answer    | ארבה וחרגול
+verse     | סלעם כדקאמרת
+back      | כדקאמרת השתא
+verse     | סלעם לרבויי
+back      | לרבויי ראשו
+question  | מאי שנא
+answer    | מר כי
+tannaic   | ובדגים כל

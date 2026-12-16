@@ -1,0 +1,13 @@
+question  | ואי סלקא
+answer    | אלא מדכתב
+question  | מתקיף לה
+answer    | שעשאה גיסטרא
+question  | זו היא
+answer    | מסוכנת ואיבעית
+verse     | הנה נפשי לא מטומאה שלא
+question  | אי אמרת
+answer    | אמר רב
+ruling    | רב חנינא
+question  | היכי דמיא
+answer    | אמר רב
+story     | אשכחינהו שמואל

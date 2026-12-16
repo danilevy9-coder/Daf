@@ -1,0 +1,5 @@
+tannaic   | עד הפרק
+ruling    | אמר רב
+story     | אמר בר
+ruling    | אמר רב
+story     | אמר להו

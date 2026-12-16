@@ -1,0 +1,7 @@
+answer    | ור' יהודה
+ruling    | לא אסרה
+answer    | ור' יהודה
+question  | והאי כף
+tannaic   | מתני' ירך
+ruling    | גמ' אמר
+question  | איני והאמר

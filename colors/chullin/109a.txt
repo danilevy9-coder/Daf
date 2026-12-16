@@ -1,0 +1,12 @@
+question  | מכלל דר'
+answer    | אימא לא
+tannaic   | אמר מר
+question  | מאי ניער
+answer    | אלא ניער
+question  | א"ל רב
+answer    | דלמא אפשר
+question  | האי מאי
+answer    | אי אמרת
+question  | אלא אי
+tannaic   | מתני' הכחל
+question  | גמ'

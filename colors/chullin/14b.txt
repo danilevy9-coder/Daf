@@ -1,0 +1,17 @@
+answer    | התם כדקתני
+tannaic   | אי אתה
+answer    | אלא מדתני
+tannaic   | דתני איו
+question  | והוינן בה
+answer    | ואמר רבי
+tannaic   | רבי יהודה אומר
+answer    | מעין מלאכתן אין
+question  | אמר ליה
+answer    | התם מעיקרא
+tannaic   | רבי יהודה
+answer    | לאו אתמר
+question  | מידי הוא
+answer    | אלא אמר
+question  | אימר דשמעת
+answer    | אין דתנן
+tannaic   | רבי יהודה

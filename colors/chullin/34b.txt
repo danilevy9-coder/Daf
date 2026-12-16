@@ -1,0 +1,12 @@
+answer    | טומאה היא
+ruling    | אמר רבי
+question  | איתיביה רבי
+tannaic   | על טהרת תרומה אין
+answer    | אמר ליה
+question  | והא אף
+ruling    | אמר עולא
+question  | מאי קמ"ל
+tannaic   | תנינא שלישי
+answer    | שני הוא
+question  | איתיביה רב
+answer    | אמר ליה

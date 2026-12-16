@@ -1,0 +1,13 @@
+tannaic   | מתני' השוחט
+ruling    | גמ' אמר
+question  | הי רבי
+answer    | א"ר אבא
+tannaic   | רבי יהודה אומר
+question  | א"ל אביי
+answer    | התם מעיקרא
+question  | א"ה בהמה
+answer    | אמר לו
+question  | והא לית
+tannaic   | הלוקח יין
+verse     | שני לוגין
+back      | ומיחל ושותה

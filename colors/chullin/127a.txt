@@ -1,0 +1,26 @@
+verse     | ת"ל השורץ
+verse     | השורץ כל
+back      | כל מקום
+tannaic   | או אינו
+verse     | ת"ל בשרץ
+verse     | בשרץ אמר
+story     | אמר ליה
+question  | והאי על
+answer    | תרתי על
+tannaic   | ת"ר הצב
+story     | וכשהיה ר"ע
+verse     | מה רבו
+back      | יש לך
+tannaic   | תנו רבנן
+ruling    | אמר ר'
+question  | מאי קראה
+verse     | האזינו כל
+statement | אמר רב
+verse     | ארץ ארץ
+statement | אמר רב גידל
+story     | אמר רב הונא
+question  | והאמר מר
+answer    | אמר רב
+question  | האי פורענותא
+answer    | מאי נס
+tannaic   | מתני' האבר

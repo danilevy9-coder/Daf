@@ -1,0 +1,11 @@
+question  | וליגמר מיניה
+answer    | גלי רחמנא
+verse     | כל אשר
+question  | ומאי חזית
+answer    | חדוש הוא
+question  | אי הכי
+answer    | לחומרא קא
+story     | יתיב רב
+question  | אמר ליה
+tannaic   | והתנן למה
+question  | אין בהן להעלות במאה ואחד אלא

@@ -1,0 +1,6 @@
+ruling    | טלית שאולה
+story     | אדהכי אייתוה
+tannaic   | כל מצות
+story     | אמר ליה
+tannaic   | דתנן הכבד
+answer    | אמר ליה

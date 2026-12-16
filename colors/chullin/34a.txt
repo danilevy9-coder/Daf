@@ -1,0 +1,13 @@
+question  | בחולין שנעשו
+answer    | לא ס"ד
+question  | אלא מאי
+answer    | בשר בבשר
+ruling    | אמר עולא
+question  | מאן חבריא
+answer    | רבה בר
+question  | מאי אהדרי
+answer    | ורבי יהושע מנבלת
+question  | אלא מצינו
+answer    | אמר לו
+question  | והא משקין
+answer    | אמר לו

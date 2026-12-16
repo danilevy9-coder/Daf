@@ -1,0 +1,22 @@
+answer    | אמר ר'
+tannaic   | ר' דוסא
+verse     | כל שהן
+ruling    | אמר רב
+question  | תנן וכמה
+tannaic   | משקל חמש
+answer    | בשלמא לרב
+question  | וליטעמיך ולרב
+answer    | הא איתמר
+ruling    | גופא רב
+question  | תרומה בששים והא
+answer    | דאורייתא אין
+question  | מאי קמ"ל
+tannaic   | תנינא אין
+answer    | התם בארץ
+story     | כי סליק
+verse     | רחלים מאתים
+story     | אמר ליה
+question  | אמר ליה אביי
+answer    | בשלמא דר'
+question  | דרב אדרב נמי
+answer    | בן ארבעים

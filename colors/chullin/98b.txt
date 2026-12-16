@@ -1,0 +1,13 @@
+tannaic   | אין בשלה
+verse     | בשלה אלא שנתבשלה
+answer    | אלא שנתבשלה
+question  | ומי ילפינן
+tannaic   | והתניא זהו
+question  | לאו למעוטי
+answer    | אמר אביי
+question  | וליגמר מיניה
+answer    | גלי רחמנא
+question  | ומאי חזית
+answer    | חדוש הוא
+question  | אי הכי
+answer    | לחומרא גמרינן

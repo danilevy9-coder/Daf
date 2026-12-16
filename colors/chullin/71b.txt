@@ -1,0 +1,13 @@
+answer    | אדם שמציל
+question  | מה לכלי
+answer    | מתוכו קאמרינן
+question  | אשכחן בלוע
+answer    | קל וחומר
+question  | אשכחן בלוע
+answer    | קל וחומר
+question  | מה לאדם
+answer    | לכלים שעל
+tannaic   | דתנן הנכנס
+answer    | אמר רבא
+tannaic   | טומאה בלועה דתנן
+answer    | כי קאמר

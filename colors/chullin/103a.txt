@@ -1,0 +1,8 @@
+tannaic   | אכל אבר
+question  | בשלמא לר'
+answer    | אמר רב
+question  | בבהמה אחת במאי
+answer    | אמר אביי
+ruling    | אמר ר'
+question  | אמר ליה
+answer    | ומ"ד שתים

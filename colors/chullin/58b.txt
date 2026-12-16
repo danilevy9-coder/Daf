@@ -1,0 +1,32 @@
+ruling    | הני תמרי
+story     | אמר ליה
+question  | וליטעמיך הא
+answer    | אלא במני
+tannaic   | תנן התם
+ruling    | אמר רב
+question  | מאי טעמא
+answer    | כל יתר
+story     | ההיא חיותא
+ruling    | ואי שפכן
+story     | ההיא גובתא
+ruling    | העיד נתן
+question  | במה דברים
+answer    | שיוצאין בשני
+ruling    | פליגי בה
+question  | בשלמא למאן
+answer    | עד כאצבע מלמטה
+tannaic   | ר' יהודה
+ruling    | אמר רבי
+tannaic   | ר' יהודה הא
+answer    | אמר רבא
+tannaic   | מתני' אחוזת
+ruling    | גמ' אמר
+answer    | דמינקבה להו
+question  | מתיב רב
+tannaic   | הכישה נחש
+question  | קשיא חלתית
+answer    | חלתית אחלתית לא
+question  | סם המות דבהמה
+answer    | תרי גווני
+question  | מאי תיעה
+answer    | אמר רב

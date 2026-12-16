@@ -1,0 +1,9 @@
+ruling    | בשהחמיץ מחלוקת
+question  | מ"ט איגלאי
+answer    | איגלאי מילתא
+question  | אלא מתניתין
+answer    | אמר רבה
+tannaic   | ג' לוגין מים חסר קורטוב שנפל לתוכן קורטוב חלב
+question  | לאו א"ר
+answer    | הכא נמי
+tannaic   | ת"ר התמד

@@ -1,0 +1,14 @@
+tannaic   | ורבי שמעון
+question  | ור"ש מה
+answer    | אמר רבא
+verse     | על כן
+answer    | מי שגידו
+ruling    | אמר רב
+question  | ומאן האי
+answer    | אמר רבא
+tannaic   | רבי יוסי הגלילי אומר
+question  | שפיר קא
+answer    | כי פליגי
+question  | ורבי יוסי הגלילי נהי
+answer    | טומאת הגוף
+question  | אמר רב

@@ -1,0 +1,7 @@
+tannaic   | שנים אוחזין
+tannaic   | גמ' פסולה
+question  | ורמינהי השוחט
+tannaic   | השוחט לשום
+answer    | אמר אביי
+ruling    | אמר רב
+question  | איתיביה רב

@@ -1,0 +1,13 @@
+answer    | ולדידן מיסתם
+story     | אמר רב
+tannaic   | תניא רשב"ג
+question  | מאי ליחה
+answer    | אמר רב
+story     | גמירי חבריא
+question  | הלכה כרשב"ג בטרפה הא
+tannaic   | דתנן כל
+story     | אמר מאן
+ruling    | רב חסדא
+story     | הנהו בני
+ruling    | רבי יוחנן
+story     | אמרוה רבנן

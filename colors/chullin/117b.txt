@@ -1,0 +1,14 @@
+answer    | מיעוטי כתיבי
+verse     | הכא כתיב
+verse     | ושמו התם
+verse     | התם כתיב
+verse     | הערופה ותלתא
+question  | ותלתא קראי
+answer    | חד למעוטי
+none      | הדרן עלך
+tannaic   | העור והרוטב
+tannaic   | גמ' תנינא
+question  | שומרים לטומאה קלה מנלן
+answer    | דתנא דבי
+question  | ולא שומרים
+answer    | דתנו רבנן

@@ -1,0 +1,23 @@
+answer    | כל הטעון
+tannaic   | וחכמים אוסרים
+question  | מתקיף לה
+answer    | דלמא עד
+question  | והא נגיעה
+answer    | אלא אמר
+question  | תחלות לחולין אין
+answer    | הכי קאמר
+question  | ומי איכא
+answer    | אין דתניא
+tannaic   | הכניס ידיו
+answer    | דכולי עלמא
+question  | ולוקמה כרבי
+answer    | דלמא כי
+question  | וליהויין נמי
+tannaic   | דתנן בו
+verse     | וכל כלי
+verse     | יטמא לטמא
+back      | לטמא אחרים
+answer    | דלמא הני
+tannaic   | רבי אליעזר
+answer    | בחולין שנעשו
+question  | ולוקמה

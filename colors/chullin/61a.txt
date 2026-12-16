@@ -1,0 +1,7 @@
+tannaic   | מה נשר
+answer    | אמר אביי
+tannaic   | תני רבי
+question  | נשר דלית
+answer    | אם כן
+question  | ונילף מינייהו
+answer    | אם כן
