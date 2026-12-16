@@ -1,0 +1,9 @@
+question  | לא ליטמו
+tannaic   | מיטמאין ומטמאין
+question  | כלי נתר
+answer    | אמרי כיון
+question  | אלא מעתה
+tannaic   | דתנן כלי
+answer    | מכאן ולהבא אין
+question  | פשוטיהן מיהא
+answer    | עבדי בהו

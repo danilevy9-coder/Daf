@@ -1,0 +1,14 @@
+tannaic   | מותר לנטותה
+answer    | אלא אמר
+question  | אי הכי
+answer    | מאי חוליות
+question  | ומי א"ר
+answer    | א"ר זירא
+story     | א"ר יהושע
+inquiry   | איבעיא להו
+statement | תיקו רב
+story     | רב מלכיא
+question  | כי איקלע לאתריה דר' יוחנן
+answer    | אי כרבי
+ruling    | א"ר יהודה
+story     | רב אויא

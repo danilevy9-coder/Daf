@@ -1,0 +1,20 @@
+answer    | הואיל וראוי
+statement | איתמר נמי
+question  | ור' יוחנן
+tannaic   | והתניא וכל
+verse     | עמוד ונעשה מלאכתנו ואין
+back      | ואין אומרים
+verse     | עמוד ונעשה מלאכתנו איפוך
+answer    | איפוך קמייתא
+question  | ומאי חזית
+answer    | איפוך בתרייתא
+tannaic   | ( דתניא)
+question  | למאי חזי
+answer    | אמר רב
+question  | מאי בין
+answer    | איכא בינייהו
+question  | בין ר'
+answer    | איכא בינייהו
+tannaic   | ולא בעיר
+question  | מאי בעיר
+answer    | רבה בר

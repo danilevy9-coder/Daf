@@ -1,0 +1,6 @@
+tannaic   | שלא לרצון
+question  | מאי לאו
+rejection | לא לרצון
+answer    | לרצון בסתמא
+question  | אשכחן ר'
+tannaic   | דתניא סוחטין

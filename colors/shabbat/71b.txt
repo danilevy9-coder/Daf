@@ -1,0 +1,15 @@
+question  | מכלל דרישא
+answer    | אמר רב
+statement | איתמר אכל
+answer    | רבי יוחנן
+question  | וריש לקיש הכתיב
+answer    | ההוא לאחר
+question  | ולרבי יוחנן
+answer    | הכא במאי
+inquiry   | א"ל רבינא
+statement | דמר סבר
+question  | אבל קודם
+answer    | א"ל מסתברא
+question  | ואי אחר
+answer    | ודילמא ספוקי
+ruling    | אמר עולא

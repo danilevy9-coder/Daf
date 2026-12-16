@@ -1,0 +1,17 @@
+tannaic   | כטבלא מרובעת
+question  | כטבלא הוא
+answer    | התם לאקולי
+tannaic   | מתני' מנין
+question  | גמ' רישא
+answer    | דאי כרבי
+tannaic   | ת"ר פולטת
+question  | אמרוה רבנן
+answer    | לעולם כר'
+verse     | בהשכמה עלה דכתיב
+verse     | וישכם משה
+back      | בהשכמה ירד
+verse     | לך רד
+answer    | מקיש ירידה
+question  | למה ליה
+answer    | הא אמר
+statement | ואמר רבא

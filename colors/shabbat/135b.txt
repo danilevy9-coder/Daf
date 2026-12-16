@@ -1,0 +1,17 @@
+answer    | ונתחדשה הלכה
+question  | איני והא
+answer    | הא בהא
+statement | כתנאי יש
+tannaic   | יש יליד
+statement | (אמר רבא)
+question  | בשלמא לר'
+answer    | מקנת כסף נימול לשמנה
+question  | אלא לת"ק
+answer    | א"ר ירמיה
+question  | הניחא למ"ד
+answer    | אמר רב
+tannaic   | תניא ר"ש
+verse     | ופדויו מבן
+tannaic   | שמנת ימים
+verse     | ומיום השמיני
+question  | הא לא

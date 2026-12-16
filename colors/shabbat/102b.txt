@@ -1,0 +1,13 @@
+tannaic   | הבונה כמה
+question  | גמ' כל
+answer    | א"ר ירמיה
+ruling    | אמר שמואל
+question  | מיתיבי אחד
+answer    | וליטעמיך אימא
+tannaic   | והמסתת מסתת
+question  | מסתת משום
+answer    | רב אמר
+statement | העושה נקב
+inquiry   | בעא מיניה
+answer    | אחוי ליה
+proof     | ת"ש

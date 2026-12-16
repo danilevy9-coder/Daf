@@ -1,0 +1,23 @@
+question  | כיון דהך
+answer    | אלא הך
+question  | וטבול יום
+verse     | ובא השמש
+answer    | סמי מכאן
+question  | והאוכלין שנטמאו
+verse     | וכל משקה
+answer    | אלא במשקין
+question  | והכלים שנטמאו
+verse     | וכי ירוק
+question  | מה שביד
+answer    | אלא במשקין
+question  | וידים תלמידי
+answer    | שמאי והלל גזור דתניא
+tannaic   | דתניא יוסי
+question  | וכ"ת שמאי
+tannaic   | ואילו הלל
+question  | והאמר אילפא
+statement | ידים תחלת
+answer    | אלא אתו
+question  | ואכתי שלמה
+statement | דא"ר יהודה
+answer    | אתא

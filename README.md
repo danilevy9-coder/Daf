@@ -8,7 +8,7 @@ Built so far, one masechta at a time:
 | Masechta | Pages | Tap layer | Colours |
 |---|---|---|---|
 | Berachos | 2a–64a | all | all |
-| Shabbos (`shabbat`) | 2a–157b | all | not yet |
+| Shabbos | 2a–157b | all | all |
 | Eruvin | 2a–105a | all | not yet |
 | Pesachim | 2a–121b | all | not yet |
 | Yoma | 2a–88a | all | not yet |

@@ -1,0 +1,23 @@
+answer    | ראשית קראתי
+question  | ומ"ש בשעת
+answer    | אמר רבא
+statement | נפל תורא
+question  | וגברי היכא
+answer    | אמר ריש
+question  | בשעה שעוברים
+answer    | אימא כעין
+story     | רב לא
+statement | ר' ינאי לטעמיה
+question  | מאי קראה
+verse     | קטנתי מכל
+story     | רבי זירא
+statement | אמר ר'
+question  | מאי קראה
+verse     | כי יפול
+tannaic   | תנא דבי
+verse     | כי יפול
+tannaic   | אלא שמגלגלין
+verse     | אם יש עליו
+tannaic   | תנו רבנן
+statement | נדה וחלה
+tannaic   | תניא רשב"ג

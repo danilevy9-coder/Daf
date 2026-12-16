@@ -1,0 +1,12 @@
+question  | אלא לאו
+answer    | דסבור דשומן
+question  | משא"כ בשבת
+answer    | דסבור רוק
+statement | איתמר נתכוון
+tannaic   | תנן אבות
+statement | וא"ר יוחנן
+question  | אלא לרבא
+answer    | הניחא אי
+question  | אלא אי
+answer    | דידע לה בתחומין
+tannaic   | מתני' אבות

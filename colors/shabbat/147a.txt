@@ -1,0 +1,12 @@
+ruling    | המנער טליתו
+story     | עולא איקלע
+tannaic   | אמר רב
+story     | דרש רב
+question  | מאי מרזב
+answer    | אמר ר'
+story     | ר' ירמיה
+ruling    | אמר רב
+story     | כי הא
+tannaic   | מתני' הרוחץ
+question  | גמ' קתני
+answer    | מכלל

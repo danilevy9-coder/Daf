@@ -1,0 +1,16 @@
+answer    | ששגג על
+question  | מתקיף לה
+answer    | אלא א"ר
+tannaic   | את החי
+question  | לימא מתני'
+tannaic   | רבי נתן אומר
+answer    | אמר רבא
+question  | א"ל רב
+answer    | כי א"ר
+question  | ומי איכא
+answer    | אין איכא
+ruling    | א"ר יוחנן
+question  | א"ל רב
+answer    | התם רמות
+story     | דההוא פרדשכא
+tannaic   | את המת

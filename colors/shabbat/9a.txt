@@ -1,0 +1,11 @@
+answer    | דרך עליו
+tannaic   | אחרים אומרים
+question  | ואף על
+answer    | תוך הפתח
+question  | וכי תימא
+answer    | אמר רב יהודה
+statement | רב אשי
+answer    | לעולם באיסקופת
+tannaic   | ואם היתה
+proof     | מסייע ליה
+statement | כל מקום

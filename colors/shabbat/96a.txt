@@ -1,0 +1,7 @@
+answer    | הא ברברבי
+ruling    | אמר רב
+question  | מאי טעמא
+answer    | אמר מר
+statement | אמר עולא
+none      | הדרן עלך
+tannaic   | הזורק מרשות

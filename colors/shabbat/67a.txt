@@ -1,0 +1,17 @@
+statement | לאשתא תילתא
+question  | א"ל רב
+answer    | אלא ליומא
+statement | וכי פסק
+tannaic   | ובני מלכים
+question  | מאן תנא
+answer    | א"ר אושעיא
+tannaic   | מתני' יוצאין
+tannaic   | גמ' יוצאין
+statement | אביי ורבא
+question  | הא אין
+tannaic   | והתניא אילן
+question  | בשלמא טוענו
+answer    | כי היכי דליחזייה
+statement | אמר רבינא
+story     | תני תנא
+tannaic   | מי שיש

@@ -1,0 +1,6 @@
+ruling    | בעל חמש
+question  | מתקיף לה
+answer    | מעשה דלאחר הפרשה לא
+statement | כי אתא
+question  | אמר ליה
+statement | כי אתא

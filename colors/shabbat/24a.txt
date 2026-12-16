@@ -1,0 +1,15 @@
+proof     | תניא כוותיה
+inquiry   | איבעיא להו
+answer    | אמר רבא
+story     | רב הונא בר
+inquiry   | איבעיא להו
+statement | רב אמר
+question  | שני וחמישי מאי
+answer    | אלא שני
+inquiry   | איבעיא להו
+statement | רב הונא
+question  | אמר אביי
+statement | דאמר רב
+rejection | מי דמי
+answer    | התם נביא
+statement | דאמר רב
