@@ -342,9 +342,42 @@
     aim($('aprev'), near(-1), true); aim($('anext'), near(1), false);
     var am = $('amas'); if (am) { am.hidden = false; am.href = '/' + M + '/'; am.textContent = 'כל דפי מסכת ' + he; }
   }
+  // The English below the daf. The same markup web/prerender.mjs writes into the page, so a search
+  // engine reads it before any program runs and the reader keeps it on the amud now open. The study
+  // file is already loaded for a tap; this only rearranges its passages.
+  var EN_ATTR = 'English from the William Davidson Talmud (Koren Steinsaltz), CC BY-NC, via Sefaria. <a href="/credits.html">Credits</a>';
+  function englishInner(segs) {
+    if (!segs || !segs.length) return '';
+    var ps = '';
+    for (var i = 0; i < segs.length; i++) {
+      var t = segs[i] && segs[i].en ? String(segs[i].en).replace(/<(?!\/?(?:b|i|br)\b)[^>]*>/gi, '').trim() : '';
+      if (t) ps += '<p>' + t + '</p>';
+    }
+    if (!ps) return '';
+    return '<details><summary>English (Steinsaltz)</summary><div class="enbody">' + ps + '</div><p class="enattr">' + EN_ATTR + '</p></details>';
+  }
+  function drawEnglish() {
+    var el = $('english'), h = !atHome() && study ? englishInner(study.segs) : '';
+    if (!h) {
+      if (el && (atHome() || study)) { el.hidden = true; el.innerHTML = ''; el.removeAttribute('data-at'); }
+      return;
+    }
+    if (!el) {
+      el = document.createElement('section');
+      el.id = 'english'; el.lang = 'en'; el.dir = 'ltr';
+      var back = $('back');
+      if (back && back.parentNode) back.parentNode.insertBefore(el, back);
+      else document.body.appendChild(el);
+    }
+    el.innerHTML = h; el.hidden = false; el.setAttribute('data-at', here());
+  }
   function show(p, push) {
     var i = index(p);
     if (i < 0) { p = meta.pages[0].page; i = 0; }
+    var place = M + '/' + p, en0 = $('english');
+    if (en0 && en0.getAttribute('data-at') && en0.getAttribute('data-at') !== place) {
+      en0.hidden = true; en0.innerHTML = ''; en0.removeAttribute('data-at');
+    }
     cur = p;
     var m0 = M;
     pick.value = p;
@@ -365,6 +398,7 @@
       rescale();
       refitSoon();
       drawBack();
+      drawEnglish();
       syncMenu();
       page.classList.remove('loading');
       if (pendingFind && pendingFind.page === p && pendingFind.m === M) { var pf = pendingFind; pendingFind = null; setTimeout(function () { showFound(pf); }, 60); }
@@ -374,6 +408,7 @@
     }).catch(function () {
       page.classList.remove('loading');
       page.innerHTML = '<div id="err">This page could not be loaded. Check your connection and try again.</div>';
+      var en = $('english'); if (en) { en.hidden = true; en.innerHTML = ''; en.removeAttribute('data-at'); }
     });
   }
   function redraw() { if (!doc) return; var y = window.scrollY; clearMarks(); draw(); rescale(); refitSoon(); window.scrollTo(0, y); }
@@ -772,7 +807,8 @@
   // back and forward
   window.addEventListener('popstate', function () {
     var l = pathLoc();
-    if (l && (l.m !== M || l.p !== cur)) go(l.m, l.p, false); else head();
+    if (l && (l.m !== M || l.p !== cur)) go(l.m, l.p, false);
+    else { head(); if (atHome()) drawEnglish(); }
   });
   // a link to another amud opens it here, without loading the site again
   document.addEventListener('click', function (e) {
