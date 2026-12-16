@@ -17,7 +17,7 @@ Built so far, one masechta at a time:
 | Rosh Hashanah | 2a–35a | all | all |
 | Taanis | 2a–31a | all | all |
 | Megillah | 2a–32a | all | all |
-| Moed Katan | 2a–29a | all | not yet |
+| Moed Katan | 2a–29a | all | all |
 | Chagigah | 2a–27a | all | not yet |
 | Yevamos (`yevamot`) | 2a–122b | all | all |
 | Kesuvos (`ketubot`) | 2a–112b | all | all (first pass) |

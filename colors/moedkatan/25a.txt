@@ -1,0 +1,22 @@
+question  | גמ' ואפי'
+tannaic   | והתניא חכם
+question  | הכל קרוביו סלקא
+answer    | אלא הכל
+question  | ואי אדם
+tannaic   | דתניא מפני
+question  | יבכה ויתאבל
+answer    | אלא מפני
+question  | אי דקאי
+tannaic   | דתניא רבי
+answer    | דלא קאי
+story     | כי נח
+verse     | וירכיבו את
+story     | פרוס בבא
+question  | מתיב רב
+answer    | מאי היה
+story     | כי אסקוה
+question  | דנפק מאי
+tannaic   | דתניא ארון העובר ממקום למקום אין
+question  | קשיין אהדדי
+answer    | לא קשיא
+story     | אמרי היכא

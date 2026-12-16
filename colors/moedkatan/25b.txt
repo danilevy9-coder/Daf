@@ -1,0 +1,5 @@
+statement | כי מטו
+story     | כי נח
+verse     | והיה ביום
+story     | ואמר ר'
+tannaic   | ת"ר
