@@ -1,0 +1,6 @@
+statement | יומא חד
+story     | הויא ליה ההוא
+tannaic   | תנא להו
+verse     | והיה אם
+tannaic   | משל לכלה
+story     | רבי גזר

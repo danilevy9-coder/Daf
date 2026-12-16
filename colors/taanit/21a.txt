@@ -1,0 +1,7 @@
+answer    | משום דנפישי
+story     | אילפא ור'
+answer    | א"ל הא
+story     | אמרו עליו
+verse     | יתן כעפר
+story     | הויא חדא
+tannaic   | אי זו

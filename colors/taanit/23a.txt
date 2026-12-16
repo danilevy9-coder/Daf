@@ -1,0 +1,13 @@
+tannaic   | בעתם בלילי
+verse     | עונותיכם הטו
+tannaic   | וכן מצינו
+story     | פעם אחת
+verse     | על משמרתי
+story     | אמר לפניו
+verse     | ישמח אביך
+tannaic   | תנו רבנן
+verse     | ותגזר אומר אתה
+verse     | כי השפילו
+story     | אמר ר'
+statement | אמר רבא
+story     | אבא חלקיה

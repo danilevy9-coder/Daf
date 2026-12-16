@@ -1,0 +1,14 @@
+tannaic   | בימי רבי
+question  | גמ' סדר
+tannaic   | מוציאין את
+question  | ואפילו בקמייתא
+tannaic   | שלש תעניות
+answer    | אמר רב
+question  | ובראש הנשיא
+tannaic   | (והתנן) רבי
+verse     | בגדולה מתחילין מן הגדול שנאמר
+verse     | ויאמר משה
+verse     | ובקללה מתחילין
+answer    | הא חשיבותא
+question  | (כל אחד
+answer    | אמר רבי

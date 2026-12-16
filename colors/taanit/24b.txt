@@ -1,0 +1,12 @@
+statement | בנזיקין הוה
+story     | רב יהודה חזא
+statement | אמר רב
+story     | רבא איקלע
+statement | אמר רב
+tannaic   | דתנן היה
+question  | מאי מצלי
+answer    | רבין בר
+question  | שחונה מעלייתא
+answer    | אדרבה גריעותא
+statement | רב אחא
+story     | הוה רגילא

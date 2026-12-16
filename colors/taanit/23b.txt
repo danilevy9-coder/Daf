@@ -1,0 +1,6 @@
+statement | ולא אסבר
+story     | הנהו ביריוני
+question  | ואמאי קרי
+story     | אמר ליה
+verse     | ממעמקים קראתיך
+back      | וקאי בדוכתא

@@ -1,0 +1,5 @@
+answer    | אלא על
+question  | איני והא
+answer    | שאני בני
+none      | הדרן עלך
+tannaic   | בשלשה פרקים

@@ -1,0 +1,17 @@
+tannaic   | ובימים טובים
+question  | אי זהו
+tannaic   | יחיד כל
+verse     | ויאמר יעקב
+statement | אמר להם
+question  | איני והאמר
+verse     | ויהי המה
+back      | טעמא דאיכא
+answer    | לא קשיא
+tannaic   | במתניתא תנא
+statement | והכניסו חמה לעיר כדרב
+verse     | הבקר אור
+statement | אמר רב
+question  | מאי טעמא
+answer    | הכא תרגימו
+question  | מאי בינייהו
+answer    | איכא בינייהו

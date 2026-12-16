@@ -1,0 +1,7 @@
+ruling    | בצורתא מדינתא
+story     | דא"ר יוחנן
+tannaic   | ירדו לצמחין
+answer    | בשלמא לצמחים
+question  | אלא הא
+answer    | דאתיא בשפיכותא
+tannaic   | ת"ר מתריעין

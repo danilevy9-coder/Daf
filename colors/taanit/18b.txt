@@ -1,0 +1,16 @@
+tannaic   | מותרין בהספד
+question  | אימת אילימא
+tannaic   | והכתיב במגילת
+answer    | ואמר רבא
+question  | ואלא בני
+answer    | אלא לאו
+story     | כי הא
+question  | ותיפוק ליה
+answer    | אמר רב
+question  | מאי ניקנור
+tannaic   | דתניא ניקנור
+question  | מאי טוריינוס
+tannaic   | אמרו כשבקש
+ruling    | רב אחא
+none      | הדרן עלך
+tannaic   | סדר תעניות אלו
