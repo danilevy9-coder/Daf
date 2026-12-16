@@ -1,0 +1,7 @@
+statement | שתיהן במזיד
+proof     | אמר רב
+tannaic   | נדרי שגגות כיצד
+question  | (שבועות שגגות
+answer    | שמע מינה)
+story     | עיפא תני
+statement | אמר אביי

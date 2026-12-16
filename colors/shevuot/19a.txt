@@ -1,0 +1,15 @@
+answer    | דבעי למיכתב
+tannaic   | כדתנא דבי
+question  | ורבי אליעזר
+answer    | פרט למתעסק
+statement | ורבי יוחנן
+answer    | משמעות דורשין
+statement | וכן אמר
+inquiry   | בעא מיניה
+answer    | אמר ליה
+question  | אדרבה הרי
+statement | אמר רב
+question  | אמר ליה
+statement | כלום פריש מטומאה
+answer    | אלא לא
+tannaic   | תנו רבנן

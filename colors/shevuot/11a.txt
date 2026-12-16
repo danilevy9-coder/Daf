@@ -1,0 +1,14 @@
+answer    | דקדושת דמים
+question  | אלא מעתה
+statement | וכי תימא
+tannaic   | והתנן המנחות
+statement | קדשו בכלי אין
+question  | אלא מאי
+statement | קדשו בכלי אין
+answer    | אמר ליה
+statement | מ"מ קשיא
+question  | וכי קדושה
+answer    | אמר רבה
+question  | א"ל אביי
+answer    | לא קשיא
+proof     | איתיביה אביי
