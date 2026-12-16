@@ -1,0 +1,5 @@
+statement | יתיבי וכולן
+answer    | אמר לך
+question  | תניא כוותיה
+tannaic   | הנהנה מקדשי
+answer    | רישא ר'

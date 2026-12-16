@@ -1,0 +1,9 @@
+statement | קלטוה מחיצות
+inquiry   | בעי ר"א
+question  | [עולת במת
+rejection | חדא מגו
+statement | תיקו אמר
+ruling    | אמר רב
+story     | יתיב אביי
+question  | אמר ליה רב
+answer    | אמר ליה

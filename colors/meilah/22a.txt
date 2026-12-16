@@ -1,0 +1,6 @@
+answer    | רב פפא
+tannaic   | אומר שני
+verse     | שני לוגין
+tannaic   | ומיחל ושותה
+statement | רבי יהודה
+none      | הדרן עלך

@@ -1,0 +1,13 @@
+tannaic   | מתני' א]
+question  | גמ' ה]
+statement | ר' נחמיה
+question  | מ"ט דת"ק
+answer    | קסבר בעניינא
+tannaic   | רבי אומר
+answer    | אמר רבא
+tannaic   | דת"ר האומר
+statement | רבי אומר
+ruling    | אמר רבא
+statement | רב פפא אמר
+question  | והתניא קדשי
+tannaic   | מתני' נטל

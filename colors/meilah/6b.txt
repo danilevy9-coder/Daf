@@ -1,0 +1,6 @@
+tannaic   | מתני' בשר
+question  | גמ' והני
+answer    | צריכי דאי
+question  | ואי איתמר
+ruling    | אתמר אמר
+question  | א"ל רב

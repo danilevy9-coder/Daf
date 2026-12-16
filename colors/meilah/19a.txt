@@ -1,0 +1,12 @@
+statement | עד שיצא
+question  | מנין ת"ל
+verse     | ת"ל תמעול
+tannaic   | אמר מר
+question  | שיכול מאי
+tannaic   | מהו דתימא
+ruling    | ואקשה רחמנא
+question  | כיצד נתנה
+statement | אמר ליה דלמא
+rejection | דלמא ד]
+tannaic   | הנהנה מן
+answer    | א"ר פפא

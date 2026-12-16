@@ -1,0 +1,6 @@
+statement | אבל לאכילה
+none      | הדרן עלך
+tannaic   | חטאת העוף
+tannaic   | גמ' קתני
+question  | מתניתין מני
+answer    | רבנן היא

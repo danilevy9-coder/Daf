@@ -1,0 +1,14 @@
+question  | והתניא מסלתה
+statement | אמרי התם
+answer    | התם כתיב
+verse     | והנותרת קרא
+back      | קרא יתירא
+question  | מתיב אבוה
+tannaic   | לצדדין קתני
+question  | והא תנא
+tannaic   | מתני' עולת
+question  | גמ' איתמר
+ruling    | רב אמר אין מועלין בו הרי
+verse     | ולבש הכהן
+question  | תנן מועלין
+answer    | אמר לך

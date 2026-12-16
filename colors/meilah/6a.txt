@@ -1,0 +1,15 @@
+proof     | תא שמע
+question  | כיצד לן
+rejection | לא דקבליה
+question  | אבל היה
+answer    | הכי נמי קתני
+proof     | תא שמע
+tannaic   | יש פיגול
+question  | כיצד לפני
+rejection | לא דלא
+question  | אבל הוה
+answer    | ה"נ קאמר
+proof     | ת"ש הפיגול
+rejection | לא דלא
+question  | אבל זרק
+answer    | הא אתיא

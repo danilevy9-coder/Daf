@@ -1,0 +1,8 @@
+tannaic   | מתני' שרשי
+ruling    | גמ' אמר
+question  | והקתני סיפא
+tannaic   | ואמר רבי
+ruling    | ואמר ריש
+answer    | לטעמא דמנחם
+tannaic   | מתני' הקן
+answer    | גמ'

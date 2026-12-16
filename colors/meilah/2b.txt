@@ -1,0 +1,10 @@
+inquiry   | איבעיא להו
+question  | אי עלו
+ruling    | רבה אמר
+statement | רב יוסף כר"ש
+tannaic   | תנן קדשי
+question  | מאי איכא
+answer    | אין דאמר
+question  | לימא תנינא
+tannaic   | הנהנה מן
+answer    | סלקא דעתך

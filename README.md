@@ -41,7 +41,7 @@ Built so far, one masechta at a time:
 | Arachin | 2a–34a | all | all |
 | Temurah | 2a–34a | all | all |
 | Kerisos | 2a–28b | all | all |
-| Meilah | 2a–22a | all | not yet |
+| Meilah | 2a–22a | all | all |
 | Niddah | 2a–73a | all | not yet |
 
 Nedarim: the source has only the Gemara and Rashi laid out line for line, so the page shows those two and leaves the Ran's column empty; the Ran is in the tap panel. Nazir 33b has no Gemara on the page (it is all Tosafos).
