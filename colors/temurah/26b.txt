@@ -1,0 +1,12 @@
+answer    | כיוצא בה
+proof     | ש"מ א]
+answer    | וש"מ בעלי
+ruling    | אמר אביי
+inquiry   | היכא דאמר חציה תמורה
+answer    | תיקו ב]
+tannaic   | מתני' הרי
+question  | גמ' למימרא
+tannaic   | קדשי בדק
+question  | ואי סלקא
+answer    | אמר אביי
+verse     | לישנא דאתפוסי

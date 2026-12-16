@@ -1,0 +1,16 @@
+question  | מאי לאו
+answer    | לא רבי
+question  | תנן המפריש
+tannaic   | המפריש חטאת
+question  | טעמא א]
+answer    | מילתא ב]
+question  | תנן המפריש
+tannaic   | המפריש מעות
+question  | טעמא דמתכפר
+answer    | לא שנא
+ruling    | א"ר אמי
+question  | אליבא דמאן
+answer    | ואלא אליבא דר"ש
+question  | ומי מצית
+tannaic   | והתני' שלשה
+answer    | אלמא אית

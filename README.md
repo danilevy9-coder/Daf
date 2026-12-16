@@ -39,7 +39,7 @@ Built so far, one masechta at a time:
 | Chullin | 2a–142a | all | all |
 | Bechoros | 2a–61a | all | all |
 | Arachin | 2a–34a | all | all |
-| Temurah | 2a–34a | all | not yet |
+| Temurah | 2a–34a | all | all |
 | Kerisos (`keritot`) | 2a–28b | all | not yet |
 | Meilah | 2a–22a | all | not yet |
 | Niddah | 2a–73a | all | not yet |

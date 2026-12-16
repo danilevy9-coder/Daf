@@ -1,0 +1,14 @@
+ruling    | אמר ר'
+question  | פשיטא עד
+answer    | אי לאו
+question  | אי הכי
+answer    | אי אשמעינן
+tannaic   | מתני' המפריש
+question  | גמ' ו]
+ruling    | אמר רב
+tannaic   | ר"ש אומר
+question  | א"ל רב
+answer    | א"ל יג]
+tannaic   | ר' שמעון אומר
+question  | והרי מחוסר
+tannaic   | כדתניא ר'

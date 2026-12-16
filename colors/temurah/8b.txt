@@ -1,0 +1,15 @@
+answer    | אמר א]
+question  | מיתיבי אמר
+tannaic   | אמר לו
+question  | אילימא ד]
+answer    | אמר רבינא
+tannaic   | בכור בבית
+question  | היינו תנא
+answer    | מאי לאו
+ruling    | אמר רב
+question  | מ"ט יא]
+answer    | דלמא אזיל
+verse     | בכור זה
+question  | ומי שרי
+answer    | אמר רב הונא
+story     | מר זוטרא
