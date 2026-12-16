@@ -1,0 +1,5 @@
+statement | יש חופה
+proof     | אמר רבא
+tannaic   | נשאת לכהן
+proof     | בת שלש
+statement | אמר רמי

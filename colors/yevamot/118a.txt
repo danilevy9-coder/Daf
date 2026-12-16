@@ -1,0 +1,15 @@
+tannaic   | אשה אומרת
+question  | גמ' טעמא
+answer    | לא מת איצטריכא
+question  | אחת אומרת
+answer    | אמר רבי
+question  | תנן עד
+verse     | מת ועד
+back      | ועד אומר
+verse     | לא מת
+back      | אשה אומרת
+tannaic   | מתני' האשה
+statement | גמ' וצריכא
+proof     | אמר אביי
+tannaic   | ניתן לי
+proof     | לדבריה הוא

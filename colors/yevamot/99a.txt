@@ -1,0 +1,6 @@
+tannaic   | תנו רבנן
+question  | מאי קמ"ל
+tannaic   | ת"ר יש
+question  | מאי קא
+answer    | כולה רבי
+tannaic   | מתני' האשה

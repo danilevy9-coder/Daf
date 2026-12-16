@@ -1,0 +1,17 @@
+question  | חולץ לא
+answer    | לא בפקחת
+proof     | תא שמע
+rejection | מידי איריא
+question  | איתיביה שני
+tannaic   | שני אחין
+question  | וכי תימא
+tannaic   | והתנן נתחרשה
+question  | אלא לאו
+story     | אישתיק כי
+statement | כי אתא
+question  | אלא איבעי
+tannaic   | קטנה וחרשת
+statement | אי בקטנה ניחא ליה דאתיא
+question  | כיצד תקנתן
+answer    | אמר רב
+statement | אמר רב חסדא

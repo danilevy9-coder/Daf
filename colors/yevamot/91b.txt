@@ -1,0 +1,16 @@
+rejection | רבינא אמר
+tannaic   | חוץ מאשת
+question  | מתיב עולא
+tannaic   | והתנן כתב
+question  | ואמאי לימא
+answer    | איבעי לה לאמתוני
+question  | אמר אביי
+answer    | איבעי לה
+question  | אמר רבא
+answer    | איבעי לה
+question  | אמר רב
+answer    | איבעי לה
+question  | אמר רבינא
+story     | רב פפא
+question  | אמר רב
+answer    | אילימא קלא

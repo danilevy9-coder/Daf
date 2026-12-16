@@ -1,0 +1,19 @@
+tannaic   | קנסו אותו
+question  | דבר אחר מאן
+answer    | איכא דאמר
+question  | והא חלוצה
+answer    | כיון דפסיל
+question  | מאי איכא
+answer    | אמר רב
+question  | ולרבי אליעזר
+answer    | אלא אמר
+question  | ולרבי עקיבא
+answer    | אלא אמר
+question  | ולר' אליעזר
+answer    | אלא אמר
+question  | ולר' מתיא
+answer    | אלא אמר
+tannaic   | מתני' בת
+question  | גמ' ותהא
+answer    | אמר רב
+tannaic   | דתניא

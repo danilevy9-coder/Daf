@@ -1,0 +1,37 @@
+statement | סריקא והשתא
+none      | סימ"ן אמר
+statement | אמר ליה רב
+inquiry   | לא נעשה
+answer    | ת"ל דרכיה
+verse     | דרכיה דרכי
+inquiry   | ונעשה מתים
+answer    | ת"ל וזרע
+verse     | וזרע אין
+answer    | והא אין
+inquiry   | ונעשה ולד
+answer    | ת"ל ובן
+verse     | ובן אין
+answer    | והא אין
+inquiry   | ולא נעשה
+answer    | תלמוד לומר
+verse     | אין לה
+answer    | והא יש
+none      | הדרן עלך
+tannaic   | האשה שהלך
+statement | גמ' מדקתני
+verse     | אכלת חלב
+back      | והוא אומר
+verse     | לא אכלתי
+statement | פטור טעמא
+inquiry   | מנא לן
+tannaic   | דתניא או
+verse     | או הודע אליו מ"מ
+back      | מ"מ היכי
+question  | היכי דמי
+answer    | אלא לאו
+rejection | וממאי דמשום
+proof     | תדע דקתני
+verse     | לא אכלתי
+back      | פטור רבי
+verse     | מזיד הייתי
+proof     | רישא

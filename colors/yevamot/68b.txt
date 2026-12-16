@@ -1,0 +1,27 @@
+question  | ההוא מיבעי
+answer    | תרי וכל
+question  | ואכתי מיבעי
+answer    | דרבי יוסי
+question  | ואכתי מיבעי
+statement | ואמר רב
+verse     | ובת כהן
+statement | לא תאכל במורם
+answer    | א"כ לכתוב
+verse     | היא בקדשים
+answer    | מאי בתרומת
+question  | אשכחן כהנת
+answer    | כדא"ר אבא
+question  | כמאן כר"ע
+answer    | אפילו תימא
+question  | אשכחן לתרומה
+answer    | אטו לויה
+question  | אלמה לא
+answer    | בשביל בנה ק"ו
+question  | והיא הנותנת
+answer    | אלא לכהונה
+question  | וכי מזהירין
+answer    | גלוי מילתא
+question  | ואימא נבעלה
+answer    | הנך פסלי
+statement | דא"ר יוחנן
+verse     | ובת כהן

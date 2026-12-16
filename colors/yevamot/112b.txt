@@ -1,0 +1,16 @@
+statement | מבקשין מיבעי
+answer    | הכא במאי
+question  | אבל אין
+answer    | אלא שמע
+none      | הדרן עלך
+tannaic   | חרש שנשא
+statement | גמ' אמר
+question  | מאי שנא
+tannaic   | דתניא שוטה
+answer    | חרש וחרשת
+question  | ומאי שנא
+answer    | חרש דלא
+question  | והרי קטנה
+answer    | התם שלא
+question  | ומ"ש קטנה
+answer    | דא"כ

@@ -1,0 +1,16 @@
+statement | ושחרור מפקיעין
+question  | מאי קא
+answer    | ה"מ היכא
+tannaic   | מתני' בת
+inquiry   | גמ' איבעיא
+statement | אמר רבה
+question  | מיתיבי אמרו
+answer    | איהי היא
+statement | אמר רב
+question  | זו ולא
+answer    | אלא זו
+question  | מאי קמ"ל
+answer    | אמר רב
+tannaic   | ת"ר הניח
+question  | מאי איריא
+answer    | קסבר

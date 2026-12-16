@@ -1,0 +1,6 @@
+tannaic   | כולן ידלקו
+statement | ר' יוחנן
+tannaic   | מאי חתיכה
+question  | קתני מיהת
+answer    | אמר רבי
+question  | אי הכי

@@ -1,0 +1,23 @@
+statement | ואנהרינהו לעיינין
+proof     | ותנא תונא
+tannaic   | וכן הבא
+question  | מאי וכן
+proof     | מאי לאו
+rejection | לא מאי
+question  | אדרבה יבמה
+verse     | וכן אשלא
+answer    | אשלא כדרכה
+question  | אדרבה עיקר
+verse     | וכן אשלא
+answer    | אשלא כדרכה
+statement | אמר רבא
+question  | משום זונה אין
+answer    | אימא אף
+question  | מתיב רבי
+answer    | אמר רבה
+statement | ואיכא דאמרי
+question  | משום טומאה אין
+answer    | אמר רבא
+tannaic   | מתני' אלמנה
+tannaic   | גמ' תניא
+statement | א"ר אלעזר

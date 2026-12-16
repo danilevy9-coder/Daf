@@ -1,0 +1,8 @@
+tannaic   | קונם שאני
+rejection | הא איתמר
+statement | א"ר הונא
+question  | רב הונא מאי
+statement | דאיתמר המוכר
+story     | רבי ינאי
+tannaic   | דתניא למען
+question  | למען תלמד

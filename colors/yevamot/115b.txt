@@ -1,0 +1,13 @@
+rejection | וחזינהו לאלתר
+story     | ההוא גברא
+statement | סבר רב
+question  | אמר ליה
+tannaic   | והתנן מצא
+answer    | א"ל רבינא
+story     | יצחק ריש
+inquiry   | מי חיישינן
+statement | אביי אמר
+proof     | אמר אביי
+rejection | ורבא אמר
+proof     | אמר רבא
+question  | ואביי

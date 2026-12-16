@@ -1,0 +1,12 @@
+answer    | רישא חזקה
+tannaic   | לא תנשא ולא תתייבם וכו'
+statement | אמר זעירי
+question  | ותחלוץ ממה
+answer    | אביי בר
+question  | וליצרכה דלמא
+answer    | אמר רב
+statement | רב חייא
+tannaic   | מתני' שתי
+tannaic   | גמ' תנא
+inquiry   | בעי רבא
+question  | למאי נפקא

@@ -19,7 +19,7 @@ Built so far, one masechta at a time:
 | Megillah | 2a–32a | all | not yet |
 | Moed Katan | 2a–29a | all | not yet |
 | Chagigah | 2a–27a | all | not yet |
-| Yevamos (`yevamot`) | 2a–122b | all | 2a–53b (first pass) |
+| Yevamos (`yevamot`) | 2a–122b | all | all |
 | Kesuvos (`ketubot`) | 2a–112b | all | all (first pass) |
 | Nedarim | 2a–91b | all | all (first pass) |
 | Nazir | 2a–66b | all | all (first pass) |

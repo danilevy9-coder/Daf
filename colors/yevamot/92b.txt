@@ -1,0 +1,16 @@
+statement | אמר רב
+verse     | לא תהיה
+statement | לא תהא
+question  | איתגורי איתגר
+answer    | אלא אם
+statement | אמר רב
+question  | אי קדושין
+answer    | אימא קדושין
+statement | דא"ר המנונא
+answer    | ואי בעית
+statement | א"ר ינאי
+question  | אמר ליה
+answer    | א"ל אי
+statement | א"ל ריש
+question  | ואי ר"ע
+tannaic   | דתנן
