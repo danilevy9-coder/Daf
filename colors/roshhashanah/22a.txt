@@ -1,0 +1,17 @@
+tannaic   | מעשה שעברו
+tannaic   | מתני' אב
+answer    | גמ' א"ר
+verse     | ויאמר ה'
+verse     | עדות זו
+question  | ורבנן עדות
+answer    | עדות זו
+story     | א"ר יוסי
+ruling    | אמר טבי
+tannaic   | מתני' אלו
+proof     | גמ' הא
+answer    | אמר רב
+tannaic   | מתני' מי
+none      | הדרן עלך
+tannaic   | אם אינן
+question  | גמ' מאי
+answer    | חד

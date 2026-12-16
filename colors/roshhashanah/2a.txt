@@ -1,0 +1,5 @@
+tannaic   | ראשי שנים
+question  | גמ' למלכים
+answer    | אמר רב
+tannaic   | דתנן שטרי
+answer    | אמר מר

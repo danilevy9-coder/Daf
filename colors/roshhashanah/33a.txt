@@ -1,0 +1,15 @@
+tannaic   | ואין חותכין
+answer    | משום שבות מגלא
+question  | השתא משום
+answer    | זו ואין
+tannaic   | אבל אם
+question  | מתני' מני
+tannaic   | דתניא אבא
+question  | הא נשים
+tannaic   | אין מעכבין
+answer    | אמר אביי
+tannaic   | דתניא דבר
+ruling    | אמר רבי
+question  | הא גופא
+tannaic   | מתעסקין בהן
+answer    | לא קשיא

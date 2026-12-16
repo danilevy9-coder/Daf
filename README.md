@@ -14,7 +14,7 @@ Built so far, one masechta at a time:
 | Yoma | 2a–88a | all | all |
 | Sukkah | 2a–56b | all | all |
 | Beitzah | 2a–40b | all | all |
-| Rosh Hashanah | 2a–35a | all | not yet |
+| Rosh Hashanah | 2a–35a | all | all |
 | Taanis (`taanit`) | 2a–31a | all | not yet |
 | Megillah | 2a–32a | all | not yet |
 | Moed Katan | 2a–29a | all | not yet |

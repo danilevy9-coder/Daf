@@ -1,0 +1,26 @@
+tannaic   | וחכמים מטהרין
+answer    | תנאי היא
+tannaic   | דתניא הימים
+ruling    | והלכתא בטלו
+question  | קשיא הלכתא
+answer    | לא קשיא
+tannaic   | על אלול
+question  | כיון דנפקי
+answer    | לא מצינו דלא
+question  | הא מיקלקל
+answer    | מוטב תיקלקל
+proof     | דיקא נמי
+tannaic   | על תשרי
+question  | מתניתין דלא
+tannaic   | דתניא רבי
+question  | לימא בהא
+answer    | כל מצות הנוהגות בשני אין
+tannaic   | דתניא כמה
+question  | מאי שנא
+answer    | חדש נמי
+tannaic   | העיד ר'
+answer    | למימרא דחסרין
+tannaic   | העיד רבי
+answer    | לעולם אחד
+story     | שלחו ליה
+question  | מתיב רב

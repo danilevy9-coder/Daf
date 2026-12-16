@@ -1,0 +1,15 @@
+answer    | אל תקרי
+question  | והא מיבעי
+answer    | כתיב קרא
+verse     | וזרעתם את
+tannaic   | תנן התם
+ruling    | אמר רבה
+question  | הני כמאן
+answer    | הדר אמר
+question  | א"ל אביי
+tannaic   | מי לא
+question  | א"ל ר"ש
+answer    | ר"ש שזורי סבר
+ruling    | א"ר יצחק
+question  | מתקיף לה
+answer    | אשתמיטתיה הא

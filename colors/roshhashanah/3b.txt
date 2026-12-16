@@ -1,0 +1,24 @@
+answer    | למנינא אחרינא
+question  | וממאי דמעשה
+answer    | לא ס"ד
+tannaic   | דברים שאמר חנני לנחמיה בכסליו שנאמר
+verse     | דברי נחמיה
+tannaic   | אמרן נחמיה
+verse     | ויהי בחדש
+verse     | ויאמר לי המלך על
+question  | מתיב רב
+verse     | בשביעי (בשנת
+back      | ואם איתא
+answer    | אמר ר'
+question  | מתקיף לה
+verse     | ושיציא ביתא
+back      | ותניא באותו
+verse     | ויבא ירושלם
+back      | ואם איתא
+rejection | מי דמי
+answer    | התם כורש
+tannaic   | תנא הוא
+question  | מ"מ קשיא
+answer    | א"ר יצחק
+question  | מתקיף לה
+verse     | והכתיב
