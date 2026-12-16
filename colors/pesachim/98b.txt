@@ -1,0 +1,7 @@
+question  | והא קא
+answer    | רבי שמעון
+tannaic   | דתנן אשם
+question  | ורבנן היכי
+answer    | אמר רבא
+tannaic   | מתני' חבורה
+story     | גמ' תנו

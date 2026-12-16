@@ -1,0 +1,16 @@
+answer    | מידב דייבי
+proof     | נימא מסייע
+answer    | לא קרעו
+question  | מ"ט לאו
+answer    | שאני לב
+question  | (איני) והא
+story     | אי מעלי
+answer    | ההיא בסמידא
+story     | והא רבא
+question  | ואי סלקא
+answer    | התם בחיורתא
+ruling    | והילכתא דסמידא
+statement | האי אומצא דאסמיק חלייה
+story     | אמר ליה
+question  | מאי שנא
+answer    | התם איתיה

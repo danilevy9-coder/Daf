@@ -1,0 +1,7 @@
+tannaic   | /div> ערב
+question  | גמ' מאי
+tannaic   | דתניא לא
+answer    | אמר רב
+question  | ובערב שבת
+tannaic   | לא יאכל
+question  | אמר מר

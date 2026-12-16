@@ -1,0 +1,14 @@
+tannaic   | גמרו כוס
+question  | אמאי ונימרינהו
+answer    | אמר רב
+question  | מאי טעמא
+answer    | אמר רב
+question  | ולא והא
+tannaic   | והא תניא
+answer    | אין לו שאני
+question  | והא יו"ט
+answer    | אמרי מדלא
+question  | והא יו"ט
+answer    | אלא הבדלה
+statement | גופא יום
+ruling    | יום טוב

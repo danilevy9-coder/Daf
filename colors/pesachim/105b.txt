@@ -1,0 +1,6 @@
+tannaic   | קידוש היום
+answer    | א"ל חביבה
+question  | ומי אמרינן
+tannaic   | והא תניא
+answer    | א"ל אנא
+proof     | שמע מינה

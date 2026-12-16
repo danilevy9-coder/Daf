@@ -1,0 +1,7 @@
+question  | מאן תנא
+answer    | רבי יהודה
+tannaic   | אמר רבי
+answer    | אלא טעמא
+question  | לימא תיהוי
+answer    | אמר לך
+tannaic   | תניא כוותיה

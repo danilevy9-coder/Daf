@@ -1,0 +1,12 @@
+answer    | ואחד שינוי
+question  | מיתיבי שינוי
+tannaic   | שינוי מקום
+story     | יתיב רב
+question  | ואלא רב
+answer    | רב הונא מתניתא לא
+story     | ותו יתיב
+question  | מיתיבי בני
+tannaic   | בני חבורה
+proof     | מדקתני עקרו
+tannaic   | אבל לא
+answer    | אמר רב

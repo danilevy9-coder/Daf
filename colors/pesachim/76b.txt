@@ -1,0 +1,27 @@
+statement | בשר שחוטה
+story     | עביד לוי
+question  | מיתיבי אין
+tannaic   | אין צולין
+question  | מאי לאו
+answer    | לא מפני
+proof     | הכי נמי
+question  | אלא אי
+answer    | אמר רבי
+question  | בשתי קדירות סלקא
+answer    | אלא אימא
+statement | אמר רב
+question  | מאי לאו
+answer    | ללוי ודאי
+question  | לרב נימא
+answer    | אמר לך
+question  | והא נמי
+statement | תני רב
+story     | ההיא ביניתא
+tannaic   | מתני' חמשה
+tannaic   | גמ' חמשה
+question  | למעוטי מאי
+answer    | למעוטי חגיגת
+question  | וניתני נמי
+answer    | הא תנא
+question  | אי הכי
+answer    | אמרי

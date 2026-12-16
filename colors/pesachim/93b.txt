@@ -1,0 +1,17 @@
+answer    | קסבר מגדף
+question  | האי חטאו ישא
+answer    | קסבר מגדף
+question  | והאי חטאו
+answer    | כדאמרן הלכך
+tannaic   | מתני' איזו
+ruling    | גמ' אמר
+answer    | מעלות השחר
+tannaic   | אי זה
+question  | אמר מר
+verse     | דכתיב וכמו
+verse     | וכמו השחר
+back      | וכתיב השמש
+verse     | השמש יצא
+statement | ואמר רבי
+question  | גופא אמר
+answer    | אמר ליה לא

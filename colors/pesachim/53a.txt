@@ -1,0 +1,17 @@
+tannaic   | משיגריעו והזיתים
+statement | ואמר רב
+question  | פול הלבן סלקא
+answer    | אלא אימא
+tannaic   | תנו רבנן
+question  | ורמינהי אוכלין
+answer    | ר' יוחנן
+tannaic   | תניא רבן
+verse     | ויתן המלך
+tannaic   | סימן להרים
+answer    | סימן לנחלים
+tannaic   | מתני' מקום
+ruling    | גמ' אמר
+question  | ובשר לא
+tannaic   | שלחו לו
+question  | קדשים סלקא
+answer    | אלא אימא

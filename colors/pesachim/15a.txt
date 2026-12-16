@@ -1,0 +1,13 @@
+question  | ומאי מדבריהם
+statement | אמר ריש
+question  | הי ר'
+tannaic   | אם היתה
+rejection | מי דמי
+answer    | התם גרמא
+tannaic   | מודה ר"א
+question  | אי הכי
+answer    | ה"ק ממחלוקתן
+proof     | ש"מ וכן
+statement | וכן א"ר
+question  | איתיביה רבא
+tannaic   | אם על השמן

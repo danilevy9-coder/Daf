@@ -1,0 +1,4 @@
+ruling    | ולית הלכתא
+story     | עולא איקלע
+question  | מיתיבי כל
+tannaic   | כל הברכות

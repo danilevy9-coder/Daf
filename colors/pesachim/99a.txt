@@ -1,0 +1,11 @@
+statement | מכאן אמרו
+verse     | אויל מחריש
+question  | שנים שנתערבו
+tannaic   | דתניא ואם
+verse     | ואם ימעט
+tannaic   | רבי יוסי
+answer    | א"ר יוחנן
+proof     | א"ר אשי
+question  | של חמשה אין
+proof     | שמע מינה
+none      | הדרן עלך

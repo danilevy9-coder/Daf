@@ -1,0 +1,7 @@
+statement | אחוי בידיה
+tannaic   | דתנן ר"ש
+verse     | אם כבש
+answer    | מלמד ששניהן
+verse     | אם כבש
+verse     | אם עז
+answer    | אי בעי

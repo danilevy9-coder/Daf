@@ -1,0 +1,15 @@
+answer    | קליות ואגוזין
+story     | אמרו עליו
+tannaic   | תניא רבי
+verse     | ושמחת בחגך
+back      | במה משמחם
+question  | אנשים בראוי להם ביין
+answer    | תני רב
+tannaic   | תניא רבי
+verse     | וזבחת שלמים
+back      | ועכשיו שאין
+verse     | ויין ישמח
+statement | אמר רבי
+tannaic   | כדתניא ורחץ
+verse     | ורחץ במים
+tannaic   | במים במי

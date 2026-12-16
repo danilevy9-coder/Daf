@@ -1,0 +1,5 @@
+story     | קאי עלייהו
+rejection | ולא היא
+story     | כי מטא
+question  | למה לך כולי האי והאמר
+answer    | א"ל אנא

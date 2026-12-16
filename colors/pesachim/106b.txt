@@ -1,0 +1,5 @@
+ruling    | הנוטל ידיו
+inquiry   | בעא מיניה
+answer    | א"ל אני
+story     | רב ירמיה
+ruling    | אמר רב

@@ -1,0 +1,12 @@
+statement | ביישוב לא
+story     | רב נתן
+question  | כיוצא בו
+answer    | אמר רב
+tannaic   | ר' יהודה אומר
+question  | למימרא דר'
+statement | לא אמר
+answer    | אלא איפוך
+question  | מתקיף לה
+answer    | אלא אמר
+tannaic   | ר' יהושע
+answer    | רבינא אמר

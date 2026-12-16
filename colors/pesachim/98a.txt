@@ -1,0 +1,11 @@
+tannaic   | המפריש פסחו
+ruling    | גמ' אמר
+answer    | וש"מ דחוי
+tannaic   | המפריש פסחו
+answer    | קא סבר
+question  | דמית האב
+answer    | אלא דמית
+question  | אין בנו
+answer    | אמר (רבא)
+tannaic   | מתני' הפסח
+statement | גמ'

@@ -1,0 +1,13 @@
+answer    | האי פסול
+question  | מיתיבי רבי
+tannaic   | על מוח שבראש מ"ט
+question  | ואי ס"ד
+answer    | אמר לך
+question  | מאי טעמא
+answer    | לאורתא מיחזי
+tannaic   | תניא כארבעה
+verse     | בבית אחד
+back      | על הכשר
+statement | איתמר אבר
+question  | איתיביה רבי
+answer    | אלא לאו

@@ -1,0 +1,10 @@
+answer    | דילמא משבשתא
+question  | אי הכי
+answer    | אלא מחוורתא
+question  | ולרב הונא
+ruling    | הלכה כר' יהודה בערב הפסח מכלל
+answer    | לא הלכה
+tannaic   | דתניא מפסיקין
+story     | ומעשה ברשב"ג
+ruling    | אמר רב
+question  | איני והא

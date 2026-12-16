@@ -1,0 +1,10 @@
+statement | ושפיכות דמים
+tannaic   | גילוי עריות
+verse     | כי כאשר
+tannaic   | וכי מה
+question  | ושפיכות דמים
+answer    | סברא הוא
+story     | כי ההוא
+statement | איתמר הנאה
+answer    | לא אפשר ולא
+statement | איכא דאמרי

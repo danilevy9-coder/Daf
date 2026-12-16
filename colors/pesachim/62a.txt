@@ -1,0 +1,15 @@
+answer    | בהאי קרא
+verse     | ונרצה לו
+back      | עליו ולא
+question  | ומי אית
+statement | רבה אמר אינו לוקה אמרינן
+answer    | בשלמא דרבה
+question  | אלא דרב
+answer    | אמרי כי
+question  | אמר ליה
+tannaic   | דנין דבר
+question  | אי נימא
+answer    | רישא בטומאת
+question  | במאי אוקימתא
+tannaic   | דנין דבר
+question  | במאי אילימא

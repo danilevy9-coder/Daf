@@ -1,0 +1,23 @@
+statement | אסור צונן
+ruling    | עילאה גבר
+tannaic   | תנן נטף
+question  | בשלמא לרב
+answer    | כדאמר רבי
+tannaic   | תנן נטף
+question  | בשלמא לרב
+answer    | א"ר ירמיה
+tannaic   | תנן סכו
+question  | בשלמא לרב
+answer    | שאני סיכה
+proof     | תניא כוותיה
+question  | חם לתוך צונן מדיח
+answer    | אלא אימא
+tannaic   | תניא אידך
+question  | חם לתוך צונן מדיח
+answer    | אלא אימא
+question  | אמר מר
+ruling    | אמר רב
+statement | אמר רבא
+story     | ההוא בר
+answer    | אמר לך
+statement | אמר רב

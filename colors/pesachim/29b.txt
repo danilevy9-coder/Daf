@@ -1,0 +1,16 @@
+statement | להא שמעתא
+answer    | מאן דאמר
+statement | רב אחא
+answer    | מאן דאמר
+question  | והא רב
+answer    | אלא הדר
+statement | רב אשי
+answer    | מאן דאמר
+ruling    | אמר רב
+question  | במאי עסקינן
+answer    | אלא במשהו
+ruling    | חמץ בזמנו
+answer    | רב גזר
+ruling    | שמואל אמר
+answer    | חמץ בזמנו במינו אסור שמואל
+ruling    | ורבי יוחנן

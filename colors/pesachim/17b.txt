@@ -1,0 +1,17 @@
+tannaic   | (רבן) שמעון
+ruling    | א"ר פפא
+question  | א"ל רב
+tannaic   | ר' יוסי
+question  | ואי הלכתא
+answer    | קשיא אמר
+ruling    | אמר רב
+statement | אמר מר
+question  | לכל טמא
+tannaic   | והתנן כל
+question  | ואי סלקא
+answer    | אמר רב
+question  | אי הכי
+answer    | במה דברים אמורים במשקין
+inquiry   | איבעיא להו
+answer    | אמר רב
+tannaic   | רבי יהודה

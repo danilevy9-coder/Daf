@@ -1,0 +1,15 @@
+tannaic   | לימד על
+verse     | ביום הראשון
+back      | הרי בקר
+verse     | אם נדר
+back      | לימד על
+question  | אמר מר
+verse     | ביום הראשון
+question  | הרי בקר
+answer    | ה"ק או
+question  | אלא דקי"ל
+answer    | אלא האי
+verse     | ביום הראשון
+back      | דמאי בקר
+tannaic   | מתני' הפסח
+statement | גמ'

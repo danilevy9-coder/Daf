@@ -1,0 +1,8 @@
+statement | רבי יצחק
+tannaic   | מתני' מזגו
+tannaic   | גמ' ת"ר
+ruling    | והילכתא כדברי
+question  | מאי ד"א
+answer    | וכ"ת התם
+tannaic   | מתני' הביאו
+statement | גמ'

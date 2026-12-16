@@ -1,0 +1,13 @@
+question  | מאן שמעת
+answer    | וליטעמיך הני
+tannaic   | ומתירין גמזיות
+answer    | אמר עולא
+question  | א"ל רבא
+answer    | וכי תימא
+tannaic   | ר' יהודה
+answer    | א"ל אין
+tannaic   | ונותנין פיאה
+question  | ולית להו
+tannaic   | כל שהוא אוכל פרט
+answer    | א"ר יהודה
+tannaic   | ת"ר בראשונה
