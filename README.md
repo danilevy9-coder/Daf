@@ -32,7 +32,7 @@ Built so far, one masechta at a time:
 | Sanhedrin | 2a–113b | all | all |
 | Makkos (`makkot`) | 2a–24b | all | all |
 | Shevuos (`shevuot`) | 2a–49b | all | all |
-| Avodah Zarah | 2a–76b | all | not yet |
+| Avodah Zarah | 2a–76b | all | all |
 | Horayos (`horayot`) | 2a–14a | all | not yet |
 | Zevachim | 2a–120b | all | not yet |
 | Menachos (`menachot`) | 2a–110a | all | not yet |

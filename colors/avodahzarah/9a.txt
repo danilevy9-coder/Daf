@@ -1,0 +1,10 @@
+tannaic   | מלכות פרס
+question  | אלמא מאתן
+answer    | אלא עשרין
+statement | אמר רב
+tannaic   | תנא דבי
+question  | שני אלפים תורה מאימת
+answer    | אלא מואת
+question  | כמה בצרן
+answer    | ארבע מאה
+statement | אמר רב

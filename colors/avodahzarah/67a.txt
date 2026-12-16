@@ -1,0 +1,4 @@
+answer    | דברי הכל
+tannaic   | זה הכלל
+ruling    | הכי הלכתא
+statement | ואמר רב

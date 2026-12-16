@@ -1,0 +1,14 @@
+story     | הוגה את
+question  | והיכי עביד
+tannaic   | והתנן אלו
+answer    | להתלמד עבד
+tannaic   | לא תלמד
+question  | אלא מאי
+answer    | משום הוגה
+question  | ועל בתו
+statement | כמה נאות
+verse     | מאי דכתיב
+verse     | עון עקבי
+story     | בשעה שיצאו
+verse     | מן השמים ירחמו תמה
+story     | תמה אני

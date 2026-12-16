@@ -1,0 +1,20 @@
+tannaic   | העלה לי
+verse     | העלם לאוכלם
+back      | ונותנין זה
+statement | ורבא אמר
+answer    | לעולם דקדוש
+inquiry   | איבעיא להו
+proof     | תא שמע
+question  | ולימא ליה
+answer    | אתו בהו
+question  | וליקלינהו וליבדרינהו
+answer    | דלמא מזבלי
+question  | ולקברינהו בעינייהו
+proof     | מי לא
+answer    | התם דקא
+story     | דבי רבי
+statement | וכנגדן באתנן
+tannaic   | נתן לה
+question  | נתן לה ולא
+answer    | אלא הכי
+question  | נתן לה ואחר כך בא עליה לכי

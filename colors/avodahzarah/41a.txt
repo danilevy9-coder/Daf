@@ -1,0 +1,16 @@
+statement | אמר רבה
+answer    | לנוי עבדי
+question  | ודכפרים מי
+answer    | דכפרים ודאי
+statement | אמר רבה
+tannaic   | וחכ"א אינן
+statement | סייף מעיקרא
+tannaic   | רבן שמעון
+inquiry   | בעי רב
+statement | תיקו מתני'
+tannaic   | מתני' המוצא
+statement | גמ' אמר
+answer    | ה"ה דאפי'
+tannaic   | מצא תבנית
+proof     | תנן מצא
+question  | אמאי

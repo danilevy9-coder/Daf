@@ -1,0 +1,4 @@
+tannaic   | מתני' הנכרים
+question  | גמ' ורבי
+answer    | אמר רמי
+statement | רב ששת

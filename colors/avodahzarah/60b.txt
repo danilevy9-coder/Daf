@@ -1,0 +1,17 @@
+story     | דאיפקעה לאורכה
+question  | מ"ט מעשה
+answer    | מעשה לבינה
+story     | ההוא עובד
+tannaic   | מתני' עובד
+statement | גמ' אמר
+tannaic   | נפל לבור
+statement | אמר רב
+question  | מ"ט אמר
+answer    | אמר רב
+tannaic   | מדדו בקנה
+statement | אמר רב
+ruling    | הלכה כר"ש ואין
+tannaic   | נטל חבית
+statement | אמר רב
+proof     | איתיביה רב
+statement | בחמתו אין

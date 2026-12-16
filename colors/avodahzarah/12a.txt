@@ -1,0 +1,13 @@
+tannaic   | ששפתו שתי
+question  | מאי לא
+answer    | אמר אביי
+statement | רבא אמר
+question  | מאי לא
+answer    | משום בישולי
+statement | דכוותה ה"נ
+answer    | לא חשו להם חכמים משום צינורא
+statement | דכוותה ה"נ
+tannaic   | מהו לילך
+question  | מאי אינו
+answer    | אלא אימא
+statement | וצריכא דאי

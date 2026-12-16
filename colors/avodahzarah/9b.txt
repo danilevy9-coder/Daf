@@ -1,0 +1,7 @@
+statement | ארבעים ושמונה
+verse     | כי זה
+statement | אמר רבי
+tannaic   | במתניתא תנא
+question  | מאי בינייהו
+answer    | איכא בינייהו
+story     | ההוא שטרא

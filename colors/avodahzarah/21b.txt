@@ -1,0 +1,16 @@
+statement | וסתמא כרבי
+tannaic   | ובכל מקום
+question  | אבל לכותי
+answer    | שרי כותי
+question  | כותי אימר
+answer    | בחולו של מועד אנן
+question  | אבל שדהו
+answer    | שרי מאי
+question  | מאי טעמא
+answer    | אריסא אריסותיה
+question  | מרחץ נמי
+answer    | אריסא דמרחץ
+tannaic   | תניא ר"ש
+question  | אבל עובד
+answer    | שרי דאמרי
+question  | א"ה כותי
