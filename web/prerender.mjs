@@ -101,7 +101,7 @@ function words(doc) {
     }
     by[l.k].push(h + ' ');
   }
-  const para = (a) => a.join('').replace(/\s+/g, ' ').replace(/<\/b> ?<b>/g, ' ').trim()
+  const para = (a) => a.join('').replace(/\s+/g, ' ').replace(/<\/b> ?<b>/g, ' ').replace(/\s+/g, ' ').trim()
     .split(/(?<=:(?:<\/\w+>)?) /).filter(Boolean).map((p) => '<p>' + p + '</p>').join('\n');
   const names = { g: 'גמרא', r: 'רש״י', t: 'תוספות' };
   let h = '';
