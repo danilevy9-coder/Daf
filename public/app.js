@@ -703,8 +703,7 @@
       '<div class="act"><button class="go" id="rsend">Send</button><button id="rcopy">Copy</button></div><p id="rmsg" style="font-size:13px"></p>');
     var body = function () { return meta.en + ' ' + cur + ' (' + where + ')\n' + $('rtext').value + '\n' + location.origin + '/' + here() + '/'; };
     $('rsend').addEventListener('click', function () {
-      if (navigator.share) navigator.share({ title: 'Daf — mistake on ' + meta.en + ' ' + cur, text: body() }).catch(function () {});
-      else location.href = 'mailto:?subject=' + encodeURIComponent('Daf — mistake on ' + meta.en + ' ' + cur) + '&body=' + encodeURIComponent(body());
+      location.href = 'mailto:danilevy9@gmail.com?subject=' + encodeURIComponent('Daf — mistake on ' + meta.en + ' ' + cur) + '&body=' + encodeURIComponent(body());
     });
     $('rcopy').addEventListener('click', function () {
       var done = function () { $('rmsg').textContent = 'Copied.'; };

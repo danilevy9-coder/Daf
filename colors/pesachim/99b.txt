@@ -1,4 +1,4 @@
-tannaic   | /div> ערב
+tannaic   | ערב
 question  | גמ' מאי
 tannaic   | דתניא לא
 answer    | אמר רב
