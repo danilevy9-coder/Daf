@@ -7,6 +7,18 @@ Built so far, one masechta at a time:
 
 | Masechta | Pages | Tap layer | Colours |
 |---|---|---|---|
+| Berachos (`berakhot`) | 2a–64a | not yet | not yet |
+| Shabbos (`shabbat`) | 2a–157b | not yet | not yet |
+| Eruvin | 2a–105a | not yet | not yet |
+| Pesachim | 2a–121b | not yet | not yet |
+| Yoma | 2a–88a | not yet | not yet |
+| Sukkah | 2a–56b | not yet | not yet |
+| Beitzah | 2a–40b | not yet | not yet |
+| Rosh Hashanah | 2a–35a | not yet | not yet |
+| Taanis (`taanit`) | 2a–31a | not yet | not yet |
+| Megillah | 2a–32a | not yet | not yet |
+| Moed Katan | 2a–29a | not yet | not yet |
+| Chagigah | 2a–27a | not yet | not yet |
 | Yevamos (`yevamot`) | 2a–122b | all | 2a–53b (first pass) |
 | Kesuvos (`ketubot`) | 2a–112b | all | all (first pass) |
 | Nedarim | 2a–91b | all | all (first pass) |
@@ -14,19 +26,33 @@ Built so far, one masechta at a time:
 | Sotah | 2a–49b | all | all (first pass) |
 | Gittin | 2a–90b | all | all (first pass) |
 | Kiddushin | 2a–82b | all | all (first pass) |
-| Bava Kamma (`bavakamma`) | 2a–119b | all | not yet |
-| Bava Metzia (`bavametzia`) | 2a–119a | all | not yet |
+| Bava Kamma | 2a–119b | all | not yet |
+| Bava Metzia | 2a–119a | all | not yet |
 | Bava Basra (`bavabatra`) | 2a–176b | all | not yet |
 | Sanhedrin | 2a–113b | all | not yet |
 | Makkos (`makkot`) | 2a–24b | all | not yet |
 | Shevuos (`shevuot`) | 2a–49b | all | not yet |
-| Avodah Zarah (`avodahzarah`) | 2a–76b | all | not yet |
+| Avodah Zarah | 2a–76b | all | not yet |
+| Horayos (`horayot`) | 2a–14a | all | not yet |
+| Zevachim | 2a–120b | not yet | not yet |
+| Menachos (`menachot`) | 2a–110a | not yet | not yet |
+| Chullin | 2a–142a | not yet | not yet |
+| Bechoros (`bekhorot`) | 2a–61a | not yet | not yet |
+| Arachin (`arakhin`) | 2a–34a | not yet | not yet |
+| Temurah | 2a–34a | not yet | not yet |
+| Kerisos (`keritot`) | 2a–28b | not yet | not yet |
+| Meilah | 2a–22a | not yet | not yet |
+| Niddah | 2a–73a | not yet | not yet |
 
 Nedarim: the source has only the Gemara and Rashi laid out line for line, so the page shows those two and leaves the Ran's column empty; the Ran is in the tap panel. Nazir 33b has no Gemara on the page (it is all Tosafos).
 
-Horayos is not published: its pages are set differently in the print (Rashi on both sides and a block of Tosafos under the Gemara) and the layout does not handle that yet.
+Pages set plainly. On 78 amudim the print's arrangement is one the layout cannot yet reproduce (a commentary that changes sides or stands in pieces inside the Gemara, a second Rashi, a diagram). Rather than let lines land on each other, these pages are set in a plain way (`repack` in `build/layout.py`): every line keeps its words, its width and its side, and the three texts are let down the page so that nothing touches. They read correctly line for line but are not the print's shape: Berachos 61b; Shabbos 32b, 80b; Eruvin 6b, 56b, 74b, 105a; Pesachim 47a, 110b, 112b; Yoma 4b, 17b, 73a; Sukkah 8b; Rosh Hashanah 11b, 31a, 34a; Taanis 21a; Megillah 10b, 11a, 13b, 14a, 15b, 16b; Moed Katan 29a; Chagigah 26b; Bava Kamma 5b; Bava Basra 13a, 62b; Horayos 2a, 2b, 3a, 3b, 4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b; Zevachim 29b, 79a, 102a, 112b; Menachos 76b, 78a, 80b, 82b, 83a, 84a, 85a, 85b, 86b, 93b; Bechoros 10a, 53b, 58a, 58b, 59a; Arachin 2a; Temurah 14b, 17b, 18b, 20b, 25a, 29a; Meilah 2a, 2b, 19a, 21a; Niddah 6a, 8a, 13a, 13b, 14a.
 
-Pages known to be imperfect: Bava Basra 13a and 62b (pages with a diagram: the Gemara's lines are set closer than they should be); Bava Kamma 5a, 5b, 41b and 99a, Sanhedrin 48b and Shevuos 36b (a line or two of a commentary runs into its neighbour). The marginal commentaries of the print (Rabbeinu Chananel and the like) are not included.
+A few other pages have a line or two of a commentary running into its neighbour (Bava Kamma 5a, 41b, 99a, Sanhedrin 48b, Shevuos 36b, and some thirty amudim in the newer masechtos; the build prints them as warnings). The marginal commentaries of the print (Rabbeinu Chananel, Rabbeinu Gershom, Shitah Mekubetzes and the like) are not included; in Menachos 72b-94a and some pages of Bechoros the second Rashi (from a manuscript) is set under its own title after the first.
+
+Not on the site: Tamid (the source has its text without the print's line breaks, and no commentary) and Shekalim (not in the source: its Gemara is from the Yerushalmi).
+
+A line of a narrow commentary column that is twice the column's width, alone among ordinary lines, is two lines of the print whose break the source has lost; it is set as two even lines (`halve` in `build/parse.py`; seven lines in all).
 
 Where the source broke a commentary line in the wrong place and that was noticed, the break was corrected from the scan of the print (`build/fixes.json`). A short line followed by an over-long one is the sign; not every such pair is a mistake (a line beside a large opening word is short in the print too), so each was checked by eye, and others remain unchecked.
 

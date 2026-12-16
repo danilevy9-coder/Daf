@@ -101,6 +101,49 @@ def unmerge(L,kind):
             out.append({'runs':[x for x in a_ if x[1]],'lead':l['lead']}); out.append({'runs':[x for x in b_ if x[1]],'lead':False})
         else: out.append({'runs':plain(l)['runs'],'lead':l['lead']})
     return out
+def _words(runs):
+    """the words of a line, each a list of (style, piece): a word may run across a change of style"""
+    out=[[]]
+    for s,t in runs:
+        for x in re.split(r'( +)',t):
+            if not x: continue
+            if x.isspace():
+                if out[-1]: out.append([])
+            else: out[-1].append((s,x))
+    return [w for w in out if w]
+def _runs(words):
+    out=[]
+    for i,w in enumerate(words):
+        for j,(s,x) in enumerate(w):
+            if j==len(w)-1 and i<len(words)-1: x+=' '
+            if out and out[-1][0]==s: out[-1]=(s,out[-1][1]+x)
+            else: out.append((s,x))
+    return out
+SPLIT=[]
+def halve(L,kind):
+    """A line of a narrow commentary column that is twice the width of the column, with ordinary
+    full lines before and after it, is two lines of the print with the break between them lost in
+    the source. It is set as two lines of even width, which is what a justified column has; where
+    this was done is kept in SPLIT, to be checked against the print. (A line and a half is another
+    matter - a short line beside a large opening word, small type - and is left as the source has it.)"""
+    if kind=='main' or len(L)<12 or conf.M.get('lacks'): return L
+    ws=[width(l,kind) for l in L]
+    body=sorted(w for w in ws[4:] if 9<=w<=15)
+    if len(body)<6: return L
+    N=body[len(body)//2]; out=[]
+    for i,l in enumerate(L):
+        big=any(s in('big','cap','had') for s,_ in l['runs'])
+        if (i>=5 and i+3<len(L) and 1.75*N<=ws[i]<=2.2*N and not big and ws[i-1]<=15 and all(ws[j]<=15 for j in (i+1,i+2,i+3))
+                and ws[i+1]>=0.8*N and ws[i+2]>=0.6*N and not any(s=='had' for j in (i+1,i+2,i+3) for s,_ in L[j]['runs'])):
+            W=_words(l['runs']); best=None
+            for k in range(1,len(W)):
+                a_,b_=_runs(W[:k]),_runs(W[k:]); m=max(width({'runs':a_},kind),width({'runs':b_},kind))
+                if best is None or m<best[0]: best=(m,a_,b_)
+            if best and best[0]<=14.5:
+                out+= [dict(l,runs=best[1]),{'runs':best[2],'lead':False}]
+                SPLIT.append((conf.M['slug'],kind,i,''.join(t for s,t in best[1]),''.join(t for s,t in best[2]))); continue
+        out.append(l)
+    return out
 def width(line,kind):
     S=STY['main' if kind=='main' else 'side']
     return sum(S[s][0].w(t)*S[s][1] for s,t in line['runs'])
@@ -129,9 +172,18 @@ def load(p):
         h=d.get(k,{}).get('hebrew','') if isinstance(d.get(k),dict) else ''
         for a,b in FIXES.get(conf.M['slug'],{}).get(p,{}).get(kind,[]):
             if b not in h: h=h.replace(a,b,1)
+        if kind=='rashi':
+            # Menachos 72b-94a and some pages of Bechoros print a second Rashi, from a manuscript,
+            # under its own title. The source runs it on after the first one (whose catchword is
+            # left in between, and whose last heading is left open): it is given its title line.
+            m_=re.search(r'\r\n ?[^\r\n]{0,30}? ?\r\n ?רש"י כת"י ?\r\n',h)
+            if m_:
+                a_=h[:m_.start()]
+                h=a_+'</span>'*max(0,a_.count('<span')-a_.count('</span>'))+'\r\n<span class="five">רש"י כת"י</span>\r\n'+h[m_.end():].lstrip()
         h=mend(h)
         L,cw=parse(h,kind)
         L=unmerge(L,kind)
+        L=halve(L,kind)
         for l in L: l['w']=width(l,kind)
         r[kind]={'lines':L,'cw':cw}
     return r

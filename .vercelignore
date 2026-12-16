@@ -1,0 +1,10 @@
+# The site is the prebuilt public/ folder; the sources it is built from are not needed to serve it.
+raw
+sefaria
+colors
+build
+scripts
+tools
+scans
+shots
+fetch.log

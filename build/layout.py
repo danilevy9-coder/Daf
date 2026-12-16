@@ -22,14 +22,22 @@ C_MAIN={'N':(12.6,17.0),'H':(22.3,27.5),'F':(31.5,1e9)}
 def seg(ws,C):
     """monotone N*,H*,F* segmentation"""
     n=len(ws); best=None
-    def cost(c,w):
+    # A line far too wide for the narrow column, alone among ordinary lines, is a line the source
+    # has broken in the wrong place (see build/fixes.json), not the start of a wider block: the
+    # block would go on. It stays in the narrow column, set tight, and the page keeps its shape.
+    lone=set()
+    if C is C_SIDE:
+        mxN=C['N'][1]
+        for i,w in enumerate(ws):
+            if w>mxN*1.1 and i+3<n and all(ws[j]<=mxN*1.1 for j in (i+1,i+2,i+3)) and (i==0 or ws[i-1]<=mxN*1.1): lone.add(i)
+    def cost(c,w,i):
         typ,mx=C[c]
         # a line a little over the widest of its kind is a tight line, not the start of a wider block
-        if w>mx: return 4.0 if (c=='N' and C is C_SIDE and w<=mx*1.1) else 1e6
+        if w>mx: return 4.0 if (c=='N' and C is C_SIDE and w<=mx*1.1) else 8.0 if (c=='N' and i in lone) else 1e6
         return max(0,(0.75*typ-w)/typ)
     pre={c:[0] for c in C}
     for c in C:
-        for w in ws: pre[c].append(pre[c][-1]+cost(c,w))
+        for i,w in enumerate(ws): pre[c].append(pre[c][-1]+cost(c,w,i))
     for b1 in range(n+1):
         for b2 in range(b1,n+1):
             t=pre['N'][b1]+pre['H'][b2]-pre['H'][b1]+pre['F'][n]-pre['F'][b2]
@@ -44,6 +52,8 @@ def classify_side(lines):
     hastop = sum(1 for w in top if w>17.0)>=2 or (n<=4 and max(top)>17.0)
     if hastop:
         k=min(4,n); full=sum(1 for w in top if w>30)>=2
+        # (in some masechtos of Kodashim the block above the Gemara is five rows deep)
+        if not full and n>=8 and ws[4]>18.7 and all(w<=18.7 for w in ws[5:8]): k=5
         tc=['F' if full else 'H']*k
         body,c=seg(ws[k:],C_SIDE)
         return ['T'+x for x in tc]+body,0
@@ -163,7 +173,7 @@ def layout(page):
     if (info['rashi']['n']==0) != (info['tosafot']['n']==0):
         return _single(page,r,out,bigs,cws,info,wd,gapN,sM,rashi_right,warn,f)
     ri,ti=info['rashi'],info['tosafot']
-    start = 4 if (ri['n'] or ti['n']) else 0
+    start = max([4]+[sum(1 for c in i_['cls'] if c.startswith('T')) for i_ in (ri,ti)]) if (ri['n'] or ti['n']) else 0
     y=Y0+(start+0.55)*P if start else Y0
     def first_row(i_,want):
         for j,c in enumerate(i_['cls']):
@@ -228,6 +238,10 @@ def layout(page):
             x0,y0,x1,y1,k1=rects[a_]; u0,v0,u1,v1,k2=rects[b_]
             if k1!=k2 and x0<u1-2 and u0<x1-2 and y0<v1-2 and v0<y1-2: ov+=1
     if ov: warn.append(f'overlaps {ov}')
+    if ov>=4 or any(w_.startswith('gemara compress') and float(w_.split()[-1])<0.8 for w_ in warn):
+        was=', '.join(warn); height=repack(out,bigs,cws); del warn[:]
+        for c in cws: height=max(height,c['y']+2*P)
+        warn.append(f'set plainly ({was}); overlaps now {_overlaps(out)}')
     # A half-width line that is too long for its half, standing where the other commentary is still
     # in its narrow column (or has ended) and the Gemara is over: it takes the room that is free.
     for it in out:
@@ -307,6 +321,11 @@ def _single(page,r,out,bigs,cws,info,wd,gapN,sM,rashi_right,warn,f):
         last=gl[-1]; cws.append({'k':'g','x':last['x']+0.06*last['w'],'y':gend,'t':r['main']['cw']})
     height=max([it['y'] for it in out]+[0])+2.4*P
     for c_ in cws: height=max(height,c_['y']+2*P)
+    ov=_overlaps(out)
+    if ov>=4 or any(w_.startswith('gemara compress') and float(w_.split()[-1])<0.8 for w_ in warn):
+        was=', '.join(warn+[f'overlaps {ov}']); height=repack(out,bigs,cws); del warn[:]
+        for c in cws: height=max(height,c['y']+2*P)
+        warn.append(f'set plainly ({was})')
     rep={'gap':0,'squeezed':0,'stretched':0,'ok':0}
     for it in out:
         it.pop('_c',None); q_=it.pop('_q')
@@ -321,6 +340,51 @@ def _single(page,r,out,bigs,cws,info,wd,gapN,sM,rashi_right,warn,f):
     return {'page':page,'lines':out,'bigs':bigs,'cws':cws,'h':round(height,1),'f':round(f,4),'cols':(0,0,0),'rep':rep,
             'info':{k:(''.join(c[-1] if not c.startswith('T') else c[1].lower() for c in v['cls']),v['off']) for k,v in info.items()},'g':''.join(gcls),'warn':warn}
 
+def _overlaps(out):
+    rects=[(it['x'],it['y'],it['x']+it['w'],it['y']+(GP if it['k']=='g' else P)*0.8,it['k']) for it in out]
+    return sum(1 for a_ in range(len(rects)) for b_ in range(a_+1,len(rects))
+               if rects[a_][4]!=rects[b_][4] and rects[a_][0]<rects[b_][2]-2 and rects[b_][0]<rects[a_][2]-2 and rects[a_][1]<rects[b_][3]-2 and rects[b_][1]<rects[a_][3]-2)
+def repack(out,bigs,cws):
+    """A page the layout above could not set as the print has it (lines landing on each other, or
+    the Gemara pressed into less room than it needs) is set again in a plain way: every line keeps
+    its words, its width and its side, and the three texts are let down the page in turn so that
+    nothing touches - the narrow columns first, then the Gemara's wide lines, then the wide lines
+    of the commentaries. The page reads correctly line for line but is not the print's shape."""
+    st={k:[it for it in out if it['k']==k] for k in 'rtg'}
+    pitch={'r':P,'t':P,'g':GP}
+    def prio(it):
+        c=it.get('_c','N')
+        if c.startswith('T'): return 0
+        if c=='N': return 1
+        return 2 if it['k']=='g' else 3
+    big={}
+    for b in bigs:
+        for it in st.get(b['k'],[]):
+            if abs(it['y']-b['y'])<1: big[id(it)]=b; break
+    placed=[]      # (x0,x1,y0,y1,k)
+    pos={k:0 for k in st}; cur={k:(st[k][0]['y'] if st[k] else 0) for k in st}; last={k:None for k in st}
+    def cand(k):
+        it=st[k][pos[k]]; x0,x1=it['x'],it['x']+it['w']; b=big.get(id(it)); h=pitch[k]
+        if b: x0,x1=min(x0,b['x']),max(x1,b['x']+b['w'])
+        y=cur[k]
+        for (u0,u1,v0,v1,kk) in placed:
+            if kk!=k and u0<x1-2 and x0<u1-2 and v1>y+0.5: y=max(y,v1)
+        return y
+    while any(pos[k]<len(st[k]) for k in st):
+        live=[k for k in st if pos[k]<len(st[k])]
+        pm=min(prio(st[k][pos[k]]) for k in live)
+        k=min((k for k in live if prio(st[k][pos[k]])==pm),key=cand)
+        it=st[k][pos[k]]; y=cand(k); oy=it['y']; b=big.get(id(it))
+        it['y']=round(y,1); placed.append((it['x'],it['x']+it['w'],y,y+pitch[k],k))
+        if b: b['y']=round(y,2); placed.append((b['x'],b['x']+b['w'],y,y+b['h'],k))
+        pos[k]+=1
+        if pos[k]<len(st[k]):
+            d=st[k][pos[k]]['y']-oy
+            cur[k]=y+(d if pitch[k]<=d<=3*pitch[k] else pitch[k])
+        last[k]=y
+    for c in cws:
+        if last.get(c['k']) is not None: c['y']=last[c['k']]+pitch[c['k']]*(1.0 if c['k']!='g' else 1.0)
+    return max([it['y'] for it in out]+[0])+2.4*P
 def mk(k,x,y,w,runs,nat,cls):
     text=''.join(t for s,t in runs).rstrip()
     ratio=nat/w

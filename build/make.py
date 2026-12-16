@@ -30,8 +30,9 @@ def build_one(out,slug):
             rb=sum(len(r[1]) for l in L['lines'] if l['k']==k for r in l['r'] if r[0]=='rb'); n=sum(len(r[1]) for l in L['lines'] if l['k']==k for r in l['r'])
             if n and rb>0.4*n: print('WARN',slug,p,k,'is nearly all set as headings: look at the source markup')
     sp=[p for p in pages if os.path.exists(conf.sef(p))]     # these pages carry the study layer (build/study.py)
-    for e in idx:
-        if e['page'] in sp: e['s']=1
+    nostudy=bool(os.environ.get('NOSTUDY'))
+    for e in idx:        # a page built alone is marked only if its study file is already there
+        if e['page'] in sp and (not nostudy or os.path.exists(conf.data(out,'study',e['page']+'.json'))): e['s']=1
     meta={'slug':slug,'masechta':m['he'],'en':m['en'],'pages':idx,'cats':{k:{'he':v[0],'en':v[1]} for k,v in CL.CATS.items()},'geom':{'W':LY.W,'MX':LY.MX,'P':LY.P,'GP':LY.GP,'sSide':round(ss,3),'sMain':round(sm,3),'bigF':LY.BIGF,'spSide':0.172,'spMain':0.25}}
     json.dump(meta,open(conf.data(out,'index.json'),'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
     print(slug,': wrote',len(pages),'pages; sizes',ss,sm)
