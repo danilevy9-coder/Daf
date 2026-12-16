@@ -7,7 +7,7 @@ async def main():
         ctx=await b.new_context(viewport={'width':390,'height':844},device_scale_factor=2,service_workers='block')
         pg=await ctx.new_page(); errs=[]
         pg.on('console',lambda m: errs.append(m.text) if m.type=='error' else None); pg.on('pageerror',lambda e: errs.append('PAGEERROR '+str(e)))
-        st="()=>({hash:location.hash,title:document.title,mas:document.getElementById('mpick').value,page:document.getElementById('pick').value,head:(document.querySelector('.hd')||{}).textContent,lines:document.querySelectorAll('.ln').length,opts:document.getElementById('pick').options.length,key:!document.getElementById('key').hidden})"
+        st="()=>({hash:location.pathname,title:document.title,mas:document.getElementById('mpick').value,page:document.getElementById('pick').value,head:(document.querySelector('.hd')||{}).textContent,lines:document.querySelectorAll('.ln').length,opts:document.getElementById('pick').options.length,key:!document.getElementById('key').hidden})"
         await pg.goto(B); await pg.wait_for_timeout(1500); print('fresh visit      ',await pg.evaluate(st))
         await pg.goto(B+'#12a'); await pg.reload(); await pg.wait_for_timeout(1200); print('old link #12a    ',await pg.evaluate(st))
         await pg.select_option('#mpick','gittin'); await pg.wait_for_timeout(1200); print('pick Gittin      ',await pg.evaluate(st))

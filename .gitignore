@@ -3,3 +3,7 @@ shots/
 fetch.log
 __pycache__/
 *.pyc
+# written for search engines on every deployment by web/prerender.mjs
+/public/*/index.html
+/public/*/*/index.html
+/public/sitemap.xml

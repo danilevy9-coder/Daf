@@ -7,15 +7,15 @@ Built so far, one masechta at a time:
 
 | Masechta | Pages | Tap layer | Colours |
 |---|---|---|---|
-| Berachos (`berakhot`) | 2a–64a | not yet | not yet |
+| Berachos (`berakhot`) | 2a–64a | all | not yet |
 | Shabbos (`shabbat`) | 2a–157b | not yet | not yet |
 | Eruvin | 2a–105a | not yet | not yet |
 | Pesachim | 2a–121b | not yet | not yet |
 | Yoma | 2a–88a | not yet | not yet |
 | Sukkah | 2a–56b | not yet | not yet |
-| Beitzah | 2a–40b | not yet | not yet |
-| Rosh Hashanah | 2a–35a | not yet | not yet |
-| Taanis (`taanit`) | 2a–31a | not yet | not yet |
+| Beitzah | 2a–40b | all | not yet |
+| Rosh Hashanah | 2a–35a | all | not yet |
+| Taanis (`taanit`) | 2a–31a | all | not yet |
 | Megillah | 2a–32a | not yet | not yet |
 | Moed Katan | 2a–29a | not yet | not yet |
 | Chagigah | 2a–27a | not yet | not yet |
@@ -58,7 +58,8 @@ Where the source broke a commentary line in the wrong place and that was noticed
 
 ## Layout of the repository
 
-- `public/` — the site Vercel serves (no build step).
+- `public/` — the site Vercel serves. The data, the reader and the front page are kept here ready-made; the page of each amud and masechta is written at deployment (see Addresses and search engines).
+- `web/` — `prerender.mjs`, which writes those pages, the page they are made from (`shell.html`) and the day each amud last changed (`lastmod.json`).
   - `data/shas.json` — the masechtos the site has.
   - `data/<masechta>/index.json` — its pages and type sizes.
   - `data/<masechta>/<page>.json` — one file per amud: every line with its position, width and text.
@@ -112,6 +113,19 @@ HaShas, Torah Or, Tosafos Ri HaZaken) and Rif, Rosh, Maharsha and Maharshal.
 (ו ד ב ל כ ש מ ה), numbers, references (פ"ה מ"א inside brackets is a perek and a mishnah) and
 Tosafos (ר"י, פ"ה). A word meaning from Jastrow is shown only where the English of that same
 passage uses the word, since Jastrow lists every sense a spelling can have.
+
+## Addresses and search engines
+
+The site is at https://easyshas.com. Every amud has an address of its own, `/ketubot/2a/`, and every masechta a page that lists its amudim by perek, `/ketubot/`. An old link of the form `/#ketubot/2a` is sent to the new address.
+
+The reader is still one program that draws any amud from `public/data`. A search engine needs the words in the page before any program runs, so `web/prerender.mjs` writes, for every amud, the reader's page with that amud's text, title, description, canonical address and links to the amud before and after already in it; a page for every masechta; the front page; `sitemap.xml` and `robots.txt`. Vercel runs it on every deployment (`vercel.json`), so these pages are not kept in the repository, apart from the front page (`public/index.html`), which the service worker's version is worked out from. `web/shell.html` is the page they are all made from: change the reader's page there, not in `public/index.html`.
+
+Before a commit that changes pages or the reader's page:
+
+    node web/prerender.mjs --stamp     # writes the front page, and in web/lastmod.json the day each amud last changed
+    python3 -I build/make.py public none   # the list of masechtos and the service worker
+
+`app.js` keeps the title, description, canonical address, heading and links right as the reader moves from amud to amud (`head()`), in the same words `prerender.mjs` writes. The service worker answers an amud's address with the reader it has saved, never with a saved copy of that amud's page, so a page cannot go stale on a device. `vercel.json` sends an address without its closing slash, and `/index.html`, to the right place.
 
 ## Offline
 

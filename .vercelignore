@@ -1,4 +1,5 @@
-# The site is the prebuilt public/ folder; the sources it is built from are not needed to serve it.
+# The site is the prebuilt public/ folder plus the pages web/prerender.mjs writes at deployment;
+# the sources public/data is built from are not needed to serve it.
 raw
 sefaria
 colors

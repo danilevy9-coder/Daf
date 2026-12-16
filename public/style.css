@@ -190,3 +190,36 @@ body.night #sheetb .chipk{color:var(--ink);}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
   .w.sel,.w.tg,.w.sg,.w.cm,.w.dh,.w.warm{outline:0;box-shadow:none;}
 }
+
+/* ---------- the links under the page, and the pages a search engine reads (web/prerender.mjs) ---------- */
+/* the amud as plain text: read where the reader's program does not run, replaced by the daf where it does */
+.js #page .static{display:none;}
+#page .static{max-width:760px;margin:0 auto;padding:14px 18px;font-family:"Mekorot Vilna",serif;font-size:20px;line-height:1.65;}
+#page .static h2,#page .static .sperek{font-family:"Mekorot Vilna Bold",serif;font-weight:normal;font-size:22px;margin:14px 0 4px;}
+#page .static p{margin:0 0 8px;}
+#page .static b{font-family:"Mekorot Vilna Bold",serif;font-weight:normal;}
+#pager{max-width:820px;margin:14px auto 0;padding:0 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-family:"Mekorot Vilna",serif;font-size:19px;}
+#pager a{color:inherit;text-decoration:none;border:1px solid var(--line);border-radius:16px;padding:3px 14px;background:var(--paper);white-space:nowrap;}
+#pager a[hidden]{display:inline-block;visibility:hidden;}
+#pmid{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;min-width:0;}
+#ptitle{font-family:"Mekorot Vilna Bold",serif;font-weight:normal;font-size:22px;margin:0;}
+#pmid a{border:0;background:none;padding:0;font-size:16px;text-decoration:underline;white-space:normal;}
+#intro,#shas{max-width:760px;margin:18px auto 0;padding:0 16px;font-family:"Mekorot Vilna",serif;font-size:18px;line-height:1.6;}
+#intro[hidden]{display:none;}
+#intro .ih,#shas h2{font-family:"Mekorot Vilna Bold",serif;font-weight:normal;font-size:22px;margin:0 0 4px;}
+#intro p{margin:0;}
+#intro p.ih{margin:0 0 4px;}
+#shas p{margin:2px 0;}
+#shas b{font-family:"Mekorot Vilna Bold",serif;font-weight:normal;margin-left:6px;}
+#shas a,#list a{color:inherit;}
+#shas a{margin-left:10px;white-space:nowrap;}
+body.plain #ptop{background:#2b2a28;padding:10px 16px;text-align:center;}
+body.plain #ptop a{color:#f3efe6;text-decoration:none;font-family:"Mekorot Vilna Bold",serif;font-size:24px;}
+#list{max-width:760px;margin:18px auto 0;padding:0 16px;font-family:"Mekorot Vilna",serif;font-size:19px;line-height:1.6;}
+#list h1{font-family:"Mekorot Vilna Bold",serif;font-weight:normal;font-size:30px;margin:0 0 4px;}
+#list h2{font-family:"Mekorot Vilna Bold",serif;font-weight:normal;font-size:21px;margin:16px 0 4px;}
+#list .lede{margin:0 0 6px;}
+#list .dapim{margin:0;display:flex;flex-wrap:wrap;gap:6px;}
+#list .dapim a{min-width:44px;text-align:center;text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:3px 6px;background:var(--paper);}
+#list .sides{display:flex;justify-content:space-between;margin:22px 0 0;}
+@media print{#pager,#intro,#shas{display:none !important;}}

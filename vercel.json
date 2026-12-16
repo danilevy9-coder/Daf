@@ -1,0 +1,22 @@
+{
+ "buildCommand": "node web/prerender.mjs",
+ "outputDirectory": "public",
+ "framework": null,
+ "redirects": [
+  {
+   "source": "/index.html",
+   "destination": "/",
+   "statusCode": 301
+  },
+  {
+   "source": "/:m([a-z-]+)/:p(\\d+[ab])",
+   "destination": "/:m/:p/",
+   "statusCode": 301
+  },
+  {
+   "source": "/:m([a-z-]+)",
+   "destination": "/:m/",
+   "statusCode": 301
+  }
+ ]
+}

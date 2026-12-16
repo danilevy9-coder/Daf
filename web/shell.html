@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{desc}}">
+<link rel="canonical" href="{{url}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{desc}}">
+<meta property="og:url" content="{{url}}">
+<meta property="og:type" content="{{ogtype}}">
+<meta property="og:locale" content="he_IL">
+<meta property="og:site_name" content="צורת הדף">
+<meta property="og:image" content="https://easyshas.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json" id="ld">{{ld}}</script>
+<script>document.documentElement.className='js'</script>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#2b2a28">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="דף">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="apple-touch-icon" href="/icons/icon-180.png">
+<link rel="icon" href="/icons/icon-192.png">
+<link rel="preload" href="/fonts/Mekorot-Rashi.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="/fonts/Mekorot-Vilna.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header id="bar">
+  <button id="prev" type="button" aria-label="העמוד הקודם"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <button id="bsearch" type="button" aria-label="Search"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
+  <div id="where">
+    <select id="mpick" aria-label="בחר מסכת"></select>
+    <select id="pick" aria-label="בחר דף"></select>
+  </div>
+  <button id="bmenu" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  <button id="next" type="button" aria-label="העמוד הבא"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+</header>
+<nav id="menu" hidden dir="ltr" lang="en" aria-label="Menu">
+  <button type="button" id="mmark"></button>
+  <button type="button" id="mgo" hidden></button>
+  <label><input type="checkbox" id="onight"> Night mode</label>
+  <label><input type="checkbox" id="ocolor"> Colours</label>
+  <label id="lnikud"><input type="checkbox" id="onikud"> Nikud and punctuation <small></small></label>
+  <label id="lmargin"><input type="checkbox" id="omargin"> Margin notes <small></small></label>
+  <button type="button" id="mprint">Print this daf / save as PDF</button>
+  <button type="button" id="mreport">Report a mistake</button>
+</nav>
+<section id="search" hidden dir="rtl" aria-label="Search">
+  <div id="sbar"><input id="sq" type="search" inputmode="search" enterkeyhint="search" placeholder="חיפוש במסכת" autocomplete="off" autocapitalize="off" spellcheck="false"><button type="button" id="sx" aria-label="Close">✕</button></div>
+  <p id="sstat" dir="ltr"></p>
+  <ol id="sres"></ol>
+</section>
+<div id="key" hidden dir="rtl" aria-label="Colour key"></div>
+<main id="wrap"><div id="page" aria-live="polite">{{static}}</div></main>
+<nav id="pager" dir="rtl" aria-label="דפדוף">{{pager}}</nav>
+<section id="back" hidden dir="rtl"></section>
+<aside id="sheet" hidden><button type="button" id="sheetx" aria-label="Close">✕</button><div id="sheetb"></div></aside>
+{{intro}}<nav id="shas" dir="rtl" aria-label="מסכתות">{{shasnav}}</nav>
+<footer id="foot" dir="ltr" lang="en">
+  <p>Gemara, Rashi and Tosafos set line for line as in the Vilna Shas.</p>
+  <p>Text with line breaks: HebrewBooks.org, via the talmud.dev feed. Fonts: Mekorot Vilna (GPL v2) and Mekorot Rashi (LPPL).</p>
+  <p>Tap any word. Nikud, punctuation and English from the William Davidson Talmud (Koren Steinsaltz), CC BY-NC; margin notes, Rif, Rosh, Maharsha, Maharshal and Jastrow by way of Sefaria. <a href="/credits.html">Credits</a></p>
+  <p id="offline"></p>
+</footer>
+<script src="/app.js"></script>
+</body>
+</html>

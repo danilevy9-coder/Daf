@@ -22,6 +22,12 @@
     return m ? { m: m[1] || OLD, p: m[2] } : null;
   }
   function here() { return M + '/' + cur; }
+  // Every amud has an address of its own, /gittin/12a/. A link from before, /#gittin/12a, is sent there.
+  var NAME = 'צורת הדף', SITE = 'https://easyshas.com';
+  var oldLink = parseLoc(location.hash);
+  if (oldLink) { location.replace('/' + oldLink.m + '/' + oldLink.p + '/'); return; }
+  function pathLoc() { var m = /^\/([a-z-]+)\/(\d+[ab])\/?$/.exec(location.pathname); return m ? { m: m[1], p: m[2] } : null; }
+  function atHome() { return location.pathname === '/' || location.pathname === '/index.html'; }
   function masName(slug) { for (var i = 0; i < shas.length; i++) if (shas[i].slug === slug) return shas[i].he; return ''; }
   function placeName(v) { var l = parseLoc(v); return l ? (l.m === M ? '' : masName(l.m) + ' ') + pageName(l.p) : v; }
   var MG = 150;                       // width of a margin strip when the margin notes are shown
@@ -270,7 +276,7 @@
   function getPage(p) {
     var k = M + '/' + p;
     if (cache[k]) return Promise.resolve(cache[k]);
-    return fetch('data/' + k + '.json').then(function (r) {
+    return fetch('/data/' + k + '.json').then(function (r) {
       if (!r.ok) throw new Error('missing page');
       return r.json();
     }).then(function (d) { cache[k] = d; return d; });
@@ -280,10 +286,62 @@
     if (i < 0 || !meta.pages[i].s) return Promise.resolve(null);
     var k = M + '/' + p;
     if (scache[k]) return Promise.resolve(scache[k]);
-    return fetch('data/' + M + '/study/' + p + '.json').then(function (r) { return r.ok ? r.json() : null; })
+    return fetch('/data/' + M + '/study/' + p + '.json').then(function (r) { return r.ok ? r.json() : null; })
       .then(function (d) { if (d) scache[k] = d; return d; }).catch(function () { return null; });
   }
-  var pendingFind = null;
+  var pendingFind = null, docAt = null;
+  /* ---------- what a search engine and a shared link read: the title, the description, the address,
+     the heading and the links to the amud before and after. The same words are written into each
+     amud's own page when the site is built (web/prerender.mjs); this keeps them right as the reader moves. ---------- */
+  var HOME = { title: document.title, desc: (document.querySelector('meta[name=description]') || {}).content || '', ld: ($('ld') || {}).textContent || '' };
+  function setAttr(sel, attr, v) { var e = document.querySelector(sel); if (e) e.setAttribute(attr, v); }
+  function near(d) {          // the amud before (-1) or after (1), across masechtos
+    var i = index(cur) + d;
+    if (i >= 0 && i < meta.pages.length) return { m: M, p: meta.pages[i].page };
+    for (var k = 0; k < shas.length; k++) if (shas[k].slug === M) { var o = shas[k + d]; return o && o.first ? { m: o.slug, p: d < 0 ? o.last : o.first } : null; }
+    return null;
+  }
+  function aim(a, l, before) {
+    if (!a) return;
+    a.hidden = !l;
+    if (!l) { a.removeAttribute('href'); return; }
+    var t = (l.m === M ? '' : masName(l.m) + ' ') + pageName(l.p);
+    a.href = '/' + l.m + '/' + l.p + '/'; a.textContent = before ? '→ ' + t : t + ' ←';
+  }
+  function head() {
+    if (!meta || !cur) return;
+    var home = atHome(), he = meta.masechta, name = he + ' ' + pageName(cur), url = SITE + '/' + here() + '/';
+    var title = name + ' – ' + NAME, desc = null, ld = HOME.ld;
+    if (docAt === here() && doc) {
+      var has = {}; doc.lines.forEach(function (l) { has[l.k] = 1; });
+      var ks = ['גמרא']; if (has.r) ks.push('רש״י'); if (has.t) ks.push('תוספות');
+      var m = /^(\d+)([ab])$/.exec(cur);
+      desc = 'מסכת ' + he + ' דף ' + heb(+m[1]) + ' עמוד ' + (m[2] === 'a' ? 'א' : 'ב') + (doc.perek ? ', פרק ' + (doc.perekNum ? doc.perekNum + ' (' + doc.perek + ')' : doc.perek) : '') + ': ' +
+        (ks.length > 1 ? ks.slice(0, -1).join(', ') + ' ו' + ks[ks.length - 1] : ks[0]) + ' בצורת הדף של ש״ס וילנא, שורה מול שורה, כטקסט חי.';
+    }
+    if (home) { title = HOME.title; desc = HOME.desc; url = SITE + '/'; }
+    else ld = JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: NAME, item: SITE + '/' },
+      { '@type': 'ListItem', position: 2, name: 'מסכת ' + he, item: SITE + '/' + M + '/' },
+      { '@type': 'ListItem', position: 3, name: name, item: url }] });
+    document.title = title;
+    setAttr('link[rel=canonical]', 'href', url);
+    setAttr('meta[property="og:title"]', 'content', title);
+    setAttr('meta[property="og:url"]', 'content', url);
+    setAttr('meta[property="og:type"]', 'content', home ? 'website' : 'article');
+    if (desc) { setAttr('meta[name=description]', 'content', desc); setAttr('meta[property="og:description"]', 'content', desc); }
+    if ($('ld') && ld) $('ld').textContent = ld;
+    // the heading of the page is the amud; on the front page it is the name of the site, in the lines below
+    var retag = function (e, tag) {
+      if (!e || e.tagName === tag) return e;
+      var n = document.createElement(tag); n.id = e.id; n.className = e.className; n.textContent = e.textContent; e.replaceWith(n); return n;
+    };
+    var pt = retag($('ptitle'), home ? 'P' : 'H1');
+    if (pt) pt.textContent = name;
+    if ($('intro')) { $('intro').hidden = !home; retag($('intro').firstElementChild, home ? 'H1' : 'P'); }
+    aim($('aprev'), near(-1), true); aim($('anext'), near(1), false);
+    var am = $('amas'); if (am) { am.hidden = false; am.href = '/' + M + '/'; am.textContent = 'כל דפי מסכת ' + he; }
+  }
   function show(p, push) {
     var i = index(p);
     if (i < 0) { p = meta.pages[0].page; i = 0; }
@@ -292,12 +350,15 @@
     pick.value = p;
     prevBtn.disabled = i === 0;
     nextBtn.disabled = i === meta.pages.length - 1;
-    if (push !== false && location.hash !== '#' + here()) history.replaceState(null, '', '#' + here());
+    var path = '/' + here() + '/';
+    if (push !== false && (location.pathname !== path || location.hash)) history[push === 'replace' ? 'replaceState' : 'pushState'](null, '', path);
+    head();
     page.classList.add('loading');
     closeSheet();
     Promise.all([getPage(p), getStudy(p)]).then(function (res) {
       if (cur !== p || M !== m0) return;
-      doc = res[0]; study = res[1];
+      doc = res[0]; study = res[1]; docAt = here();
+      head();
       lset('daf-last', here()); lset('daf-at-' + M, here());
       drawKey();
       draw();
@@ -452,7 +513,7 @@
       h += '<h4>Explains these words of the Gemara</h4><div class="row"><button class="pill" data-goto="' + cm.g[0] + '">' + esc(words('g', cm.g[0], cm.g[1])) + ' ←</button></div>';
       h += passageHtml(seg);
     } else if (cm.p) {
-      h += '<h4>Explains the Gemara on another amud</h4><div class="row"><a class="pill" href="#' + M + '/' + cm.p + '">' + esc(pageName(cm.p)) + ' ←</a></div>';
+      h += '<h4>Explains the Gemara on another amud</h4><div class="row"><a class="pill" href="/' + M + '/' + cm.p + '/">' + esc(pageName(cm.p)) + ' ←</a></div>';
     } else if (!cm.n) {
       h += '<p>This is the end of a comment that begins on the amud before.</p>';
     }
@@ -473,7 +534,7 @@
     } else if (n.k === 'mes') {
       h += '<h3><small style="font-size:15px;opacity:.6">מסורת הש"ס · </small>' + esc(n.t) + '</h3>';
       if (n.h) h += '<div class="he">' + esc(n.h) + '</div>';
-      h += n.p ? '<div class="row"><a class="pill" href="#' + (n.m || M) + '/' + n.p + '">' + esc(placeName((n.m || M) + '/' + n.p)) + ' ←</a></div>' : '<p><a href="' + n.u + '" target="_blank" rel="noopener">Open on Sefaria</a></p>';
+      h += n.p ? '<div class="row"><a class="pill" href="/' + (n.m || M) + '/' + n.p + '/">' + esc(placeName((n.m || M) + '/' + n.p)) + ' ←</a></div>' : '<p><a href="' + n.u + '" target="_blank" rel="noopener">Open on Sefaria</a></p>';
     } else if (n.k === 'tor') {
       h += '<h3><small style="font-size:15px;opacity:.6">תורה אור · </small>' + esc(n.t) + '</h3><div class="he">' + esc(n.h) + '</div><p><a href="' + n.u + '" target="_blank" rel="noopener">Open on Sefaria</a></p>';
     } else {
@@ -605,7 +666,7 @@
       '<p>' + esc(where) + '</p><p style="font-size:13px;opacity:.7">Tap the word or line first and it is added here.</p>' +
       '<textarea id="rtext" placeholder="What is wrong?"></textarea>' +
       '<div class="act"><button class="go" id="rsend">Send</button><button id="rcopy">Copy</button></div><p id="rmsg" style="font-size:13px"></p>');
-    var body = function () { return meta.en + ' ' + cur + ' (' + where + ')\n' + $('rtext').value + '\n' + location.href; };
+    var body = function () { return meta.en + ' ' + cur + ' (' + where + ')\n' + $('rtext').value + '\n' + location.origin + '/' + here() + '/'; };
     $('rsend').addEventListener('click', function () {
       if (navigator.share) navigator.share({ title: 'Daf — mistake on ' + meta.en + ' ' + cur, text: body() }).catch(function () {});
       else location.href = 'mailto:?subject=' + encodeURIComponent('Daf — mistake on ' + meta.en + ' ' + cur) + '&body=' + encodeURIComponent(body());
@@ -707,7 +768,23 @@
   window.addEventListener('resize', function () { if (doc) { rescale(); } });
   window.addEventListener('hashchange', function () {
     var l = parseLoc(location.hash);
-    if (l && (l.m !== M || l.p !== cur)) go(l.m, l.p, false);
+    if (l) go(l.m, l.p, 'replace');
+  });
+  // back and forward
+  window.addEventListener('popstate', function () {
+    var l = pathLoc();
+    if (l && (l.m !== M || l.p !== cur)) go(l.m, l.p, false); else head();
+  });
+  // a link to another amud opens it here, without loading the site again
+  document.addEventListener('click', function (e) {
+    if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || !e.target.closest) return;
+    var a = e.target.closest('a[href]');
+    if (!a || a.target) return;
+    var m = /^\/([a-z-]+)\/(\d+[ab])\/?$/.exec(a.getAttribute('href'));
+    if (!m || !shas.length) return;
+    e.preventDefault();
+    var up = !!a.closest('#pager');
+    go(m[1], m[2]).then(function () { if (up) window.scrollTo(0, 0); });
   });
 
   var fontsReady = document.fonts && document.fonts.load ? Promise.all([
@@ -718,7 +795,7 @@
 
   function getMeta(slug) {
     if (metas[slug]) return Promise.resolve(metas[slug]);
-    return fetch('data/' + slug + '/index.json').then(function (r) { if (!r.ok) throw new Error('no masechta'); return r.json(); })
+    return fetch('/data/' + slug + '/index.json').then(function (r) { if (!r.ok) throw new Error('no masechta'); return r.json(); })
       .then(function (d) { metas[slug] = d; return d; });
   }
   // Open a masechta at a page. The page list, the sizes and the search all belong to the masechta.
@@ -730,7 +807,6 @@
       sres.innerHTML = ''; sstat.textContent = '';
       if (note) note.textContent = '';
       mpick.value = slug;
-      document.title = d.masechta + ' — צורת הדף';
       sq.placeholder = 'חיפוש במסכת ' + d.masechta;
       var allStudy = d.pages.every(function (x) { return x.s; });   // mark pages only while some lack the tap layer
       pick.innerHTML = '';
@@ -747,7 +823,7 @@
     });
   }
 
-  Promise.all([fetch('data/shas.json').then(function (r) { return r.json(); }), fontsReady]).then(function (res) {
+  Promise.all([fetch('/data/shas.json').then(function (r) { return r.json(); }), fontsReady]).then(function (res) {
     shas = res[0].masechtos;
     shas.forEach(function (x) {
       var o = document.createElement('option');
@@ -755,8 +831,12 @@
       mpick.appendChild(o);
     });
     // open where the reader stopped last time
-    var l = parseLoc(location.hash) || parseLoc(ls('daf-last')) || { m: OLD, p: null };
-    return go(l.m, l.p);
+    // open the amud in the address; at the front page, where the reader stopped last time
+    var l = pathLoc(), mo = /^\/([a-z-]+)\/?$/.exec(location.pathname);
+    if (l) return go(l.m, l.p, 'replace');
+    if (mo && shas.some(function (x) { return x.slug === mo[1]; })) { l = parseLoc(ls('daf-at-' + mo[1])); return go(mo[1], l && l.m === mo[1] ? l.p : null, 'replace'); }
+    l = parseLoc(ls('daf-last')) || { m: OLD, p: null };
+    return go(l.m, l.p, false);
   }).then(function () {
     document.documentElement.setAttribute('data-ready', '1');
   }).catch(function () {
@@ -784,7 +864,7 @@
       if (d.filled) note.textContent = masName(d.slug) + ' is saved on this device. It will open without a connection.';
       else if (d.left) note.textContent = 'Saving ' + masName(d.slug) + ' on this device…';
     });
-    sw.register('sw.js', { updateViaCache: 'none' }).then(function (reg) {
+    sw.register('/sw.js', { updateViaCache: 'none' }).then(function (reg) {
       // an app left open on the home screen is never loaded afresh, so look for a new version
       // whenever it comes back to the front, and once an hour while it stays open
       var check = function () { if (navigator.onLine !== false) reg.update().catch(function () {}); };
