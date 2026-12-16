@@ -1,0 +1,40 @@
+answer    | קסברי רבנן
+statement | סקילה חמורה מסייף
+answer    | כדאמרן אדרבה
+question  | אדרבה סייף
+answer    | שכן ממונן
+question  | איזה כח
+answer    | הוי אומר
+statement | סקילה חמורה
+answer    | כדאמרן אדרבה
+question  | אדרבה חנק
+answer    | שכן הוקש
+statement | שריפה חמורה
+answer    | שכן מחללת
+question  | אדרבה סייף
+answer    | שכן ממונן
+verse     | אביה בסקילה
+back      | בסקילה ונאמר
+verse     | אביה בשריפה
+back      | בשריפה מה
+statement | שריפה חמורה מחנק
+answer    | כדאמרן אדרבה
+question  | אדרבה חנק
+answer    | שכן הוקש
+statement | סייף חמור
+answer    | שכן ממונם
+question  | אדרבה חנק
+answer    | שכן הוקש
+tannaic   | רבי שמעון
+answer    | שכן מחללת
+question  | אדרבה סקילה
+answer    | שכן פושט
+statement | שריפה חמורה מחנק
+answer    | כדאמרן אדרבה
+question  | אדרבה חנק
+answer    | שכן הוקש
+statement | שריפה חמורה מסייף
+answer    | כדאמרן אדרבה
+question  | אדרבה סייף
+answer    | שכן ממונם
+question  | וכי איזה

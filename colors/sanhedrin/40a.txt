@@ -1,0 +1,7 @@
+tannaic   | היו בודקין
+question  | גמ' מנא
+answer    | אמר רב
+verse     | דאמר קרא
+verse     | ודרשת וחקרת
+back      | ואומר והוגד
+verse     | ודרשו השופטים

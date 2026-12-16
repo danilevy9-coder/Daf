@@ -1,0 +1,17 @@
+story     | אמרה ליה
+tannaic   | דבי ר'
+story     | א"ל ההוא
+tannaic   | ת"ר בעשרים
+verse     | ארץ כנען לגבולותיה
+tannaic   | אמר להו
+verse     | ויאמר ארור
+tannaic   | עבד שקנה
+story     | אמר להם
+verse     | ומושב בני
+story     | תנו לנו
+verse     | ואלה תולדות
+back      | וכתיב אלה
+verse     | אלה תולדות
+story     | אמר להן
+verse     | ויתן אברהם
+story     | אמר ליה

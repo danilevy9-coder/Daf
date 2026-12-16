@@ -1,0 +1,6 @@
+tannaic   | ה יעשו
+answer    | ואיבעית אימא
+tannaic   | רבי יוסי
+verse     | על פי
+answer    | ואיבעית אימא
+statement | וקמיפלגי בפלוגתא

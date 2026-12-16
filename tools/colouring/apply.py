@@ -29,6 +29,7 @@ def build(slug,p,runs,write=True):
         if cat!='back' and cat==prev and cat!='verse' and a not in force: continue
         if cat=='back' and prev!='verse': continue
         if cat!='verse' and cat!='back' and prev not in ('verse',) and real==eff and a not in force: continue
+        if not wn[a]: continue   # a bare ':' before a mishna has no words to anchor on
         k=2
         while True:
             anc=wn[a:a+k]

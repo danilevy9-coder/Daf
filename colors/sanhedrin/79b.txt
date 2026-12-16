@@ -1,0 +1,13 @@
+tannaic   | נתינה למעלה
+statement | אמר רבא
+tannaic   | דתנא דבי חזקיה מכה
+question  | מאי שאין
+answer    | אלא פשיטא
+question  | ואי בר
+answer    | אלא לאו
+tannaic   | מתני' רוצח
+question  | גמ' מאן
+none      | (סימן בשר"ק)
+statement | א"ר אבהו
+answer    | הכא ברוצח
+statement | רבנן סברי

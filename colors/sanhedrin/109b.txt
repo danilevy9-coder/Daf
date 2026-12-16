@@ -1,0 +1,17 @@
+story     | דאית ליה
+statement | ארבע דייני
+story     | דמחי ליה
+verse     | ויאמר ה'
+statement | ואמר רב
+tannaic   | מרגלים אין
+verse     | ותכס עליהם
+back      | בעולם הזה
+verse     | ותכס עליהם
+back      | בעולם הזה
+verse     | תעיתי כשה
+verse     | ויקח [קרח]
+statement | בן לוי
+question  | וליחשוב נמי
+answer    | אמר רב
+verse     | ובקהלם אל תחד כבודי זה
+statement | דתן שעבר

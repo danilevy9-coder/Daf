@@ -1,0 +1,7 @@
+answer    | דאתרו ביה
+statement | וקמיפלגי בפלוגתא
+answer    | רבינא אמר
+tannaic   | דתנן רבי
+verse     | ת"ל עדים
+verse     | עדים א"ר
+tannaic   | א"ר יוסי
