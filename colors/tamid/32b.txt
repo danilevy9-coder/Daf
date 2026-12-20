@@ -1,0 +1,7 @@
+statement | אמר להו
+tannaic   | תנא דבי
+verse     | קומי רוני
+statement | אמר ר"א
+verse     | וכל בניך
+none      | הדרן עלך
+tannaic   | אמר להם

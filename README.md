@@ -42,6 +42,7 @@ Built so far, one masechta at a time:
 | Temurah | 2a–34a | all | all |
 | Kerisos | 2a–28b | all | all |
 | Meilah | 2a–22a | all | all |
+| Tamid | 25b–33b | all | all |
 | Niddah | 2a–73a | all | all |
 
 Nedarim: the source has only the Gemara and Rashi laid out line for line, so the page shows those two and leaves the Ran's column empty; the Ran is in the tap panel. Nazir 33b has no Gemara on the page (it is all Tosafos).
@@ -50,7 +51,7 @@ Pages set plainly. On 78 amudim the print's arrangement is one the layout cannot
 
 A few other pages have a line or two of a commentary running into its neighbour (Bava Kamma 5a, 41b, 99a, Sanhedrin 48b, Shevuos 36b, and some thirty amudim in the newer masechtos; the build prints them as warnings). The marginal commentaries of the print (Rabbeinu Chananel, Rabbeinu Gershom, Shitah Mekubetzes and the like) are not included; in Menachos 72b-94a and some pages of Bechoros the second Rashi (from a manuscript) is set under its own title after the first.
 
-Not on the site: Tamid (the source has its text without the print's line breaks, and no commentary) and Shekalim (not in the source: its Gemara is from the Yerushalmi).
+Tamid has its Gemara only: HebrewBooks has no text for it, so the text is Sefaria's Wikisource edition, broken into lines where the Vilna page breaks them, read from the page scans (by OCR, matched to the text); its commentaries are not shown. Not on the site: Shekalim (not in the source: its Gemara is from the Yerushalmi).
 
 A line of a narrow commentary column that is twice the column's width, alone among ordinary lines, is two lines of the print whose break the source has lost; it is set as two even lines (`halve` in `build/parse.py`; seven lines in all).
 

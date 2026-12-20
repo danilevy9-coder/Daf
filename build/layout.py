@@ -15,7 +15,8 @@ def setsizes(pages):
         for k in('rashi','tosafot'): nar+=[l['w'] for l in r[k]['lines'] if 10<l['w']<15.5]
         nm+=[l['w'] for l in r['main']['lines'] if 10<l['w']<15.5]
     q=lambda v,f: sorted(v)[int(len(v)*f)]
-    S_SIDE=A*W/q(nar,.90); S_MAIN=(1-2*A-2*G)*W/q(nm,.90)
+    S_MAIN=(1-2*A-2*G)*W/q(nm,.90)
+    S_SIDE=A*W/q(nar,.90) if nar else S_MAIN*0.8   # (Tamid is printed here without Rashi or Tosafos)
     return S_SIDE,S_MAIN
 C_SIDE={'N':(12.4,17.0),'H':(23.5,29.5),'F':(48.0,1e9)}
 C_MAIN={'N':(12.6,17.0),'H':(22.3,27.5),'F':(31.5,1e9)}
@@ -88,8 +89,44 @@ def side_x(c,right,wd):
     if c in('F','TF'): return 0,W
     w=wd['T'] if c=='TH' else wd[c]
     return (W-w,W) if right else (0,w)
+def _alone(page,r):
+    """A page with the Gemara alone (Tamid, whose commentaries are not in the source): its lines are
+    kept as they stand in the print, one under another, in the Gemara's column or, where the print
+    runs the text across the page, in a wider measure."""
+    M=r['main']['lines']; gw=(1-2*A-2*G)*W; out=[]
+    nat=[sum(STY['main'][s_][0].w(t)*STY['main'][s_][1] for s_,t in l['runs'])*S_MAIN for l in M]
+    cls=['F' if n>1.22*gw else 'N' for n in nat]
+    for i in range(1,len(cls)-1):          # a lone line of one kind among the other is a short or tight line
+        if cls[i]!=cls[i-1] and cls[i]!=cls[i+1]: cls[i]=cls[i-1]
+    if len(cls)>1 and cls[-1]!=cls[-2] and cls[-1]=='F' and nat[-1]<1.35*gw: cls[-1]=cls[-2]
+    # the measure of each run of wide lines: what its longer lines need
+    meas=[gw]*len(M); i=0
+    while i<len(M):
+        j=i
+        while j<len(M) and cls[j]==cls[i]: j+=1
+        if cls[i]=='F':
+            v=sorted(nat[i:j]); m=min(W,v[min(len(v)-1,int(len(v)*.8))]*1.0)
+            for k in range(i,j): meas[k]=max(gw,m)
+        i=j
+    y=Y0
+    for l,n,w in zip(M,nat,meas):
+        it=mk('g',(W-w)/2,y,w,l['runs'],n,'N')
+        if any(s_=='had' for s_,t in l['runs']): it['a']='c'; it['j']=0
+        out.append(it); y+=GP
+    cws=[]
+    if r['main']['cw'] and out:
+        last=out[-1]; cws.append({'k':'g','x':last['x']+0.06*last['w'],'y':y,'t':r['main']['cw']})
+    rep={'gap':0,'squeezed':0,'stretched':0,'ok':0}
+    for it in out:
+        it.pop('_c',None); q_=it.pop('_q')
+        if not it['j']: rep['gap']+=1
+        elif q_>1.03: rep['squeezed']+=1
+        elif q_<0.88: rep['stretched']+=1
+        else: rep['ok']+=1
+    return {'page':page,'lines':out,'bigs':[],'cws':cws,'box':None,'h':round(y+2.4*P,1),'f':1.0,'cols':(0,round(gw/W,3),0),'rep':rep,'info':{},'g':''.join(cls),'warn':[]}
 def layout(page):
     amud=page[-1]; r=load(page); warn=[]
+    if not r['rashi']['lines'] and not r['tosafot']['lines'] and conf.M.get('alone'): return _alone(page,r)
     kk={'rashi':'r','tosafot':'t'}
     # A page with one commentary only, where the print runs it down both sides of the Gemara: first
     # the column on its own side, then the column where the other commentary would stand. Each

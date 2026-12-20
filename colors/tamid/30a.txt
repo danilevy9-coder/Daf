@@ -1,0 +1,7 @@
+statement | ושייפי להו
+question  | סידר את
+statement | רב הונא
+question  | מיתיבי ריוח
+answer    | אמר לך
+none      | הדרן עלך
+tannaic   | מתני' אמר
