@@ -9,7 +9,6 @@ question  | מתקיף לה
 answer    | אלא אמר
 tannaic   | מתני' הרי
 question  | גמ' ומי
-tannaic   | ורמינהי שמשתו
 answer    | אמר רב
 question  | הא מדסיפא
 answer    | אלא ברייתא

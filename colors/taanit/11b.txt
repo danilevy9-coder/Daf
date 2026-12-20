@@ -4,10 +4,10 @@ answer    | לא קשיא
 tannaic   | ר"ל אמר
 statement | אמר רב
 tannaic   | אוכלין ושותין
-ruling    | לן בתעניתו
+statement | לן בתעניתו
 question  | אמר רב
 answer    | סבירא ליה
 question  | אין מתענין
 answer    | אמר ליה
 story     | מר עוקבא
-ruling    | אמר רב
+statement | אמר רב

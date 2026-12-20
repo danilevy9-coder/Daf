@@ -7,7 +7,6 @@ answer    | לינשוף מדוכתיה
 verse     | למרבה המשרה
 statement | א"ר תנחום
 verse     | פתחה ואמרה
-verse     | מכנף הארץ
 statement | אמר שר
 verse     | משא דומה
 statement | א"ר יוחנן
@@ -15,14 +14,14 @@ verse     | שומר מה מליל
 statement | אמר שומר
 tannaic   | תנא משום
 verse     | מכנף הארץ
-back      | כיוצא בדבר
+tannaic   | כיוצא בדבר
 verse     | ויאמר יתרו
 tannaic   | תנא משום
 verse     | ויחד יתרו
 statement | רב אמר
 verse     | לכן ישלח
 question  | מאי במשמניו
-statement | אמר הקב"ה
+answer    | אמר הקב"ה
 verse     | כי ילד
 question  | והאיכא חזקיה
 answer    | שחזקו יה

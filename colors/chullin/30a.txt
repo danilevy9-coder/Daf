@@ -6,10 +6,9 @@ answer    | פסח בשאר
 proof     | ש"מ פסח
 answer    | ואמר ר'
 question  | אמר ליה
-ruling    | אמר רב
+statement | אמר רב
 question  | ואף ר"ש
 verse     | שנאמר חץ
-verse     | חץ שחוט
 question  | מתיב רבי
 answer    | אמר ליה
 question  | אי הכי

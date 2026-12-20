@@ -20,7 +20,7 @@ question  | כי נפל
 story     | אמרו לו
 statement | אמרה לו
 question  | ויאמר ויאמר
-statement | אמר רבי
+answer    | אמר רבי
 story     | דאזל ואשכח
 statement | אמר רבי
 verse     | וישלך עליו

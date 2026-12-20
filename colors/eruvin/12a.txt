@@ -8,16 +8,15 @@ tannaic   | לא נחלקו
 answer    | אמר רב
 question  | וכמה אמר
 answer    | אמר רב
-ruling    | אמר רב
-statement | אמר רב נחמן
+statement | אמר רב
 question  | מאן מודים
 answer    | ר' הלכה
 tannaic   | דתניא חצר
-ruling    | אמר רבי
+statement | אמר רבי
 question  | אמר ליה
 tannaic   | והתני רב
 answer    | כי סליק
-ruling    | אמר רב
+statement | אמר רב
 question  | אמר ליה
 story     | את לא
 answer    | אמר ליה לשון

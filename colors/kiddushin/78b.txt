@@ -1,25 +1,25 @@
 inquiry   | האי קרא
-answer    | אמר ליה אין וכתב
+answer    | אמר ליה
 verse     | ונר אלהים
-question  | והלא
+question  | והלא אין
 answer    | אלא נר
-verse     | והאלמנה
+verse     | והאלמנה אשר
 question  | מכהן אין
 answer    | הכי קאמר
 tannaic   | תניא נמי
 statement | רבי יהודה לטעמיה
-tannaic   | ר' יוסי אומר
-ruling    | אמר רב המנונא
-story     | ומיום
-ruling    | אמר רב נחמן
+tannaic   | ר' יוסי
+ruling    | אמר רב
+story     | ומיום שחרב
+ruling    | אמר רב
 tannaic   | מתני' האומר
 question  | גמ' מאי
-answer    | לא מיבעיא קאמר
-tannaic   | רבי יהודה אומר נאמנים: כדתניא
-question  | אמר ליה רב נחמן
-answer    | בצריך
-question  | פשיטא
-answer    | מגו
+answer    | לא מיבעיא
+tannaic   | רבי יהודה
+question  | אמר ליה
+answer    | בצריך הכירא
+question  | פשיטא למה
+answer    | מגו דאי
 question  | ולרבי מאיר
-answer    | שנפלו
+answer    | שנפלו לו
 tannaic   | מתני' מי

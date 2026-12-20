@@ -14,7 +14,7 @@ question  | איני והאמר
 proof     | והאמר ר'
 answer    | אלא מרבין
 verse     | הכה תכה
-tannaic   | ורמינהי כמה
+question  | ורמינהי כמה
 answer    | אמר רבא
 tannaic   | והתניא המודר
 answer    | ביושבי העיר
@@ -39,7 +39,6 @@ verse     | תקבץ ושרפת
 statement | מי שאינו
 answer    | אלא אמר
 question  | בפיאה נכרית
-statement | אי דמחובר
 answer    | לא צריכא
 inquiry   | או דלמא
 statement | תיקו ואת

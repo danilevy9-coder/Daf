@@ -3,7 +3,7 @@ proof     | ת"ש הפרשה
 tannaic   | הפרשה תידון
 question  | מאי לאו
 answer    | לא שלישית
-ruling    | בעופא ר'
+statement | בעופא ר'
 story     | אמר עולא
 tannaic   | ניטלה הכבד
 answer    | אמר רב
@@ -14,6 +14,6 @@ statement | תיקו בעא
 inquiry   | בעא מיניה
 answer    | אמר ליה
 tannaic   | הריאה שניקבה
-ruling    | רב ושמואל
+statement | רב ושמואל
 answer    | פשיטא אי
-ruling    | אי אינקיב
+statement | אי אינקיב

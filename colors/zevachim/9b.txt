@@ -1,8 +1,7 @@
 answer    | חד א]
 statement | אמר רב
 verse     | דאמר קרא
-verse     | זאת תורת
-back      | תורה אחת
+statement | תורה אחת
 story     | יתיב רבא
 question  | איתיביה רב
 tannaic   | לפי שאין
@@ -12,8 +11,7 @@ verse     | זאת תורת
 answer    | אלא אי
 statement | אמר רב
 question  | ולימא מת
-answer    | ה] הני
-question  | אלא אי
+answer    | הא קמ"ל
 statement | ז] איכא
 question  | ולימא חטאת
 answer    | עיקר חטאת
@@ -25,5 +23,4 @@ question  | א"ל רב
 answer    | אמר ליה
 question  | יג] ובעיין
 statement | תיקו איתמר
-ruling    | ר' יוחנן
 answer    | ואזדו לטעמייהו

@@ -14,11 +14,7 @@ none      | הדרן עלך
 tannaic   | איזהו נשך
 question  | גמ' מדשביק
 verse     | והא קראי
-verse     | נשך כסף
 question  | ותיסברא דאיכא
-statement | אי דאוזפיה
-question  | ותו תרבית
-statement | אי דאוזיף
 answer    | אלא אמר
 statement | ולא חלקן
 tannaic   | ת"ר את

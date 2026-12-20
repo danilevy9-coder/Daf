@@ -1,5 +1,4 @@
 verse     | תלמוד לומר
-verse     | וכל המנחה
 tannaic   | יכול לא
 verse     | וכל נעשה
 tannaic   | יכול לא
@@ -10,8 +9,7 @@ tannaic   | יכול לא
 verse     | וחרבה לכל
 tannaic   | יכול לא
 verse     | איש כאחיו
-verse     | ואם על
-back      | כשם שאין
+tannaic   | כשם שאין
 question  | ההוא מכל
 answer    | אלא ההוא
 tannaic   | ד] כל
@@ -21,4 +19,4 @@ question  | אשם מצורע
 verse     | כי כחטאת
 answer    | אלא לרבות
 tannaic   | אשר ישיבו
-ruling    | אמר רב
+statement | אמר רב

@@ -6,10 +6,8 @@ verse     | והיה ערכך
 tannaic   | לרבות טומטום
 answer    | נדר בערכך
 verse     | והיה ערכך
-verse     | הזכר זכר
 question  | זכר ולא
 verse     | ת"ל והיה
-verse     | והיה ערכך
 tannaic   | זכר ודאי
 question  | מאי ערך
 answer    | דתניא האומר
@@ -19,10 +17,10 @@ answer    | תפשתה מרובה
 question  | ואימא שקל
 verse     | וכל ערכך
 question  | ואלא קרא
-ruling    | אמר רב
+answer    | אמר רב
 question  | מאי טעמא
 answer    | כמפרש דמי
-ruling    | איכא דאמרי
+statement | איכא דאמרי
 question  | פשיטא מהו
 answer    | מהו דתימא
 tannaic   | ד"א בערכך
@@ -33,7 +31,6 @@ question  | והא אפיקתיה
 answer    | קרי ביה
 question  | אוציא את
 verse     | תלמוד לומר
-verse     | והעמיד והעריך
 question  | אי הכי
 answer    | הכי נמי
 question  | ואלא נפש
@@ -49,7 +46,7 @@ question  | והיה ערכך
 answer    | אמר ו]
 question  | א"ל אביי
 tannaic   | והתניא ראש
-ruling    | וא"ר פפא
+statement | וא"ר פפא
 question  | והא חמור
 answer    | אלא לא
 question  | במאי אוקימתה

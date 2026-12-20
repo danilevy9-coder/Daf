@@ -1,11 +1,10 @@
 statement | הרוצה שיתעשר
 verse     | מאי דכתיב טוב
-verse     | טוב איש
 statement | לעולם יאכל
 tannaic   | דרש רב
 answer    | אמר להו
 tannaic   | ר' יוסי
-ruling    | אמר רבי
+statement | אמר רבי
 answer    | זה אחד
 question  | מאי ודאו
 answer    | דומיא דמילה

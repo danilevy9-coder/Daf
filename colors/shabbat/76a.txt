@@ -1,6 +1,5 @@
 statement | א"ר אלעזר
 tannaic   | דתניא כלל
-tannaic   | מתני' המוציא
 question  | גמ' מאי
 answer    | אמר רב
 statement | כי אתא
@@ -11,7 +10,7 @@ tannaic   | עמיר כמלא
 question  | והתניא כגרוגרת
 answer    | אידי ואידי
 tannaic   | עלי שום
-ruling    | אמר ר'
+statement | אמר ר'
 question  | וכל דלא
 tannaic   | הבגד ג'
 answer    | טעמא דראויין

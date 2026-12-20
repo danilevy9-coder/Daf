@@ -15,5 +15,6 @@ tannaic   | אונס אינו
 statement | אמר אביי
 tannaic   | דתניא רבי
 statement | מ"ד נכי
+story     | רב פפא
 ruling    | והלכתא כוותיה
 story     | אליעזר זעירא

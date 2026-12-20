@@ -13,7 +13,6 @@ answer    | הכי קאמר
 story     | כי הא
 statement | אמר רב
 verse     | מאי דכתיב
-verse     | ואקח לי
 statement | נועם אלו
 verse     | ויאמר (אלי)
 statement | יצהר אמר
@@ -23,12 +22,10 @@ question  | וגסות הרוח לבבל
 proof     | והאמר מר
 answer    | אין לבבל
 verse     | דיקא נמי
-verse     | לבנות לה
 statement | ש"מ והאמר
 question  | והאמר מר
 answer    | מאי עניות
 verse     | עניות תורה
-verse     | אחות לנו
 statement | אמר ר'
 question  | מאי בבל
 answer    | א"ר יוחנן
@@ -39,5 +36,5 @@ inquiry   | איבעיא להו
 proof     | תא שמע
 question  | אי אמרת
 rejection | רבא טעמא
-proof     | איתיביה רב
+question  | איתיביה רב
 tannaic   | רבי מאיר

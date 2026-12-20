@@ -20,5 +20,5 @@ question  | והא רב
 answer    | שאני חגתא
 tannaic   | מתני' עיר
 question  | גמ' ה"ד
-statement | אמר רשב"ל
+answer    | אמר רשב"ל
 story     | א"ל לא

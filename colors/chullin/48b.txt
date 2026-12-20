@@ -1,6 +1,6 @@
 statement | דגלדאי ואמרי
 story     | רבי אמי
-ruling    | אתמר מחט
+statement | אתמר מחט
 question  | לימא בהא
 answer    | חסרון מבפנים
 story     | ההיא מחטא
@@ -9,7 +9,7 @@ answer    | אלא לאו
 story     | הדר שדרוה
 question  | טעמא דליתא
 tannaic   | האי הדורא
-ruling    | אין אומרין
+statement | אין אומרין
 story     | ההיא מחטא
 answer    | אלא אמר
 question  | ומאי שנא

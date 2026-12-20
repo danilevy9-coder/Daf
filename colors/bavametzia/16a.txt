@@ -5,7 +5,8 @@ rejection | סוף סוף
 answer    | אלא איכא
 statement | מאי גזלינא
 question  | ועד אימת
-statement | אמר רב
+answer    | אמר רב
+question  | מתקיף לה
 answer    | א"ל רבא
 question  | מתיב רב
 tannaic   | מה שאירש מן

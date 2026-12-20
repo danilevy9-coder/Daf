@@ -28,4 +28,3 @@ story     | אי איתרחיתו
 answer    | אלא כשפיהק
 story     | בריה דרב
 statement | איתמר מת
-ruling    | אמר רבינא

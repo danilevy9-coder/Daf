@@ -21,7 +21,7 @@ answer    | א"ר יוחנן
 question  | והאמר מר
 answer    | מרבעתא דרישא
 question  | והא א"ר
-ruling    | לא ירד
+statement | לא ירד
 answer    | לדברי ר"ל
 question  | והא קסגיא
 answer    | אמר ר"ל
@@ -35,12 +35,10 @@ question  | א"ר אבהו
 answer    | שמנערת עשיריה
 question  | והא קחזינן
 answer    | תלתא דרי
-ruling    | א"ר אמי
+statement | א"ר אמי
 tannaic   | יג] שעיר
 question  | ורמינהי או
 verse     | ונקרב את
-verse     | ת"ל ואל
-verse     | ואל פתח
 tannaic   | מי שראוי
 answer    | לא קשיא
 question  | אחר הגרלה

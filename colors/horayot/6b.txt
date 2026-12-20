@@ -6,7 +6,7 @@ question  | א"כ חסרי
 answer    | אמר אביי
 question  | אמר רבא
 verse     | על שם
-back      | לנחלה הוקשו
+question  | לנחלה הוקשו
 proof     | והא חלוקין
 answer    | כנחלתן כך
 question  | והא חלוקים
@@ -19,9 +19,6 @@ question  | וכי דנין
 answer    | ר"ש בחד
 none      | הדרן עלך
 tannaic   | הורה כהן
-tannaic   | גמ' שוגג
 question  | פשיטא אמר
 answer    | אמר אביי
-question  | הכא במאי
-answer    | כגון שהורה
 tannaic   | מזיד ועשה

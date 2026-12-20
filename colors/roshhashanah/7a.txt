@@ -3,10 +3,9 @@ question  | בעל מום
 answer    | דקים ליה
 tannaic   | ת"ר באחד
 verse     | לחדשים מנלן
-verse     | החדש הזה
-back      | וכתיב שמור
+tannaic   | וכתיב שמור
 verse     | שמור את
-back      | איזהו חדש
+tannaic   | איזהו חדש
 question  | ואימא אייר
 answer    | בעינא אביב
 question  | ואימא אדר
@@ -44,7 +43,7 @@ verse     | ראשון הוא
 question  | ולגמור שנה
 verse     | מראשית השנה
 answer    | דנין שנה
-ruling    | אמר רב
+statement | אמר רב
 proof     | תנ"ה קרבנות
 tannaic   | קרבנות צבור
 question  | פשיטא מהו

@@ -3,7 +3,6 @@ verse     | גמל טמא
 answer    | הוא טמא
 tannaic   | רבי שמעון
 verse     | גמל גמל
-verse     | גמל שני
 tannaic   | שני פעמים
 question  | ורבנן האי
 answer    | חד לאסור
@@ -15,7 +14,7 @@ tannaic   | הטמאים לאסור
 answer    | איצטריך א]
 question  | הניחא למאן
 answer    | איצטריך סד"א
-question  | וחלב דבהמה
+question  | ב] וחלב
 answer    | אילימא מדאסר
 question  | ואימא דחולין
 answer    | אלא מדכתיב
@@ -33,4 +32,4 @@ answer    | כל היכא
 tannaic   | ת"ר רחל
 inquiry   | איבעיא להו
 verse     | אך בכור
-back      | עד שיהא
+inquiry   | עד שיהא

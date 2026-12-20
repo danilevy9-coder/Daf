@@ -1,7 +1,6 @@
 answer    | הא מני
 question  | אי רבי
 answer    | צריכא דאי
-question  | ואי אשמעינן
 tannaic   | תנן וכן
 question  | תיובתא דרב
 answer    | אמר לך

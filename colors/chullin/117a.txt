@@ -2,13 +2,11 @@ tannaic   | מועלין בו
 question  | גמ' מנא
 answer    | אמר ר'
 verse     | דאמר קרא
-verse     | כאשר יורם
 question  | וכי מה
 answer    | הרי זה
 story     | א"ל ר'
 question  | כעורה זו
 answer    | אמר אביי
-question  | ואי כתב
 story     | א"ל רב
 verse     | כל חלב
 answer    | דבר השוה
@@ -18,8 +16,7 @@ tannaic   | משא"כ בדם
 question  | מנה"מ אמר
 answer    | אמר עולא
 verse     | דאמר קרא
-verse     | לכם שלכם
-back      | שלכם יהא
+answer    | שלכם יהא
 verse     | הוא הוא
 answer    | הוא לפני
 question  | ואימא הוא

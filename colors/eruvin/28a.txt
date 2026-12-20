@@ -2,7 +2,7 @@ statement | אכל פוטיתא
 answer    | אלא אמר
 question  | מאן דמרבי
 answer    | מאן דמרבי
-ruling    | א"ר יהודה
+statement | א"ר יהודה
 question  | ובגודגדניות מי
 tannaic   | והתניא גודגדניות
 answer    | תרגמא אשלא

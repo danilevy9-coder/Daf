@@ -1,6 +1,6 @@
 question  | אלא הא
 tannaic   | מצא תכריך
-statement | אלא אמר
+answer    | אלא אמר
 verse     | והיה עמך
 statement | אמר רבא
 verse     | אם תמצי לומר הא
@@ -16,7 +16,6 @@ statement | הוא אומר
 question  | מ"ט מידע
 answer    | מידע ידעה
 tannaic   | מתני' ועד
-tannaic   | גמ' תנא
 question  | שכני אבידה
 answer    | אלא שכני
 tannaic   | רבי יהודה
@@ -26,7 +25,6 @@ answer    | אמר רב
 verse     | יהודה וישראל
 question  | אמר ליה
 verse     | והא כתיב
-verse     | וישבו הכהנים
 statement | וכיון דהכי
 answer    | רבא אמר
 statement | אמר רבינא

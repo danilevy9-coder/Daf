@@ -6,4 +6,4 @@ answer    | אמרי דבי
 story     | אמר ליה
 question  | אי הכי
 answer    | התם כובדו
-ruling    | אמר אביי
+statement | אמר אביי

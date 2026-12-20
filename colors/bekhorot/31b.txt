@@ -6,14 +6,13 @@ tannaic   | חוץ מן
 question  | בשלמא בכור
 tannaic   | והתניא בבכור
 verse     | לא תפדה
-back      | ונמכר חי
+tannaic   | ונמכר חי
 verse     | לא יגאל
 tannaic   | ואינו נמכר
 answer    | הא מילתא
 story     | רבי אידי
 answer    | דאמר רב
 verse     | מאי דכתיב
-verse     | אגורה באהלך
 question  | וכי איפשר
 answer    | אלא אמר
 verse     | מאי קראה
@@ -27,8 +26,7 @@ question  | והוינן בה
 answer    | ואמר רב
 question  | אמר רבא
 answer    | אלא אמר
-ruling    | אמר רבא מנא
+statement | אמר רבא מנא
 question  | מנא אמינא
 verse     | דכתיב והיה
-verse     | והיה הוא
 answer    | אימתי עושה

@@ -1,19 +1,16 @@
 answer    | א"ל הוצאה
 question  | נימא כתנאי
-tannaic   | הגונב
+tannaic   | הגונב טבלו
 question  | מאי לאו
 answer    | לא דכולי
-answer    | ואיבעית אימא דכולי עלמא כמי
 statement | דאמר שמואל
-answer    | ואיבעית אימא דכולי עלמא לית
-answer    | ואיבעית אימא דכולי עלמא אית
+answer    | ואיבעית אימא
 question  | תנן המקדש
 tannaic   | המקדש בתרומות
-tannaic   | ורמינהו
+question  | ורמינהו הנוטל
 answer    | אמר אביי
 proof     | דיקא נמי
 none      | הדרן עלך
-tannaic   | האומר  לחבירו
-tannaic   | גמ' האומר לחבירו צא וקדש תנא
+tannaic   | האומר לחבירו
 answer    | ותנא דידן
 question  | מאי שנא

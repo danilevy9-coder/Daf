@@ -1,6 +1,6 @@
 tannaic   | ולד טרפה
 answer    | ובהא פליגי
-ruling    | א"ר הונא
+statement | א"ר הונא
 question  | מ"ט ע"כ
 answer    | ע"כ לא
 question  | א"ל רבא

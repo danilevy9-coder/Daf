@@ -1,27 +1,24 @@
 tannaic   | האומר לשפחתו
 question  | מאי תלמודא
 answer    | אמר רבא
-tannaic   | מתני' ר' טרפון
+tannaic   | מתני' ר'
 inquiry   | גמ' איבעיא
-question  | תא שמע אמרו
+question  | תא שמע
 tannaic   | אמרו לו
 answer    | עבד אין
-question  | תא שמע דאושפזיכניה
-story     | דאושפזיכניה
-question  | אי אמרת בשלמא
-rejection | ובשני
+question  | תא שמע
+story     | דאושפזיכניה דרבי
+question  | אי אמרת
+answer    | דמנסיב ליה
+rejection | ובשני דר'
 answer    | אלא לאו
-ruling    | אמר רב יהודה
-tannaic   | רבי אליעזר אומר הרי
-question  | אמר ר' אלעזר
+ruling    | אמר רב
+tannaic   | רבי אליעזר
+question  | אמר ר'
 answer    | דאמר קרא
-answer    | ורבנן ההוא
-answer    | ורבי אליעזר
-answer    | ורבנן כל
 none      | הדרן עלך
-tannaic   | עשרה  יוחסים
-tannaic   | גמ' עשרה
+tannaic   | עשרה יוחסים
 question  | מאי איריא
-answer    | מילתא
-tannaic   | כדתניא
+answer    | מילתא אגב
+tannaic   | כדתניא וקמת
 question  | בשלמא בית

@@ -15,8 +15,7 @@ answer    | אמר רבה
 tannaic   | ת"ר אם
 inquiry   | בעא מיניה
 answer    | א"ל כבר
-proof     | איתיביה זה
-question  | שלא בדרך ירידתו לאיתויי
+question  | איתיביה זה
 answer    | אלא לאיתויי
 tannaic   | דתניא קצב
 answer    | ולא קשיא
@@ -26,16 +25,10 @@ question  | מאי לאו
 rejection | לא דכ"ע
 answer    | ולא קשיא
 tannaic   | מתני' נשמט
-tannaic   | גמ' תניא
 verse     | וכי נאמר
-verse     | ונשל הברזל
-verse     | והלא לא
-verse     | מן העץ
-verse     | ועוד נאמר
-verse     | עץ למטה
-back      | למטה ונאמר
+tannaic   | למטה ונאמר
 verse     | עץ למעלה
-back      | למעלה מה
+tannaic   | למעלה מה
 statement | אמר רב
 verse     | ונשל הברזל
 question  | ורבי יש

@@ -12,7 +12,6 @@ answer    | משום צרה
 question  | הא תינח
 answer    | כגון דהדר
 tannaic   | מתני' שלשה
-tannaic   | גמ' תניא
 verse     | ואשה אל
 tannaic   | בשעה שנעשו
 question  | היתה אחת

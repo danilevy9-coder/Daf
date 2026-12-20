@@ -2,14 +2,13 @@ answer    | מלתא אגב
 question  | וליתני את
 answer    | התם חד
 tannaic   | מתני' בשדה
-ruling    | גמ' אמר
+statement | גמ' אמר
 answer    | אלמא קסבר
 question  | איתיביה רב
 answer    | א"ל ראויה
 question  | איתיביה בית
 tannaic   | בית זרע
 verse     | ת"ל שדה
-verse     | שדה מ"מ
 answer    | מ"מ אמר
 question  | איתיביה הקדיש
 tannaic   | הקדיש יא]
@@ -18,6 +17,5 @@ answer    | ר' שמעון
 tannaic   | דתניא המקדיש
 question  | אי ר'
 verse     | ת"ל אם
-verse     | אם את
 tannaic   | שדה שאינה
 question  | מנין ללוקח

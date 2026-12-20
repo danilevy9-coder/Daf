@@ -1,5 +1,5 @@
 tannaic   | ואת אכסניא
-ruling    | אמר רב
+statement | אמר רב
 tannaic   | תנא בית
 answer    | לא צריכא
 statement | וכדר' אבהו
@@ -23,7 +23,6 @@ tannaic   | ולא במעשר
 question  | פשיטא לא
 answer    | לא צריכא
 tannaic   | מעשר שפדאו
-tannaic   | מתני' השולח
 question  | גמ' וקטן
 answer    | לא קשיא
 tannaic   | או ביד
@@ -37,4 +36,3 @@ question  | והיכא איתמר
 answer    | אהא אתמר
 tannaic   | נתנו לפיל
 statement | אמר רב
-ruling    | אמר רב נחמן

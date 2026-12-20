@@ -18,6 +18,6 @@ tannaic   | מודים חכמים
 question  | הא למה
 answer    | אלא לאו
 tannaic   | מתני' נטמאת
-ruling    | גמ' א"ר
+statement | גמ' א"ר
 question  | ולפני זריקה
 answer    | אמר רב

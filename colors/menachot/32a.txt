@@ -2,12 +2,12 @@ tannaic   | ועושה ריוח
 question  | ואמר רב
 answer    | לא אריוח
 question  | אמר רב
-ruling    | דאמר רבה
+statement | דאמר רבה
 answer    | ואמרינן מאי
 question  | מאי בינייהו
 answer    | ד] מנעל
 proof     | ש"מ רב
-ruling    | רב נחמן
+statement | רב נחמן
 proof     | לימא מסייע
 tannaic   | ספר תורה
 question  | אמאי הכא

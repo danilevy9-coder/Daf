@@ -6,17 +6,14 @@ question  | ולרבי שמעון
 answer    | אמר רבי
 question  | אמרוה רבנן
 answer    | אמר רב
-tannaic   | גבי בכורות
-answer    | רב הונא
 tannaic   | מתני' שליא
-tannaic   | גמ' תנו
-statement | רבי שמעון
-tannaic   | תניא רבי
-ruling    | שליא הא
-question  | כמה יהא
+answer    | שליא הא
+tannaic   | כמה יהא
+question  | שדרה מה
+answer    | דא"ר פרנך
 statement | אמר רבי חנינא
 question  | תרתי חדא
-ruling    | אמר אביי
+answer    | אמר אביי
 question  | ותו ליכא
 answer    | טפח קאמרינן
 question  | והא איכא

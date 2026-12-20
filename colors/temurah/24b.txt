@@ -1,5 +1,5 @@
 tannaic   | כיצד מערימין
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | תנן ג]
 tannaic   | אומר אדם
 verse     | מה שבמעיה

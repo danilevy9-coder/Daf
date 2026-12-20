@@ -7,4 +7,4 @@ answer    | אמר רב
 tannaic   | ת"ר כל
 story     | אביי נפיק
 tannaic   | מפני שאמרו
-ruling    | בני יהודה
+statement | בני יהודה

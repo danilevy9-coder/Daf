@@ -2,5 +2,5 @@ story     | נכסי לסבתא
 statement | אמר רב
 rejection | ולא היא
 question  | מכלל דרב
-statement | א"ר אלעזר
+answer    | א"ר אלעזר
 ruling    | אמר רב

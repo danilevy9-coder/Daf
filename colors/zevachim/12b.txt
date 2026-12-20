@@ -1,4 +1,4 @@
-ruling    | יש דחוי
+statement | יש דחוי
 answer    | וצריכי דאי
 inquiry   | בעי רבי
 answer    | אמר ליה
@@ -7,7 +7,7 @@ question  | מאי טעמא
 answer    | התם גברא
 tannaic   | אמר שמעון
 answer    | דכולהו בחדא
-ruling    | אמר רב
+statement | אמר רב
 question  | מאי טעמא
 verse     | עולה הוא
 question  | אשם נמי
@@ -16,7 +16,7 @@ answer    | ההוא לאחר
 question  | האי נמי
 answer    | תרי הוא
 verse     | הוא כתיבי
-back      | כתיבי גבי
+answer    | כתיבי גבי
 question  | גבי אשם
 rejection | מה לחטאת
 answer    | פסח יוכיח

@@ -2,7 +2,7 @@ answer    | לא שליח
 proof     | ת"ש אם
 tannaic   | אם חבל
 verse     | לא תבא
-back      | בשליח ב"ד
+tannaic   | בשליח ב"ד
 answer    | תנאי היא
 tannaic   | שליח ב"ד
 verse     | בחוץ תעמוד
@@ -14,7 +14,6 @@ statement | עיקר סידור
 answer    | אלא אימא
 statement | אמר מר
 question  | למאן אילימא
-statement | אילימא לאשתו
 answer    | אלא אידי
 question  | תרתי למה
 answer    | חדא דאכיל

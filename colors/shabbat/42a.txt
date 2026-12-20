@@ -1,4 +1,4 @@
-ruling    | מותר למימרא
+statement | מותר למימרא
 question  | למימרא דשמואל
 answer    | בדבר שאין
 ruling    | אמר רבינא
@@ -10,7 +10,7 @@ answer    | ארישא קאי
 question  | לימא רבי
 answer    | הכי קאמר
 tannaic   | לא נחלקו
-ruling    | אמר רב
+statement | אמר רב
 story     | אמר ליה
-ruling    | מערה אדם
+statement | מערה אדם
 tannaic   | מתני' האילפס

@@ -15,7 +15,7 @@ answer    | רב ששת
 question  | אי הכי
 answer    | אחר גברא
 question  | והאמר רב
-answer    | בשהכהו הכאה
+answer    | הכא במאי
 question  | והאמר רבי
 answer    | פטור מממון
 question  | מכלל דבנו

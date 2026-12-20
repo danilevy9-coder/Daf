@@ -1,5 +1,5 @@
 tannaic   | אבל מהאי
-ruling    | א"ר אלעזר
+statement | א"ר אלעזר
 question  | מאי קמ"ל
 tannaic   | תנינא בכל
 answer    | א"ר אבין
@@ -13,7 +13,7 @@ answer    | רב חסדא
 question  | אמר ליה
 answer    | מאי שנא
 verse     | במועדו ואפי'
-back      | ואפי' בטומאה
+answer    | ואפי' בטומאה
 question  | ולרב חסדא
 answer    | מאי שנא
 verse     | במועדו אפי'

@@ -15,6 +15,5 @@ verse     | הריני כאילו
 answer    | הכי השתא
 story     | ההוא גברא
 question  | לימא רב
-answer    | ותיסברא והא
 tannaic   | תנן התם
 statement | ואמר רבא

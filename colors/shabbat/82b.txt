@@ -2,13 +2,14 @@ tannaic   | היה שלו
 verse     | שקץ תשקצנו
 tannaic   | רבי עקיבא
 verse     | תזרם כמו
-back      | מה נדה
+tannaic   | מה נדה
 statement | אמר רבה
 verse     | צא תאמר
 statement | ואמר רבה
 question  | ולר' עקיבא
 answer    | למשמשי' ולרבנן
 question  | ולרבנן למאי
+answer    | אין הכי
 inquiry   | ע"ז ישנה
 answer    | תיפשוט ליה
 statement | רב חמא

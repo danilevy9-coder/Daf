@@ -1,4 +1,4 @@
-ruling    | אמר רבא
+statement | אמר רבא
 question  | א"ל אביי
 answer    | חשכה לביתו
 story     | רבה ורב
@@ -8,7 +8,6 @@ tannaic   | אם אינו
 question  | הני אלפים
 answer    | דתניא שבו
 verse     | שבו איש
-verse     | אל יצא
 question  | מנא לן
 answer    | אמר רב
 verse     | ומדותם מחוץ
@@ -20,10 +19,10 @@ tannaic   | אלפים אמה
 question  | ורבי חנינא
 answer    | לעולם אית
 verse     | זה יהיה
-back      | לזה אתה
+answer    | לזה אתה
 question  | ורבנן תני
 answer    | תני רב
-ruling    | א"ר אחא
+statement | א"ר אחא
 story     | א"ר פפא
 tannaic   | דתניא רב
 statement | אמר רב

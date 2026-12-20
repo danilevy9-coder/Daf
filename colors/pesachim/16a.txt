@@ -16,7 +16,6 @@ verse     | וכל משקה
 answer    | מאי יטמא
 question  | הכשיר מרישא
 answer    | חד בתלושין
-question  | ואי תנא
 proof     | ת"ש אך
 verse     | אך מעין
 answer    | מאי יהיה

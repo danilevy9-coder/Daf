@@ -9,7 +9,6 @@ question  | משום דתלש
 answer    | אמר רב
 tannaic   | מתני' המוכר
 question  | גמ' הא
-statement | אילימא מדה
 answer    | אמר ר'
 question  | והא מדקתני
 answer    | רישא מדה

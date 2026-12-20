@@ -1,5 +1,5 @@
 tannaic   | תודה עלי
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | מאי טעמא
 answer    | מידע ידע
 question  | תנן תודה
@@ -21,7 +21,7 @@ answer    | דקא בעי
 proof     | תא שמע
 tannaic   | האומר הרי
 verse     | אילו הייתי
-back      | כופין אותו
+tannaic   | כופין אותו
 question  | בשלמא לחזקיה
 answer    | אמר לך
 question  | מאי שמור
@@ -30,5 +30,5 @@ tannaic   | (תודה) היא
 question  | יביא לא
 answer    | לא סגי
 tannaic   | ג] ולא
-ruling    | רב נחמן
+statement | רב נחמן
 story     | יתיב רבי

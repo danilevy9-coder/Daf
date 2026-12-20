@@ -1,6 +1,6 @@
 tannaic   | כל שחליפיו
 answer    | חליפין ביד
-ruling    | ואמר רב
+statement | ואמר רב
 question  | ר' מאיר
 answer    | פשיטא עד
 question  | ומי מצית

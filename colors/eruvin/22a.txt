@@ -3,12 +3,9 @@ story     | כי הא
 verse     | ומשלם לשונאיו
 statement | לא יאחר
 verse     | מאי דכתיב
-verse     | אשר אנכי
 statement | היום לעשותם ולא
 verse     | מאי דכתיב
-verse     | ארך אפים
-verse     | ארך אף
-back      | מבעי ליה
+statement | מבעי ליה
 answer    | אלא ארך
 inquiry   | ר' יהודה
 proof     | ת"ש כמה
@@ -18,13 +15,12 @@ answer    | ולא היא
 question  | אי הכי
 answer    | איכא בינייהו
 tannaic   | כלל אמר
-tannaic   | מתני' ר'
-ruling    | גמ' רבי
+statement | גמ' רבי
 question  | כאן וסבירא
 answer    | אלא כאן
 question  | ורמי דר'
 tannaic   | דתניא יתר
 question  | קשיא דר'
 answer    | דר' יהודה אדרבי יהודה לא
-ruling    | א"ר יצחק
+statement | א"ר יצחק
 question  | א"ל אביי

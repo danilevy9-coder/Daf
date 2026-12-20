@@ -13,5 +13,5 @@ question  | והא קא
 answer    | דתלי ליה
 question  | ואקטורי היכי
 answer    | דלמא כולה
-ruling    | ואמר מר
+statement | ואמר מר
 question  | ליקטר חובה

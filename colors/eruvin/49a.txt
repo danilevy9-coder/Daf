@@ -1,6 +1,6 @@
 story     | אף זו
 tannaic   | תניא כוותיה
-ruling    | ואזדא שמואל
+statement | ואזדא שמואל
 question  | כמאן כבית
 tannaic   | כבית שמאי
 answer    | אפילו תימא

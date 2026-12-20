@@ -8,7 +8,7 @@ question  | אימא תנהו
 answer    | דגמר חילול
 question  | אמר רבה
 answer    | צריכי דאי
-ruling    | בטבול יום
+statement | בטבול יום
 question  | מחדא לא
 answer    | לא לכתוב במחוסר
 question  | אלא לא

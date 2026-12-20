@@ -3,21 +3,19 @@ question  | מיתיבי המבשל
 tannaic   | המבשל במי
 answer    | האי תנא
 tannaic   | המבשל במי
-ruling    | אמר ריש
+statement | אמר ריש
 tannaic   | תנו רבנן
 verse     | בחלב אמו והא
 question  | והא למה
 answer    | הא אתיא
 question  | מאמו מה
 verse     | תלמוד לומר
-verse     | בחלב אמו
 tannaic   | תניא אידך
 verse     | בחלב אמו והא
 question  | והא למה
 answer    | אמר רב
 question  | מאמו מה
 verse     | תלמוד לומר
-verse     | בחלב אמו
 question  | אשכחן אחותו
 answer    | אתיא מביניא
 question  | מהי תיתי

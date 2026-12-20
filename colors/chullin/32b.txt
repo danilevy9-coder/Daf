@@ -4,8 +4,8 @@ question  | איתיביה רב
 answer    | אימא וכבר
 question  | וליחשוב נמי
 answer    | כי קתני
-ruling    | רבי שמעון
+statement | רבי שמעון
 question  | ומי אמר
 answer    | אלא אמר
-ruling    | גופא אמר
+statement | גופא אמר
 question  | מתקיף לה

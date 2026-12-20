@@ -1,7 +1,7 @@
-tannaic   | בשופעת דם
+answer    | בשופעת דם
 question  | וכמין צמרמורות
 answer    | אמר רבה
-ruling    | אמר רב
+statement | אמר רב
 question  | למה שלא מנו חכמים לאתויי
 answer    | אמר רב
 question  | מאי קא
@@ -9,20 +9,15 @@ answer    | אלא אמר
 story     | אמר רב
 answer    | הא קמ"ל
 tannaic   | מתני' היתה
-tannaic   | גמ' תנא
-question  | כיצד א"ר
-tannaic   | עברו שש
 question  | והתניא רבי
 answer    | לא קשיא
 tannaic   | תני חדא
-statement | רבי יהודה
 answer    | ולא קשיא
 ruling    | אמר רבא
-question  | והתניא והזרתם
-answer    | אמר רבא
+question  | ומי אמר
+answer    | אמר רבא עונה
 question  | מאי לאו
 rejection | לא אותה
 question  | ותרתי למה
-ruling    | צריכא דאי
-question  | ואי מההיא
+answer    | צריכא דאי
 tannaic   | מתני' היתה

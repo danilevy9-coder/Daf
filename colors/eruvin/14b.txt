@@ -1,5 +1,4 @@
 verse     | במים במי
-verse     | כל בשרו
 answer    | אמה על
 question  | כמה הוו
 answer    | חמש מאה
@@ -8,8 +7,7 @@ answer    | רביע לארבע
 tannaic   | תני רמי
 answer    | נהי דאיפכא
 verse     | לא סלקא
-verse     | אלפים בת
-back      | בת כמה
+answer    | בת כמה
 verse     | מעשר הבת
 answer    | דהוה להו
 question  | והא כתיב
@@ -17,7 +15,6 @@ verse     | מחזיק בתים
 answer    | ההוא לגודשא
 statement | אמר אביי
 tannaic   | מתני' לחיין
-tannaic   | גמ' לחיין
 question  | לימא תנן
 answer    | לא מאי
 question  | אי הכי
@@ -28,7 +25,7 @@ question  | פשיטא אלא
 answer    | אלא אימא
 question  | הא נמי
 answer    | מהו דתימא
-ruling    | אמר רבא
+statement | אמר רבא
 tannaic   | ר' יוסי
 ruling    | אמר רב
 question  | אמר ליה

@@ -19,10 +19,9 @@ tannaic   | ת"ר שעה
 question  | והאמר רב
 answer    | אלא איפוך
 tannaic   | מכאן ואילך
-ruling    | אמר אביי
-statement | אמר רב
+statement | אמר אביי
 question  | פשיטא היינו
 answer    | הא קא
-ruling    | אמר רב
+statement | אמר רב
 question  | פשיטא אלא
 answer    | אלא אחד

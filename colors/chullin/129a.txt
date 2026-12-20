@@ -3,7 +3,7 @@ question  | אמר רבא
 answer    | דלמא בשהוכשר
 story     | אמר ליה
 answer    | כששימש מעשה
-ruling    | אמר אביי
+statement | אמר אביי
 answer    | טומאתה לאו
 ruling    | אמר אביי
 answer    | כששימש מעשה
@@ -11,14 +11,13 @@ ruling    | אמר אביי
 answer    | כששימש מעשה
 story     | א"ל רב
 answer    | כששימש מעשה
-ruling    | אמר רב
+statement | אמר רב
 answer    | טומאתו לאו
 tannaic   | ר"ש מטהר
 question  | מה נפשך
 answer    | ר"ש ארישא
 tannaic   | האבר והבשר
-ruling    | אמר רבי
+statement | אמר רבי
 question  | מ"ט דר"ש
 verse     | אמר קרא
-verse     | מכל האוכל
 answer    | אוכל שאתה

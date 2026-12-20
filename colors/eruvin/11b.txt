@@ -9,7 +9,6 @@ question  | במאי עסקינן
 answer    | אלא לאו
 proof     | שמע מינה
 statement | גופא אמר
-ruling    | ואמר רב
 question  | מאי היכר
 answer    | אמר רב
 story     | אשכחינהו רב

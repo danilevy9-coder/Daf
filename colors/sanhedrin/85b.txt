@@ -1,12 +1,10 @@
 answer    | מידי דהוה
 question  | מאי הוה
-statement | אמר רבה
+answer    | אמר רבה
 verse     | לא תחמול
 tannaic   | מתני' המכה
-tannaic   | גמ' ת"ר
 verse     | ת"ל אביו
-verse     | אביו ואמו
-back      | לאחר מיתה
+tannaic   | לאחר מיתה
 question  | הניחא לר'
 verse     | אביו ואמו
 question  | אלא לר'
@@ -14,8 +12,7 @@ tannaic   | דתניא איש
 verse     | איש איש לרבות
 tannaic   | לרבות בת
 verse     | ת"ל אביו
-verse     | אביו ואמו
-back      | אביו קלל
+tannaic   | אביו קלל
 question  | מנא ליה
 answer    | נפקא ליה
 question  | ואידך ההוא
@@ -45,10 +42,8 @@ question  | מאי תיקו
 statement | תיקו ת"ר
 tannaic   | ת"ר כי
 verse     | כי ימצא
-verse     | ת"ל וגונב
-tannaic   | אין לי
+tannaic   | אין לי אלא איש שגנב בין
 verse     | ת"ל ומת
-verse     | ומת הגנב
-back      | מכל מקום
+tannaic   | מכל מקום
 verse     | כי ימצא
 tannaic   | גנבו ולא

@@ -1,5 +1,5 @@
 answer    | אלא לאכילת
-ruling    | א"ר יהודה
+statement | א"ר יהודה
 story     | א"ל רבא
 question  | ביום המעונן
 answer    | במתא חזי

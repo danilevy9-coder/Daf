@@ -5,7 +5,7 @@ statement | גופא בעי
 inquiry   | בעי רבי
 question  | מאי קא
 answer    | אי בתר
-ruling    | המקדיש מוסיף
+statement | המקדיש מוסיף
 answer    | לעולם פשיטא
 proof     | ת"ש חומר
 tannaic   | חומר בזבח

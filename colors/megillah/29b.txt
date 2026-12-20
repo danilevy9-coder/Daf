@@ -2,7 +2,7 @@ tannaic   | ועל הכלאים
 question  | בשלמא על
 answer    | אמר ר'
 verse     | זאת עולת
-back      | אמרה תורה
+answer    | אמרה תורה
 question  | כמאן דלא
 answer    | דאי רבן
 question  | מאי פרשת
@@ -28,7 +28,7 @@ answer    | בשלמא למ"ד
 question  | אלא למ"ד
 answer    | אין לבני
 tannaic   | תניא כוותיה
-ruling    | א"ר יצחק
+statement | א"ר יצחק
 answer    | וצריכא דאי
 question  | ולימא הא
 answer    | חדא מכלל

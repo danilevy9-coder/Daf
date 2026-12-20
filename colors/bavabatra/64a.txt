@@ -6,6 +6,6 @@ question  | ואי ס"ד
 answer    | אהני ליה
 tannaic   | מתני' לא
 story     | גמ' יתיב
-tannaic   | ת"ש דתניא
+proof     | ת"ש דתניא
 story     | יתיב רב
-tannaic   | ת"ש דתניא
+proof     | ת"ש דתניא

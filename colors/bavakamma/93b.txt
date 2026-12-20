@@ -3,7 +3,6 @@ statement | גמ' אמרי
 question  | ורמינהי גזל
 answer    | אמר אביי
 question  | וליבון מי
-tannaic   | ורמינהי לא
 answer    | אמר אביי
 tannaic   | דתניא גזזו
 answer    | רבא אמר

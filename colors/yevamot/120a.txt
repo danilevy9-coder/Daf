@@ -7,12 +7,10 @@ rejection | אימא הואיל
 question  | וליחוש דלמא
 answer    | אי דאינסיב
 tannaic   | מתני' אין
-tannaic   | גמ' תנו
 statement | אמר אביי
 verse     | הכרת פניהם
 story     | אבא בר
 question  | אע"פ שיש
-tannaic   | ורמינהי מצאו
 answer    | אמר אביי
 tannaic   | דתניא אין
 question  | מאי לאו

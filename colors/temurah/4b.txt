@@ -9,13 +9,12 @@ question  | והרי אונס
 answer    | כהנים טעמא
 tannaic   | לא י]
 answer    | מכלל דרבי
-question  | ורבי יעקב
+question  | יג] ורבי
 answer    | מיבעי ליה
 tannaic   | חל ששה
-ruling    | ואמר חזקיה
+statement | ואמר חזקיה
 question  | מ"ט אמר
 verse     | אמר קרא
-verse     | והנותר ממנו
 answer    | בא הכתוב
-ruling    | אמר אביי
+statement | אמר אביי
 answer    | לא מהני מידי

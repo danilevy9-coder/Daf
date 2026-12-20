@@ -1,12 +1,12 @@
 statement | בני קטורה
 verse     | בני קטורה
-ruling    | אמר ב]
+statement | אמר ב]
 question  | אמר רב יוסף
 tannaic   | תנן התם
 question  | מנא ה"מ
 answer    | אמר רב
 verse     | ושחט אותו
-back      | שיהא ירך
+answer    | שיהא ירך
 question  | אימא ירך
 answer    | אמר רבא
 story     | רמי גברא
@@ -26,8 +26,7 @@ story     | שאל רבי
 verse     | ועשית עולותיך
 story     | מה דם
 answer    | התם משום
-ruling    | אמר רב
+statement | אמר רב
 verse     | סביב יג]
 answer    | יג] ורבי
-question  | ואי כתב
 tannaic   | תנן התם

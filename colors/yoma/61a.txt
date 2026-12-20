@@ -1,5 +1,5 @@
 answer    | בקטורת לא
-ruling    | אמר עולא
+statement | אמר עולא
 tannaic   | תנן הקדים
 answer    | תרגמא עולא
 tannaic   | וכן בהיכל
@@ -15,4 +15,4 @@ verse     | והנותר מן
 question  | אלא מעתה
 answer    | שאני התם
 verse     | ומיתר והנותר
-ruling    | אמר רבי
+statement | אמר רבי

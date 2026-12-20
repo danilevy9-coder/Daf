@@ -3,13 +3,13 @@ question  | כי נגע
 answer    | דילמא מקמי
 question  | ד] ואמאי
 answer    | התם בבת
-ruling    | אמר רבא
+statement | אמר רבא
 answer    | כולהו בני
-ruling    | וכן לענין
+statement | וכן לענין
 question  | מ"ט כולהו
 answer    | כולהו נמי
 question  | מתקיף לה
 answer    | ה] הא
 question  | מתקיף לה
 answer    | הא איכא
-ruling    | רב אשי
+statement | רב אשי

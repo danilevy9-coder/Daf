@@ -1,6 +1,6 @@
 answer    | ותו לא
 tannaic   | גדלו בדפוס
-ruling    | אמר רבא
+statement | אמר רבא
 question  | פשיטא כמין
 answer    | לא צריכא
 inquiry   | איתמר אתרוג
@@ -11,7 +11,6 @@ answer    | אמר לך
 tannaic   | דתניא בשבת
 story     | מעשה ברבי
 tannaic   | מתני' אין
-ruling    | גמ' אמר
-statement | ואמר רבא
+statement | גמ' אמר
 proof     | מנא אמינא
 tannaic   | בסוכות תשבו

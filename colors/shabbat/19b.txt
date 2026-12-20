@@ -7,8 +7,7 @@ tannaic   | ר' אלעזר
 question  | ור' אלעזר
 answer    | אמר לך
 story     | הורה רבי
-ruling    | א"ר נחמן
-statement | וקמיפלגי בפלוגת'
+statement | א"ר נחמן
 story     | ההוא תלמידא
 question  | והא כר'
 answer    | באתריה דרב

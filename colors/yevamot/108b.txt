@@ -6,7 +6,6 @@ answer    | אמר רב
 question  | אמר רבא
 answer    | הא כבר
 question  | אלא אי
-tannaic   | ורמינהי הממאנת
 answer    | אמר רבי
 question  | מאן תנא
 answer    | אמר רב
@@ -14,6 +13,7 @@ verse     | מימינו בכסף
 story     | בשעת הסכנה
 statement | אמר רב
 question  | פשיטא הוא
+answer    | מהו דתימא
 statement | ואיכא דאמרי
 question  | והא אינה
 answer    | גזירה אחיו

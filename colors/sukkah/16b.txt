@@ -7,7 +7,7 @@ tannaic   | מעשה שנעשה
 answer    | לא על
 question  | פירסו סלקא
 answer    | אלא מצאו
-ruling    | אמר רב
+statement | אמר רב
 question  | היכי עביד
 answer    | תלי ליה
 question  | פשיטא מהו
@@ -15,6 +15,6 @@ answer    | מהו דתימא
 question  | מיתיבי מחצלת
 tannaic   | מחצלת שבעה
 answer    | כי תניא
-ruling    | אמר רבי
+statement | אמר רבי
 question  | מאי קמ"ל
 answer    | הא קמ"ל

@@ -8,7 +8,7 @@ question  | ממאי עד
 answer    | עד כאן
 tannaic   | דתניא זה
 verse     | ואנוהו הוי
-back      | הוי דומה
+tannaic   | הוי דומה
 answer    | אלא אמר
 tannaic   | רבי יוסי אומר
 rejection | ממאי דילמא
@@ -16,13 +16,13 @@ answer    | אלא אמרי
 tannaic   | דתנן ארבעה
 verse     | לפני (ה')
 tannaic   | ר' יוסי
-ruling    | א"ר כהנא
+statement | א"ר כהנא
 question  | מתקיף לה
 answer    | אלא אמר
 question  | מתקיף לה
 verse     | וערל זכר
 answer    | אלא אמר
-ruling    | מוצצין וכו'
+statement | מוצצין וכו'
 question  | פשיטא מדקא
 answer    | מהו דתימא
 tannaic   | ונותנין עליה

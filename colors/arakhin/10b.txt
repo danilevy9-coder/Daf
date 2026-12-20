@@ -5,7 +5,7 @@ answer    | לא איקרי
 question  | ראש חודש
 answer    | לא איקדיש
 verse     | השיר יהיה
-back      | לילה המקודש
+answer    | לילה המקודש
 question  | ראש השנה
 answer    | משום דר'
 story     | דאמר רבי
@@ -23,11 +23,10 @@ question  | היינו חליל
 answer    | דחלי קליה
 tannaic   | ת"ר אבוב
 verse     | וכלי נחשת
-ruling    | רב ושמואל
+statement | רב ושמואל
 tannaic   | תני רב
 verse     | שניים היו
-verse     | שנים אל
-back      | אל תיקרי
+tannaic   | אל תיקרי
 verse     | אל יתהלל
 story     | וכן היה
 question  | מאי הרדולים

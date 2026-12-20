@@ -3,7 +3,7 @@ answer    | רב אשי
 verse     | ולא ימותו
 proof     | תניא נמי
 tannaic   | ולא ימותו
-ruling    | אמר אביי
+statement | אמר אביי
 question  | מאי זר
 answer    | אלא לאו
 question  | מיתיבי משורר
@@ -19,16 +19,14 @@ question  | האי שירה
 answer    | אלא לאו
 question  | אמר ליה
 verse     | והכתיב ביום
-verse     | ביום ששה
-back      | ויאמר חזקיהו
+question  | ויאמר חזקיהו
 answer    | אלא אמר
 question  | כבש הבא
 answer    | אלא אמר
 proof     | ת"ש רבי
 tannaic   | רבי יוסי
 verse     | וישב עליהם
-verse     | יצמיתם ה'
-back      | עד שבאו
+tannaic   | עד שבאו
 question  | האי שירה
 answer    | בי"ז בתמוז
 rejection | ותסברא מ"ש

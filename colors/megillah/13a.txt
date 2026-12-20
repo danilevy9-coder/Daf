@@ -5,7 +5,7 @@ statement | רבי שמעון
 verse     | ותרד בת
 statement | ואמר רבי
 question  | ילדה והא
-statement | אמר הקב"ה
+answer    | אמר הקב"ה
 question  | ויהי אומן
 tannaic   | תניא ר"מ
 verse     | והוא עומד
@@ -14,7 +14,7 @@ verse     | אין אסתר
 question  | ר' נחמיה
 statement | ר' יהושע
 question  | כי אין
-statement | אמר רב
+answer    | אמר רב
 verse     | ולרש אין
 question  | משום דבחיקו
 answer    | אלא (לבית)

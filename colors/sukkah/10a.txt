@@ -15,7 +15,7 @@ story     | כי אתא
 question  | מכלל דתנא
 answer    | איכא בינייהו
 tannaic   | מתני' פירס
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | אבל לנאותה
 answer    | פשיטא מפני
 proof     | לימא מסייע

@@ -2,7 +2,7 @@ tannaic   | תנו רבנן
 question  | מאי קראה
 verse     | והקרבתם לפני
 tannaic   | תנן התם
-ruling    | אמר שמואל
+statement | אמר שמואל
 answer    | קא ס"ד
 question  | השתא למלוח
 tannaic   | דתניא נמצאת
@@ -11,10 +11,9 @@ answer    | אע"ג דאמר
 question  | אמר ליה
 tannaic   | דתניא יכול
 verse     | ת"ל ברית
-verse     | ברית מלח
-back      | ולהלן הוא
+tannaic   | ולהלן הוא
 verse     | מאת בני
-back      | מה להלן
+tannaic   | מה להלן
 answer    | אמר ליה
 tannaic   | דתנן אמר
 question  | וכל מנחת

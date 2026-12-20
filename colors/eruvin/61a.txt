@@ -4,8 +4,6 @@ question  | ולא והתנן
 tannaic   | והתנן ולמודד
 answer    | סוף העיר
 statement | אמר רב
-ruling    | אמר רב
-statement | אמר ליה
 question  | מאי שנא
 answer    | א"ל התם
 statement | אמר רב

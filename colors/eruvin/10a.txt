@@ -12,7 +12,7 @@ ruling    | והלכתא נראה
 question  | תיובתא והלכתא
 answer    | אין משום
 tannaic   | והרחב מעשר
-ruling    | אמר אביי
+statement | אמר אביי
 question  | ועד כמה
 answer    | סבר רב
 question  | ומה פסי

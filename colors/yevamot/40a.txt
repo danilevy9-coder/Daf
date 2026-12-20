@@ -1,11 +1,11 @@
 question  | שבתחלה היתה
 verse     | מצות תאכל
-back      | מצוה בשלמא
+question  | מצוה בשלמא
 verse     | ואכלו אותם
-back      | מלמד שהכהנים
+question  | מלמד שהכהנים
 answer    | אלא רצה
 verse     | מצות תאכל
-back      | מצוה אלא
+answer    | מצוה אלא
 question  | אלא לרב
 answer    | אלא רצה
 question  | והכתיב לא
@@ -14,6 +14,7 @@ question  | ואמר ריש
 answer    | אלא רצה
 question  | האי חלוט
 answer    | לא לעולם
+question  | אלא חלוט
 tannaic   | מתני' החולץ
 question  | גמ' פשיטא
 answer    | סד"א חליצה
@@ -28,7 +29,7 @@ answer    | כבכור מה
 question  | אי מה
 answer    | מידי יקום
 verse     | יקום על שם אחיו
-back      | כתיב ולא
+answer    | כתיב ולא
 verse     | על שם
 question  | אימא היכא
 answer    | מידי יבום

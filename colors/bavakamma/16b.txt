@@ -1,4 +1,4 @@
-statement | רבי אלעזר
+tannaic   | רבי אלעזר
 question  | והא אנן
 answer    | תני נחש
 statement | אמר שמואל
@@ -18,7 +18,7 @@ question  | גמ' מאי
 answer    | אמר רבי
 statement | וכן הוא
 verse     | וישכב חזקיהו
-back      | אצל מעולים
+statement | אצל מעולים
 question  | בשלמא למ"ד
 verse     | כי שוחה
 question  | אלא למ"ד

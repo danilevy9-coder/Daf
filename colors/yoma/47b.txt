@@ -17,10 +17,8 @@ question  | מאי קא
 answer    | אי גמר
 inquiry   | רב פפא
 statement | תיקו אמר
-ruling    | אמר רב
 inquiry   | בעי רב
 statement | תיקו אמר
-ruling    | אמר רב
 inquiry   | בעי רב
 statement | תיקו בעי
 inquiry   | בעי

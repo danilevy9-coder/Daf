@@ -1,12 +1,10 @@
 statement | נר של
 verse     | מאי דכתיב
-verse     | והבור רק
 statement | ממשמע שנא'
 verse     | והבור רק
-back      | איני יודע
+statement | איני יודע
 verse     | אין בו
 statement | מים אין
-ruling    | אמר רבה
 question  | והיכא מנח
 answer    | רב אחא
 ruling    | והילכתא משמאל
@@ -19,9 +17,7 @@ statement | אמר רב
 tannaic   | דתניא סככה
 answer    | אלא אמר
 statement | איתמר רב
-ruling    | רב אמר
-statement | אמר אביי
-proof     | מדליקין מנר
+proof     | מדליקין מנר לנר ומתירין
 tannaic   | דתניא רבי
 story     | יתיב ההוא
 question  | מאי בינייהו

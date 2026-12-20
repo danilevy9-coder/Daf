@@ -5,7 +5,7 @@ answer    | איכא דאמרי
 question  | טעמא דאיכוון
 tannaic   | רבי אומר
 answer    | שאני הכא
-ruling    | אמר רב
+statement | אמר רב
 question  | מיתיבי רבי
 tannaic   | רבי אומר
 answer    | נמצא ביד
@@ -20,5 +20,5 @@ proof     | תא שמע
 tannaic   | נמצא בגבולין
 question  | וכי תימא
 answer    | מידי הוא
-ruling    | רב אמר
+statement | רב אמר
 question  | והא דרב

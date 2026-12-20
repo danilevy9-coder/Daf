@@ -2,6 +2,7 @@ statement | אי פלגא
 answer    | אמר ליה
 proof     | הכי נמי
 statement | אמר רב
+answer    | אלא אמר
 question  | וסבר רב
 answer    | לא דקאמר
 story     | ר' אלעזר

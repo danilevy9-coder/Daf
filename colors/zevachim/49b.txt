@@ -19,10 +19,9 @@ proof     | תא שמע
 tannaic   | מנין לפריחה
 question  | והתם מנא
 verse     | דכתיב מראשו
-verse     | מראשו ועד
-back      | ואיתקש ראשו
-ruling    | אמר ר'
+question  | ואיתקש ראשו
+statement | אמר ר'
 answer    | טו] דאם
 question  | לאו למימרא
 answer    | ודלמא משום
-ruling    | דבר הלמד
+statement | דבר הלמד

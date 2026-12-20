@@ -4,7 +4,6 @@ story     | ר' יוחנן
 verse     | דבר ולא
 story     | ולא חצי
 question  | ורבנן האי
-statement | אילימא למעוטי
 answer    | אלא למעוטי
 statement | אמר רב
 question  | מתקיף לה

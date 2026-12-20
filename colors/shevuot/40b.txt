@@ -21,7 +21,7 @@ statement | והא קמשמע
 question  | מאי קמ"ל
 tannaic   | תנינא זוקקין
 answer    | הא עיקר
-proof     | איתיביה ר'
+question  | איתיביה ר'
 tannaic   | טענו בשור
 story     | א"ל הא
 statement | אמר רב

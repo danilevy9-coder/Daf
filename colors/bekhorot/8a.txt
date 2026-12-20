@@ -13,7 +13,7 @@ tannaic   | כל שתשמישו
 question  | ומ"ש הני
 answer    | כי אתא
 tannaic   | תנא גמל
-question  | מנא הני
+question  | טו] מנא
 answer    | אמר רב
 verse     | ארור אתה
 question  | אם מבהמה

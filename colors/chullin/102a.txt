@@ -8,11 +8,10 @@ verse     | רק חזק
 tannaic   | כל שאתה
 verse     | לא תאכל
 tannaic   | אלא בשר
-ruling    | אמר רבה
+statement | אמר רבה
 question  | מאי טעמא
 verse     | אמר קרא
-verse     | וזבחת מבקרך
-ruling    | אמר רב
+statement | אמר רב
 proof     | תניא נמי
 tannaic   | אבר מן
 answer    | אמר רב
@@ -23,5 +22,5 @@ answer    | רישא בישראל
 question  | אמר א]
 answer    | אכילה כתיבה
 question  | מתיב רב
-answer    | כדאמר רב
+answer    | ב] כדאמר
 proof     | תא שמע

@@ -4,11 +4,11 @@ question  | אי רבי
 tannaic   | דתניא רבי
 answer    | אלא אמר
 tannaic   | נתן עליו
-ruling    | לא שנו
+statement | לא שנו
 tannaic   | וכן שתי
-ruling    | אמר רבא
+statement | אמר רבא
 tannaic   | מתני' מתבן
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | ולאוקמי שרי
 answer    | דקאים לה
 question  | ולא יתן

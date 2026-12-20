@@ -5,7 +5,7 @@ question  | איתיביה רבינא
 tannaic   | ר' אליעזר
 rejection | הכי השתא
 answer    | התם אדם
-ruling    | אמר רב
+statement | אמר רב
 question  | מאי טעמא
 answer    | אלא דילמא
 statement | דאמר רבה
@@ -13,7 +13,7 @@ proof     | ש"מ מדר"ל
 question  | מתקיף לה
 answer    | אמר אביי
 tannaic   | היה מונח על גבי יתידות
-ruling    | א"ר יוחנן
+statement | א"ר יוחנן
 question  | מאי טעמא
 answer    | אמר להו
 statement | רבא מתני

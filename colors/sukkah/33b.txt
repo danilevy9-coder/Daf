@@ -1,6 +1,6 @@
 question  | שנים ושלשה
 answer    | אלא אי
-ruling    | אמר רב
+statement | אמר רב
 tannaic   | אם מיעטן
 question  | דמעטינהו אימת
 answer    | לעולם בתר
@@ -17,6 +17,5 @@ tannaic   | ת"ר הותר
 question  | ואמאי ליענביה
 answer    | ליענביה מיענב
 tannaic   | מתני' ערבה
-tannaic   | גמ' ת"ר
 verse     | ערבי נחל מכל
-back      | מכל מקום
+tannaic   | מכל מקום

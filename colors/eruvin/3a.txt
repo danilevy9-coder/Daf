@@ -13,8 +13,6 @@ verse     | למען ידעו
 answer    | עד עשרים
 question  | אלמא גבי
 answer    | צריכא דאי
-question  | ואי אשמעינן
-answer    | צריכא מאי
 question  | מאי אמלתרא
 answer    | רב חמא
 statement | כי אתא
@@ -22,16 +20,15 @@ answer    | מאן דאמר
 question  | והא סוכה
 answer    | אלא כיון
 inquiry   | מקצת קורה
-ruling    | אמר רבה
+statement | אמר רבה
 question  | מאי שנא
 answer    | אי קלשת
 question  | הכא נמי
 answer    | אלא על
 statement | רב אדא
-ruling    | אמר רבה
 question  | מאי שנא
 answer    | אי קלשת
 question  | הכא נמי
 answer    | אלא על
 question  | מאי הוי
-ruling    | רבה בר
+statement | רבה בר

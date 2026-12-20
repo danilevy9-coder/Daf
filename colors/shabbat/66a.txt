@@ -1,7 +1,6 @@
 tannaic   | ורבי יוסי
 story     | גמ' אמר
-ruling    | איתמר אמר
-statement | אמר רב יוסף
+statement | איתמר אמר
 question  | מתקיף לה
 tannaic   | אין הקיטע
 statement | אמר רב
@@ -20,8 +19,7 @@ tannaic   | סנדל של
 question  | הא לאו
 answer    | אמר רב
 tannaic   | ואם יש
-ruling    | אמר אביי
-statement | אמר רבא
+statement | אמר אביי
 proof     | מנא אמינא
 answer    | התם סמיך
 statement | אמר אביי

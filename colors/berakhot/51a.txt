@@ -27,8 +27,7 @@ statement | א"ר זירא
 tannaic   | תנא הדחה
 statement | א"ר יוחנן
 verse     | ומלא ברכת
-statement | ר' יוסי
-tannaic   | עיטור רב
+tannaic   | ר' יוסי
 story     | רב יהודה
 statement | אמר ר'
 tannaic   | עיטוף רב

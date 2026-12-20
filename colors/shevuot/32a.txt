@@ -8,15 +8,12 @@ tannaic   | אמר לו
 statement | הא וכחש
 answer    | אלא אמר
 question  | האי מאי
-statement | אי אמרת
-question  | אלא אי
 answer    | דלמא אורחא
 proof     | תניא כוותיה
 tannaic   | השביע עליהן
 question  | מנלן דאכפירה
 answer    | אמר אביי
 verse     | אם לא
-verse     | לא אמרתי
 question  | א"ל רב
 statement | אי הכי
 answer    | לא ס"ד
@@ -40,5 +37,4 @@ answer    | אלא דכ"ע
 statement | גופא אמר
 answer    | דרחמנא הימניה
 verse     | ועד אין
-verse     | כל שיש
 statement | והכל מודים

@@ -1,6 +1,4 @@
 tannaic   | העומדים בשורה
-statement | רבי יהודה
-ruling    | המוצא כלאים
 question  | מ"ט אין
 verse     | אין חכמה
 question  | מתיבי קברו
@@ -29,4 +27,4 @@ answer    | איסורא מממונא
 proof     | ת"ש ולאחותו
 tannaic   | ולאחותו מה
 verse     | ולאחותו לאחותו
-back      | לאחותו הוא
+tannaic   | לאחותו הוא

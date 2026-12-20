@@ -7,9 +7,7 @@ tannaic   | תני רבי
 statement | ואיכא דאמרי
 question  | א"ל אביי
 tannaic   | תני ר'
-tannaic   | מתני' אין
-ruling    | גמ' אמר
-statement | אמר רבה
+statement | גמ' אמר
 question  | מ"ט דרב
 answer    | קסבר תרנגולת
 question  | איתיבי' אביי

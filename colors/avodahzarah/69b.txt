@@ -3,7 +3,7 @@ question  | אי הכי
 answer    | כיון דאמר
 tannaic   | המניח עובד
 statement | דלמא אתי
-proof     | מיתיבי ארשב"ג
+question  | מיתיבי ארשב"ג
 statement | והלא סתומו
 answer    | רבן שמעון
 statement | אי בשל

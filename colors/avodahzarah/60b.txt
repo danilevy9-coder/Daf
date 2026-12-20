@@ -13,5 +13,5 @@ statement | אמר רב
 ruling    | הלכה כר"ש ואין
 tannaic   | נטל חבית
 statement | אמר רב
-proof     | איתיביה רב
+question  | איתיביה רב
 statement | בחמתו אין

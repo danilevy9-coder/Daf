@@ -1,4 +1,4 @@
-ruling    | בלאו דלא
+statement | בלאו דלא
 answer    | ואיכא דאמרי
 question  | מאי דעתיך
 answer    | והא תרגומה
@@ -6,9 +6,6 @@ none      | הדרן עלך
 tannaic   | התכלת אינה
 question  | גמ' לימא
 verse     | דכתיב הכנף
-verse     | הכנף מין
-verse     | מין כנף
-verse     | פתיל תכלת
 answer    | ואמר רחמנא
 question  | ורבנן וראיתם
 answer    | אמר רב

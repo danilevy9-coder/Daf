@@ -7,7 +7,7 @@ verse     | בודק כדשמואל
 answer    | כדשמואל דאמר
 question  | והאיכא שבתות
 answer    | כדשמואל דאמר
-statement | בן סירא
+tannaic   | בן סירא
 verse     | אף לילות
 tannaic   | מתני' הכל
 question  | גמ' הכל

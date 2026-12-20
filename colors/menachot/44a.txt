@@ -2,10 +2,10 @@ statement | זיל טפי
 tannaic   | ת"ר חלזון
 verse     | אני ה'
 tannaic   | שתי פעמים
-ruling    | אמר רב
+statement | אמר רב
 proof     | תניא נמי
 tannaic   | הדר בפונדקי
-ruling    | לא שנו
+statement | לא שנו
 story     | אמרו לו
 question  | ומעיקרא מאי
 answer    | גזירה שמא

@@ -6,7 +6,7 @@ answer    | אלא טעמיה
 question  | ב] ורבנן
 answer    | לדבריהם קאמר
 tannaic   | מתני' אברין
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | מתיב ו]
 answer    | אמר לו
 tannaic   | מתני' דם

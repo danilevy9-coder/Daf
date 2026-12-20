@@ -8,14 +8,14 @@ tannaic   | דתניא א"ר
 answer    | אלמא כיון
 none      | הדרן עלך
 tannaic   | כיצד משתתפין
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | מאי קמ"ל
 tannaic   | תנינא לכל
 answer    | מהו דתימא
 tannaic   | וכל שקיבל
 proof     | שמעת מינה
 answer    | אמר רב
-ruling    | אמר רב
+statement | אמר רב
 question  | מיתיבי קטן
 tannaic   | קטן שצריך
 question  | והוינן בה

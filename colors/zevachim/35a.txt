@@ -5,7 +5,7 @@ question  | והלא דם
 answer    | רבי יהודה
 tannaic   | דתניא דם
 question  | והאמר ר'
-ruling    | ב] מודה
+statement | ב] מודה
 verse     | כי הדם
 answer    | דם שהנפש
 tannaic   | אמר להם
@@ -21,7 +21,7 @@ answer    | אלא בהולכת
 question  | ולעבודה היכי
 answer    | אזלי אאיצטבי
 tannaic   | מתני' השוחט
-ruling    | גמ' אמר
+statement | גמ' אמר
 proof     | לימא מסייע
 tannaic   | ושוים שאם
 question  | מאי לאו

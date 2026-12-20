@@ -1,5 +1,5 @@
 tannaic   | רבי יהודה
-ruling    | גמ' א"ר
+statement | גמ' א"ר
 answer    | א"א שלא
 proof     | שמע מינה
 question  | מתיב רבא

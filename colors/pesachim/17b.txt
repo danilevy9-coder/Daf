@@ -4,8 +4,7 @@ question  | א"ל רב
 tannaic   | ר' יוסי
 question  | ואי הלכתא
 answer    | קשיא אמר
-ruling    | אמר רב
-statement | אמר מר
+statement | אמר רב
 question  | לכל טמא
 tannaic   | והתנן כל
 question  | ואי סלקא

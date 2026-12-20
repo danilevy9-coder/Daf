@@ -1,11 +1,9 @@
 tannaic   | ולא האשה
 question  | גמ' מ"ט
 verse     | אמר קרא
-verse     | ולו משפט
 answer    | משפט הבכורה לאיש
 tannaic   | ואינו נוטל
 verse     | דכתיב בכל
-verse     | בכל אשר
 tannaic   | ולא בראוי
 verse     | בכל אשר
 question  | ולא האשה
@@ -16,7 +14,7 @@ answer    | תנאי כתובה
 tannaic   | ולא (את)
 question  | מ"ט בכור
 answer    | בכור קרייה
-ruling    | אמר אביי
+statement | אמר אביי
 question  | מ"ט יקום
 verse     | יקום על
 answer    | רבא אמר

@@ -6,6 +6,7 @@ answer    | משום פסידא
 question  | מאי בינייהו
 answer    | איכא בינייהו
 statement | ואמר ר'
+ruling    | הלכתא כותיה
 answer    | אביי אמר פסול דהוה
 question  | מיתיבי אל
 tannaic   | אל תשת
@@ -20,7 +21,7 @@ question  | נימא אביי
 answer    | אביי כר"מ דאמר
 rejection | לא אליבא
 answer    | אביי כר"מ
-statement | והלכתא כוותיה
+ruling    | והלכתא כוותיה
 question  | והא איתותב
 answer    | ההיא רבי
 question  | ותיהוי נמי

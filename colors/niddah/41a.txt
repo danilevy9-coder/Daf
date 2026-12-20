@@ -1,4 +1,4 @@
-statement | אחר שריבה
+tannaic   | אחר שריבה
 question  | קתני מיהת
 answer    | אמר רב
 rejection | לא יוצא

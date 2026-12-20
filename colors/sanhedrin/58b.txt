@@ -9,7 +9,7 @@ answer    | אלא התם
 proof     | ת"ש מפני
 tannaic   | כדי שישא
 verse     | כי אמרתי
-back      | הא לאו
+tannaic   | הא לאו
 rejection | כיון דאשתרי
 statement | אמר רב
 rejection | ולא היא
@@ -25,7 +25,6 @@ question  | מי איכא
 answer    | אלא אמר
 question  | מאי טעמא
 verse     | באשתו ולא
-verse     | ודבק ולא
 statement | א"ר חנינא
 verse     | ויפן כה
 statement | וא"ר חנינא
@@ -33,16 +32,14 @@ verse     | מוקש אדם
 none      | מגביה עבדו
 statement | אמר ריש
 verse     | ויאמר לרשע
-verse     | למה הכית
-verse     | למה תכה
-back      | אף על
+statement | אף על
 verse     | ואם לא
-back      | וכתיב ותהי
+statement | וכתיב ותהי
 verse     | ותהי חטאת
 statement | רב הונא
 verse     | וזרוע רמה
 story     | רב הונא
-statement | ר"א אומר
+tannaic   | ר"א אומר
 verse     | ואיש זרוע
 statement | וא"ר אלעזר
 verse     | ואיש זרוע

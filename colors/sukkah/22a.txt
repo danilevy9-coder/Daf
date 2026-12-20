@@ -1,8 +1,7 @@
 tannaic   | מתני' סוכה
 question  | גמ' מאי
 answer    | אמר רב
-ruling    | אמר אביי
-statement | אמר רבא מנא
+statement | אמר אביי
 question  | מנא אמינא
 tannaic   | דתנן קורות
 story     | יתיב רב

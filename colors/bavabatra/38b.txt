@@ -9,7 +9,6 @@ proof     | והא אמרה
 answer    | אלא הא
 statement | דאמר רב
 ruling    | אמר רבא
-question  | לא קשיא
-answer    | כאן בורח
+answer    | לא קשיא
 question  | היכי דמי
-statement | אמר רב
+answer    | אמר רב

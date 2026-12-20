@@ -1,5 +1,5 @@
 tannaic   | פטור מדיני
-statement | אלא אמר
+answer    | אלא אמר
 question  | וממאי מדקתני
 answer    | מדקתני תרתי
 statement | ומדמתניתין בתרתי

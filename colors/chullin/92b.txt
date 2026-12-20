@@ -5,10 +5,10 @@ answer    | אית ליה
 inquiry   | בעי רבי
 statement | תיקו ונוהג
 tannaic   | ונוהג בשליל
-ruling    | אמר שמואל
+statement | אמר שמואל
 question  | חלבו דמאי
 tannaic   | רבי יהודה
-ruling    | ואמר ר'
+statement | ואמר ר'
 question  | ואלא חלבו
 answer    | הא מיפלג
 tannaic   | רבי יהודה
@@ -18,8 +18,8 @@ answer    | לא ס"ד
 tannaic   | גיד הנשה
 question  | מאן שמעת
 answer    | ר"מ וקאמר
-ruling    | אמר רב
+statement | אמר רב
 answer    | אמר אביי
-ruling    | גופא אמר
+statement | גופא אמר
 story     | רבה ממרטט
-ruling    | אמר אביי
+statement | אמר אביי

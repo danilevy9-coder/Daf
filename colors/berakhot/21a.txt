@@ -3,14 +3,11 @@ answer    | שאני תפלה
 question  | והרי ברכת
 answer    | אלא ק"ש
 verse     | אמר רב
-verse     | ואכלת ושבעת
-verse     | מנין לברכת
-verse     | כי שם
 statement | אמר ר'
 rejection | איכא למפרך
 question  | ועוד תנן
 rejection | תיובתא אמר
-ruling    | אמר רב
+statement | אמר רב
 verse     | אמת ויציב מאי
 question  | מאי טעמא
 answer    | קריאת שמע
@@ -22,9 +19,7 @@ tannaic   | בעל קרי
 question  | ואי ס"ד
 answer    | קריאת שמע
 statement | ור' אלעזר
-ruling    | ואמר רב
 question  | איני והאמר
 rejection | הכי השתא
 answer    | התם גברא
-ruling    | ואמר רב
-statement | וצריכא דאי
+statement | ואמר רב

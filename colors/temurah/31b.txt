@@ -6,9 +6,8 @@ answer    | ר' יהודה
 question  | והרי תמורה
 answer    | כי קתני
 question  | ואין נותנין
-ruling    | א"ר אבהו
+answer    | א"ר אבהו
 verse     | דאמר קרא
-verse     | ועשו לי
 answer    | משלי יש
 tannaic   | יש בקדשי
 question  | סתם הקדשות

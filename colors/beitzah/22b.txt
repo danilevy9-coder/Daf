@@ -10,12 +10,12 @@ question  | מכדי משום
 answer    | אפי' בשאר
 proof     | תניא נמי
 tannaic   | מתני' אף
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | מיתיבי אין
 tannaic   | אין מכבדין
 answer    | אלא אי
 inquiry   | איבעיא להו
-ruling    | רב ירמיה
+statement | רב ירמיה
 question  | אמר ליה
 answer    | א"ל תחלתו
-ruling    | א"ר יהודה
+statement | א"ר יהודה

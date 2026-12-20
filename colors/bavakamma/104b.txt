@@ -6,9 +6,8 @@ answer    | זיל נקנינהו
 story     | כי הא
 tannaic   | נתן לו
 question  | ויורשין בני
-tannaic   | ורמינהו עדיין
 verse     | אשר גזל
-back      | והוא לא
+tannaic   | והוא לא
 answer    | אמר רב
 question  | אי לא
 tannaic   | ועוד תניא

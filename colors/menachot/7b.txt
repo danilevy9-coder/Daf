@@ -4,7 +4,7 @@ answer    | ה"נ סדר
 question  | מי דמי
 answer    | התם לא
 proof     | ש"מ אמר
-ruling    | אמר רבא
+statement | אמר רבא
 inquiry   | בעי רבא
 answer    | הדר פשטה
 question  | ומי אמר
@@ -13,8 +13,7 @@ question  | ודם מנלן
 tannaic   | דתני ה]
 inquiry   | ואיבעיא להו
 verse     | וטבל במים
-verse     | ז] הכא
-ruling    | ואיתמר א"ר
+statement | ואיתמר א"ר
 tannaic   | תניא נמי
 answer    | ואיצטריך למכתב
 question  | מן הדם

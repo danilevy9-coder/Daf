@@ -1,9 +1,9 @@
 question  | איפוך אנא
 answer    | לא סלקא
 verse     | ואלי יאספו
-back      | וכתיב ובמנחת
+answer    | וכתיב ובמנחת
 verse     | ובמנחת הערב
-ruling    | אמר רפרם
+statement | אמר רפרם
 question  | א"ל אביי
 answer    | אלא לאו
 proof     | לימא מסייע
@@ -21,5 +21,5 @@ answer    | אלא לאו
 proof     | תא שמע
 answer    | התם כשתכפוהו
 tannaic   | אמר רב
-ruling    | אמר רבא
+statement | אמר רבא
 question  | מיתיבי

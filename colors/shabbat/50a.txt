@@ -1,6 +1,6 @@
 tannaic   | נוטל את
 answer    | אלא אי
-ruling    | אמר רבא
+statement | אמר רבא
 answer    | רבינא אומר
 proof     | תניא נמי
 tannaic   | תנא רבה
@@ -13,8 +13,7 @@ tannaic   | הקש שעל
 proof     | ש"מ ומאן
 question  | ומאן תנא
 answer    | דכי אתא
-ruling    | אמר רב
-statement | דרש מר
+statement | אמר רב
 story     | אמרו רבנן
 question  | נימא כתנאי
 tannaic   | בכל חפין

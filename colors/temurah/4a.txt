@@ -4,15 +4,13 @@ question  | ואי ב]
 verse     | לא תקלל
 question  | אלא אי
 verse     | והכתיב את
-verse     | את ה'
 answer    | ההוא אזהרת
 tannaic   | אף המקדים
 question  | מאי טעמא
 verse     | אמר קרא
-verse     | מלאתך ודמעך
 answer    | מלאה אלו
-ruling    | איתמר הקדים
+statement | איתמר הקדים
 question  | תסתיים דר'
 answer    | אדרבה תסתיים
-ruling    | ואתמר רבי
+statement | ואתמר רבי
 answer    | אלא ר'

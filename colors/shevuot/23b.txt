@@ -1,7 +1,7 @@
 question  | ודלמא ע"י
 answer    | אימא וכן
 verse     | פת פת
-back      | פת למה
+answer    | פת למה
 statement | שמע מיניה
 tannaic   | שבועה שלא
 question  | אלא הכא
@@ -22,7 +22,7 @@ answer    | לחייב על
 tannaic   | תנן התם
 statement | וא"ר יוחנן
 question  | הכא מאי
-statement | אמר רבא
+answer    | אמר רבא
 tannaic   | שבועה שלא
 question  | מאי שנא
 answer    | הא לא

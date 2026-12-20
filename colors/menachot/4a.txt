@@ -1,6 +1,6 @@
 inquiry   | מה לי
 verse     | וזאת תורת
-back      | וזבח לא
+inquiry   | וזבח לא
 answer    | אמר ליה
 question  | א] כלום
 answer    | כרבה לא
@@ -8,7 +8,6 @@ tannaic   | חוץ ממנחת
 question  | בשלמא מנחת
 answer    | דתני תנא
 verse     | שפיר קאמרת
-verse     | ואותה נתן
 question  | אלא מעתה
 answer    | דנין עון
 question  | מאי נפקא
@@ -30,6 +29,5 @@ answer    | אלא לאחר
 question  | ואלא הוא
 answer    | לכדרב הונא
 verse     | אמר קרא
-verse     | הוא בהוייתו
-back      | בהוייתו יהא
-ruling    | אמר רב
+answer    | בהוייתו יהא
+statement | אמר רב

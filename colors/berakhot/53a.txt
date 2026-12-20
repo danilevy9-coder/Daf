@@ -22,7 +22,7 @@ proof     | תניא נמי
 tannaic   | אין מברכין
 question  | מ"ט נר
 answer    | נר לכבוד
-ruling    | אמר רב
+statement | אמר רב
 question  | למימרא דכל
 tannaic   | הנכנס לחנותו
 question  | והא הכא

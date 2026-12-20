@@ -7,14 +7,10 @@ inquiry   | ו] מילתא
 answer    | ז] היכא
 inquiry   | מאי תיקו
 statement | תיקו איתמר
-ruling    | איתמר שחיטת
 answer    | וקא מיפלגי
 verse     | דרבי אלעזר
-verse     | ויאמר בגדתם
-verse     | וכתיב ויאמר
-verse     | ויאמר שאול
 answer    | מר משני
-ruling    | איתמר עולת
+statement | איתמר עולת
 answer    | וקא מיפלגי
 tannaic   | שאין הפשט
 answer    | מר סבר

@@ -7,7 +7,7 @@ tannaic   | תנא נר
 statement | אמר ליה
 question  | מאי טעמא
 answer    | אמר ליה
-ruling    | אמר רב
+statement | אמר רב
 question  | לייט עלה
 answer    | לעולם ברוח
 question  | עושין מחיצה

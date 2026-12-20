@@ -6,15 +6,13 @@ question  | היכי דמי
 answer    | אמר ג]
 question  | חכם מנא
 answer    | אמר רב
-ruling    | אמר רב
+statement | אמר רב
 inquiry   | בעי רב
 question  | אמר ליה
 answer    | ההוא לקבל
 question  | מצינו לוקח
-ruling    | אמר רב
-answer    | אם איתא
+answer    | אמר רב
 proof     | תניא כוותיה
 answer    | התם במוכר
 tannaic   | מתני' רבי
-tannaic   | גמ' תני
 question  | ומאחר דאינה

@@ -2,13 +2,11 @@ answer    | כי זכי
 question  | ועצים דפשיטא
 tannaic   | דתניא יכול
 verse     | ת"ל על
-verse     | על העצים
-back      | מה מזבח
+tannaic   | מה מזבח
 question  | מאי בינייהו
 answer    | איכא בינייהו
 question  | ועתיקי לא
 verse     | והכתיב ויאמר
-verse     | ויאמר ארונה
 answer    | הכא נמי
 question  | מאי מוריגים
 answer    | אמר עולא
@@ -17,5 +15,4 @@ answer    | אמר רב
 question  | מאי קראה
 verse     | הנה שמתיך
 tannaic   | מתני' נתערב
-tannaic   | גמ' תנן
-ruling    | א"ר יוחנן
+statement | א"ר יוחנן

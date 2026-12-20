@@ -9,7 +9,7 @@ tannaic   | לא כל
 question  | והאמר רבי
 answer    | שאני ציר
 tannaic   | כיצד משערינן
-ruling    | אמר רב
+statement | אמר רב
 answer    | מתני' דלא
 tannaic   | רבי ישמעאל
 story     | ההוא דאתא

@@ -4,7 +4,7 @@ question  | תענית צבור
 answer    | מעשה כי
 tannaic   | לא אסרו
 answer    | הני מילי
-ruling    | א"ר יהודה
+statement | א"ר יהודה
 question  | וכמה לנוי
 answer    | ר' יוחנן
 story     | א"ל ר'
@@ -25,12 +25,11 @@ question  | ולא ידע
 answer    | כיון דתפרו
 inquiry   | בעא מיניה
 answer    | א"ל מותר
-ruling    | א"ר ששת
+statement | א"ר ששת
 proof     | תניא כוותיה
 tannaic   | לא יצא
 question  | הא גופה
-statement | א"ר ששת
-answer    | לא קשיא
+answer    | א"ר ששת
 tannaic   | ארבע או
 question  | השתא חמש
 answer    | א"ר חסדא
@@ -38,7 +37,7 @@ tannaic   | ורבי מתיר
 question  | והתניא רבי
 tannaic   | רבי מתיר
 answer    | נוטה שאני
-ruling    | אמר רב
+statement | אמר רב
 question  | אין הלכה
 answer    | מהו דתימא
 statement | אמר רבי

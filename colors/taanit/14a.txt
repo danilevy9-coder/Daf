@@ -8,7 +8,7 @@ question  | מאי הוי
 answer    | אמר רב
 ruling    | והלכתא בשומע
 tannaic   | תני חדא
-ruling    | אמר רב
+statement | אמר רב
 tannaic   | מה אלו
 question  | במאי מתריעין
 answer    | רב יהודה

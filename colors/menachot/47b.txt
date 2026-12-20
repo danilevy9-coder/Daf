@@ -6,7 +6,7 @@ answer    | דילמא בדאיתנהו
 question  | האי מאי
 answer    | אי אמרת
 question  | אלא אי
-ruling    | אינה מביאה ה]
+statement | אינה מביאה ה]
 question  | ז] לאו
 inquiry   | בעא מיני'
 answer    | א"ל יש

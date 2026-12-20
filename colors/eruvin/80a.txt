@@ -1,4 +1,4 @@
-ruling    | ואין טועמין
+statement | ואין טועמין
 question  | מיתיבי כיצד
 tannaic   | כיצד משתתפין
 question  | מאי משהו
@@ -12,7 +12,7 @@ answer    | אמר להן
 story     | אמר ליה
 inquiry   | בעא מיניה
 answer    | אמר ליה
-ruling    | אמר רב
+statement | אמר רב
 inquiry   | בעי רב
 question  | אמר רב
 answer    | לא שמיע

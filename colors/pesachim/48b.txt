@@ -5,15 +5,11 @@ question  | א"ל אביי
 answer    | א"ל דעבדן
 ruling    | ואמר רב
 question  | א"ל והא
-ruling    | לא שנו
+statement | לא שנו
 inquiry   | בעי ר'
 statement | תיקו תניא
 tannaic   | תניא ר'
-tannaic   | מתני' רבן
-tannaic   | גמ' ת"ר
-tannaic   | מתני' שיאור
-tannaic   | גמ' תנו
-question  | איזהו שיאור
+question  | איזהו שיאור כל
 answer    | כל שהכסיפו
 question  | והאנן תנן
 tannaic   | שיאור ישרף

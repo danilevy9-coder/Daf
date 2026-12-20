@@ -5,9 +5,7 @@ question  | מכוסה היכי
 answer    | כגון שתשמישה
 question  | והא דומיא
 answer    | ואיבעית אימא
-rejection | לא מחזקינן
 question  | ומי מחזקינן
 tannaic   | עד שיאמר
-statement | וא"ר אלעזר
-rejection | לא נצרכה
+question  | וא"ר אלעזר
 answer    | התם כדקתני

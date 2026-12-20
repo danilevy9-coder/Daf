@@ -1,6 +1,4 @@
 answer    | לעוברה גופיה
-question  | ואי אשמעינן
-answer    | צריכא לישנא
 question  | לישנא אחרינא
 answer    | צריכא דאי
 story     | יתיב ר'

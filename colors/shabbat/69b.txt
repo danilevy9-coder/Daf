@@ -6,13 +6,12 @@ answer    | מונבז היא
 question  | (לישנא אחרינא
 answer    | אלא לאו
 rejection | תיובתא) ואמר
-ruling    | ואמר אביי
+statement | ואמר אביי
 question  | הכל מודים מאן
 answer    | רבי יוחנן
 question  | פשיטא כי
 answer    | כי אמר
 statement | רבא אמר
-ruling    | אמר רב
 question  | במאי קמיפלגי
 tannaic   | היה מהלך
 question  | מאי לאו
@@ -20,21 +19,20 @@ answer    | לא משמר
 question  | אי הכי
 proof     | ועוד תניא
 rejection | תיובתא אמר
-ruling    | אמר רבא
+statement | אמר רבא
 question  | וההוא יומא
 answer    | דעביד מאתמול
 question  | ודילמא מאתמול
 answer    | אלא כל
 question  | וההוא יומא
 answer    | בקידושא ואבדלתא
-ruling    | אמר רבא
+statement | אמר רבא
 question  | פשיטא מהו
 answer    | מהו דתימא
 tannaic   | היודע עיקר
 question  | מנהני מילי
 answer    | אמר רב
 verse     | ושמרו בני
-verse     | ואת שבתותי תשמורו שמירה
 question  | מתקיף לה
 answer    | אדרבה איפכא
 tannaic   | היודע שהוא

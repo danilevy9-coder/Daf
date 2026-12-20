@@ -12,7 +12,6 @@ answer    | אביי אמר
 tannaic   | כל שאינו
 answer    | דאמר מר
 tannaic   | ת"ר איזהו
-statement | רבי יהושע
 ruling    | א"ר הונא
 story     | רמי בר
 statement | לא נח
@@ -33,7 +32,7 @@ answer    | הכא במאי
 statement | דאמר רבי
 answer    | לעולם אינו
 tannaic   | נשים ועבדים
-ruling    | אמר רבי
+statement | אמר רבי
 question  | והא תנן
 tannaic   | נשים ועבדים
 answer    | הוא דאמר

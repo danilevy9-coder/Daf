@@ -8,7 +8,7 @@ ruling    | אמר רב
 question  | מאי קמ"ל
 tannaic   | תנינא או
 answer    | אי ממתני'
-ruling    | תחת העור
+statement | תחת העור
 inquiry   | איבעיא להו
 statement | תיקו בעי
 inquiry   | בעי רב
@@ -19,12 +19,12 @@ answer    | אמר שמואל
 verse     | חץ שחוט
 tannaic   | תנא דבי
 verse     | זהב שחוט
-back      | ואומר חץ
+tannaic   | ואומר חץ
 verse     | חץ שחוט
 question  | מאי ואומר
 answer    | וכי תימא
 verse     | זהב שחוט
-back      | שנטווה כחוט
+answer    | שנטווה כחוט
 story     | רבא הוה
 question  | ודלמא עביד
 answer    | חזינן

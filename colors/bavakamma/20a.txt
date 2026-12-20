@@ -21,7 +21,7 @@ proof     | מאי לאו
 rejection | לא אימא
 tannaic   | אכלה כסות
 question  | אהייא אמר
-statement | אמר רב
+answer    | אמר רב
 question  | לימא רבי
 answer    | לא לעולם
 tannaic   | ואם נהנית

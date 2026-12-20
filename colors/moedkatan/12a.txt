@@ -1,4 +1,4 @@
-ruling    | אמר שמואל
+statement | אמר שמואל
 story     | מר זוטרא
 question  | והאמר שמואל
 answer    | אדם חשוב
@@ -7,7 +7,7 @@ tannaic   | תנו רבנן
 ruling    | אמר רב
 tannaic   | מתני' וכן
 answer    | גמ' וצריכא
-ruling    | אמר רב
+statement | אמר רב
 inquiry   | בעו מיניה
 answer    | אמר להו
 ruling    | אמר רב

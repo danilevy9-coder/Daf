@@ -1,4 +1,4 @@
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | מ"ט כל
 verse     | כל אשר
 question  | תנן הבא
@@ -12,7 +12,7 @@ tannaic   | תנינא הוציא
 answer    | וכי תימא
 tannaic   | יצא כדרכו
 rejection | תיובתא דשמואל
-ruling    | אמר רבי
+statement | אמר רבי
 question  | מאי טעמא
 answer    | יכיר אמר
 question  | בכל מקום
@@ -26,7 +26,7 @@ tannaic   | אין מעידים
 answer    | תני עד
 proof     | תא שמע
 tannaic   | פדחת בלא
-ruling    | ואמר אביי
+statement | ואמר אביי
 question  | מאי קראה
 verse     | הכרת פניהם
 answer    | שאני עדות

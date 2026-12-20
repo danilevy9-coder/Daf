@@ -18,12 +18,11 @@ answer    | מי לא
 question  | אמר ליה
 answer    | אמר ליה
 story     | אדבריה רבא
-ruling    | מזמנין את
+statement | מזמנין את
 story     | מרימר ומר
 tannaic   | מתני' ב"ש
 inquiry   | גמ' איבעיא
 proof     | ת"ש ב"ש
 tannaic   | לא יעשה
-tannaic   | מתני' שלשה
 question  | גמ' היכי
 answer    | אמר רב

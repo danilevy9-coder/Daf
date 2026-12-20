@@ -6,7 +6,6 @@ question  | כל כמיניה
 answer    | נוגע בעדותו
 statement | אמר רב
 question  | ערער דמאי
-statement | אילימא ערער
 answer    | נוגע בעדותו
 statement | ר' מאיר
 inquiry   | אמרו לפניו

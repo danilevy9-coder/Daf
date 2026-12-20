@@ -1,9 +1,7 @@
 question  | ורבי יוסי
 tannaic   | והתניא שבת
 verse     | תלמוד לומר
-verse     | שבת היא
-verse     | יום הכפורים
-back      | דברי רבי
+tannaic   | דברי רבי
 answer    | שלח רבין
 question  | מאי טעמא
 answer    | אמר אביי
@@ -20,4 +18,4 @@ story     | אמר ליה
 question  | וכי תורה
 answer    | ההוא שעתא
 tannaic   | ת"ר אבר
-ruling    | אמר ר'
+statement | אמר ר'

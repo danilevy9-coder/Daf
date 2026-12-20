@@ -1,10 +1,8 @@
 question  | מילקי נמי
 answer    | א] הני
 verse     | ת"ל לא
-verse     | לא תוכל
 tannaic   | יכול אף
 verse     | ת"ל באחד
-verse     | באחד שעריך
 tannaic   | לא אמרתי
 question  | אימת אי
 answer    | ג] לעולם
@@ -14,5 +12,5 @@ tannaic   | מחוסר זמן
 answer    | אמר זעירי
 tannaic   | עולותיהן ושלמיהן
 answer    | אמר רב
-ruling    | א"ר ד]
+statement | א"ר ד]
 question  | אי הכי

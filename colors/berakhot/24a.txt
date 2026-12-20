@@ -20,7 +20,7 @@ answer    | אמר רב
 question  | א"ל רב
 answer    | התם אמר
 question  | הכא מאי
-statement | אמר ליה
+answer    | אמר ליה
 question  | אטו כולהו
 answer    | אלא היכא
 question  | א"ל רב
@@ -30,7 +30,7 @@ question  | למאי אילימא
 answer    | אלא באשתו
 statement | אמר רב
 verse     | גלי שוק
-back      | וכתיב תגל
+statement | וכתיב תגל
 verse     | תגל ערותך
 statement | אמר שמואל
 verse     | כי קולך

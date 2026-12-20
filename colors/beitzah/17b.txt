@@ -15,7 +15,6 @@ tannaic   | בית שמאי
 answer    | מתניתין דלא
 ruling    | אמר רבא
 tannaic   | אכלו או
-tannaic   | מתני' חל
-ruling    | גמ' דכולי
+statement | גמ' דכולי
 question  | מאי טעמא
 answer    | אמר רבה

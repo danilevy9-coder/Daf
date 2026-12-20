@@ -3,11 +3,11 @@ answer    | ור' ישמעאל
 tannaic   | לעולם בהם
 answer    | מאי טעמא
 verse     | לא תחיה
-back      | איצטריך נמי
+answer    | איצטריך נמי
 verse     | וגם מבני
 answer    | יכול אף
 verse     | אשר הולידו
-back      | מן הנולדים
+answer    | מן הנולדים
 question  | ורבי ישמעאל
 answer    | בהם ולא
 question  | ור"ע באחיכם
@@ -15,21 +15,21 @@ answer    | באחיכם מסיפא
 question  | ור' ישמעאל
 answer    | איידי דכתי'
 verse     | ובאחיכם כתי'
-back      | כתי' נמי
+answer    | כתי' נמי
 statement | א"ר חסדא
 verse     | כי ה'
 statement | א"ר שמואל
 verse     | והלך לפניך
-back      | וכל העובר
+statement | וכל העובר
 verse     | ילפתו ארחות
-statement | ר"א אומר
+tannaic   | ר"א אומר
 verse     | ולא שמע
-back      | לשכב אצלה בעולם
+statement | לשכב אצלה בעולם
 tannaic   | תנן התם
 verse     | ועד אין
-back      | כל שיש
+tannaic   | כל שיש
 verse     | כי מצא
-back      | ולהלן הוא
+tannaic   | ולהלן הוא
 verse     | על פי
 tannaic   | מה דבר
 question  | האי מכי
@@ -39,7 +39,7 @@ answer    | בה ולא
 question  | וטומאה בעלמא
 answer    | נאמר כאן
 verse     | כי מצא
-back      | ונאמר להלן
+answer    | ונאמר להלן
 verse     | על פי
-back      | מה דבר
+answer    | מה דבר
 tannaic   | תנו רבנן

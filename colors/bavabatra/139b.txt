@@ -7,5 +7,5 @@ answer    | התם אינהו
 none      | הדרן עלך
 tannaic   | מי שמת
 question  | גמ' וכמה
-statement | אמר רב
+answer    | אמר רב
 question  | ואי ליכא

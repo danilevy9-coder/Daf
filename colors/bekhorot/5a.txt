@@ -3,11 +3,10 @@ question  | בשלמא ריש
 answer    | אמר ר'
 story     | ר' יוחנן
 verse     | לי יהיו
-verse     | בהוייתן יהו
 question  | ורבי יוחנן
 answer    | ההוא מיבעי
 story     | אמר ליה
-ruling    | חייב אדם
+statement | חייב אדם
 story     | שאל קונטרוקוס
 question  | מאי טעמא
 answer    | אמר אביי
@@ -15,7 +14,7 @@ story     | ועוד שאלו
 verse     | בקע לגלגלת
 story     | ובנתינת הכסף
 verse     | ויהי מאת
-back      | משה רבכם
+story     | משה רבכם
 question  | מאי קא
 answer    | הנך לצקת
 verse     | וכסף פקודי

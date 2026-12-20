@@ -1,4 +1,4 @@
-ruling    | יש מהן
+statement | יש מהן
 story     | רב הונא
 question  | איתיביה רבה
 tannaic   | דבר שאבוד
@@ -21,14 +21,12 @@ answer    | אי נמי
 story     | ר' יהודה
 question  | מאי טעמא
 answer    | אדם חשוב
-ruling    | אמר רב
-statement | לייט עלה
+statement | אמר רב
 story     | רב אשי
 question  | אמר ליה אביי
 answer    | חזי לנזיי
 story     | רבי ינאי
 tannaic   | מתני' מכניס
-tannaic   | גמ' תנא
 story     | רב יוסף
 question  | אמר ליה
 answer    | אמר ליה

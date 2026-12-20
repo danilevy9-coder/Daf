@@ -7,7 +7,6 @@ answer    | לא דכ"ע
 story     | רבה בר
 statement | אמר שמואל
 question  | מאי קשיא
-statement | אי מוק
 answer    | אלא יחידי
 question  | היכי עביד
 tannaic   | דתנן חלצה
@@ -19,9 +18,9 @@ answer    | אמר עולא
 question  | ורבי אלעזר
 tannaic   | והתניא ר"א
 verse     | אזן ונאמר
-back      | ונאמר להלן
+tannaic   | ונאמר להלן
 verse     | אזן מה
-back      | מה להלן
+tannaic   | מה להלן
 answer    | אמר רב
 question  | וכי לא
 answer    | איכא למיפרך

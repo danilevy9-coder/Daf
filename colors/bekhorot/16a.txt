@@ -6,9 +6,9 @@ answer    | דמתפיסן לאותו
 question  | נימא תיהוי
 answer    | אמר לך
 tannaic   | והשוחטן בחוץ
-ruling    | רב הונא
+statement | רב הונא
 tannaic   | בין לפני
-ruling    | אמר ר"נ
+statement | אמר ר"נ
 question  | מאי טעמא
 answer    | ליקרביה מכח
 question  | מתקיף לה
@@ -16,12 +16,10 @@ tannaic   | דתנן תמורת
 answer    | אמר ליה
 proof     | תניא כוותיה
 verse     | תלמוד לומר
-verse     | ממעלי הגרה
 question  | האי מיבעי
 answer    | ההוא ממפריסי
 proof     | תניא נמי
 verse     | תלמוד לומר
-verse     | ממפריסי הפרסה
 question  | חמש חטאות
 answer    | אלא לעולם
 question  | ואי מהילכתא

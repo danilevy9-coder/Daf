@@ -8,7 +8,7 @@ verse     | לכם לכם
 tannaic   | לכם ולא
 question  | במאי קא
 answer    | מר סבר
-ruling    | אמר רב
+statement | אמר רב
 inquiry   | איבעיא להו
 answer    | רבא אמר
 question  | מאי בינייהו

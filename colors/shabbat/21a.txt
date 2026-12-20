@@ -2,7 +2,7 @@ question  | למאי נפקא
 answer    | למקח וממכר
 tannaic   | ת"ר כל
 answer    | אמר שמואל
-ruling    | אמר רבה פתילות
+statement | אמר רבה פתילות
 inquiry   | בעא מיניה
 answer    | א"ל אין
 question  | מאי טעמא
@@ -27,8 +27,7 @@ answer    | שמחת בית
 proof     | ת"ש דתני
 question  | מאי לאו
 answer    | לא דבוץ
-ruling    | אמר רב
-statement | אמר רבא
+statement | אמר רב
 question  | מאי טעמא
 answer    | קסבר כבתה
 statement | ורב חסדא

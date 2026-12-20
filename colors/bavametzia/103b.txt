@@ -1,5 +1,4 @@
 tannaic   | בזמורות ובקנים
-tannaic   | גמ' תנא
 question  | ושניהם מעכבין זה על זה למה
 answer    | מה טעם
 tannaic   | לחרוש אחריו
@@ -26,5 +25,4 @@ question  | למה לי
 answer    | מה טעם
 tannaic   | מתני' המקבל
 question  | גמ' היכי
-statement | אילימא דיבש
 answer    | אמר רב

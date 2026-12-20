@@ -5,11 +5,12 @@ tannaic   | מתני' החשוד
 question  | גמ' מאי
 answer    | שביעית לא
 tannaic   | החשוד על
+question  | ו]
 answer    | מעשר אית
 tannaic   | החשוד על
 question  | מאי טעמא
 answer    | א"ר אילעי
-ruling    | אמר רבה
+statement | אמר רבה
 question  | מאן חכמים
 answer    | רבי יהודה
 question  | איכא דאמרי

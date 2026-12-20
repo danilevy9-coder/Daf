@@ -32,4 +32,4 @@ story     | רב אחא
 question  | כמאן דשרי
 answer    | אפילו למאן
 story     | מיסתמיך ואזיל
-ruling    | אמר רב
+statement | אמר רב

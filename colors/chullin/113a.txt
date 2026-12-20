@@ -12,22 +12,20 @@ answer    | אי משום
 proof     | ת"ש מסיפא
 tannaic   | אבל אם
 answer    | טמא מליח וטהור תפל הוא
-ruling    | אמר שמואל
+statement | אמר שמואל
 tannaic   | במתניתא תנא
 answer    | ולא פליגי
 story     | רב דימי
-ruling    | אמר רב
+statement | אמר רב
 story     | רב ששת
 question  | תרי מאי
 answer    | חד נמי
-ruling    | אמר שמואל
+statement | אמר שמואל
 inquiry   | איבעיא להו
 statement | תיקו מתני'
 tannaic   | מתני' המעלה
-tannaic   | גמ' הא
 answer    | אימא המעלה
 tannaic   | מתני' בשר
 question  | גמ' מנא
 answer    | א"ר אלעזר
 verse     | אמר קרא
-verse     | וישלח יהודה

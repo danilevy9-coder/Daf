@@ -10,7 +10,7 @@ answer    | אתו לזבנינהו
 question  | וליחנקינהו ולישדינהו
 answer    | אלא לפרסומי
 story     | ההוא בר
-ruling    | אמרי בני
+statement | אמרי בני
 inquiry   | בעי אילפא
 answer    | א"ר זירא
 inquiry   | בעי אילפא
@@ -20,5 +20,5 @@ answer    | א"ר זירא
 question  | ה"ד נתמסמס
 answer    | אמר רב
 story     | אמר רב
-ruling    | רב נחמן
+statement | רב נחמן
 story     | אמר רב

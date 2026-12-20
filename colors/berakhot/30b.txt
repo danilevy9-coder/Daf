@@ -4,10 +4,9 @@ story     | ר' חייא
 inquiry   | כמה ישהה
 statement | רב הונא
 verse     | ואתחנן אל
-back      | ומ"ד כדי
+statement | ומ"ד כדי
 verse     | ויחל משה
-ruling    | אמר רב
-statement | אמר אמימר
+statement | אמר רב
 question  | א"ל רב
 answer    | אלא לא
 none      | הדרן עלך
@@ -15,7 +14,6 @@ tannaic   | אין עומדין
 question  | גמ' מנא
 answer    | א"ר אלעזר
 verse     | דאמר קרא
-verse     | והיא מרת
 question  | ממאי דילמא
 answer    | אלא א"ר
 question  | ממאי דילמא

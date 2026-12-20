@@ -7,7 +7,7 @@ statement | איתמר נמי
 question  | מאי איכא
 answer    | איכא בינייהו
 tannaic   | תנן התם
-ruling    | אמר רב
+statement | אמר רב
 question  | מתקיף לה
 answer    | אלא אמר
 question  | איתיביה אביי

@@ -2,31 +2,26 @@ statement | איפסיקא ליה
 story     | ראמי בר
 statement | אמר רבא
 verse     | מאי דכתיב
-verse     | בטחו ביי'
 story     | אמר ליה
 verse     | ביה ולא
-verse     | ולא כתיב
-verse     | יה כדדרש
 statement | כדדרש ר'
 verse     | כשהוא אומר
-verse     | אלה תולדות
-back      | אל תקרי
+statement | אל תקרי
 question  | ומ"ט תליא
 answer    | דאי הדר
 question  | וליעייל בהך
 verse     | מאי דכתיב
-verse     | אם ללצים
 statement | בא לטהר
 question  | ומ"ט אית
-statement | אמר הקב"ה
+answer    | אמר הקב"ה
 question  | מפני מה
 answer    | מפני שצדיקים שבו כפוף
-ruling    | אמר רב
+statement | אמר רב
 tannaic   | ותניא תיובתיה שלש
-ruling    | א"ר יצחק
+statement | א"ר יצחק
 story     | א"ל אביי
 answer    | וה"מ חסירות
 question  | חסירות מ"ט
 answer    | אמר רב
 story     | אגרא חמוה
-ruling    | לא אמרן
+statement | לא אמרן

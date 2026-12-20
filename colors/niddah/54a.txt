@@ -3,5 +3,6 @@ answer    | אלא תני
 tannaic   | דתניא יום
 question  | ותשמש נמי
 answer    | אמר רב
+tannaic   | שלשה ימים
 question  | הרי ארביסר
 answer    | אמר רב

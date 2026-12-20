@@ -18,7 +18,7 @@ Categories are defined in `build/colors.py` (and their colours in `public/style.
 - `proof` — an attempt to settle an inquiry or support a view (תא שמע and the inference drawn).
 - `rejection` — pushing off a proof or an answer (הכי קאמר, לעולם, דלמא).
 - `story` — a מעשה.
-- `ruling` — והלכתא.
+- `ruling` — והלכתא, or an Amora's explicit decision (הלכה כפלוני). An Amora's own statement of law is `statement`.
 
 ## Two helper words
 

@@ -18,7 +18,7 @@ question  | והתניא אסור
 answer    | בעודן עליו
 question  | והתניא אע"פ
 answer    | א"ר אבהו
-ruling    | א"ר יצחק
+statement | א"ר יצחק
 answer    | קסבר אין
 question  | מיתיבי כל
 proof     | תא שמע

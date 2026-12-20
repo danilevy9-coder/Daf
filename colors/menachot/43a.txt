@@ -2,7 +2,7 @@ answer    | בן ארבעים
 question  | מאי אין
 answer    | אטעימה מר
 story     | מר ממשכי
-ruling    | היכא דבדקנא
+statement | היכא דבדקנא
 story     | רבי מני
 tannaic   | ת"ר הלוקח
 question  | מאי טעמא
@@ -17,7 +17,7 @@ tannaic   | ת"ר הכל
 question  | פשיטא דאי
 answer    | כהנים איצטריכא
 verse     | לא תלבש
-back      | מאן דלא
+answer    | מאן דלא
 tannaic   | ר"ש פוטר
 question  | מאי טעמא
 answer    | דתניא וראיתם

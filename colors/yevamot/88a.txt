@@ -16,6 +16,7 @@ question  | לא ליחמיר
 answer    | משום עיגונא
 tannaic   | תצא מזה
 statement | לא שנו
+answer    | לא צריכא
 question  | אי דלא
 answer    | לא צריכא
 verse     | ויכר יוסף

@@ -4,11 +4,11 @@ question  | והא אמר
 answer    | אלא מחוורתא
 tannaic   | מתני' אין
 question  | גמ' מנא
-statement | אמר רב
+answer    | אמר רב
 verse     | ואשם בחטאת
-back      | בחטאת ובאשם
+statement | בחטאת ובאשם
 verse     | ואשמו בצבור
-back      | בצבור מה
+statement | בצבור מה
 question  | אי הכי
 verse     | והיה כי
 answer    | דנין (אשם
@@ -21,11 +21,10 @@ statement | אמר רב
 question  | א"ל רב
 answer    | אלא אמר
 verse     | ואשם ומצות ה' אשר לא תעשינה מתני'
-back      | ומצות ה'
+answer    | ומצות ה'
 tannaic   | מתני' אין
 statement | גמ' אמר
 question  | מ"ט דר'
 verse     | אמר קרא
-verse     | והיה כי
-back      | כל שמתחייב
+question  | כל שמתחייב
 answer    | אלא טעמא

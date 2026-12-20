@@ -3,7 +3,6 @@ answer    | אמר רב
 question  | אי בלוקח
 answer    | אמר רבינא
 question  | מכלל דר'
-statement | אי על
 answer    | אלא לעולם
 statement | אי בבינתא
 question  | וסבר ר'

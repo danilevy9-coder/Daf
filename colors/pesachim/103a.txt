@@ -1,4 +1,4 @@
-ruling    | ורבה אמר
+statement | ורבה אמר
 story     | שלח ליה
 statement | אמר ר'
 question  | מאי הוי

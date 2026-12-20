@@ -6,7 +6,6 @@ statement | ר' יונה
 tannaic   | תנן התם
 statement | א"ר יוחנן
 question  | במאי עסקינן
-statement | אילימא בכדי
 proof     | והתנן אלו
 statement | אלא ביטול
 proof     | והא"ר יונה

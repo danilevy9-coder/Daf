@@ -3,7 +3,7 @@ question  | בזו אהייא
 answer    | אלא לאו
 proof     | ש"מ מפני
 tannaic   | מפני שספק
-ruling    | אמר רב
+statement | אמר רב
 question  | היכי דמי
 answer    | כגון דאמדוה
 proof     | תניא נמי
@@ -18,4 +18,4 @@ question  | איני והאמר
 answer    | לא קשיא
 question  | ומי אמר
 tannaic   | והתנן מצא
-ruling    | ואמר רב
+statement | ואמר רב

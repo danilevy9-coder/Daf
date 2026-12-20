@@ -1,5 +1,5 @@
 tannaic   | לכפול יכפול
-ruling    | אמר אביי
+statement | אמר אביי
 answer    | דא"ר יהודה
 question  | מאי משמע
 answer    | א"ר נחמן
@@ -10,15 +10,15 @@ question  | מאי מוסיף
 answer    | אמר אביי
 story     | דרש רב
 verse     | ויגדל הילד
-back      | עתיד הקב"ה
+story     | עתיד הקב"ה
 verse     | יהושע בן
-back      | נון בנו
+story     | נון בנו
 verse     | כוס ישועות
 tannaic   | מתני' אין
 question  | גמ' מאי
 answer    | אמר רב
 tannaic   | תניא כוותיה
-ruling    | אמר רב
+statement | אמר רב
 question  | תנן אין
 tannaic   | אין מפטירין
 question  | אחר הפסח הוא

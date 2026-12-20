@@ -1,5 +1,5 @@
 answer    | מהו דתימא
-ruling    | אמר רב
+statement | אמר רב
 question  | פשיטא כל
 answer    | מהו דתימא
 question  | מתקיף לה
@@ -7,7 +7,7 @@ answer    | התם בטלה
 tannaic   | וכל אדם
 statement | מתניתין דלא
 tannaic   | כלל א"ר
-ruling    | אמר רבא
+statement | אמר רבא
 question  | פשיטא זיל
 answer    | מהו דתימא
 inquiry   | בעי רבא

@@ -3,7 +3,7 @@ question  | וממאי דפיישי
 verse     | ויאמר משרתו
 question  | מאי לפני
 answer    | אלא דכל
-statement | כי הוו
+story     | כי הוו
 question  | מיתיבי נשים
 answer    | התם בדבבי
 tannaic   | ת"ר נשים

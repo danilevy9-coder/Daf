@@ -1,6 +1,6 @@
 statement | דלא אבציל
 tannaic   | תנו רבנן
-ruling    | א"ר זירא
+statement | א"ר זירא
 question  | מתקיף לה
 tannaic   | דתנן רבי
 answer    | אמרי התם
@@ -20,7 +20,5 @@ tannaic   | דתניא אכל
 question  | היכי דמי
 answer    | בזוזא אכל
 statement | שתיתא אמר
-ruling    | אמר רב יהודה
-statement | אמר רב
 proof     | מנא אמינא
 question  | אמר ליה

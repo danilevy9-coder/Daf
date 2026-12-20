@@ -1,18 +1,17 @@
 question  | גר שנשא
 tannaic   | דתניא גר
-answer    | אמר ליה מי
-question  | וניתנייה
-answer    | תנא כל מקום דסיפא
-answer    | ואיבעית
-question  | והרי חלל
-answer    | הא לא קשיא
+answer    | אמר ליה
+question  | וניתנייה תנא
+answer    | תנא כל
+question  | ואיזו זו
+answer    | הא לא
 question  | והרי ישראל
-answer    | תנא כל מקום דרישא לאתויי וניתנייה
+answer    | תנא כל
 question  | וניתנייה בהדיא
 answer    | משום דלא
 question  | והאיכא דרבה
-statement | דאמ'
-answer    | תנא כל מקום דרישא לאתויי ולרב
+statement | דאמ' רבה
+answer    | תנא כל
 question  | והאיכא דכי
-answer    | תנא איזו זו למעוטי האי
+answer    | תנא איזו
 question  | האי מאי

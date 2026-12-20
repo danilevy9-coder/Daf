@@ -3,8 +3,7 @@ answer    | נולד הוא
 question  | אלא הא
 answer    | לענין טומאה
 tannaic   | דתנן ג'
-ruling    | אמר רב
-statement | וצריכא דאי
+statement | אמר רב
 answer    | והא דרב
 statement | דרב אכל
 story     | אמר ליה

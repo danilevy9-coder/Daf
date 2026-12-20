@@ -14,11 +14,10 @@ tannaic   | הרי זה
 statement | נהרבלאי מתני
 question  | אמר ליה
 answer    | התם מוכחא
-ruling    | א"ר יוחנן
+statement | א"ר יוחנן
 tannaic   | אחד עשרה
 question  | הא גופא
-statement | אמר רב
-answer    | לא קשיא
+answer    | אמר רב
 tannaic   | דתנן ר'
 verse     | במקהלות ברכו
 tannaic   | אר"ע מה
@@ -36,7 +35,7 @@ answer    | איידי דאוושו
 statement | אמר רבה
 tannaic   | ר' ישמעאל
 verse     | ברכו את
-back      | ואשתיק ולא
+tannaic   | ואשתיק ולא
 question  | אמר רבא
 tannaic   | מתני' ג'
 question  | גמ' מאי

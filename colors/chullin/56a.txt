@@ -1,9 +1,8 @@
 tannaic   | להביא עור
-tannaic   | מתני' ואלו
-ruling    | גמ' רב
+statement | גמ' רב
 question  | הניחא למאן
 answer    | אי איתא
-ruling    | אמר זעירי
+statement | אמר זעירי
 question  | וכי שיניה
 answer    | אמר רב
 story     | כי סליק
@@ -15,4 +14,4 @@ answer    | סיפא אתאן
 question  | אין לו
 answer    | אלא הואיל
 story     | אמר ליה
-ruling    | רב שיזבי
+statement | רב שיזבי

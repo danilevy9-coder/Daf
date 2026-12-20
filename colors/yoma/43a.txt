@@ -18,7 +18,6 @@ question  | אשה מנא
 answer    | ונתן ולא
 question  | ורבנן אי
 answer    | אי כתב
-question  | ואי כתב
 tannaic   | ולקח אזוב
 question  | מיתיבי הכל
 tannaic   | הכל כשרין

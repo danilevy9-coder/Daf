@@ -2,7 +2,7 @@ tannaic   | ולא עירבו
 answer    | הכא במאי
 question  | ואי לא
 answer    | במגופפת עד
-ruling    | אמר רב
+statement | אמר רב
 question  | רמי ליה
 answer    | הכא במאי
 question  | ואי לא

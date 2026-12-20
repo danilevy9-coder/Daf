@@ -1,5 +1,4 @@
-ruling    | בשל סופרים
-statement | א"ר ששת
+statement | בשל סופרים
 proof     | מנא אמינא
 tannaic   | והרחוקים מותרים
 question  | והא חדש

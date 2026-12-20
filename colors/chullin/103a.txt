@@ -3,6 +3,6 @@ question  | בשלמא לר'
 answer    | אמר רב
 question  | בבהמה אחת במאי
 answer    | אמר אביי
-ruling    | אמר ר'
+statement | אמר ר'
 question  | אמר ליה
 answer    | ומ"ד שתים

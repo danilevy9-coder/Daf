@@ -11,7 +11,7 @@ question  | פשיטא לא
 answer    | לא צריכא
 tannaic   | מעשה באמה
 answer    | חסורי מחסרא
-ruling    | אמר רב
+statement | אמר רב
 question  | מיתיבי קומתי
 tannaic   | קומתי עלי
 answer    | הוא דאמר

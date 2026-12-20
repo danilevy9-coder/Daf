@@ -5,7 +5,6 @@ question  | וניחוש דלמא
 answer    | אמר אביי
 question  | ולא והכתיב
 verse     | והכתיב ובשוב
-verse     | ובשוב צדיק
 answer    | ההוא רשע
 question  | ולא והא
 tannaic   | והא תנן
@@ -28,13 +27,12 @@ question  | מאי מעין
 answer    | רב אמר
 tannaic   | הביננו ה'
 statement | לייט עלה
-ruling    | אמר רב
 question  | מתקיף לה
 tannaic   | מי לא
 answer    | אטו כל
 question  | מתקיף לה
 rejection | קשיא אמר
-ruling    | אמר רב
+statement | אמר רב
 verse     | השנים מתקיף
 question  | מתקיף לה
 answer    | אתי לאטרודי
@@ -43,7 +41,6 @@ answer    | אמרי התם
 question  | מתקיף לה
 answer    | שאלה בברכת
 statement | גופא א"ר
-ruling    | שאלה בברכת
 question  | מיתיבי טעה
 tannaic   | טעה ולא
 answer    | ל"ק הא

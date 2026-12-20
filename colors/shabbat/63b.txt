@@ -3,8 +3,7 @@ verse     | ויראת שדי
 story     | ההיא איתתא
 statement | אמר רב
 verse     | מאי דכתיב
-verse     | שמח בחור
-back      | עד כאן
+statement | עד כאן
 tannaic   | בירית טהורה
 answer    | אמר רב
 question  | מתיב רב
@@ -24,6 +23,6 @@ story     | כי סליק
 question  | מניין לתכשיט
 answer    | מאו בגד
 tannaic   | תנו רבנן
-ruling    | אמר רבא
+statement | אמר רבא
 question  | א"ל ההוא
 answer    | ההוא במדין

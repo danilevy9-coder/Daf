@@ -1,8 +1,5 @@
-statement | אשה שיצתה
-tannaic   | בשלמא שבוע
-answer    | אלא שבוע
-question  | לאו משום
-tannaic   | הך שבוע
-answer    | הך שבוע
+tannaic   | אשה שיצתה
+question  | בשלמא שבוע
+answer    | הך שבוע רביעי
 question  | אסור לעשות
 answer    | כשראתה בערב

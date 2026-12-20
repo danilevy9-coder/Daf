@@ -1,7 +1,7 @@
 tannaic   | תנו רבנן
 ruling    | אמר רב
 story     | יתיב א]
-ruling    | אמר רב יהודה
+statement | אמר רב יהודה
 question  | ורב אסי
 answer    | זימנין דלא
 tannaic   | תנן שום
@@ -34,7 +34,7 @@ story     | מרימר יא]
 question  | והאמר רב
 tannaic   | רבי יוחנן
 answer    | ואפי' רבי
-ruling    | אמר רב
+statement | אמר רב
 question  | מעיקרא מאי
 answer    | רב הונא
 question  | מאי בינייהו

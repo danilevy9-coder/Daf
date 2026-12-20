@@ -1,13 +1,9 @@
 statement | בדבר אחר
-ruling    | אמר שמואל
-statement | ואמר שמואל
 question  | בתלתא בשבתא
 answer    | משום דקיימא
 question  | מעלי שבתא
 answer    | כיון דדשו
-ruling    | אמר שמואל
-statement | ר"ח ושני
-ruling    | אמר שמואל
+statement | אמר שמואל
 inquiry   | איבעיא להו
 statement | תיקו איבעיא
 inquiry   | איבעיא להו
@@ -17,8 +13,7 @@ tannaic   | וקושרין הטבור
 ruling    | אמר רב
 question  | מ"ט דמנתחי
 answer    | דמנתחי אהדדי
-ruling    | ואמר רב
+statement | ואמר רב
 verse     | שנאמר ומולדותיך
-verse     | ומולדותיך ביום
-statement | ומולדותיך ביום
+statement | ומולדותיך ביום הולדת מכאן
 none      | הדרן עלך

@@ -10,5 +10,5 @@ statement | תיקו רב
 story     | רב מלכיא
 question  | כי איקלע לאתריה דר' יוחנן
 answer    | אי כרבי
-ruling    | א"ר יהודה
+statement | א"ר יהודה
 story     | רב אויא

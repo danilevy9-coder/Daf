@@ -10,10 +10,10 @@ question  | א"ל רב
 answer    | א"ל סוכה
 story     | קם אבוה
 answer    | דא"ר זירא
-ruling    | א"ר זירא
+statement | א"ר זירא
 question  | מ"ט דינוקא
 answer    | דינוקא מקנא
-ruling    | וא"ר זירא
+statement | וא"ר זירא
 verse     | למדו לשונם
 question  | ובפלוגתא דר'
 answer    | מר סבר

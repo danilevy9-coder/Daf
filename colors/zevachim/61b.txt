@@ -2,13 +2,10 @@ tannaic   | ולאחר שיפרקו
 answer    | א] מהו
 question  | ואימא הכי
 verse     | אמר קרא
-verse     | ונסע אהל
 answer    | אף על
-ruling    | אמר רב
+statement | אמר רב
 tannaic   | ג] דתניא
 verse     | אבנים אבנים
-verse     | אבנים אבנים
-verse     | אבנים שלש
 question  | שלש פעמים
 answer    | אחד של
 question  | מתיב רב
@@ -22,8 +19,8 @@ question  | מאי טעמא
 answer    | אמר רב
 question  | אמר ליה
 verse     | יהודה וישראל
-back      | י] ספק
+question  | י] ספק
 verse     | כל הקהל
 question  | לא יא]
 answer    | א"ל התם
-ruling    | כי אתא
+statement | כי אתא

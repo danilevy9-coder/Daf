@@ -5,7 +5,7 @@ answer    | כדאמר רב
 question  | היכא איתמר
 statement | אהא דאמר
 question  | דרכום מעיקרא
-statement | אמר מר
+answer    | אמר מר
 question  | מאי ויתר
 answer    | רב פפא
 statement | רב פפא

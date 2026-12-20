@@ -13,12 +13,10 @@ answer    | קסבר עקבו
 statement | אתמר עקבו
 ruling    | והלכתא נוגע
 statement | אמר רבא
-ruling    | ערוה בעששית אסור לקרות ק"ש כנגדה ולא
 question  | והא קמיתחזיא
-ruling    | אמר אביי
+statement | אמר אביי
 inquiry   | בעא מר
 statement | תיקו אמר
-ruling    | אמר רב
 question  | מאי איריא
 answer    | ישראל פשיטא
 verse     | אשר בשר
@@ -28,7 +26,6 @@ tannaic   | ולא יתכסה
 question  | וכמה מיא
 answer    | אלא ה"ק
 tannaic   | ת"ר כמה
-statement | ר' זכאי
 story     | אמר ליה
 tannaic   | ת"ר גרף
 inquiry   | איבעיא להו
@@ -38,6 +35,7 @@ question  | מה חזית
 answer    | איפוך קמייתא
 story     | אמר רב
 question  | שלשה ארבעה
+answer    | א"ל לא
 statement | אמר אביי
 ruling    | אמר רבא
 story     | רב אחאי

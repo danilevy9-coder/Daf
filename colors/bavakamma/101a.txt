@@ -11,6 +11,7 @@ answer    | אלא הב"ע
 rejection | אמרי תיפוק
 answer    | לא צריכא
 statement | רבינא אמר
+answer    | הכא במאי
 proof     | תא שמע
 tannaic   | בגד שצבעו
 proof     | אלמא חזותא
@@ -22,4 +23,4 @@ proof     | תא שמע
 tannaic   | בגד שצבעו
 rejection | שאני התם
 verse     | תהיה בהויתה
-back      | בהויתה תהא
+rejection | בהויתה תהא

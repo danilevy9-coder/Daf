@@ -2,9 +2,7 @@ statement | לאו היינו
 inquiry   | בעי רבא
 statement | תיקו שמן
 tannaic   | דתנן שמן
-ruling    | אמר אביי
-statement | לאביי דפשיטא
-ruling    | ואמר אביי
+statement | אמר אביי
 answer    | מים לא
 proof     | תניא נמי
 tannaic   | מתני' הזורק
@@ -13,12 +11,11 @@ answer    | א"ר יוחנן
 ruling    | א"ר יהודה
 answer    | לרבנן דאמרי
 proof     | תניא נמי
-ruling    | א"ר יהודה
+statement | א"ר יהודה
 tannaic   | רבי חנינא
-tannaic   | מתני' זרק
 question  | גמ' והא
 answer    | אמר ר'
 proof     | תניא נמי
 tannaic   | אחזתו הרוח
-ruling    | אמר רבא
+statement | אמר רבא
 story     | יתיב מרימר

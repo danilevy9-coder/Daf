@@ -6,13 +6,11 @@ statement | איכא דמתני
 tannaic   | רבי ישמעאל
 question  | א"ל ההוא
 answer    | א"ל כיון
-proof     | איתיביה רבינא
-question  | לימא כיון
+question  | איתיביה רבינא
 answer    | התם אע"ג
 verse     | יסר בנך
 statement | הדר אמר
 tannaic   | מתני' האב
-tannaic   | גמ' האב
 answer    | דגמיר והאמרת
 question  | והאמרת אע"ג
 answer    | דגמיר אומנותא

@@ -4,7 +4,7 @@ statement | אתמר נויי
 story     | מנימין עבדיה
 statement | אתמר נויי
 story     | רב חסדא ורבה בר רב הונא איקלעו
-ruling    | אמר רב
+statement | אמר רב
 proof     | תא שמע
 answer    | הכא במאי
 question  | מיתיבי הישן
@@ -17,7 +17,7 @@ tannaic   | דתניא נקליטין
 answer    | מכלל דקינופות
 question  | והרי סוכה
 answer    | אמרי התם
-ruling    | אמר רב
+statement | אמר רב
 question  | מיתיבי הישן
 tannaic   | הישן בכילה
 answer    | הכא במאי

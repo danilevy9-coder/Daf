@@ -11,7 +11,6 @@ question  | אמר רבא
 statement | ורב חייא
 inquiry   | איבעיא להו
 proof     | אמר רמי
-tannaic   | ת"ש אמר
 question  | מאי מדינה
 proof     | לאו אע"ג
 rejection | אמר רבא

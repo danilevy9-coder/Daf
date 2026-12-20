@@ -1,6 +1,6 @@
 tannaic   | על פי
 statement | רב הונא אמר בכל אלו תנן קסבר
-proof     | איתיביה רבא
+question  | איתיביה רבא
 answer    | תני באחת
 proof     | תא שמע
 tannaic   | עליונה לא
@@ -16,7 +16,7 @@ question  | וכי תימא
 answer    | לצניעותא בעלמא
 tannaic   | שכשעלו בני
 statement | אלמא קסבר
-proof     | ורמינהי אמר
+question  | ורמינהי אמר
 tannaic   | וכי אלו
 verse     | ששים עיר
 question  | קידשום השתא

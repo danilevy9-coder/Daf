@@ -4,7 +4,7 @@ verse     | לך אל
 question  | ודלמא נקיות
 answer    | אלא מהכא
 question  | ורבי יהושע
-statement | א"ר חייא
+answer    | א"ר חייא
 question  | פשיטא יחיד
 answer    | מאן חכמים
 tannaic   | דתניא הרי

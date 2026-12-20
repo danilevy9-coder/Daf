@@ -8,7 +8,6 @@ question  | אלא לאו
 answer    | לא משום
 tannaic   | מומין אלו
 verse     | גבי אדם
-verse     | איש איש
 answer    | דבעינן איש
 inquiry   | אחת גדולה
 answer    | אי משום
@@ -18,7 +17,7 @@ story     | ההיא גיורתא
 question  | וכי מאחר
 answer    | משום דמפקע
 question  | והאמר רב
-ruling    | מותר לאדם
+statement | מותר לאדם
 answer    | התם מקדושת
 tannaic   | מתני' כהנים
 answer    | גמ'

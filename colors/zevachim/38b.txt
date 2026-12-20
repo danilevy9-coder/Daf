@@ -8,8 +8,7 @@ answer    | בחד מקום
 tannaic   | תניא רבי
 question  | מתקיף לה
 answer    | אמר ליה
-ruling    | אמר רבי
-statement | אמר רב פפא מנא
+statement | אמר רבי
 question  | מנא אמינא
 tannaic   | דתנן ניתז
 answer    | הא מן

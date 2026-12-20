@@ -12,9 +12,8 @@ statement | ר"ש דתניא
 tannaic   | שתים כהלכתן
 question  | במאי קמיפלגי
 answer    | רבנן סברי
-statement | ר"ע דתניא
+tannaic   | ר"ע דתניא
 verse     | שנאמר על
-verse     | על כל
 statement | שתי נפשות
 question  | מתקיף לה
 tannaic   | והתניא בחלב

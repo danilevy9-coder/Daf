@@ -2,12 +2,12 @@ question  | אלא אי
 rejection | דלמא האי
 question  | ואי מכללא
 answer    | דאי מכללא
-ruling    | א"ר יהודה
+statement | א"ר יהודה
 proof     | תניא נמי
 story     | רבה בב"ח
 tannaic   | ובשבת מוסיפין
 question  | מאי ברכה
-statement | א"ר חלבו
+answer    | א"ר חלבו
 verse     | מי ששכן
 tannaic   | מקום שאמרו
 question  | פשיטא היכא
@@ -26,11 +26,9 @@ answer    | לא צריכא
 statement | דאפילו סיים
 verse     | להגיד בבקר
 statement | ואמר רבה
-ruling    | אמר שמואל
 question  | מאי טעמא
 tannaic   | מפני שמי
 answer    | מי כתיב
 verse     | בשמי מפני
-verse     | מפני שמי
-back      | כתיב אמר
+answer    | כתיב אמר
 story     | אמר ליה

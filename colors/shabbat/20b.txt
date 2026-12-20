@@ -1,6 +1,6 @@
-ruling    | אמר רב
+statement | אמר רב
 tannaic   | תני רב
-ruling    | א"ר יוחנן
+statement | א"ר יוחנן
 question  | מתקיף לה
 answer    | אלא אמר
 none      | הדרן עלך
@@ -12,7 +12,7 @@ tannaic   | ולא בחוסן
 answer    | אמר רב
 question  | אמר ליה
 verse     | והיה החסון
-back      | (מכלל דחוסן
+question  | (מכלל דחוסן
 answer    | אלא אמר
 tannaic   | ולא בכלך
 answer    | אמר שמואל

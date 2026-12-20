@@ -15,6 +15,4 @@ tannaic   | אמר להן
 answer    | הא לאיי
 tannaic   | אמרו לו
 answer    | הא לאיי
-question  | ורבי אליעזר
-answer    | התם משום
 tannaic   | ת"ר עירב

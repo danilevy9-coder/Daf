@@ -3,14 +3,14 @@ proof     | ת"ש קבל
 tannaic   | קבל הכשר
 question  | א] ונהי
 answer    | מי סברת
-ruling    | איתמר אמר
+statement | איתמר אמר
 question  | איתיביה רב
 answer    | הכא במאי
 question  | לבראי נפיק
 answer    | במקום מדרון
 question  | ואיכפל תנא
 answer    | תיובתא אתמר
-ruling    | אתמר הולכה
+statement | אתמר הולכה
 question  | מחכו עלה
 answer    | אי דחשיב
 question  | ואי בתר
@@ -19,8 +19,8 @@ question  | מ"ט] והזה
 answer    | והזה ונתן
 question  | כי אתו
 answer    | אלא בהולכה
-ruling    | הוליכו זר
+statement | הוליכו זר
 answer    | מר סבר
-ruling    | הוליכו כהן
+statement | הוליכו כהן
 question  | מאי טעמא
 answer    | דהא צריך

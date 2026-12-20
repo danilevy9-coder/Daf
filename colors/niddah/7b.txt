@@ -1,13 +1,9 @@
 tannaic   | אבל הלכה
-tannaic   | גמ' תניא
-question  | כרבי אליעזר
+question  | כרבי אליעזר בחייו
 answer    | משום דרבי
-ruling    | אי עבדינן
-question  | המקשה כמה
-statement | רבי יהושע
-tannaic   | רבי עקיבא
-statement | רבי יהושע אומר
-question  | א"ר יהושע
+statement | אמר רב
+tannaic   | המקשה כמה
+question  | ומאי שנא
 answer    | משום דקילי
 question  | מאי קמ"ל
-statement | ר"א אומר
+tannaic   | ר"א אומר

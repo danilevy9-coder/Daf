@@ -17,6 +17,5 @@ question  | הניחא לרבי
 tannaic   | בקטן של
 question  | ולרבי מאיר
 answer    | הוה ליה
-ruling    | אמר רב
+statement | אמר רב
 tannaic   | מתני' טז]
-tannaic   | גמ'

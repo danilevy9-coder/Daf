@@ -10,14 +10,14 @@ answer    | טרפה לא
 question  | אי שכיחא
 answer    | אנן דבדלינן
 question  | ומי אמר
-ruling    | מפני מה
+statement | מפני מה
 answer    | הא קבה
 tannaic   | כשרה שינקה
 question  | קבת עובד
 answer    | אמר רב
 question  | א"ל רבא
 answer    | אלא אמר
-ruling    | אמר רבי חייא
+statement | אמר רבי חייא
 tannaic   | אמר לפניו
 question  | כמאן כרבי
 answer    | כרבי אליעזר

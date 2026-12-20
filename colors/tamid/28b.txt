@@ -2,9 +2,8 @@ tannaic   | ולא היו
 question  | גמ' ומי
 verse     | לא תטע
 answer    | הכי קאמר
-rejection | לא תטע
 statement | אמר רב
 question  | היו בודקין
-verse     | וערך עליה
+answer    | וערך עליה
 none      | הדרן עלך
 tannaic   | מתני' ראוהו

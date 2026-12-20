@@ -15,4 +15,4 @@ question  | מאי תיקו
 answer    | תיקו בעי
 inquiry   | בעי מיניה
 answer    | א"ל תניתוה
-ruling    | ואמר (רב
+statement | ואמר (רב

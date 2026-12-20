@@ -1,4 +1,4 @@
-ruling    | והאמצעי אסור
+statement | והאמצעי אסור
 story     | יתיב רב
 question  | מי סברת
 answer    | לא דקיימי
@@ -8,7 +8,7 @@ answer    | התם רשויות
 question  | אמר ליה
 answer    | א"ל לאו
 tannaic   | מתני' הנותן
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | מאי קמ"ל
 tannaic   | תנינא הנותן
 question  | עירוב הוא
@@ -18,7 +18,7 @@ question  | והתנן אין
 answer    | אימא ה"ז
 question  | שיתוף במבוי
 answer    | אימא בחצר
-ruling    | אמר רב
+statement | אמר רב
 question  | אמר ליה
 proof     | תניא דמסייע
 question  | והתנן הנותן

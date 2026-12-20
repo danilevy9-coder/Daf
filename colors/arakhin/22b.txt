@@ -11,7 +11,7 @@ question  | אי קיבל
 answer    | שקיבל עליו
 question  | א"ל רב
 tannaic   | והתנן הנפרעת
-ruling    | ואמר ר'
+statement | ואמר ר'
 question  | ואי חיישת
 answer    | א"ל התם
 ruling    | אמר רבא

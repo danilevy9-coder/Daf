@@ -1,4 +1,4 @@
-ruling    | תרי חיטי
+statement | תרי חיטי
 question  | אמר לי'
 answer    | אלא אמר
 statement | דאמר אביי

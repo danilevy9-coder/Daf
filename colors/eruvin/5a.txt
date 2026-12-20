@@ -18,8 +18,7 @@ question  | ורב יוסף
 answer    | דפתח ליה
 statement | אמר אביי
 proof     | מנא אמינא
-ruling    | ד' אמות
+statement | ד' אמות
 question  | ורב יוסף
 answer    | לאפוקי מתורת
 statement | גופא אמר
-ruling    | אמר רמי

@@ -26,7 +26,7 @@ question  | גמ' אטו
 answer    | אמר רב
 tannaic   | מצא חמור
 question  | ולעולם אמר
-statement | אמר רב
+answer    | אמר רב
 question  | היכי דמי
 answer    | לא צריכא
 tannaic   | תניא נמי

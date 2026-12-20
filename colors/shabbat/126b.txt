@@ -1,5 +1,5 @@
 tannaic   | שיש להם
-ruling    | ואמר רב
+statement | ואמר רב
 question  | וכי תימא
 tannaic   | והתניא חריות
 answer    | רבי יוחנן
@@ -7,8 +7,7 @@ story     | דרש רבי
 question  | מתיב רב
 answer    | א"ל [אביי]
 tannaic   | מתני' (
-ruling    | גמ' אמר
-statement | לישנא אחרינא
+statement | גמ' אמר
 none      | הדרן עלך
 tannaic   | מפנין אפילו
 question  | גמ' השתא

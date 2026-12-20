@@ -5,12 +5,10 @@ question  | והא ליכא
 answer    | והשתא דאוקמיה
 tannaic   | נתן לה
 verse     | ת"ל לכל
-verse     | לכל נדר
 tannaic   | לרבות את
 question  | מה עופות
 verse     | ת"ל לכל
-verse     | לכל נדר
-back      | פרט לנדור
+question  | פרט לנדור
 answer    | אלא טעמא
 question  | מאי רבי
 verse     | דתניא אם
@@ -22,4 +20,4 @@ answer    | אמר רחמנא
 question  | ולאביי דאמר
 answer    | אימא שעל
 tannaic   | מתני' זב
-ruling    | גמ' אמר
+statement | גמ' אמר

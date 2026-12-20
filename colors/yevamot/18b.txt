@@ -7,7 +7,7 @@ answer    | וצריכי דאי
 tannaic   | מתני' שני
 statement | גמ' אמר
 answer    | ממאי מדקתני
-question  | בשלמא יבם
+question  | אלא אשת
 answer    | קסבר יש
 question  | מתקיף לה
 tannaic   | מאי היא

@@ -4,6 +4,7 @@ tannaic   | התקין רבן
 question  | ניסת מאי
 answer    | אין הבעל
 question  | וניחוש דלמא
+answer    | קסבר צריך
 statement | רב נחמן
 question  | ניסת ודאי
 answer    | לא דנדרה

@@ -1,7 +1,7 @@
 question  | אי הכי
 answer    | משום דאית
 question  | כלל ופרט
-answer    | אמרי והא
+answer    | משום הכא
 question  | שדי שור
 answer    | אלא לאתויי
 question  | ותו שדי
@@ -16,7 +16,7 @@ answer    | מבעי לי'
 question  | מאי טעמא
 answer    | דכתיב אם
 verse     | אם המצא
-back      | אם המצא
+answer    | אם המצא
 question  | ולמ"ד תרוייהו
 answer    | מאשר ירשיעון
 statement | ולמ"ד חד
@@ -26,7 +26,7 @@ question  | ואימא גנב
 answer    | לא ס"ד
 tannaic   | דתניא רבי
 verse     | שנים ישלם
-back      | שלא בשבועה
+tannaic   | שלא בשבועה
 question  | מאי לא
 answer    | אמר אביי
 question  | והאי אם

@@ -16,7 +16,7 @@ answer    | אמר ליה
 question  | אמר ליה
 answer    | א"ל רחמנא
 question  | אמר ליה
-statement | אמר רבא
+answer    | אמר רבא
 verse     | שור או
 statement | איל בן
 verse     | ואילי צאנך

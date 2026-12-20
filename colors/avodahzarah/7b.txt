@@ -1,6 +1,7 @@
 tannaic   | בפרהסיא אין
 verse     | שובו בנים
 statement | א"ר יצחק
+ruling    | הלכתא כאותו
 tannaic   | מתני' רבי
 statement | גמ' אמר
 tannaic   | וחכ"א לפני
@@ -18,8 +19,6 @@ answer    | התם בדגנוניתא
 statement | אמר ליה
 tannaic   | דתניא ר'
 verse     | תפלה לעני
-verse     | אין שיחה
-verse     | ויצא יצחק
 tannaic   | ר' יהושע
 question  | ור"א נמי
 answer    | הכי קאמר
@@ -29,5 +28,3 @@ question  | מכדי קראי
 answer    | כדדריש ר'
 statement | לעולם יסדר
 verse     | ממשה רבינו
-verse     | ה' אלהים
-verse     | אעברה נא

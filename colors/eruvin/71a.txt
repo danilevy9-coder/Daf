@@ -16,7 +16,7 @@ statement | אמר עולא
 question  | אמר אביי
 answer    | אלא הכא
 tannaic   | מתני' בעל
-ruling    | גמ' אמר
+statement | גמ' אמר
 proof     | אמר רבא
 question  | אלא אי
 answer    | א"ל אביי

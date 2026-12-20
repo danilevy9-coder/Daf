@@ -1,7 +1,7 @@
 tannaic   | ליריד של
-ruling    | רב שרא
+statement | רב שרא
 answer    | מאי טעמא
-ruling    | רב יהודה
+statement | רב יהודה
 question  | איני והא
 tannaic   | והא תני
 answer    | לא קשיא
@@ -17,7 +17,7 @@ tannaic   | עד ימיו
 answer    | עד ימיו
 question  | מתקיף לה
 answer    | אלא אמר
-ruling    | אמר רבינא
+statement | אמר רבינא
 tannaic   | כבשין שהוא
 story     | בדיתא לבאי
 question  | אמר ליה אביי והא אנן

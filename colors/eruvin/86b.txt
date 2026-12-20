@@ -1,4 +1,4 @@
-ruling    | קורה ארבעה
+statement | קורה ארבעה
 question  | הא קא
 answer    | קים להו
 question  | תחת קורה

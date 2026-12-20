@@ -13,21 +13,19 @@ question  | אי עובר
 answer    | אמר רב
 question  | והא תרי
 answer    | לא חד
-ruling    | עולא אמר
+statement | עולא אמר
 question  | אמר ליה
 answer    | אמר ליה
 question  | מיתיבי בשר
 tannaic   | בשר בשדה
 verse     | תלמוד לומר טרפה
-verse     | טרפה מאי
 question  | מאי תלמודא
 answer    | אמר רבה
 tannaic   | אמר מר
 question  | היכן מצינו
 verse     | דכתיב לא
-verse     | לא תוכל
 answer    | בשעריך הוא
-ruling    | במערבא מתנו
+statement | במערבא מתנו
 question  | מאי בינייהו
 answer    | איכא בינייהו
 inquiry   | איבעיא להו

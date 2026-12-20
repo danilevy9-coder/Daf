@@ -13,7 +13,7 @@ answer    | אמר רב
 question  | והרי הולכת
 answer    | היכא דגלי
 question  | ולאו כל
-ruling    | איתמר ד]
+statement | איתמר ד]
 inquiry   | איבעיא להו
 proof     | ת"ש וכן
 tannaic   | וכן יושב
@@ -25,4 +25,4 @@ answer    | התם נמי
 proof     | ת"ש קבל
 tannaic   | קבל הכשר
 answer    | אימא יחזור
-ruling    | איתמר אמר
+statement | איתמר אמר

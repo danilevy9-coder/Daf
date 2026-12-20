@@ -12,7 +12,7 @@ tannaic   | עור בהמה
 question  | א"ל רבינא
 answer    | א"ל אין
 statement | דרש מרימר
-ruling    | והלכתא כוותיה
+ruling    | הלכתא כוותי'
 tannaic   | ת"ר הרוגי
 verse     | הנה בכרם
 tannaic   | אמר להן
@@ -28,7 +28,7 @@ answer    | ולטעמיך אלהים
 statement | אלא לאפושי
 question  | בשלמא למאן
 verse     | וינס יואב
-back      | וכתיב ויאמר
+question  | וכתיב ויאמר
 verse     | ויאמר לא
 question  | אלא למאן
 answer    | לחיי שעה
@@ -37,15 +37,10 @@ story     | אמר ליה
 verse     | ויאמר לו
 statement | אמר רב
 verse     | זב מרחבעם
-verse     | והמלך רחבעם
-back      | וכתיב וכל
+statement | וכתיב וכל
 verse     | וכל המרכב
-verse     | מצורע מעוזיהו
-verse     | ובחזקתו גבה
-back      | וכתיב והצרעת
+statement | וכתיב והצרעת
 verse     | והצרעת זרחה
-verse     | מחזיק בפלך
-verse     | רק לעת
 statement | ואמר רב
 story     | א"ל מר
 question  | מנא ידע

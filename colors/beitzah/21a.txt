@@ -4,7 +4,7 @@ answer    | ואיבעית אימא
 story     | בעא מניה
 question  | וטעמא מאי
 answer    | בהמה חציה
-ruling    | אמר רב
+statement | אמר רב
 question  | מתיב רב
 tannaic   | עיסת כלבים
 question  | ואמאי והא
@@ -16,12 +16,11 @@ story     | בעו מניה
 question  | והתניא מעשה
 story     | מעשה בשמעון
 answer    | הא חזי
-ruling    | אמר רב
+statement | אמר רב
 question  | והא חזי
 answer    | תנאי היא
 verse     | דתניא אך
-verse     | לכל נפש שומע
-back      | שומע אני
+answer    | שומע אני
 verse     | ומכה נפש
-back      | תלמוד לומר
+answer    | תלמוד לומר
 verse     | לכם

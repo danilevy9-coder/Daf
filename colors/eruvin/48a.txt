@@ -8,7 +8,7 @@ answer    | אלא משום
 question  | מחיצה תלויה
 answer    | א"ל אין
 tannaic   | וחכ"א אין
-ruling    | אמר רבא
+statement | אמר רבא
 question  | והני ד'
 answer    | כדתניא שבו
 verse     | שבו איש

@@ -1,5 +1,5 @@
 tannaic   | מתני' העושה
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | ממאי מדקתני
 answer    | אלא הא
 question  | וכי חמתו
@@ -12,7 +12,7 @@ question  | היכי דמי
 answer    | אלא לאו
 tannaic   | סוכה ע"ג
 answer    | אמר רב
-ruling    | אמר ר'
+statement | אמר ר'
 question  | פעמים ששתיהן כשירות היכי
 answer    | כגון שתחתונה
 question  | פעמים ששתיהן

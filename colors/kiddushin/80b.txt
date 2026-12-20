@@ -1,28 +1,27 @@
-tannaic   | נקורים
+tannaic   | נקורים נקורים
 statement | א"ר יהושע
-question  | ודילמא
-statement | א"ר יוחנן
+question  | ודילמא בלעתינהו
+answer    | א"ר יוחנן
 tannaic   | מתני' לא
 question  | גמ' מ"ט
 answer    | תנא דבי
 question  | מנא הני
 answer    | א"ר יוחנן
 verse     | כי יסיתך
-back      | וכי בן אם
-question  | פשטיה
+answer    | וכי בן
+question  | פשטיה דקרא
 answer    | אמר אביי
 question  | נימא מתני'
 tannaic   | דתניא כל
 answer    | אפילו תימא
 statement | ורבנן סברי
 verse     | מה יתאונן
-back      | אפילו בשעת אנינותו
+statement | אפילו בשעת
 answer    | ואבא שאול
-answer    | ורבנן כי
 tannaic   | אבל אשה
-statement | אמר רב יהודה
+statement | אמר רב
 story     | הוה מעשה
-statement | אמר רב יוסף
+statement | אמר רב
 question  | נימא מסייע
-tannaic   | מוסרין
+tannaic   | מוסרין לו
 answer    | תלמידי חכמים אין

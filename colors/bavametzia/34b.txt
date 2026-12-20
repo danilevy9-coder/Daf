@@ -5,7 +5,6 @@ answer    | חיישינן שמא
 question  | מיתיבי המלוה
 tannaic   | המלוה את
 question  | אהייא אילימא
-statement | אילימא אסיפא
 answer    | אלא אמר
 question  | מאי ארישא
 answer    | אסיפא דרישא

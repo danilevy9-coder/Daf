@@ -1,4 +1,4 @@
-ruling    | שיחלא קמא
+statement | שיחלא קמא
 question  | איתיביה רב
 answer    | התם בדספנא
 question  | ולישני ליה
@@ -9,7 +9,7 @@ question  | אי הכי
 answer    | להודיעך כחו
 question  | וליפלגו להדיוט
 answer    | כח דהיתרא
-ruling    | ומודים בביצת
+statement | ומודים בביצת
 question  | איתיביה רב
 answer    | אמר ליה
 question  | גמרה מבעי

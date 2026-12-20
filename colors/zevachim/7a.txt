@@ -12,9 +12,7 @@ answer    | שלמים לשם תודה דידיה
 statement | אמר רבא
 question  | מאי טעמא
 verse     | ושחט אותה
-ruling    | לשם עולה
-statement | ואמר רבא
-ruling    | על מי שמחוייב עולה
+statement | לשם עולה
 question  | מאי טעמא
 verse     | וכפר עליו
 statement | ואמר רבא

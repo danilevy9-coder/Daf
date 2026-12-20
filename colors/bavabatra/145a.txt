@@ -14,10 +14,7 @@ answer    | הכי קאמר
 statement | והני תנאי
 tannaic   | דברי רבי
 question  | במאי עסקינן
-statement | אילימא שמתה
-question  | ובמאי אי
-statement | אי ברצון
-answer    | ואלא באשת
+answer    | ואלא באשת כהן
 statement | והלכך קדשה
 inquiry   | אמר רב
 statement | רבה ורב

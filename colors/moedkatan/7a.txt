@@ -2,7 +2,7 @@ statement | עד כמה
 tannaic   | רבי יהודה
 question  | כיצד מקרין
 answer    | רב יוסף
-ruling    | אמר רב
+statement | אמר רב
 proof     | לימא מסייע
 tannaic   | כותל הגוחה
 answer    | התם כדקתני
@@ -15,5 +15,4 @@ question  | דהיכא אילימא
 answer    | אלא לאו
 proof     | שמע מינה
 tannaic   | מתני' ר'
-tannaic   | גמ' תניא
 answer    | אמר רבא

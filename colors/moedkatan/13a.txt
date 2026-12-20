@@ -2,7 +2,7 @@ inquiry   | צרם אזן
 answer    | א"ל תניתוה
 tannaic   | שדה שנתקווצה
 answer    | ה"נ לדידיה
-ruling    | אמר אביי
+statement | אמר אביי
 tannaic   | מתני' אין
 inquiry   | גמ' בעא
 question  | א"ל תנינא

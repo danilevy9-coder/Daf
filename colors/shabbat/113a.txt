@@ -4,7 +4,7 @@ question  | א"ל אביי
 answer    | אמר ליה
 question  | מאי נפקא
 answer    | אמר ליה
-ruling    | גמרא גמור
+statement | גמרא גמור
 tannaic   | מתני' קושרין
 question  | גמ' חבל
 answer    | קשר של
@@ -12,9 +12,10 @@ question  | למימרא דרבנן
 tannaic   | חבל דלי
 question  | קשיא דר'
 answer    | דרבנן אדרבנן לא
-ruling    | א"ר אבא
+statement | א"ר אבא
 answer    | התם חבל
-ruling    | אמר רב
+statement | אמר רב
+inquiry   | בעו מיניה
 question  | א"ל רבא
 answer    | אילימא דקעביד
 inquiry   | בעא מיניה
@@ -22,9 +23,9 @@ answer    | אמר ליה
 question  | מה טעם
 answer    | לפי שאין
 tannaic   | מתני' מקפלין
-ruling    | גמ' אמרי
+statement | גמ' אמרי
 tannaic   | תנא של
-ruling    | אמר רב
+statement | אמר רב
 question  | מתקיף לה
 answer    | כיון דכל
 verse     | וכבדתו מעשות

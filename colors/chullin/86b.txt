@@ -11,14 +11,13 @@ question  | והא כרבנן
 answer    | אלא לאו
 proof     | ש"מ מתני'
 tannaic   | מתני' שחט
-tannaic   | גמ' ת"ר
 verse     | חיה או
 tannaic   | אמרו לו
 verse     | כי נפש
 question  | מאי קא
 answer    | הכי קאמרי
 verse     | כי נפש
-ruling    | א"ר חנינא
+statement | א"ר חנינא
 question  | א"ל רבינא
 answer    | דרב ברונא
 story     | אמר להו

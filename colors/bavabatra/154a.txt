@@ -7,9 +7,8 @@ tannaic   | דתניא אין
 answer    | צריכא דאי
 statement | וכן אמר
 question  | א"ל אביי
-statement | אי נימא
 verse     | כד הוה
-back      | ובהא לא
+statement | ובהא לא
 rejection | אדרבה מדכולהו
 verse     | כד קציר
 rejection | והא לא

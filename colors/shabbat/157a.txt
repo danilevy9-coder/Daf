@@ -6,7 +6,6 @@ statement | וא"ר נחמן
 question  | פליגי בה
 answer    | נר ישן
 tannaic   | דתנן כל
-tannaic   | מתני' מפירין
 inquiry   | גמ' איבעיא
 proof     | ת"ש דתני
 inquiry   | לישנא אחרינא
@@ -18,4 +17,4 @@ tannaic   | ר' יוסי
 inquiry   | איבעיא להו
 proof     | תא שמע
 tannaic   | שפקקו את
-ruling    | אמר רב
+statement | אמר רב

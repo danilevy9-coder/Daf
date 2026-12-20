@@ -9,11 +9,10 @@ question  | האי ערל
 answer    | אלא פשיטא
 question  | אימא סיפא
 answer    | לא לעולם
-ruling    | גופא אמר
+statement | גופא אמר
 verse     | ויזבח לו
 question  | ודלמא מיזבח
 verse     | והכתיב כי
-verse     | כי יסיתך
 answer    | באכילה ובשתיה
 verse     | ותסיתני בו
 answer    | למעלה שאני

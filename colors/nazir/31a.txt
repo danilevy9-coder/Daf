@@ -4,9 +4,10 @@ question  | ולב"ש מה
 answer    | אלא עד
 statement | אמר רב
 verse     | ראשון לכשיצא
-back      | לכשיצא ראשון
+statement | לכשיצא ראשון
 question  | והא שור
 answer    | לא צריכא
 question  | א"ל רבא
 answer    | אלא ב"ה
 question  | וסברי ב"ש
+proof     | תא שמע

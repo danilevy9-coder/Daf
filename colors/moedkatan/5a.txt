@@ -1,5 +1,5 @@
 tannaic   | קילקולי המים
-ruling    | אמר ר'
+statement | אמר ר'
 question  | וכי רבים
 tannaic   | והתניא חוטטין
 question  | מאי לאו
@@ -33,6 +33,6 @@ statement | רב חיננא
 verse     | ושם דרך
 statement | אריב"ל כל
 verse     | ושם דרך
-back      | אל תקרי
+statement | אל תקרי
 verse     | ושם דרך
 story     | רבי ינאי

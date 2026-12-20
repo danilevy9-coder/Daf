@@ -15,6 +15,7 @@ answer    | אמר רב
 question  | א"ל אביי
 answer    | א"ל התם
 statement | איכא דאמרי
+answer    | הכא במאי
 question  | א"ל אביי
 answer    | א"ל התם
 statement | גופא אמר

@@ -4,7 +4,6 @@ answer    | דרבנן היא
 statement | צבור אחד
 tannaic   | דתנן שני
 statement | אמר רבא
-ruling    | בזה אחר
 answer    | רבי יוסי
 tannaic   | דתנן הנכנס
 statement | על ובדק

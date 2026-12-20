@@ -5,11 +5,10 @@ statement | אמר רב
 verse     | ( אשר
 tannaic   | תניא ר'
 verse     | והאמת נעדרת
-verse     | ותהי האמת
 question  | מאי ותהי
-statement | אמרי דבי
+answer    | אמרי דבי
 question  | מאי וסר
-statement | אמרי דבי
+answer    | אמרי דבי
 story     | מריש הוה
 tannaic   | תניא ר'
 statement | מסייע ליה
@@ -19,7 +18,7 @@ tannaic   | ת"ר כי
 verse     | כי ידין
 statement | אין בן
 verse     | ואפס עצור
-back      | כביכול אין
+statement | כביכול אין
 story     | כי הא
 statement | אמר רב
 verse     | ונשגב ה'
@@ -27,8 +26,6 @@ statement | אביי אמר
 verse     | יחיינו מיומים
 tannaic   | תניא כותיה
 verse     | ונשגב ה'
-back      | ואומר מזמור
+tannaic   | ואומר מזמור
 verse     | מזמור שיר
-verse     | יום שכולו
-verse     | כי אלף
 tannaic   | תנא דבי

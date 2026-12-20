@@ -2,9 +2,8 @@ tannaic   | מעשר בהמה
 question  | גמ' לימא
 tannaic   | דתניא רבי
 verse     | ת"ל והבאתם
-verse     | והבאתם שמה
 answer    | בשתי מעשרות
-question  | אי הכי
+question  | ב] אי
 answer    | לנאכל במומו
 tannaic   | בפני הבית
 question  | אי הכי

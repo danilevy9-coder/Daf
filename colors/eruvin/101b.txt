@@ -5,4 +5,4 @@ answer    | אמר אביי
 statement | אמר רב
 proof     | ש"מ חוקקין
 tannaic   | מתני' נגר
-ruling    | גמ' בניטל
+statement | גמ' בניטל

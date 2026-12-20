@@ -1,9 +1,8 @@
 question  | והא שיפויין
 answer    | רב הונא
-proof     | איתיביה ר'
+question  | איתיביה ר'
 statement | קס"ד כגון
-question  | הב"ע כגון
-answer    | כגון דאייתי
+answer    | הב"ע כגון
 statement | דיקא נמי
 tannaic   | לא נהנין
 statement | אי אמרת
@@ -21,8 +20,7 @@ answer    | אמר אביי
 statement | מנקיט רב
 question  | הכא במאי
 verse     | והכתיב לא
-verse     | לא תעשון
-statement | לא תעשון
+statement | לא תעשון כדמות
 answer    | אלא פשיטא
 question  | אי במוצא
 tannaic   | והתנן המוצא
@@ -30,4 +28,3 @@ statement | צורת דרקון אין
 answer    | אלא פשיטא
 question  | אי בעושה
 verse     | והכתיב לא
-verse     | לא תעשון

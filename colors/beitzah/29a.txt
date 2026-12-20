@@ -14,6 +14,6 @@ tannaic   | מעשה באבא
 question  | מאי נינהו
 answer    | אמר רב
 story     | אדבריה רב
-ruling    | אמר רב
+statement | אמר רב
 question  | והא תנא
 answer    | אמר אביי

@@ -5,7 +5,7 @@ question  | וכי תימא
 answer    | אלא שעה
 tannaic   | דתניא רבי
 verse     | ושחט אותו
-back      | מה ת"ל
+tannaic   | מה ת"ל
 verse     | ת"ל אותו
 answer    | אלא אותו
 question  | ליתי בק"ו
@@ -14,7 +14,7 @@ question  | ב] פסח
 tannaic   | דתניא רבי
 answer    | אלא לעולם
 tannaic   | וחייב על
-ruling    | אמר רב
+statement | אמר רב
 question  | והא אמרת
 answer    | לא קשיא
 tannaic   | ת"ר בכור

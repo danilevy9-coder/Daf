@@ -2,7 +2,7 @@ question  | והתניא ובלבד
 tannaic   | ובלבד שיגביה
 answer    | כי תניא
 tannaic   | מתני' אין
-tannaic   | גמ' מאי
+question  | גמ' מאי
 answer    | משום דמיחזי
 tannaic   | ולא בסולם
 answer    | א"ר הונא
@@ -26,7 +26,6 @@ question  | מאי עגל
 answer    | א"ר הונא
 statement | אמר ר'
 verse     | מאי משמע
-verse     | הלכוף כאגמון
 tannaic   | ולא פרה
 answer    | דעבדי לה
 tannaic   | ולא ברצועה

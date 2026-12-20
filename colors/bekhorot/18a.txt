@@ -16,7 +16,7 @@ question  | מאי טעמא
 answer    | קא סבר
 tannaic   | ר' עקיבא
 verse     | משמנין כו'
-back      | כו' אמר
+tannaic   | כו' אמר
 story     | אמר ליה
 question  | והא אנן
 answer    | אמר ליה
@@ -26,7 +26,7 @@ question  | מאי טעמא
 answer    | אמר ר'
 question  | ור' יוסי
 answer    | אמר רבא
-ruling    | א"ר אלעזר
+statement | א"ר אלעזר
 question  | הכל מודים מאן
 answer    | פשיטא עד
 question  | ומי מצית

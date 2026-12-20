@@ -2,14 +2,14 @@ answer    | התם כיון
 statement | הכי נמי
 proof     | שמע מינה
 tannaic   | מתני' ב"ש
-ruling    | גמ' אמר
+statement | גמ' אמר
 tannaic   | מעבירין מלפני
 proof     | מסייע ליה
 question  | שער של
 answer    | ר"ש היא
 question  | אימא סיפא
 answer    | בהא אפילו
-ruling    | הני גרעינין
+statement | הני גרעינין
 story     | שמואל מטלטל
 statement | שמואל לטעמיה
 story     | רבה מטלטל

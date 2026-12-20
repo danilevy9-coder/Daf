@@ -1,5 +1,5 @@
 question  | מיתיבי מותר
-tannaic   | דלא איכא
+answer    | דלא איכא
 question  | והא מעות
 answer    | דליכא בנין
 question  | והאמר שמואל

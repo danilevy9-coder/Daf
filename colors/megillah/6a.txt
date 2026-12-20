@@ -9,8 +9,7 @@ question  | מי איכא
 verse     | גדול הוא
 answer    | וכי מסקי
 story     | כי נח
-question  | אלא אמר
-answer    | שאפילו ריקנין
+answer    | אלא אמר
 question  | רבי ירמיה
 answer    | שיושבת בטבורה
 question  | (רבא) אמר
@@ -19,9 +18,9 @@ question  | אמר זעירא
 answer    | שיושבת בראש
 question  | וקטרון ציפורי
 verse     | זבולון לא
-back      | וזבולון מתרעם
+question  | וזבולון מתרעם
 verse     | זבולון עם
-back      | מה טעם
+question  | מה טעם
 answer    | משום דנפתלי
 story     | אמר זבולון
 verse     | עמים הר

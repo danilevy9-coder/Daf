@@ -6,7 +6,7 @@ answer    | אלא קרא
 tannaic   | ר"ע אומר
 question  | ל"ל קרא
 answer    | אין ה"נ
-ruling    | אשם שניתק
+statement | אשם שניתק
 answer    | ניתק אין
 question  | מ"ט הוא
 answer    | הוא בהווייתו
@@ -17,14 +17,12 @@ verse     | אם לא
 answer    | לא משמע
 question  | ולהאי תנא
 tannaic   | מתני' ר"א
-ruling    | גמ' א"ר
+statement | גמ' א"ר
 question  | מ"ט דר"א
 verse     | אמר קרא
-verse     | ואם זבח
 question  | א"ל ר'
 verse     | ת"ל אם
-verse     | אם על
-back      | מ"מ אלא
+question  | מ"מ אלא
 answer    | אלא א"ר
 tannaic   | אר"ש לא
 inquiry   | איבעיא להו

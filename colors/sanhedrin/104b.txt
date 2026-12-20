@@ -5,22 +5,15 @@ verse     | ותשא כל
 statement | אמר רבה
 story     | מעשה באשה
 verse     | ודמעתה על
-verse     | אלי כבתולה
-verse     | היו צריה
-verse     | כי לא
-statement | אמר רבא
+statement | אמר רבא אמר ר' יוחנן כל
 verse     | לא אליכם
 statement | מכאן לקובלנא
 verse     | ממרום שלח
-back      | וכתיב ויגדל
+statement | וכתיב ויגדל
 verse     | ויגדל עון
 question  | וכי משוא
-statement | אמר רבא
+answer    | אמר רבא
 verse     | הנה זה
-verse     | ואילו בירושלים
-verse     | ידי נשים
-verse     | סלה כל
-verse     | פצו עליך
 statement | בשביל מרגלים
 verse     | אוכלי עמי
 statement | אמר רבא
@@ -31,4 +24,4 @@ statement | אמר רב
 story     | יצאה בת
 tannaic   | דורשי רשומות
 verse     | לי גלעד
-back      | לי גלעד
+tannaic   | לי גלעד

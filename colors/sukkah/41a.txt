@@ -1,4 +1,4 @@
-ruling    | בזכרים אבל
+statement | בזכרים אבל
 answer    | אמר רב
 question  | והא דקתני
 tannaic   | מי שיש
@@ -8,7 +8,6 @@ question  | והא דקתני
 answer    | דמי שביעית
 question  | דאי לא
 verse     | והא כתיב
-verse     | וצרת הכסף
 answer    | אלא דמי
 tannaic   | מתני' בראשונה
 question  | גמ' מנא

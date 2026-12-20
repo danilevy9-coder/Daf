@@ -13,7 +13,7 @@ answer    | אין כדאבוה
 proof     | ת"ש רבי
 tannaic   | רבי דוסתאי
 answer    | לא תימא
-ruling    | אמר רב
+statement | אמר רב
 question  | איתיביה רבי
 answer    | כי קאמרי
 question  | מתיב ר'

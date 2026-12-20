@@ -6,14 +6,12 @@ answer    | מדאמר ר'
 question  | אמר ליה
 answer    | אלא הא
 statement | אמר רב
-ruling    | לא תימא
 question  | פשיטא מהו
 answer    | מהו דתימא
 ruling    | א"ר נחמן
 question  | איני והאמר
 answer    | טח אין
 statement | איכא דאמרי
-ruling    | לא אמרן
 answer    | מאי טעמא
 inquiry   | אמר עולא
 statement | תיקו ת"ר

@@ -18,7 +18,7 @@ answer    | (אימא) כל
 story     | מעשה וילדה
 answer    | חסורי מחסר'
 tannaic   | מתני' כל
-tannaic   | גמ' ת"ר
 question  | מה"מ דת"ר
 tannaic   | דת"ר תשבו
 question  | איני והאמר
+answer    | ל"ק הא

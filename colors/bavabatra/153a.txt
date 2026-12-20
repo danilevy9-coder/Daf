@@ -5,11 +5,12 @@ statement | רב אמר הרי היא כמתנת שכיב מרע מדכתיב
 verse     | במות אחר
 statement | אחר מיתה
 verse     | בחיים סימן
-back      | סימן בעלמא
+statement | סימן בעלמא
 verse     | בחיים מחיים
 statement | מחיים קאמר
+ruling    | הלכתא כוותיה
 verse     | מחיים קנה
-back      | קנה אמר
+statement | קנה אמר
 question  | אמר ליה
 answer    | מהו דתימא
 story     | ההוא דאתא

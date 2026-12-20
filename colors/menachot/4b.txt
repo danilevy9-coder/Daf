@@ -1,4 +1,4 @@
-ruling    | ואשם מצורע
+statement | ואשם מצורע
 question  | תנן כל
 tannaic   | כל המנחות
 answer    | כי קתני

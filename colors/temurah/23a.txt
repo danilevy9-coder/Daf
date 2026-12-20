@@ -1,4 +1,4 @@
-ruling    | הכל מודים
+statement | הכל מודים
 answer    | אלא לרבי
 question  | על מה
 answer    | במתכפר באבודה
@@ -7,7 +7,7 @@ answer    | בהדיא קתני
 tannaic   | המפריש חטאת
 answer    | הא קמשמע
 tannaic   | גופא אמר
-ruling    | לא נחלקו
+statement | לא נחלקו
 question  | מותיב רב
 tannaic   | מלמד שאם
 question  | יאכלוה מה
@@ -18,4 +18,4 @@ question  | ורבי אבא
 answer    | דמתכפר באבודה
 question  | תנן השני
 tannaic   | השני ירעה
-ruling    | ואמר רב
+statement | ואמר רב

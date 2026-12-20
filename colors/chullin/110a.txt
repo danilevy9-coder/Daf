@@ -1,6 +1,6 @@
 answer    | שבשלה בחלבה
 story     | כי סליק
-ruling    | רב כהנא
+statement | רב כהנא
 story     | רבין ורב
 question  | אמר אביי
 answer    | מכדי דביתהו

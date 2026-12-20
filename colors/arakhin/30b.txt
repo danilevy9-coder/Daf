@@ -3,11 +3,11 @@ question  | אמר ליה
 answer    | לא סלקא
 verse     | כי טוב
 question  | אדרבה נחמיר
-ruling    | דאמר רבי
+statement | דאמר רבי
 verse     | בשנת היובל
-back      | וכתיב וכי
+statement | וכתיב וכי
 verse     | וכי תמכרו
-back      | דבר הנקנה
+statement | דבר הנקנה
 tannaic   | לא הרגיש
 verse     | וכי ימוך
 tannaic   | לא באת
@@ -18,7 +18,7 @@ question  | הותרה לו ס"ד
 answer    | אלא אימא
 tannaic   | (לא באת
 verse     | וכי ימוך
-back      | וכתיב אל
+tannaic   | וכתיב אל
 verse     | אל תקח
 tannaic   | לא באת
 verse     | וכי ימכור
@@ -28,17 +28,15 @@ tannaic   | לא לך
 verse     | לגר ולא
 tannaic   | ולא לגר
 verse     | לגר תושב משפחת
-verse     | משפחת גר
-back      | זה העובד
+tannaic   | זה העובד
 verse     | או לעקר
-back      | זה הנמכר
+tannaic   | זה הנמכר
 question  | א"ל הא
 verse     | ת"ל (
-verse     | גאולת עולם
 question  | אימא גאולה
 answer    | אמר רב
 verse     | אם עוד
-back      | וכתיב אם
+answer    | וכתיב אם
 verse     | אם מעט
 question  | וכי יש
 answer    | אלא נתרבה

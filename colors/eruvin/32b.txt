@@ -10,6 +10,6 @@ question  | ואלא דקאי
 answer    | אלא נתכוון
 story     | אמר להו
 answer    | הכא באילן
-ruling    | אמר רבא
+statement | אמר רבא
 question  | אי הכי
 answer    | אמר רב

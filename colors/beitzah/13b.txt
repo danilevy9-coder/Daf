@@ -2,13 +2,12 @@ tannaic   | אלא מן
 question  | מחשב הא
 answer    | הא מדידה
 verse     | ונחשב לכם
-back      | בשתי תרומות
+answer    | בשתי תרומות
 statement | גופא א"ר
 question  | מאי טעמא
 answer    | אמר רבא
-ruling    | אמר ר"ש
+statement | אמר ר"ש
 verse     | שנא' והרמותם
-verse     | והרמותם ממנו
 answer    | מעשר מן המעשר אמרתי
 story     | א"ל רב
 question  | אי הכי
@@ -17,10 +16,10 @@ verse     | מכל (מעשרותיכם)
 question  | ומה ראית
 answer    | האי אדגן
 tannaic   | תנן התם
-ruling    | אמר רבי
+statement | אמר רבי
 question  | איני והא
 answer    | אלא אי
-ruling    | אמר רבי
+statement | אמר רבי
 question  | מתקיף לה
 tannaic   | ולא והא
 question  | אלא מאי

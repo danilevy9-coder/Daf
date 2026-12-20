@@ -5,13 +5,9 @@ question  | אכרזתא לדרדקי
 answer    | אלא אמר
 story     | אמר ליה
 statement | גופא אמר
-ruling    | אמר רב יהודה אמר שמואל שתה
-statement | אמר רב
 story     | אמר ליה
 verse     | מאי דכתיב
-verse     | ורועה זונות
 statement | כל האומר
-ruling    | אמר רבה
 question  | היכי דמי
 story     | כי הא
-ruling    | אמר רב
+statement | אמר רב

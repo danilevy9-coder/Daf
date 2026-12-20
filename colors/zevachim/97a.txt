@@ -1,7 +1,6 @@
 tannaic   | השפוד והאסכלא
 question  | גמ' מאי
 verse     | א] דאמר
-verse     | ופנית בבקר
 answer    | הכתוב עשאו
 question  | מתקיף לה
 tannaic   | והתניא ר'
@@ -12,7 +11,7 @@ answer    | אמר ר"נ
 question  | מנהני מילי
 answer    | א"ר יוחנן
 verse     | כל זכר
-back      | הא כיצד
+answer    | הא כיצד
 tannaic   | מריקה כמריקת
 question  | מ"ט דרבנן
 answer    | מידי דהוה
@@ -27,8 +26,5 @@ question  | מאי אין
 answer    | קדשי קדשים
 question  | אלא לאביי
 answer    | צריכי דאי
-question  | ואי תנא
-answer    | צריכא רקיק
 tannaic   | רקיק יא]
 verse     | ת"ל בבשרה
-verse     | בבשרה

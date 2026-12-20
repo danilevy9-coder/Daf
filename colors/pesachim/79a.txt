@@ -15,13 +15,10 @@ question  | מנחה הוא
 answer    | רבי יוחנן
 verse     | לריח ניחוח
 answer    | ואיצטריך למכתב
-question  | ואי כתב
 tannaic   | מתני' נטמא
-tannaic   | גמ' ת"ר
-ruling    | אמר רב
+statement | אמר רב
 answer    | בחלל חרב
 statement | וכן אמר
 verse     | מאי טעמא
-verse     | והבשר אשר
 answer    | כל היכא
 statement | איתמר הרי

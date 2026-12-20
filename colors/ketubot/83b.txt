@@ -11,13 +11,13 @@ answer    | אמר אביי
 tannaic   | רבי יהודה
 inquiry   | איבעיא להו
 verse     | פירי פירות דוקא עד
-back      | דוקא עד
+inquiry   | דוקא עד
 verse     | עד עולם דוקא
-back      | דוקא פירי
+inquiry   | דוקא פירי
 answer    | צריכא דאי
 inquiry   | איבעיא להו
 answer    | פשיטא דמכל
 question  | וליטעמיך הא
 answer    | אלא בדשיירא
-statement | רבן שמעון
+tannaic   | רבן שמעון
 question  | מאי הלכה

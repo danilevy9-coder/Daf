@@ -1,5 +1,4 @@
 tannaic   | הראשונים היו
-tannaic   | גמ' ת"ר
 question  | מאן תנא
 story     | אמר רבי
 question  | אמר ליה
@@ -10,7 +9,7 @@ question  | יצא מנחם
 answer    | אביי אמר
 proof     | תניא נמי
 tannaic   | יצא מנחם
-ruling    | אמר רב
+statement | אמר רב
 question  | פשיטא שבות
 answer    | שבות מצוה
 question  | הא נמי

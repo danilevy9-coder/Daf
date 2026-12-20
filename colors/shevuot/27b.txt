@@ -20,4 +20,3 @@ tannaic   | מי שנדר
 rejection | הכי השתא
 statement | התם נזירות
 question  | א"ל רב
-statement | אי דאמר

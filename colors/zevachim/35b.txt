@@ -18,7 +18,7 @@ tannaic   | והדר תני
 question  | אלא לאו
 proof     | ש"מ תנן
 tannaic   | תנן התם
-ruling    | א"ר חייא
+statement | א"ר חייא
 story     | ה] (א"ר
 question  | מתיב רבי
 tannaic   | בעולת נקבה

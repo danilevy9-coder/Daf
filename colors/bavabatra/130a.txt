@@ -8,6 +8,5 @@ ruling    | אמר רב
 statement | אמר רבא מאי
 question  | מאי טעמיה
 verse     | אמר קרא
-verse     | והיה ביום
-back      | התורה נתנה
+question  | התורה נתנה
 answer    | ההוא מיבעי

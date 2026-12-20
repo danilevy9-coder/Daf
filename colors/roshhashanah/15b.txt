@@ -5,8 +5,7 @@ tannaic   | ת"ר אילן
 question  | שתי בריכות ס"ד
 answer    | אלא אימא
 tannaic   | אבל אילן
-ruling    | אמר רבי
+statement | אמר רבי
 question  | איתיביה ריש
 story     | אישתיק א"ל
-question  | אלא אמר
-answer    | הא אותבה
+answer    | אלא אמר

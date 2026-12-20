@@ -7,12 +7,12 @@ question  | ומאי שנא
 answer    | האי איתיה
 story     | ההוא בר
 answer    | קסבר כי
-ruling    | אמר רב
+statement | אמר רב
 story     | שמואל שדי
 question  | מה נפשך
 answer    | שאני רב
 story     | רבא אכיל
-ruling    | אמר רב
+statement | אמר רב
 question  | מנא ידעינן
 answer    | מר זוטרא
 question  | מתקיף לה

@@ -6,7 +6,6 @@ question  | במאי אוקימתא
 answer    | דילמא מיפסק
 story     | וכי הא
 statement | גופא אמר
-ruling    | יוצא העבד
 proof     | תניא נמי
 tannaic   | יוצא העבד
 question  | ורמינהו לא

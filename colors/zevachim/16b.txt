@@ -12,8 +12,7 @@ answer    | מיושב תלמיד
 question  | מה לשם
 answer    | שם יושב
 tannaic   | אונן פסול
-ruling    | אמר ד]
-rejection | לא שנו
+statement | אמר ד]
 question  | מה טומאה
 rejection | לא תותר
 question  | ותותר טומאה

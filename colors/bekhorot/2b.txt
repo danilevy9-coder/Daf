@@ -4,7 +4,7 @@ question  | והא דמיו
 answer    | תני דמיה
 question  | והא נותן
 answer    | הכא במאי
-ruling    | אמר רב
+statement | אמר רב
 proof     | ת"ש רבי
 answer    | הא יכולה
 question  | לימא מתני'
@@ -18,7 +18,7 @@ question  | והא דמיו
 answer    | תני דמיה
 question  | והא נותן
 answer    | הכא במאי
-ruling    | אמר רב
+statement | אמר רב
 tannaic   | ר' יהודה
 answer    | הא יכולה
 inquiry   | איבעיא להו

@@ -1,9 +1,9 @@
 question  | בשלמא לרבי
 answer    | אלא אי
-ruling    | אמר רבי
+statement | אמר רבי
 question  | מ"ט דרבי
 answer    | האי גופה
-ruling    | אמר רב
+statement | אמר רב
 question  | במאי עסקינן
 answer    | מיתה תנינא מתה
 tannaic   | מתה הבהמה
@@ -12,7 +12,7 @@ question  | והא הוכשרו
 answer    | חד לבשר
 question  | ומאי אולמיה
 answer    | סלקא דעתך
-ruling    | אמר רב
+statement | אמר רב
 tannaic   | דתניא ובשר
 verse     | ובשר בשדה
-ruling    | ואמר רבה
+statement | ואמר רבה

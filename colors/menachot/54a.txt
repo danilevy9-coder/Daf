@@ -3,11 +3,11 @@ question  | כמאן אזלא
 tannaic   | תפוח שריסקו
 question  | כמאן לימא
 answer    | אפי' תימא
-ruling    | א"ר אילא
+statement | א"ר אילא
 question  | לימא בהא
 answer    | לא דכולי
 tannaic   | תנן התם
-ruling    | רב ור'
+statement | רב ור'
 question  | מיתיבי בשר
 tannaic   | בשר העגל
 answer    | מדרבנן אי

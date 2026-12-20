@@ -1,4 +1,4 @@
-ruling    | ושמואל אמר
+statement | ושמואל אמר
 answer    | כי איתמר
 tannaic   | אם רוב
 question  | אם רוב
@@ -23,15 +23,13 @@ tannaic   | תנו רבנן
 question  | נימא הני
 tannaic   | דתניא מהיכן
 verse     | ממעי אמי
-back      | ואומר גזי
+tannaic   | ואומר גזי
 verse     | גזי נזרך
-back      | אבא שאול
+tannaic   | אבא שאול
 answer    | אפילו תימא
 verse     | כל אשר
 answer    | אמר רב
 verse     | כל אשר
 story     | וכבר היה
 verse     | וכי יזיד
-verse     | מעם מזבחי ולא
 statement | ואמר רבה
-ruling    | לא שנו

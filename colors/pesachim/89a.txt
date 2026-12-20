@@ -4,8 +4,6 @@ answer    | האי כהן
 question  | וניתי כל
 answer    | אלא משום
 question  | וניתי מותר
-answer    | וכי מפרישין
-question  | ונטרחו ונייתי
 answer    | אלא משום
 question  | הא תינח
 answer    | אלא משום

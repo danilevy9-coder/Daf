@@ -3,18 +3,15 @@ rejection | דילמא עד
 question  | ור' אלעזר
 answer    | אלמא דכיון
 tannaic   | רבי יוסי
-tannaic   | מתני' בכור
-tannaic   | גמ' ת"ר
 story     | מתני ליה
 tannaic   | רבי יהושע
-ruling    | ר"מ כרבי
+statement | ר"מ כרבי
 rejection | ממאי דלמא
 answer    | ועוד הכא
 verse     | לא תאפה
-verse     | ולא תעשה
 answer    | במסרס אחר
 verse     | ומעוך וכתות
-back      | אם על
+answer    | אם על
 question  | ורבי מאיר
 answer    | מיבעי ליה
 question  | בעל מום מעיקרו פשיטא

@@ -1,7 +1,7 @@
 answer    | דאין מסככין
-ruling    | אמר רב
+statement | אמר רב
 question  | זכרים כשרה פשיטא
-answer    | (אמר מר)
+answer    | מהו דתימא
 question  | בנקבות פסולה
 answer    | בית קבול
-ruling    | אמר רבה
+statement | אמר רבה

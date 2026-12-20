@@ -7,8 +7,7 @@ tannaic   | מתני' קנה
 question  | גמ' אמאי
 answer    | דומיא דשק
 tannaic   | תנא משמיה
-tannaic   | מתני' ר'
-ruling    | גמ' אמר
+statement | גמ' אמר
 tannaic   | ת"ר בראשונה
 question  | מאי התירו
 answer    | אמר אביי

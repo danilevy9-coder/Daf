@@ -1,7 +1,7 @@
 tannaic   | וחכמים אוסרין
 question  | גמ' ב]
 answer    | אלא ג]
-ruling    | אמר רבי
+statement | אמר רבי
 question  | מתיב רב
 answer    | אמר רב
 question  | הכא בגיזת
@@ -11,7 +11,7 @@ answer    | אמר רבא
 story     | כי סליק
 answer    | וקמיפלגי בפלוגתא
 tannaic   | וחכמים אומרים
-ruling    | ר' אסי
+statement | ר' אסי
 tannaic   | דתניא שדה
 question  | ור' אסי
 answer    | אמר לך

@@ -18,10 +18,10 @@ story     | ההוא דא"ל
 statement | אמר רב
 story     | לישנא אחרינא
 statement | אמר רב
+question  | מתקיף לה
 tannaic   | אין נשבעין
 question  | מ"ט אמר
 verse     | אמר קרא
-verse     | כי יתן
 statement | ואין נתינת
 tannaic   | אבל נשבעין
 question  | והא אמרת

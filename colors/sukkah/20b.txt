@@ -12,7 +12,7 @@ answer    | חזו לנזיאתא
 question  | בשלמא למ"ד
 answer    | חזו לכינתא
 story     | תניא א"ר
-ruling    | אמר רב
+statement | אמר רב
 proof     | תניא נמי
 none      | הדרן עלך
 tannaic   | הישן תחת

@@ -9,10 +9,10 @@ answer    | אי נמי
 question  | אלא אי
 answer    | בשלמא ב"ש
 tannaic   | מתני' ב"ש
-ruling    | גמ' אמר
+statement | גמ' אמר
 answer    | מחלוקת בבריכה
 verse     | זה וזה
-back      | סגיא וב"ה
+answer    | סגיא וב"ה
 question  | וב"ה למה
 tannaic   | המת בבית
 answer    | הא אתמר

@@ -4,11 +4,10 @@ story     | יתבי רבנן
 statement | אמר רב
 verse     | ראשיכם אל
 statement | הא אחר
-ruling    | אמר רפרם
 question  | ושמואל מאי
 answer    | שמואל לטעמיה
 story     | מחוי ר"נ
-ruling    | א"ר יעקב
+statement | א"ר יעקב
 story     | נח נפשיה
 answer    | שאני רבנן
 story     | א"ל רבין
@@ -17,7 +16,7 @@ inquiry   | אותן קרעין
 answer    | פליגי בה
 question  | דאמר רב
 answer    | לא מבר
-ruling    | אמר רבא
+statement | אמר רבא
 story     | אביי אשכחיה
 tannaic   | ר"א אומר
 story     | ואיכא דמתני

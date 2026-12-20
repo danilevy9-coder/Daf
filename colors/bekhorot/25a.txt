@@ -6,14 +6,12 @@ ruling    | רב אמר
 answer    | אלא לעולם
 question  | ותולש לאו היינו גוזז והתניא
 tannaic   | והתניא התולש
-ruling    | ואמר ר"ל
+statement | ואמר ר"ל
 answer    | שאני כנף
 question  | ומדרב סבר
 tannaic   | והתניא שתי
 answer    | שאני פרה
 question  | והתניא לא
-verse     | לא תעבוד
-verse     | ת"ל לא
 verse     | לא תעבוד
 answer    | אלא שאני
 question  | והאמר רבי
@@ -23,11 +21,11 @@ answer    | אלא שאני
 question  | וליחלה ולפקה
 answer    | דמיה יקרין
 question  | וליעבד לה
-ruling    | הקדש שוה
+statement | הקדש שוה
 question  | אימור דאמר
 answer    | איבעית אימא
 tannaic   | ותולש את
-ruling    | אמר רב
+statement | אמר רב
 answer    | תני לקופיץ
 tannaic   | וכן ו]
 inquiry   | איבעיא להו

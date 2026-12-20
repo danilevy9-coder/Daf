@@ -1,5 +1,5 @@
 question  | א] וכי
-ruling    | ב] אמר
+statement | ב] אמר
 question  | הא מדעת
 inquiry   | ד] כלי
 answer    | ואמר ליה

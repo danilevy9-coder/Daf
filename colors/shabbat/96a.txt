@@ -1,5 +1,5 @@
 answer    | הא ברברבי
-ruling    | אמר רב
+statement | אמר רב
 question  | מאי טעמא
 answer    | אמר מר
 statement | אמר עולא

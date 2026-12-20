@@ -3,7 +3,7 @@ question  | והא מיבעי
 answer    | כתיב קרא
 verse     | וזרעתם את
 tannaic   | תנן התם
-ruling    | אמר רבה
+statement | אמר רבה
 question  | הני כמאן
 answer    | הדר אמר
 question  | א"ל אביי

@@ -1,5 +1,5 @@
 question  | מאי איריא
-ruling    | לא שנו
+statement | לא שנו
 answer    | אבן אי
 proof     | תניא כוותיה
 tannaic   | המוציא אדם
@@ -18,7 +18,7 @@ tannaic   | מטלטלין תרומה
 answer    | אמר לך
 question  | מאי דוחקיה
 answer    | אמר רבא
-ruling    | ואמר רבה
+statement | ואמר רבה
 question  | רבי יהודה
 answer    | רבי יהודה
 tannaic   | דתנן סאה

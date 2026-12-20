@@ -6,5 +6,4 @@ answer    | אלא מחוורתא
 tannaic   | ת"ר המוכר
 statement | קבעו ולבסוף
 question  | לא ר'
-statement | אילימא ר"א
 tannaic   | דתנן כוורת

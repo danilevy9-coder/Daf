@@ -4,11 +4,11 @@ question  | אימר דאמר
 answer    | אלא דאי
 story     | ההוא עובדא
 statement | גופא אמר
-proof     | איתיביה רב
+question  | איתיביה רב
 tannaic   | יינן גדולים
 statement | קתני מיהת
 answer    | תרגמה אבני
 question  | הא וכן
 answer    | הא קמ"ל
 statement | לאפוקי מדרב
-proof     | איתיביה רבה
+question  | איתיביה רבה

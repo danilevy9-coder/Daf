@@ -10,10 +10,10 @@ answer    | אלא לעולם
 question  | פשיטא מהו
 answer    | מהו דתימא
 tannaic   | מתני' אלו
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | דבר תורה
 answer    | גזירה שמא
-ruling    | ואיכא דמתני
+statement | ואיכא דמתני
 question  | דבר תורה
 answer    | גזירה שמא
 question  | ועור חזיר

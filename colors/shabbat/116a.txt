@@ -24,5 +24,5 @@ statement | גופא הגליונים
 tannaic   | הגליונים וספרי
 inquiry   | בעי מיניה
 answer    | אין ולאו
-ruling    | רב לא
+statement | רב לא
 story     | אמרו ליה

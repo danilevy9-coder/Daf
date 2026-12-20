@@ -12,3 +12,4 @@ proof     | תניא נמי
 tannaic   | אחד המוציא
 statement | אמר מר
 question  | זו היא
+answer    | למעוטי הא

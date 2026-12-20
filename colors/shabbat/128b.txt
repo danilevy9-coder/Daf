@@ -1,6 +1,5 @@
 tannaic   | בשר תפוח
-tannaic   | מתני' כופין
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | מיתיבי בהמה
 tannaic   | בהמה שנפלה
 answer    | לא קשיא
@@ -12,7 +11,7 @@ answer    | אמר אביי
 tannaic   | תני חדא
 question  | הא גופא
 answer    | אמר אביי
-ruling    | אמר אביי
+statement | אמר אביי
 tannaic   | מתני' אין
 question  | גמ' כיצד
 answer    | רב יהודה
@@ -31,4 +30,4 @@ question  | פשיטא לא
 answer    | לא צריכא
 tannaic   | אם היתה
 answer    | רבה ורב
-ruling    | אמר רב
+statement | אמר רב

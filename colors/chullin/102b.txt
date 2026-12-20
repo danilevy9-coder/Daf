@@ -11,9 +11,9 @@ question  | א"ל אביי
 answer    | אמר ליה
 question  | א"ל אביי
 answer    | א"ל זה
-ruling    | אמר ר'
+statement | אמר ר'
 verse     | לא תאכל
-ruling    | ור"ש בן
+statement | ור"ש בן
 verse     | לא תאכל
-ruling    | אכל אבר
+statement | אכל אבר
 question  | ורמינהו

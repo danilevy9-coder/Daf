@@ -18,5 +18,6 @@ question  | מאי אמר
 answer    | אמר הקב"ה
 question  | מאי מעתה
 answer    | אמר ר'
+story     | רב יוסף
 verse     | מי האיש
-back      | דבר זה
+answer    | דבר זה

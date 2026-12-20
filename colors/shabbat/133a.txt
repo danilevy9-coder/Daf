@@ -24,11 +24,10 @@ answer    | אמר חזקיה
 verse     | לא תותירו
 answer    | שאין ת"ל
 verse     | עד בקר
-back      | מה ת"ל
+answer    | מה ת"ל
 verse     | עד בקר
-back      | בא הכתוב
+answer    | בא הכתוב
 verse     | עולת שבת
-verse     | ולא עולת
 answer    | רבא אמר
 verse     | הוא לבדו
 answer    | הוא ולא
@@ -37,5 +36,4 @@ statement | ותנן נמי
 tannaic   | שחיטה שאי
 ruling    | ואמר רב
 answer    | וצריכא דאי
-question  | ואי אשמעינן
 tannaic   | מתני' עושין

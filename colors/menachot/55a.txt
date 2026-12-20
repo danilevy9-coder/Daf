@@ -1,6 +1,6 @@
 tannaic   | ובמחשבה מה
 answer    | ומינה א"ר
-ruling    | כי אתא
+statement | כי אתא
 tannaic   | ת"ר ב]
 answer    | במקום שרגילין אין
 question  | היכי דמי
@@ -16,6 +16,5 @@ tannaic   | מתני' כל
 question  | גמ' מנא
 answer    | אמר ריש
 verse     | לא תאפה
-verse     | אפי' חלקם
 question  | והאי להכי
 tannaic   | האי מיבעי

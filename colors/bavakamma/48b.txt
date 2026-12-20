@@ -13,7 +13,7 @@ answer    | אמר רב
 question  | בשלמא לעולא
 answer    | אורחיה דמילתא
 tannaic   | ואם הכניס
-statement | הלכתא כת"ק
+ruling    | הלכתא כת"ק
 tannaic   | תנו רבנן
 question  | הא גופא
 answer    | א"ר אלעזר

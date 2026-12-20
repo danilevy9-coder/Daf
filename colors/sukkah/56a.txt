@@ -1,17 +1,16 @@
 verse     | תלמוד לומר
-verse     | חלק כחלק
-back      | כחלק עבודה
+none      | כחלק עבודה
 question  | אילימא קרבנות
 answer    | אלא לחם
 tannaic   | יכול אף
 verse     | לבד ממכריו
-back      | מה מכרו
-ruling    | רב אמר סוכה ואחר
+tannaic   | מה מכרו
+statement | רב אמר סוכה ואחר
 question  | לימא רב
 tannaic   | בית שמאי אומרים מברך על היום ואח"כ
 question  | לימא רב
 answer    | אמר לך
-ruling    | ורבה בר
+statement | ורבה בר
 tannaic   | תנן בעצרת
 question  | והא הכא
 answer    | אמר לך

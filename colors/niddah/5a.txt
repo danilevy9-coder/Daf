@@ -4,7 +4,7 @@ answer    | כיון דאיכא
 question  | מני רבי
 answer    | רבי חנינא
 question  | ומי אית
-statement | ר' חנינא
+tannaic   | ר' חנינא
 question  | מאי לאו
 rejection | לא אין
 question  | מכלל דתנא
@@ -12,7 +12,7 @@ answer    | אין ר"מ
 tannaic   | דתניא כל
 question  | ואימתי הגיע
 answer    | משהגיעו ימי
-ruling    | והמשמשת בעדים
+statement | והמשמשת בעדים
 question  | מ"ט אמר
 answer    | אמר רב
 question  | וכי מהומה

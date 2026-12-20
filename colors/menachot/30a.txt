@@ -1,4 +1,4 @@
-ruling    | אבל יתרות
+statement | אבל יתרות
 question  | מיתיבי הכותב
 tannaic   | הכותב ס"ת
 answer    | כי קא
@@ -6,7 +6,7 @@ question  | והא ס"ת
 answer    | בחומשין של
 question  | איני והא"ר
 answer    | ההיא באמצע
-ruling    | אמר רבי
+statement | אמר רבי
 question  | כמאן דלא
 answer    | דלא כר"ש
 tannaic   | דתניא וימת
@@ -15,7 +15,7 @@ tannaic   | אלא עד
 verse     | ויאמר להם
 question  | לימא דלא
 answer    | אפי' תימא
-ruling    | וא"ר יהושע
+statement | וא"ר יהושע
 tannaic   | ד] (סי'
 question  | בד"א בתחלת
 answer    | אלא אימא

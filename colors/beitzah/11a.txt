@@ -8,12 +8,10 @@ answer    | אלא במדדין
 question  | אי דאיכא
 answer    | לעולם דאיכא
 tannaic   | מתני' ב"ש
-tannaic   | גמ' תנא
-ruling    | אמר אביי
+statement | אמר אביי
 question  | פשיטא עלי
 answer    | מהו דתימא
 statement | איכא דאמרי
-ruling    | לא נצרכא
 question  | וב"ש לא
 tannaic   | והתניא בית
 rejection | הכי השתא
@@ -21,7 +19,7 @@ answer    | בשלמא בהמה
 question  | הכא מאי
 answer    | כיון דשחטה
 tannaic   | בית שמאי
-ruling    | אמר אביי
+statement | אמר אביי
 question  | פשיטא לצלי
 answer    | הא קמ"ל
 tannaic   | ת"ר אין

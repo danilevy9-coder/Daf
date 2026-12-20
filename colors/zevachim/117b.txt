@@ -1,9 +1,8 @@
 tannaic   | וחובות א]
 question  | מאי טעמא
 verse     | דאמר קרא
-verse     | לא תעשון
 answer    | אמר להן
-ruling    | אמר שמואל
+statement | אמר שמואל
 question  | מותיב רבה
 tannaic   | ואילו הזרוע
 answer    | אי אמרת
@@ -12,5 +11,4 @@ answer    | אלא אי
 tannaic   | אמר מר
 question  | מאי טעמייהו
 verse     | אמר קרא
-verse     | איש הישר
 answer    | איש ישרות

@@ -4,7 +4,6 @@ answer    | א"ל שאני
 question  | מיתיבי יכול
 tannaic   | יכול לא
 verse     | ת"ל והאיש
-verse     | והאיש מדקא
 proof     | מדקא מהדר
 tannaic   | אין שוחטין
 answer    | אלמא אע"ג
@@ -15,8 +14,6 @@ answer    | א"ל שלא
 tannaic   | כלל אמר
 ruling    | הלכה כר"ע
 answer    | וצריכא דאי
-question  | ואי אשמעינן
-answer    | התם הוא
 tannaic   | מתני' אימתי
 question  | גמ' מאי
 answer    | תנא הרכבתו

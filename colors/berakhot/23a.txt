@@ -4,12 +4,10 @@ answer    | אלא דכולי
 tannaic   | תנו רבנן
 statement | אמר רב
 question  | ועד כמה
-statement | אמר רב זביד
+answer    | אמר רב זביד
 verse     | הכון לקראת
 question  | ואמר רבי
 verse     | שמור עצמך
-verse     | מתת הכסילים
-verse     | כי אינם
 answer    | אלא אל
 question  | בין טוב
 answer    | רב אשי

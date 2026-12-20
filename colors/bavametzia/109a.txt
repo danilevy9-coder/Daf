@@ -17,7 +17,7 @@ answer    | סילקא וירקא
 statement | אלא לאו
 answer    | תרגמא אביי
 verse     | ויצא ממכר
-back      | ממכר חוזר
+answer    | ממכר חוזר
 question  | ונגמר מיניה
 answer    | התם זביני
 story     | רב פפא
@@ -30,4 +30,4 @@ story     | ההוא שתלא
 question  | ולרבא מאי
 answer    | התם מאי
 story     | רוניא שתלא
-statement | לא צריכא
+answer    | לא צריכא

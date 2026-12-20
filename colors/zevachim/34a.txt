@@ -2,34 +2,32 @@ answer    | נטילת נשמה
 question  | ואי בנוגע
 answer    | אלא באכילה
 question  | ואכתי מיבעי
-ruling    | ריש לקיש אמר לוקה בכל
+statement | ריש לקיש אמר לוקה בכל
 answer    | אם כן
 verse     | בכל קודש
-ruling    | גופא טמא
+statement | גופא טמא
 verse     | דאמר קרא
-verse     | והבשר לרבות
 answer    | לרבות עצים
-ruling    | ורבא אמר
+statement | ורבא אמר
 question  | מאי טעמא
 answer    | כיון דלא
 question  | והאמר מר
 tannaic   | והבשר לרבות
 answer    | הכא במאי
 tannaic   | דתנן כל
-ruling    | איתמר המעלה
+statement | איתמר המעלה
 question  | מותיב רבי
 verse     | אותה תאכלו
 story     | א"ל רבי
 answer    | כי פליגי
-ruling    | רבי יוחנן
+statement | רבי יוחנן
 question  | מותיב רבא
 verse     | קרבן לה'
-back      | הייתי אומר
+question  | הייתי אומר
 verse     | זאת הבהמה
-back      | תלמוד לומר
+question  | תלמוד לומר
 verse     | בקר וצאן
-back      | בקר וצאן
+question  | בקר וצאן
 tannaic   | יכול לא
 verse     | תלמוד לומר
-verse     | בקר וצאן
-back      | בקר וצאן
+tannaic   | בקר וצאן אמרתי

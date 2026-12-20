@@ -7,7 +7,7 @@ tannaic   | טלית אין
 answer    | אמר רב
 question  | שמעת מינה
 answer    | דלמא דאי
-ruling    | איתמר רב
+statement | איתמר רב
 tannaic   | דתניא רבי
 story     | רב יהודה
 tannaic   | ת"ר כמה

@@ -7,20 +7,17 @@ rejection | אמר רב
 statement | אמר רב
 question  | אמר לי'
 verse     | וכתב והכא
-back      | והכא איהי
+question  | והכא איהי
 verse     | ונתן והכא
-back      | והכא לא
+question  | והכא לא
 statement | גופא שלחו
 proof     | אמר רב
 rejection | דילמא שאני
 tannaic   | תניא רבי
 question  | למימרא דחקיקה
-tannaic   | ורמינהו עבד
 answer    | אמר עולא
 question  | ותוכות לא
-tannaic   | ורמינהו לא
-question  | והא דינרי
-answer    | כדינרי זהב
+answer    | כדינרי זהב ולא
 question  | אמר ליה
 answer    | אמר ליה
 question  | איתיביה לא

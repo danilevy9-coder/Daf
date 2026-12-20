@@ -1,6 +1,6 @@
 answer    | מהו דתימא
 tannaic   | מתני' שור
-ruling    | גמ' א"ר
+statement | גמ' א"ר
 question  | מיתיבי שור
 tannaic   | שור זה
 question  | מי אלימא
@@ -11,6 +11,6 @@ question  | והא אין
 answer    | א"ר יהודה
 question  | איכא דאמרי
 answer    | אמר ליה ואלא
-ruling    | ואיכא דמתני
+statement | ואיכא דמתני
 verse     | הרי שלך
-ruling    | נתצו חייב
+statement | נתצו חייב

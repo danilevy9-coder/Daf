@@ -4,11 +4,11 @@ tannaic   | טעה ולא
 statement | קשיא איתמר
 proof     | תניא כוותיה
 verse     | וישכם אברהם
-back      | ואין עמידה
+proof     | ואין עמידה
 verse     | ויעמד פינחס
 tannaic   | יצחק תקן
 verse     | ויצא יצחק
-back      | ואין שיחה
+tannaic   | ואין שיחה
 verse     | תפלה לעני
 tannaic   | יעקב תקן
 verse     | ויפגע במקום
@@ -16,8 +16,6 @@ tannaic   | ואין פגיעה
 verse     | ואתה אל
 proof     | ותניא כוותיה
 tannaic   | ומפני מה
-statement | רבי יהודה
-tannaic   | ואיזו היא
 inquiry   | איבעיא להו
 proof     | תא שמע
 question  | א] נימא

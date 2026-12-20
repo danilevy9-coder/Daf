@@ -10,13 +10,13 @@ answer    | אמר רבי
 question  | אימא כל
 answer    | אי הוה
 verse     | לשלמים וזבח
-back      | כדקאמרת השתא
+answer    | כדקאמרת השתא
 verse     | לזבח שלמים
-back      | לכל דשחיט
+answer    | לכל דשחיט
 question  | אימא לזבח
 answer    | לזבח כלל
 question  | מתקיף לה
 tannaic   | הא תנא
 rejection | ז] אלא
 question  | אימא לכל
-statement | א"ר אבין
+answer    | א"ר אבין

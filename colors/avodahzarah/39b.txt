@@ -26,7 +26,7 @@ tannaic   | והדבש דבש
 question  | דבש למאי
 answer    | אי משום
 tannaic   | והדבדבניות אף
-proof     | ורמינהי הבוצר
+question  | ורמינהי הבוצר
 tannaic   | לא הוכשר
 answer    | התם קא
 tannaic   | וטרית שאינה

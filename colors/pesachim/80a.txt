@@ -19,7 +19,6 @@ question  | במת נמי
 answer    | קסבר עולא
 story     | אמר להו
 statement | איתמר היו
-ruling    | אותן טמאי
 answer    | ראשון לא
 question  | אמר להו
 answer    | אלא כיון

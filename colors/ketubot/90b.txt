@@ -6,6 +6,7 @@ statement | ושמע מינה
 question  | ממאי מדלא
 proof     | מדלא קתני
 question  | מתקיף לה
+answer    | איידי דתנא
 tannaic   | ואחת בחייו
 question  | מאי לאו
 answer    | אמר רבה

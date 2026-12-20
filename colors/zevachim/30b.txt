@@ -2,7 +2,7 @@ question  | אמר ליה
 answer    | כי מגעת
 question  | ולא פליגי
 answer    | א"ל פליגי
-ruling    | אמר עולא
+statement | אמר עולא
 question  | אפשר ידעין
 proof     | תא שמע
 answer    | א"ל זו

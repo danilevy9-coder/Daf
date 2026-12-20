@@ -7,6 +7,6 @@ answer    | אלא אי
 tannaic   | ר' יוסי
 question  | באחד בשבט
 answer    | א"ר חנינא
-ruling    | אמר רבה
+statement | אמר רבה
 question  | מיתיבי ר'
 tannaic   | ליקט אתרוג

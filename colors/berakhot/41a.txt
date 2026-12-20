@@ -12,7 +12,7 @@ answer    | לעולם בצנון
 tannaic   | רבי יהודה אומר
 statement | פליגי בה
 question  | בשלמא למאן
-statement | א"ר ירמיה
+answer    | א"ר ירמיה
 verse     | ארץ חטה
 statement | ופליגא דרבי
 verse     | חטה דתנן

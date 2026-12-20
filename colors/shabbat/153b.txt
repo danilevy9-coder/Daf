@@ -2,7 +2,7 @@ tannaic   | לא תצא
 inquiry   | כי תיבעי
 answer    | לחרש יהיב
 question  | אין שם
-statement | אמר רבי
+answer    | אמר רבי
 question  | מאי עוד
 answer    | מוליכו פחות
 question  | אמאי לא
@@ -15,16 +15,15 @@ question  | והא אי
 answer    | כשהיא מהלכת
 question  | אי הכי
 answer    | אמר רב
-ruling    | א"ר אדא
+statement | א"ר אדא
 question  | מאי טעמא
 answer    | כיון דלית
 question  | סוף סוף
 answer    | דזריק ליה
-ruling    | אמר רמי
+statement | אמר רמי
 question  | מאי טעמא
 answer    | אמר רבא
 verse     | דאמר קרא
-verse     | לא תעשה
 answer    | בהמתו דומיא
 question  | אמר רבא
 verse     | תורה אחת

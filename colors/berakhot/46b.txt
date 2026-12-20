@@ -8,6 +8,7 @@ inquiry   | להיכן הוא
 statement | רב זביד
 story     | א"ל ריש
 question  | מים ראשונים
+answer    | א"ל לא
 proof     | אמר רב
 tannaic   | בזמן שהן
 proof     | מסייע ליה

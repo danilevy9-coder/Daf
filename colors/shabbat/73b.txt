@@ -7,13 +7,12 @@ tannaic   | תנא הזורע
 question  | מאי קמ"ל
 answer    | [הא קמ"ל]
 statement | א"ר אחא
-ruling    | אמר רב
 tannaic   | והחורש תנא
-ruling    | אמר רב
+statement | אמר רב
 tannaic   | והקוצר תנא
-ruling    | אמר רב
+statement | אמר רב
 tannaic   | והמעמר אמר
-ruling    | אמר רבא
+statement | אמר רבא
 tannaic   | והדש תנא
 question  | הזורה הבורר
 answer    | אביי ורבא

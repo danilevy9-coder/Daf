@@ -3,7 +3,7 @@ answer    | אמר ליה
 statement | אמר בר
 question  | מתקיף לה
 tannaic   | מתני' ואלו
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | מאי לאו
 answer    | לא שטרי
 tannaic   | כך וכך
@@ -16,10 +16,9 @@ answer    | אלא שמא
 story     | כי הא
 statement | הכי אמר
 verse     | מן התורה דכתיב
-verse     | ויען לבן
-back      | מן הנביאים
+statement | מן הנביאים
 verse     | ואביו ואמו
-back      | מן הכתובים
+statement | מן הכתובים
 verse     | בית והון
 statement | ואמר רב
 question  | מתיב רבי

@@ -1,5 +1,5 @@
 tannaic   | שוטחן בחמה
-ruling    | אמר רבא
+statement | אמר רבא
 inquiry   | בעא מיניה
 answer    | א"ל מותר
 story     | רבי יוחנן
@@ -13,7 +13,6 @@ proof     | תניא נמי
 tannaic   | של זהב
 statement | אמר אביי
 tannaic   | ר' אליעזר
-tannaic   | מתני' יוצאה
 question  | גמ' מאי
 answer    | בת ארעא
 question  | ומאי שנא

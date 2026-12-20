@@ -1,6 +1,6 @@
 question  | דאמר שוכר
 answer    | אמר רב
-statement | ר"מ אומר
+tannaic   | ר"מ אומר
 question  | אמרי היכי
 answer    | אמר רבא
 tannaic   | מתני' קשרו

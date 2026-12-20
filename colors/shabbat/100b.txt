@@ -2,8 +2,6 @@ statement | לאו היינו
 tannaic   | מתני' הזורק
 question  | גמ' א"ל
 answer    | חד בימות
-question  | ואי אשמעינן
-answer    | אביי אמר
 tannaic   | מתני' הזורק
 statement | גמ' איתמר
 question  | א"ל רב

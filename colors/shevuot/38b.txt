@@ -19,5 +19,4 @@ question  | אמר ליה
 answer    | אמר ליה
 statement | וכדרבא דאמר
 ruling    | והלכתא כוותיה
-statement | הלכתא כוותיה דרבא
 tannaic   | ת"ר שבועת

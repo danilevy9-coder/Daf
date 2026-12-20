@@ -8,8 +8,7 @@ question  | כיצד מגב
 tannaic   | הרוצה לעשות
 question  | כיצד מחבורה
 tannaic   | היה אוכל
-tannaic   | מתני' ב"ש
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | מתיבי אמר
 tannaic   | לא נחלקו
 answer    | תריץ ואימא

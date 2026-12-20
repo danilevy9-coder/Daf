@@ -16,5 +16,5 @@ question  | מאי לאחר
 answer    | אלא דלא
 question  | אמר רב
 tannaic   | והתניא שמועה
-ruling    | ואמר רבה
+statement | ואמר רבה
 answer    | וסבר לה

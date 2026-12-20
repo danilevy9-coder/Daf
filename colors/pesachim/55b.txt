@@ -10,7 +10,7 @@ answer    | מר סבר
 tannaic   | מתני' מושיבין
 question  | גמ' השתא
 answer    | אמר אביי
-ruling    | אמר רב
+statement | אמר רב
 question  | במאי קמיפלגי
 answer    | מר סבר
 tannaic   | גורפין מתחת

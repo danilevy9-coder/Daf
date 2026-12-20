@@ -17,14 +17,12 @@ answer    | בשלמא ביסא
 question  | אלא עשרון
 tannaic   | תנו רבנן
 verse     | ת"ל כי
-verse     | כי כל
 tannaic   | כל שהוא
 question  | ושתי הלחם
 tannaic   | והתניא יצאו
 answer    | אמר רב
-ruling    | איתמר המעלה
+statement | איתמר המעלה
 verse     | תלמוד לומר
-verse     | ואל המזבח
-ruling    | ור' אלעזר
+statement | ור' אלעזר
 verse     | דאמר קרא
 answer    | אותם הוא

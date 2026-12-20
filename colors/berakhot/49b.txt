@@ -2,10 +2,10 @@ statement | והדר לרישא
 question  | והא אמר
 verse     | ברוך שנתן
 answer    | אמר ליה
-ruling    | אמר רב אידי
+statement | אמר רב אידי
 story     | אמר ליה
 verse     | ברוך שנתן
-back      | לאו איתמר
+story     | לאו איתמר
 tannaic   | עד כמה
 question  | למימרא דרבי
 tannaic   | עד כמה

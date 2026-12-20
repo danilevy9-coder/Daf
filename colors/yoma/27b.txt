@@ -1,5 +1,5 @@
 answer    | הוי אומר
-ruling    | א"ר אסי
+statement | א"ר אסי
 question  | מאי אהני
 answer    | אלא פורקה
 question  | מתקיף לה
@@ -8,7 +8,7 @@ question  | והרי תרומת
 answer    | תחלת עבודה
 question  | ואלא קשיא
 answer    | אלא כי
-ruling    | א"ר אסי
+statement | א"ר אסי
 question  | מתקיף לה
 answer    | אשתמיטתיה הא
 tannaic   | מי שזכה

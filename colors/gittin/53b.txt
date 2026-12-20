@@ -18,4 +18,4 @@ question  | והא מנסך
 answer    | משום חומרא
 question  | ורמי דרבי
 tannaic   | במזיד יעקר
-answer    | ולטעמיך תקשה
+question  | ולטעמיך תקשה

@@ -1,6 +1,6 @@
 question  | ומה נר
 answer    | אלא אי
-ruling    | אמר רב
+statement | אמר רב
 question  | אמר עולא
 tannaic   | מוכני שלה
 question  | הא אין

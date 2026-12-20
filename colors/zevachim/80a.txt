@@ -1,5 +1,5 @@
 tannaic   | הניתנין במתנה
-ruling    | גמ' א"ר
+statement | גמ' א"ר
 question  | מתיב רב
 answer    | אמר ליה
 tannaic   | תנן התם

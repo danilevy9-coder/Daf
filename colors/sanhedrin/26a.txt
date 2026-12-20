@@ -21,6 +21,7 @@ statement | ימכרנו לכהן
 story     | אמרו טרודא
 question  | א"ל בני
 statement | הדר אמר
+answer    | לא קשיא
 story     | אמר רבי
 question  | מאי קשר
 answer    | שבנא הוה
@@ -29,8 +30,7 @@ verse     | כי הנה
 story     | הוה קא
 statement | אמר רב
 verse     | ועטך עטה וכתיב
-back      | וכתיב התם
+statement | וכתיב התם
 verse     | ועל שפם
-verse     | צנוף יצנפך
 tannaic   | תנא הוא
 story     | כי הוה

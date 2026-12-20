@@ -1,7 +1,6 @@
 statement | פקתא דערבות
-ruling    | אמר רב
 question  | ואי מיקרב
-ruling    | ואמר רבא
+statement | ואמר רבא
 question  | איני והאמר
 answer    | לא קשיא
 tannaic   | מי רביעית
@@ -14,7 +13,7 @@ answer    | אמר ליה
 tannaic   | מי רביעית
 answer    | ולא היא
 story     | אתקין רב
-ruling    | ואמר רבא
+statement | ואמר רבא
 proof     | תניא נמי
 tannaic   | חמת וכפישה
 inquiry   | איבעיא להו

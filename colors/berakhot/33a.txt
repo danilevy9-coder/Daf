@@ -1,7 +1,6 @@
 story     | מחזיר לו
 tannaic   | אפי' נחש
 statement | אמר רב
-rejection | לא שנו
 question  | מיתיבי נפל
 tannaic   | נפל לגוב
 answer    | שאני התם
@@ -11,7 +10,6 @@ statement | אמר שמואל
 tannaic   | ת"ר מעשה
 story     | מעשה במקום
 tannaic   | מתני' מזכירין
-tannaic   | גמ' מזכירין
 question  | מאי טעמא
 answer    | אמר רב
 question  | מאי טעמא
@@ -21,7 +19,7 @@ question  | מ"ט א"ר
 answer    | א"ר יוסף
 statement | א"ר אמי
 verse     | כי אל
-back      | וכל מי
+statement | וכל מי
 verse     | כי לא
 statement | אמר רבי
 verse     | פעלת ה'
@@ -31,7 +29,7 @@ verse     | אל נקמות
 answer    | אמר ליה
 proof     | והיינו דאמר
 verse     | הופיע מהר
-back      | לרעה דכתיב
+proof     | לרעה דכתיב
 verse     | אל נקמות
 tannaic   | רבי עקיבא
 story     | א"ל רב

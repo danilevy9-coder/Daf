@@ -12,14 +12,13 @@ answer    | ר"א בן
 tannaic   | דתניא ח]
 verse     | צפונה שיהא
 tannaic   | שיהא צפון
-ruling    | אמר רב
+statement | אמר רב
 answer    | מקרא ט]
 story     | כי סליק
 verse     | שנאמר וזבחת
-verse     | וזבחת עליו
 question  | וכי עליו
 answer    | אלא י]
-ruling    | ורבי יוחנן
+statement | ורבי יוחנן
 question  | במאי פליגי
 answer    | רב סבר
 question  | מיתיבי כל

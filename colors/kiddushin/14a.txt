@@ -1,38 +1,38 @@
-verse     | יבמה יבא עליה
-question  | ואימא לכולה מילתא
-answer    | לא סלקא דעתך דתניא
-tannaic   | דתניא יכול יהו כסף
-question  | ואימא מאי ויבמה
-answer    | אם כן לימא קרא ויבם
-tannaic   | בחליצה: מנלן
-question  | מנלן דכתיב ונקרא
-answer    | דכתיב ונקרא שמו
-verse     | ונקרא שמו בישראל
-answer    | כיון שחלץ בה נעל
-question  | האי ישראל להכי
-tannaic   | בישראל בב"ד של
-answer    | תרי בישראל כתיבי
-question  | ואכתי מיבעי ליה לכדתניא
-tannaic   | לכדתניא אמר רבי יהודה
-answer    | ההוא מונקרא שמו
-tannaic   | ובמיתת היבם: מנלן
-question  | מנלן ק"ו ומה
-answer    | ק"ו ומה אשת איש שהיא בחנק
-question  | מה לאשת איש שכן יוצאה
-answer    | הא נמי יוצאה בחליצה
-question  | אלא מה לאשת איש שכן אוסרה
-answer    | אמר רב אשי הא נמי
-question  | ותהא אשת איש יוצאה
-answer    | אמר קרא ספר כריתות
-question  | ותהא יבמה יוצאת
-answer    | אמר קרא ככה
-question  | והא יוה"כ דכתיב
-tannaic   | ותניא ועשהו חטאת
-question  | וטעמא דמעטיה קרא
-answer    | אמר קרא לה לה
-question  | ואימא לה לשמה
-answer    | תרי לה כתיבי
-question  | ואכתי מיבעי ליה חד
-answer    | אלא אמר קרא נעל
-question  | והאי נעל להכי
-tannaic   | לכדתניא נעלו אין
+verse     | יבמה יבא
+question  | ואימא לכולה
+answer    | לא סלקא
+tannaic   | דתניא יכול
+question  | ואימא מאי
+answer    | אם כן
+tannaic   | בחליצה מנלן
+question  | מנלן דכתיב
+answer    | דכתיב ונקרא
+verse     | ונקרא שמו
+answer    | כיון שחלץ
+question  | האי ישראל
+tannaic   | בישראל בב"ד
+answer    | תרי בישראל
+question  | ואכתי מיבעי
+tannaic   | לכדתניא אמר
+answer    | ההוא מונקרא
+tannaic   | ובמיתת היבם
+question  | מנלן ק"ו
+answer    | ק"ו ומה
+question  | מה לאשת
+answer    | הא נמי
+question  | אלא מה
+answer    | אמר רב
+question  | ותהא אשת
+answer    | אמר קרא
+question  | ותהא יבמה
+answer    | אמר קרא
+question  | וכל היכא
+tannaic   | ותניא ועשהו
+question  | וטעמא דמעטיה
+answer    | אמר קרא
+question  | ואימא לה
+answer    | תרי לה
+question  | ואכתי מיבעי
+answer    | אלא אמר
+question  | והאי נעל
+tannaic   | לכדתניא נעלו

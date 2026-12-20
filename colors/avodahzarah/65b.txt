@@ -8,7 +8,7 @@ tannaic   | מתני' יין
 question  | גמ' מעשה
 answer    | חסורי מיחסרא
 story     | ההוא כרי
-proof     | איתיביה רבה
+question  | איתיביה רבה
 tannaic   | בגד שאבד
 question  | לעובד כוכבים מ"ט
 answer    | דלמא אתי

@@ -1,15 +1,15 @@
 tannaic   | גופא אמר
-ruling    | אמר רבא
+statement | אמר רבא
 question  | אילימא אליבא
 answer    | אפי' אבודה
 question  | ואלא אליבא
 answer    | איבעית אימא
-ruling    | אמר אביי
+statement | אמר אביי
 question  | היכי דמי
 answer    | א"ר אושעיא
 inquiry   | איבעיא להו
 answer    | תיקו ד]
-ruling    | א"ר פפא
+statement | א"ר פפא
 inquiry   | אבודה ממנו ומרועה
 answer    | תיקו בעי
 inquiry   | בעי רב
@@ -18,7 +18,6 @@ answer    | אילימא אליבא
 inquiry   | ה"מ היכא
 answer    | תיקו מתני'
 tannaic   | מתני' המפריש
-tannaic   | גמ' טעמא
 question  | מני רבנן
 answer    | רבנן היא
 question  | אימא סיפ'

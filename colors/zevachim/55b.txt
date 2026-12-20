@@ -2,14 +2,14 @@ question  | במאי קא
 answer    | תנא קמא
 question  | מאי שנא
 verse     | פתח אהל
-back      | ומאי שנא
+question  | ומאי שנא
 verse     | לפני אהל
 answer    | קמ"ל כדרב
-ruling    | דאמר רב
+statement | דאמר רב
 verse     | ושחטו פתח
-back      | בזמן שהוא
+statement | בזמן שהוא
 verse     | ושחטו פתח
-ruling    | בזמן ד]
+statement | בזמן ד]
 question  | פשיטא מוגף
 answer    | א"ר זירא
 inquiry   | גובהה מאי
@@ -24,6 +24,6 @@ question  | והאיכא צדדין
 answer    | יא] דמעייל
 inquiry   | אחורי בית
 proof     | תא שמע
-ruling    | כדי להכשיר
+statement | כדי להכשיר
 verse     | שנים לפר
-back      | בר מאי
+statement | בר מאי

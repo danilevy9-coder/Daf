@@ -8,7 +8,7 @@ answer    | התם היכי
 inquiry   | איבעיא להו
 proof     | ת"ש דאמר
 answer    | התם דאיכא
-ruling    | אמר רב
+statement | אמר רב
 question  | וכמה אמר
 answer    | אמר רב
 tannaic   | הנודר מן
@@ -17,7 +17,7 @@ answer    | אמר רב
 question  | והאמר רבה
 tannaic   | כי הוינן בי עשרה
 answer    | אימא מזונא
-ruling    | אמר רב
+statement | אמר רב
 question  | מיתיבי הנודר
 tannaic   | הנודר מן
 question  | מאי לאו
@@ -32,7 +32,7 @@ question  | מכל מקום
 answer    | הוא דאמר
 tannaic   | דתניא רבי
 verse     | שבועה שלא
-back      | מערבין לו
+tannaic   | מערבין לו
 question  | ומי אמר
 tannaic   | והתניא זה
 verse     | ככר זו

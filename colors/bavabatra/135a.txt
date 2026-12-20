@@ -3,13 +3,13 @@ statement | אמר רבא
 question  | א"ל אביי
 answer    | א"ל ולאו
 question  | ואשנויי ניקום
-statement | א"ל רבא
+answer    | א"ל רבא
 story     | ההוא דהוה
 statement | אמר רב
 question  | אמר ליה
 answer    | השתא מיהת
 question  | אמר ליה
-statement | א"ל רבא
+answer    | א"ל רבא
 tannaic   | זה אחי
 question  | ואידך מאי
 tannaic   | נפלו לו
@@ -17,4 +17,4 @@ statement | הא אמרי
 answer    | לא צריכא
 statement | אמר רבא
 verse     | איני יודע
-back      | פטור אביי
+statement | פטור אביי

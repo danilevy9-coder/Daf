@@ -9,5 +9,5 @@ tannaic   | דתנן כל
 story     | אמר מאן
 ruling    | רב חסדא
 story     | הנהו בני
-ruling    | רבי יוחנן
+statement | רבי יוחנן
 story     | אמרוה רבנן

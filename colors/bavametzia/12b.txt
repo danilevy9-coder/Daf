@@ -14,7 +14,6 @@ answer    | הכא במאי
 statement | טעמא מאי
 tannaic   | מתני' מצא
 question  | גמ' במאי
-statement | אילימא כשחייב
 answer    | לעולם כשחייב
 question  | אי הכי
 answer    | כל שטרי לא

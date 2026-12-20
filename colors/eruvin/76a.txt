@@ -1,4 +1,4 @@
-ruling    | זה נעשה
+statement | זה נעשה
 story     | בדיק להו
 question  | ומאי שנא
 answer    | דאמר רבא
@@ -13,5 +13,5 @@ answer    | הא קמ"ל
 tannaic   | תנינא להא
 question  | השתא כולו
 answer    | זו ואצ"ל
-ruling    | א"ר יוחנן
+statement | א"ר יוחנן
 question  | מכדי כל

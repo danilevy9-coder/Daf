@@ -11,20 +11,20 @@ answer    | אמר רב
 question  | מאי תיקו
 statement | תיקו מתני'
 tannaic   | מתני' כלי
-ruling    | גמ' אמר
+statement | גמ' אמר
 verse     | שניהם מלאים
 question  | א"ל רב
 answer    | א"ל לא
-ruling    | אמר שמואל
+statement | אמר שמואל
 question  | מאי בינייהו
 answer    | איכא בינייהו
 tannaic   | אין מקדשין
-ruling    | א"ר אסי
+statement | א"ר אסי
 proof     | תניא נמי
 tannaic   | אמר רבי
 answer    | ג] איכא
 tannaic   | ואם הביא
-ruling    | אמר רב
+statement | אמר רב
 tannaic   | ד] ת"ר
 verse     | מעשה אורג נתגעלו
 question  | הא במים

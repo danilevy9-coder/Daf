@@ -15,4 +15,5 @@ rejection | אמר להו רב
 answer    | אלא אי
 statement | ר' אבא
 question  | לימא בפלוגתא
+answer    | הכא במאי
 rejection | אמר לך

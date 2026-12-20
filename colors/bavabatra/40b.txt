@@ -2,8 +2,6 @@ statement | דלא כתיב
 verse     | אנן ידעינן
 statement | לאו מודעא
 question  | מודעא דמאי
-statement | אי דגיטא
-question  | ואי דזביני
 answer    | לעולם דזביני
 statement | אמר רב
 question  | היכי דמי

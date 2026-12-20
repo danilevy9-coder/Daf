@@ -4,8 +4,7 @@ answer    | בתר דאביקו
 proof     | ת"ש ויזעקו
 verse     | ויזעקו בקול
 question  | מאי אמור
-statement | אמר רב
-answer    | בתר דאביקו
+answer    | אמר רב
 story     | יתבו תלתא
 verse     | אמת אמר
 story     | אמר רבי

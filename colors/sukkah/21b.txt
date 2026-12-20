@@ -19,6 +19,6 @@ question  | גמ' מ"ט
 answer    | פליגי בה
 question  | מאי בינייהו
 answer    | כגון שנעץ
-ruling    | אמר אביי
+statement | אמר אביי
 question  | מאי טעמא
 answer    | למאן דאמר

@@ -7,7 +7,7 @@ answer    | אמרי לא
 tannaic   | ואפילו עני
 statement | איתמר מצה
 answer    | ולא פליגי
-ruling    | השתא דאיתמר
+statement | השתא דאיתמר
 inquiry   | איבעיא להו
 proof     | ת"ש (אמר)
 question  | מיתיבי עם

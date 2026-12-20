@@ -3,7 +3,6 @@ proof     | מסייע ליה
 statement | פליגי בה
 tannaic   | ת"ר מהו
 verse     | מושיע ישראל
-verse     | מושיע ישראל
 question  | אין בנין
 answer    | אלא אימא
 story     | רבה בר
@@ -17,7 +16,7 @@ answer    | הכא חדא
 question  | וטעמא מאי
 answer    | לפי שאין
 question  | מאי הוי
-ruling    | א"ר ששת
+answer    | א"ר ששת
 verse     | בונה ירושלים
 tannaic   | אימתי בונה
 story     | אמר ליה

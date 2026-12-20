@@ -1,6 +1,5 @@
 statement | ועניתיך אמר
 question  | רבי יהודה
-tannaic   | ורמינהו היה
 answer    | אמר אביי
 question  | ויהיב תנא
 answer    | אין קרא

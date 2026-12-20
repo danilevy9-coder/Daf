@@ -1,6 +1,6 @@
 answer    | ס"ד אמינא
 tannaic   | תנא דבי
-ruling    | א"ר אושעיא
+statement | א"ר אושעיא
 answer    | רבי חייא
 question  | ומאי באו
 answer    | בנתקנח מיהו
@@ -12,4 +12,4 @@ proof     | ת"ש מכל
 question  | אטו רבי
 answer    | רבי אלעזר
 verse     | וכי יותן
-back      | מכל האוכל
+answer    | מכל האוכל

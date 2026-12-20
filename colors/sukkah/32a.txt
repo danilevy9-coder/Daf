@@ -1,7 +1,7 @@
 tannaic   | קווץ סדוק
 answer    | אמר רב
 tannaic   | עקום דומה
-ruling    | לא אמרן
+statement | לא אמרן
 tannaic   | נפרצו עליו
 inquiry   | בעי רב
 proof     | תא שמע
@@ -19,7 +19,7 @@ answer    | כפת כתיב
 question  | ואימא חדא
 answer    | לההוא כף
 tannaic   | ציני הר
-ruling    | אמר אביי
+statement | אמר אביי
 proof     | תניא נמי
 question  | והא אנן
 answer    | אלא ש"מ

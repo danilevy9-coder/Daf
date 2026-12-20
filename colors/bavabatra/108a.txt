@@ -2,6 +2,7 @@ tannaic   | כדי שלא
 question  | ולעביד חריץ
 answer    | איידי דרווח
 question  | ולעביד בן
+answer    | איידי דקטין
 tannaic   | וכמה בין
 none      | הדרן עלך
 tannaic   | יש נוחלין

@@ -1,7 +1,7 @@
 statement | שפיד כבדא
 question  | אימר דאמור
 answer    | דמא דבשרא
-ruling    | אמר רב
+statement | אמר רב
 question  | אמר אביי
 answer    | לאו משום
 story     | יתיב רב
@@ -13,7 +13,7 @@ question  | א"ל רב
 answer    | ואמרינן בשלמא
 question  | בשלמא תרומה
 answer    | ואמר לן
-ruling    | איתמר דגים
+statement | איתמר דגים
 question  | והא דרב
 answer    | ולא היא
 story     | רבי אלעזר

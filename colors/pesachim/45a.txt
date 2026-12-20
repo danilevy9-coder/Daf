@@ -2,8 +2,7 @@ answer    | משום דהוה
 question  | חטאת מאי
 tannaic   | דתניא כל
 verse     | ת"ל בבשרה
-verse     | בבשרה (יקדש)
-back      | עד שיבלע
+tannaic   | עד שיבלע
 question  | ורבנן נמי
 answer    | אמרי הנהו
 question  | ור"ע מאי
@@ -17,7 +16,4 @@ question  | לר"ע איסור
 answer    | אמר ליה
 tannaic   | מתני' בצק
 statement | גמ' אמר
-ruling    | לא שנו
-statement | איכא דמתני
-ruling    | לא שנו
 tannaic   | תניא כלישנא

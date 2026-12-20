@@ -11,20 +11,15 @@ proof     | תניא כמאן
 verse     | ויפן אהרן
 statement | אמר ריש
 verse     | והן לא
-back      | וגליא קמי
+statement | וגליא קמי
 story     | אמר לו
 verse     | הן מאמינים דכתיב
-verse     | ויאמן העם
-back      | בני מאמינים
+story     | בני מאמינים
 verse     | יען לא
-verse     | ממאי דלקה
-verse     | ויאמר ה'
 statement | אמר רבא
 verse     | ויוציאה והנה
-back      | ואילו במדה
+statement | ואילו במדה
 verse     | ויוציאה מחיקו
-verse     | מחיקו הוא
-verse     | ויבלע מטה
 tannaic   | מרה"י לרה"י
 inquiry   | כו' בעי
 statement | אמר רב
@@ -45,5 +40,5 @@ answer    | התם היינו
 question  | תינח למטה
 answer    | אלא כל
 tannaic   | ת"ר מרה"ר
-ruling    | רב ושמואל
+statement | רב ושמואל
 story     | יתיב רב

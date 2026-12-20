@@ -1,6 +1,6 @@
 answer    | כמלוא אורה
 question  | מתקיף לה
-statement | א"ר זירא
+answer    | א"ר זירא
 question  | א"ל רב
 answer    | א"ל לא
 question  | ממאי מדקתני

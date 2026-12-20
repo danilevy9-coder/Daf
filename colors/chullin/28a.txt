@@ -10,7 +10,7 @@ question  | מאן תנא
 answer    | רבי היא
 tannaic   | רבי אומר
 verse     | וזבחת כאשר
-ruling    | אחד בעוף איתמר
+statement | אחד בעוף איתמר
 question  | מיתיבי שחט
 tannaic   | שחט את
 answer    | משום דגרגרת

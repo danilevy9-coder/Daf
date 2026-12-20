@@ -14,4 +14,4 @@ answer    | סתם גג
 proof     | ת"ש מעשה
 question  | בשלמא למאן
 answer    | מי סברת
-ruling    | אמר רב
+statement | אמר רב

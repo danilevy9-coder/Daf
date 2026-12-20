@@ -5,14 +5,13 @@ inquiry   | בעא מיניה
 statement | וקא מיבעיא
 inquiry   | כהנים הוא
 story     | א"ל אסורים
-proof     | איתיביה כל
+question  | איתיביה כל
 answer    | א"ל ברוך
 statement | הכנו שגנזנום
 proof     | לימא מסייע
 tannaic   | מזרחית צפונית
 answer    | אמר רב
 verse     | התם קרא
-verse     | ובאו בה
 statement | אמרי היכי
 question  | ואמאי ליתברינהו
 statement | ליתברינהו ולישקלינהו

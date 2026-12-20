@@ -5,7 +5,7 @@ answer    | גזירה שמא
 question  | א"ל אם
 answer    | הא איתמר
 question  | והאמר רב
-ruling    | נבילה ד]
+statement | נבילה ד]
 question  | נהי דבמגע
 answer    | א"ל אתון
 tannaic   | תני ר'

@@ -17,7 +17,7 @@ statement | בסורא מתני
 answer    | שלח להו
 tannaic   | מתני' ואלו
 question  | גמ' משחק
-statement | אמר רמי
+answer    | אמר רמי
 question  | מאי בינייהו
 answer    | איכא בינייהו
 proof     | (ותנן) א"ר

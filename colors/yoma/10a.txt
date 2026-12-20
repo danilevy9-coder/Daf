@@ -3,9 +3,7 @@ question  | ופרסאי מנא
 verse     | בני יפת
 tannaic   | גומר זה
 verse     | ותהי ראשית
-verse     | מן הארץ
-verse     | ונינוה היתה
-back      | הוי אומר
+tannaic   | הוי אומר
 verse     | ושם אחימן
 statement | אמר רבי
 verse     | לכן שמעו
@@ -16,7 +14,7 @@ verse     | והצפיר השעיר
 story     | כי סליק
 statement | אמר רבה
 question  | ומה מקדש
-statement | אמר רב
+answer    | אמר רב
 story     | אמרו ליה
 proof     | תניא נמי
 statement | דאמר רב

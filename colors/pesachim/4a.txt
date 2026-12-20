@@ -5,10 +5,9 @@ verse     | דן ידין
 story     | ההוא דהוה
 statement | והשתא דקיימא
 verse     | דכתיב וביום
-verse     | וביום השמיני
-back      | ותניא כל
+statement | ותניא כל
 verse     | וישכם אברהם
-ruling    | אמר רב
+statement | אמר רב
 inquiry   | בעו מיניה
 proof     | ת"ש המשכיר
 tannaic   | המשכיר בית

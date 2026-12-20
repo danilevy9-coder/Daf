@@ -1,4 +1,4 @@
-ruling    | טעון שחיטה
+statement | טעון שחיטה
 question  | א"ל רבא
 answer    | כרבנן וליטעמיך
 question  | וליטעמיך הא
@@ -11,9 +11,9 @@ answer    | משהא הוה
 tannaic   | רבי שמעון
 question  | אפילו וכו'
 answer    | אמר רב
-ruling    | אמר רב
+statement | אמר רב
 answer    | כל מלתא
-ruling    | אמר אביי
+statement | אמר אביי
 answer    | תרי תמיהי
 ruling    | אמר זעירי
 story     | אדא בר

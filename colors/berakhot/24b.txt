@@ -15,10 +15,9 @@ story     | אמר איזיל
 tannaic   | ת"ר היה
 question  | ותנא קמא
 answer    | קסבר לבו
-ruling    | אמר רב
+statement | אמר רב
 question  | א"ל רב
 statement | איכא דאמרי
-ruling    | אמר רבה
 question  | א"ל ר'
 answer    | לא קשיא
 question  | ומי אמר
@@ -27,12 +26,12 @@ story     | כי מטא
 answer    | הכי קאמר
 proof     | תניא כותיה
 question  | לא פסק
-statement | אמר ר'
+answer    | אמר ר'
 verse     | וגם אני
 statement | ר' אסי
 verse     | כי דבר
 question  | ואם פסק
-statement | אמר ר'
+answer    | אמר ר'
 verse     | ובדבר הזה
-ruling    | אמר רב
+statement | אמר רב
 proof     | תניא נמי

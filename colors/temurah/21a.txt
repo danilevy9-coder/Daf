@@ -12,12 +12,11 @@ answer    | אמר רב
 tannaic   | דתניא ר'
 question  | מה לביכורים
 verse     | תלמוד לומר
-verse     | ואכלת לפני
-back      | הקיש מעשר
+question  | הקיש מעשר
 tannaic   | מה בכור
 question  | וליהדר דינא
 answer    | אמר רב
 question  | ומאי קסבר
 answer    | אי קסבר
 question  | ואי קסבר
-answer    | לעולם קסבר
+answer    | טז] לעולם

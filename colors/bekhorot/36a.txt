@@ -1,6 +1,6 @@
 question  | אימר דא"ר
 inquiry   | איבעיא להו
-ruling    | רב אסי
+statement | רב אסי
 question  | א"ל רב
 tannaic   | תני אלא
 answer    | אלא לעדות
@@ -11,7 +11,7 @@ tannaic   | תנינא האשה
 answer    | מהו דתימא
 question  | מתקיף לה
 story     | מאי שנא
-ruling    | ואמר רבא
+statement | ואמר רבא
 rejection | הכי השתא
 answer    | התם ודאי
 story     | יתיב רבינא

@@ -1,5 +1,4 @@
-ruling    | גמ' אמר
-statement | אמר רב
+statement | גמ' אמר
 question  | היכי דמי
 answer    | אלא לאו
 proof     | ש"מ תניא
@@ -10,7 +9,7 @@ answer    | אישתיק איתיביה
 question  | איתיביה אוכף
 tannaic   | אוכף שעל
 story     | אמר ליה
-ruling    | שמואל אמר
+statement | שמואל אמר
 story     | א"ל אי
 question  | אריוך מנו
 answer    | אלא שמעיה

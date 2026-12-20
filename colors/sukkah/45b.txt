@@ -5,7 +5,7 @@ statement | אמר חזקיה
 verse     | עצי שטים
 proof     | תנ"ה עצי
 verse     | עצי שטים עומדים שעומדים לעולם
-back      | שעומדים לעולם
+proof     | שעומדים לעולם
 statement | ואמר חזקיה
 question  | ומי זוטרי
 verse     | סביב שמנה
@@ -13,7 +13,7 @@ answer    | ל"ק הא
 question  | ודמסתכלי באספקלריא
 answer    | לא פחות
 verse     | אשרי כל
-back      | ל"ו בגימטריא
+answer    | ל"ו בגימטריא
 question  | בשעת פטירתן
 verse     | בלתי לה'
 answer    | הכי קאמר
@@ -22,11 +22,11 @@ answer    | אמר רב
 verse     | כפות שנים
 answer    | שנים אחת
 tannaic   | ר' לוי
-ruling    | אמר רב
+statement | אמר רב
 question  | מ"ט לולב
 answer    | לולב דמפסקי
-ruling    | ורבה בר
+statement | ורבה בר
 question  | מאי טעמא
 answer    | סוכה דאורייתא
-ruling    | כי אתא
+statement | כי אתא
 question  | מיתיבי

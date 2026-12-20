@@ -2,7 +2,7 @@ question  | אילימא חיסר
 answer    | אמר רב
 question  | התינח לבן
 answer    | ב] אמר
-ruling    | איתמר נמי
+statement | איתמר נמי
 question  | אמר ליה
 answer    | אמר ליה
 question  | מ"ט הכנף
@@ -11,7 +11,7 @@ question  | תינח לבן
 answer    | אמר ד]
 question  | אמר רבא
 answer    | אלא אמר
-ruling    | דאמרי בני
+statement | דאמרי בני
 question  | וכמה שיעור
 answer    | אמר בר
 inquiry   | איבעיא להו
@@ -21,4 +21,4 @@ answer    | אמר ליה
 question  | ומאן תנא
 answer    | האי תנא
 tannaic   | רבי יצחק
-ruling    | אמר רבא
+statement | אמר רבא

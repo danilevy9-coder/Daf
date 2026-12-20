@@ -1,7 +1,6 @@
 tannaic   | ובפרקים שואל
 proof     | תניא נמי
 tannaic   | הקורא את
-statement | ר' יהודה
 inquiry   | בעא מיניה
 statement | א"ל פוסק
 question  | איני והא

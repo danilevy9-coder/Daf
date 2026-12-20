@@ -14,8 +14,7 @@ answer    | א"ל אנא
 question  | א"ל והא
 statement | והא אזיל
 answer    | כוכבים לעובד
-proof     | איתיביה מקום
-question  | מ"ט אילימא
+question  | איתיביה מקום
 tannaic   | והתניא אין
 question  | מ"ט אי
 answer    | אלא משום
@@ -23,10 +22,8 @@ statement | כוכבים וכי
 story     | כוכבים רהיט
 statement | א"ר דימי
 question  | ה"ד אי
-statement | אי דחשיד
-question  | ואי דלא
 answer    | לעולם דלא
 statement | במשמוטא דזימנין
 tannaic   | תנו רבנן
 question  | מ"ט אילימא
-statement | אמר רב
+answer    | אמר רב

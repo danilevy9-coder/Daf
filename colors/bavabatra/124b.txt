@@ -10,7 +10,6 @@ answer    | לעולם לרבנן
 statement | שלחו מתם
 tannaic   | בכור נוטל
 question  | למאן אילימא
-statement | אילימא לרבנן
 answer    | אלא לרבי
 question  | ולרבי ברבית
 proof     | והתניא רבי

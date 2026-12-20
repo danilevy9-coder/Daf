@@ -4,13 +4,12 @@ answer    | קסבר מגדף
 question  | והאי חטאו
 answer    | כדאמרן הלכך
 tannaic   | מתני' איזו
-ruling    | גמ' אמר
+statement | גמ' אמר
 answer    | מעלות השחר
 tannaic   | אי זה
 question  | אמר מר
 verse     | דכתיב וכמו
-verse     | וכמו השחר
-back      | וכתיב השמש
+question  | וכתיב השמש
 verse     | השמש יצא
 statement | ואמר רבי
 question  | גופא אמר

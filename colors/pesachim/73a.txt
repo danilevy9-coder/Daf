@@ -16,7 +16,7 @@ question  | מה תיקן
 answer    | תיקן להוציא
 question  | מתקיף לה
 answer    | אמר רב
-ruling    | שחטו ונודע
+statement | שחטו ונודע
 question  | א"ה כי
 answer    | גזירה לאחר
 proof     | ומנא תימרא

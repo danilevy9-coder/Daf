@@ -1,11 +1,7 @@
 question  | גמ' מה"מ
 answer    | דת"ר יכול
-question  | יכול אין
-tannaic   | ודין הוא
-question  | טומאה שהיא
+tannaic   | יכול אין
 verse     | תלמוד לומר אשר
-verse     | אשר יקרב
 tannaic   | אמר רבי
-question  | וכי יש
 none      | הדרן עלך
 tannaic   | ולד חטאת

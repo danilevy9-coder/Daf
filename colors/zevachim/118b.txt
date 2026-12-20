@@ -3,7 +3,7 @@ answer    | רבי אבהו
 verse     | בן פרת
 answer    | עין שלא
 tannaic   | ד] תנא
-ruling    | אמר ליה
+statement | אמר ליה
 inquiry   | בעי רב
 statement | תיקו כי
 story     | כי אתא
@@ -17,7 +17,7 @@ answer    | טו] הכא
 verse     | תאנת שילה
 tannaic   | כתנאי חופף
 verse     | חופף עליו זה העולם
-back      | זה העולם
+tannaic   | זה העולם
 question  | ימי אהל מועד שבמדבר ארבעים חסר
 answer    | דאמר מר
 question  | מנלן דקאמר
@@ -28,8 +28,6 @@ question  | ושבע שחלקו
 answer    | איבעית אימא
 question  | אהל מועד
 verse     | דכתיב ויהי
-verse     | ויהי כהזכירו
 tannaic   | יז] ותנא
 verse     | וכתיב ויהי
-verse     | ויהי מיום
 answer    | הני עשרים

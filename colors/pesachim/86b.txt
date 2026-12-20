@@ -8,5 +8,5 @@ statement | תיקו הכלה
 tannaic   | הכלה הופכת
 answer    | א"ר חייא
 story     | רב הונא
-ruling    | אמר רב
+statement | אמר רב
 none      | הדרן עלך

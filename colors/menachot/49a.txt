@@ -1,6 +1,6 @@
 answer    | תנא אזאת
 tannaic   | תני רבה
-ruling    | אמר רב
+statement | אמר רב
 question  | אמר רבא
 answer    | אלא לאו
 question  | מתיב ר'
@@ -16,5 +16,4 @@ answer    | אמר ליה
 tannaic   | התמידין אין
 question  | היכי דמי
 verse     | ת"ל וערך
-verse     | וערך עליה
 answer    | ואמר רבא

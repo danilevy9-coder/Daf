@@ -5,8 +5,7 @@ answer    | לא הכא
 question  | אבל מחתך
 answer    | אדתנא סיפא
 tannaic   | יצא רובו
-question  | הכי נמי
-answer    | במחתך ומשליך
+answer    | הכי נמי
 inquiry   | בעי רבא
 question  | היכי דמי
 inquiry   | האי מיעוט

@@ -1,5 +1,4 @@
-answer    | בבואה א]
-statement | אמר אביי
+statement | בבואה א]
 verse     | והיו עיניך
 statement | וכי גריסיתו
 tannaic   | המפטם את
@@ -9,21 +8,20 @@ question  | אלמה לא
 answer    | משום דהוי
 question  | הניחא לרבנן
 tannaic   | דתניא והניחם
-statement | רבי דוסא
-verse     | והניחם שם
-statement | שלא ישתמש
+verse     | והניחם שם יא]
+tannaic   | שלא ישתמש
 answer    | משום דהוי
 question  | תרומת הדשן מאי
 tannaic   | דתניא טו]
+question  | ולמ"ד שני
 verse     | ושמו הדין
-tannaic   | הדין אין
+answer    | הדין אין
 verse     | הערופה ערופה
-tannaic   | ערופה אין
-statement | ר' נתן
+answer    | ערופה אין
+tannaic   | ת"ר פיטום
 proof     | מסייע ליה
 question  | מיתיבי המקדיש
 answer    | א"ר אושעיא
 question  | מותר הקטרת
 answer    | אלא אמר
 tannaic   | ת"ר קטרת
-question  | מותר הקטרת

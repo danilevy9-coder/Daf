@@ -6,7 +6,7 @@ answer    | מהו דתימא
 question  | זרעים סלקא
 answer    | חזרת איצטריכא
 tannaic   | יוצאין בהן
-ruling    | לא שנו
+statement | לא שנו
 question  | והא מדקתני
 answer    | פרושי קא
 question  | מיתיבי יוצאין
@@ -16,10 +16,9 @@ tannaic   | ת"ר אין
 inquiry   | בעי רמי
 answer    | אמר רבא
 tannaic   | מתני' אין
-tannaic   | גמ' תנו
 answer    | אדמבשל ליה
 tannaic   | תניא רבי
 answer    | אמרי דבי
 question  | ותיקא שרי
 answer    | לא קשיא
-ruling    | אמר מר
+statement | אמר מר

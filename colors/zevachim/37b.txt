@@ -9,11 +9,10 @@ tannaic   | מה ת"ל
 verse     | אם כשב
 tannaic   | לרבות תמורת
 verse     | ב] ת"ל
-verse     | הוא וכל
 question  | וכל הנך
 answer    | ג] סברי
 tannaic   | והחטאת שתי
-ruling    | אמר רב
+statement | אמר רב
 question  | מ"ט דב"ש
 answer    | קרנות קרנות
 question  | ובית הלל

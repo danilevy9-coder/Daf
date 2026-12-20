@@ -2,7 +2,7 @@ tannaic   | שוטטות בו
 question  | השתא כילבית
 answer    | לא קשיא
 statement | איתמר רב
-proof     | מתיב רב
+question  | מתיב רב
 answer    | אמר אביי
 statement | אמר רב
 story     | אמר ר'

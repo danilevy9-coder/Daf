@@ -6,8 +6,7 @@ question  | ה"ד אי
 answer    | לעולם במשיכה
 question  | מאי משכוכית
 answer    | הכא תרגמו
-statement | ר' יעקב
-tannaic   | מתני' כסהו
+tannaic   | ר' יעקב
 question  | גמ' וראשון
 answer    | אמר רב
 tannaic   | כסהו כראוי

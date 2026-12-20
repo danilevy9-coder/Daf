@@ -1,4 +1,4 @@
-ruling    | חוץ לתחום
+statement | חוץ לתחום
 answer    | א] התם
 question  | ולא בעיא
 tannaic   | והתניא חיה
@@ -10,7 +10,7 @@ answer    | אלא אמר
 tannaic   | מתני' בהמה
 statement | גמ' אמר
 question  | (לאפוקי) מאי
-ruling    | נשחטה בחזקת
+statement | נשחטה בחזקת
 question  | והאנן תנן
 tannaic   | דתנן ר"ע
 question  | מאי לאו

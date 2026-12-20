@@ -8,5 +8,4 @@ tannaic   | תנא מה
 question  | ולמאי אילימא
 answer    | אלא דלא
 question  | מאי קסבר
-statement | אי קסבר
 answer    | לעולם קסבר

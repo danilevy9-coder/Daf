@@ -10,7 +10,7 @@ tannaic   | ת"ר אין
 verse     | עד רדתה
 tannaic   | אפי' בשבת
 story     | אביי הוה
-ruling    | אמר אביי
+statement | אמר אביי
 tannaic   | ושוין אלו
 answer    | הנך דאי
 tannaic   | קורות בית

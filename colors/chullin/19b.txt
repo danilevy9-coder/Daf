@@ -7,6 +7,7 @@ story     | יתיב רבי
 question  | הגרים שליש
 story     | אזל רבי
 question  | מאי שנא
+answer    | א"ל שחט
 tannaic   | מתני' השוחט
 question  | גמ' מאי
 verse     | והוא יושב

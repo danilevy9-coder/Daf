@@ -1,5 +1,5 @@
 tannaic   | רבי מאיר
-ruling    | ואמר רבי
+statement | ואמר רבי
 question  | ומאי קושיא
 answer    | דילמא שני
 tannaic   | תניא רבי
@@ -9,8 +9,6 @@ tannaic   | דתנן אמר
 answer    | מר סבר
 inquiry   | בעי רבה
 statement | תיקו אמר
-ruling    | אמר אביי
 tannaic   | הרי אמרו
 inquiry   | בעי אביי
 statement | תיקו אמר
-ruling    | אמר רבי

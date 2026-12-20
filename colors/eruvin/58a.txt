@@ -2,8 +2,7 @@ tannaic   | ובלבד שלא
 question  | גמ' מנא
 answer    | אמר רב
 verse     | דאמר קרא
-verse     | ארך החצר
-back      | אמרה תורה
+answer    | אמרה תורה
 question  | האי מיבעי
 answer    | א"כ לימא
 verse     | חמשים חמשים
@@ -26,4 +25,4 @@ statement | מדתני חוזר
 tannaic   | תנינא להא
 question  | והא אנן
 answer    | התם ניחא
-ruling    | אמר רב
+statement | אמר רב

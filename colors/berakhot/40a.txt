@@ -1,8 +1,6 @@
 statement | אמר רב
-ruling    | טול ברוך
 verse     | ונתתי עשב
-back      | והדר ואכלת
-statement | אמר רבא
+statement | והדר ואכלת
 story     | רבא בר שמואל אקלע
 statement | ואמר רבא
 question  | ואי ליכא
@@ -25,13 +23,10 @@ tannaic   | ר' יהודה
 verse     | בורא מיני
 statement | א"ר זירא
 verse     | מ"ט דרבי
-verse     | ברוך ה'
 question  | וכי ביום
 answer    | אלא לומר
 statement | וא"ר זירא
 verse     | שנאמר ויאמר
-verse     | ויאמר אם
-verse     | אם שמוע תשמע ואם
 tannaic   | מתני' בירך
 question  | גמ' מאן
 answer    | אמר רב

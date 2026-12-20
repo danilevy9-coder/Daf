@@ -3,10 +3,10 @@ answer    | אלא הא
 question  | במאי אוקימתא
 tannaic   | אבל פניו
 answer    | איבעית אימא
-ruling    | אמר רב
+statement | אמר רב
 question  | מאי ברדא
 answer    | אמר רב
-ruling    | אמר רב
+statement | אמר רב
 inquiry   | בעו מיניה
 answer    | אמר להו
 question  | לימא פליגא
@@ -21,6 +21,6 @@ verse     | כל פעל
 tannaic   | רבי אלעזר
 question  | תנן וחכמים
 answer    | אלא לאו
-ruling    | אמר רב
+statement | אמר רב
 story     | מר זוטרא
 question  | אמר ליה

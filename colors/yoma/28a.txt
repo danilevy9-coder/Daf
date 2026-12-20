@@ -4,7 +4,7 @@ question  | והרי תרומת
 answer    | תחילת עבודה
 question  | אלא קשיא
 answer    | אלא אי
-ruling    | א"ר אסי
+statement | א"ר אסי
 question  | מתקיף לה
 tannaic   | מי שזכה
 answer    | ה"ק יפייסו

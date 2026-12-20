@@ -3,11 +3,13 @@ answer    | מהו דתימא
 question  | כיצד דיה
 answer    | הא קמ"ל
 question  | מכדי האי
+answer    | תרגמה זעירי
+statement | גופא א"ר
+question  | מיתיבי היה
 tannaic   | רשב"ג אומר
-verse     | שנה ושונה
-back      | ושונה אמרו
-statement | אמרו לו
 question  | אמאי הא
 answer    | בר מיניה
-ruling    | אמר זעירי
+statement | אמר זעירי
 question  | איני והא
+answer    | אמר רבא
+question  | והא אבימי

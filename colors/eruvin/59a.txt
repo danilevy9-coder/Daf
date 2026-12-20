@@ -3,7 +3,7 @@ answer    | אימא אף
 tannaic   | ריבה לאחד
 question  | היינו הך
 answer    | הכי קאמר
-ruling    | אמר אביי
+statement | אמר אביי
 tannaic   | שלא אמרו
 question  | והתניא לא
 tannaic   | לא אמרו

@@ -11,8 +11,6 @@ question  | במקדש נמי
 answer    | כהנים זריזין
 statement | אמר שמואל
 question  | אין מוסיפין על המדות יותר משתות מ"ט
-statement | אילימא משום
-question  | אלא משום
 proof     | והאמר רבא
 tannaic   | כל דבר
 answer    | אלא דלא

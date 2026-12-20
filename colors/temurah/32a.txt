@@ -1,8 +1,7 @@
 tannaic   | מתני' אחד
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | מאי טעמא
 verse     | אמר קרא
-verse     | כל חרם
 question  | מיתיבי קדשי
 tannaic   | קדשי בדק
 answer    | אמר לך
@@ -16,5 +15,4 @@ answer    | תיובתא דרב
 question  | והא רב
 answer    | אמר עולא
 verse     | אמר קרא
-verse     | חרם כל
 question  | ומי אמר

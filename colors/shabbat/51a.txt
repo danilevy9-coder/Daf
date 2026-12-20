@@ -1,12 +1,11 @@
 tannaic   | לא משום
 rejection | תיובתא מתני'
 tannaic   | מתני' לא
-ruling    | גמ' אמר
-statement | אמר רב יוסף
+statement | גמ' אמר
 question  | מאי קמ"ל
 tannaic   | תנינא ממלא
 answer    | אמר ליה
-ruling    | אמר רב
+statement | אמר רב
 question  | והתניא רבי
 tannaic   | רבי התיר
 answer    | לא קשיא

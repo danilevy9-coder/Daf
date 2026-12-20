@@ -15,7 +15,7 @@ answer    | אמר אביי
 question  | למאי עבדי
 answer    | א"ר אבהו
 tannaic   | תני רבי
-ruling    | רב חזקיה
+statement | רב חזקיה
 tannaic   | תני ר'
 statement | כי אתא
 question  | גברא הוא
@@ -25,7 +25,7 @@ story     | כי הא
 statement | תסתיים דאבוה
 question  | דשמיעא ליה
 answer    | אלא חדא
-ruling    | אמר מר
+statement | אמר מר
 story     | בר ליואי
 proof     | תניא נמי
 tannaic   | הוא היה

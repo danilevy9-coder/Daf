@@ -1,5 +1,4 @@
 tannaic   | ר' יוסי
-tannaic   | גמ' ר'
 question  | ה"ד נתנמנם
 answer    | אמר רב
 story     | אביי הוה
@@ -7,7 +6,7 @@ tannaic   | הפסח אחר
 question  | מאן תנא
 answer    | אמר רב
 verse     | בלילה הזה ונאמר
-back      | ונאמר להלן
+answer    | ונאמר להלן
 verse     | ועברתי בארץ
 tannaic   | מה להלן
 verse     | חפזון עד
@@ -18,7 +17,7 @@ verse     | בלילה בלילה
 tannaic   | בלילה הוא
 question  | ור"ע האי
 answer    | מיבעי ליה
-ruling    | אמר רבא
+statement | אמר רבא
 question  | פשיטא דכיון
 answer    | מהו דתימא
 tannaic   | הפיגול והנותר

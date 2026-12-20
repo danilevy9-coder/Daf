@@ -3,7 +3,7 @@ answer    | אמר רב
 question  | והא לא
 answer    | הכי קאמר
 story     | כי סליק
-ruling    | אמר ר'
+statement | אמר ר'
 question  | ור' זירא
 answer    | אמר אביי
 question  | אמר ליה
@@ -11,8 +11,8 @@ answer    | מוגרמת כשרה
 story     | רבי שמעון
 inquiry   | איבעיא להו
 verse     | ויפגע בו
-back      | או דלמא
+inquiry   | או דלמא
 verse     | ויפגעו בו
-ruling    | איתמר אמר
+statement | איתמר אמר
 question  | א"ל רבינא
 answer    | אמר לי

@@ -7,10 +7,10 @@ statement | גופא א"ר
 verse     | פאר מדאמר
 statement | מדאמר ליה
 verse     | ואחריתה כיום
-ruling    | ואמר רבי
+statement | ואמר רבי
 question  | פשיטא מהו
 answer    | מהו דתימא
-ruling    | וא"ר אבא בר זבדא אמר רב חתן
+statement | וא"ר אבא בר זבדא אמר רב חתן
 question  | מ"ט משום
 answer    | אין שמחה
 question  | וליכלו בסוכה

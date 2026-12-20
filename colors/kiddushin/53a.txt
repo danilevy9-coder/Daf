@@ -3,25 +3,25 @@ statement | ורב אמר
 proof     | אמר אביי
 tannaic   | דתניא מנין
 answer    | סתם ספרא
-statement | אמר רבא וכרב
+statement | אמר רבא
 tannaic   | והתניא הצנועים
 question  | מאי חולקים
-answer    | חוטפים
+answer    | חוטפים כדקתני
 tannaic   | מעשה באחד
-statement | אמר רבה בר רב שילא
+statement | אמר רבה
 verse     | אלהי פלטני
 statement | רבה אמר
-verse     | למדו
-tannaic   | מעשר שני בין
+verse     | למדו היטב
+tannaic   | מעשר שני
 question  | מנא הני
-answer    | אמר רב אחא
+answer    | אמר רב
 verse     | וכל מעשר
-back      | לה' הוא ולא
+answer    | לה' הוא ולא
 question  | הרי תרומת
-answer    | דלא כתיב ביה לה' והרי חלה
+answer    | דלא כתיב
 question  | והרי חלה
-answer    | דלא כתיב ביה קדש
+answer    | דלא כתיב
 question  | והרי שביעית
-answer    | דלא כתיב ביה לה' והרי תרומה
+answer    | דלא כתיב
 question  | והרי תרומה
 answer    | ההוא בישראל

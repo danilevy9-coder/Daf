@@ -1,6 +1,6 @@
 tannaic   | מחוק שבו
 verse     | ועשרון אחד
-back      | א"כ מה
+tannaic   | א"כ מה
 verse     | עשרון עשרון
 tannaic   | לרבות חצי
 question  | ור"מ חצי
@@ -26,7 +26,6 @@ answer    | ויכניס כיון
 inquiry   | בעא מיניה
 answer    | א"ל אינו
 question  | איני והאמר
-ruling    | לדברי האומר
+statement | לדברי האומר
 answer    | א"ל אינו
 tannaic   | מתני' שבע
-tannaic   | גמ' תנו

@@ -6,7 +6,7 @@ answer    | אמר רב
 question  | אי הכי
 answer    | א"ר שמואל
 tannaic   | ומודים בשאר
-ruling    | אמר רב
+statement | אמר רב
 tannaic   | אמר רבי
 ruling    | בד"א וכו'
 story     | אמר ליה

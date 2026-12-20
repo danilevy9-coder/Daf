@@ -6,8 +6,7 @@ tannaic   | כי הוינן
 question  | מאי אין
 answer    | ומי אלימא
 story     | אמר רב
-ruling    | אמר רב
+statement | אמר רב
 question  | מאי טעמא
 answer    | כיון דלא
 statement | כהא דאמר
-ruling    | אמר אביי

@@ -2,8 +2,6 @@ answer    | בריה שאני
 tannaic   | וכן חתיכה
 question  | הניחא למאן
 answer    | שאני חתיכה
-question  | ואי אשמעינן
-answer    | צריכא דרש
 story     | דרש רבה
 question  | אמר ליה
 answer    | כרבי יהודה

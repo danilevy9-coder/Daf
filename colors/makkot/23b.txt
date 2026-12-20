@@ -9,26 +9,19 @@ proof     | אלא הא
 answer    | אלא קראי
 statement | גופא א"ר
 verse     | מקרא מגילה דכתיב
-verse     | קימו וקבלו
 statement | קיימו למעלה
 verse     | ושאילת שלום
-verse     | והנה בועז
-back      | ואומר ה'
+statement | ואומר ה'
 question  | מאי ואומר
 verse     | וכי תימא
-verse     | הבאת מעשר
-verse     | הביאו את
 question  | מאי עד
-statement | אמר רמי
+answer    | אמר רמי
 verse     | בבית דינו של שם דכתיב
-verse     | ויכר יהודה
 question  | מנא ידע
 verse     | בבית דינו
-verse     | הנני ענו
-back      | ויאמר ויאמרו
+question  | ויאמר ויאמרו
 statement | ויאמרו מיבעי
 verse     | בבית דינו
-verse     | ויען המלך
 question  | מנא ידע
 statement | אמר רבא
 question  | ממאי דלמא
@@ -37,4 +30,4 @@ verse     | ישראל נושע
 statement | שלמה נמי
 question  | מאי קרא
 verse     | תורה צוה
-back      | תורה בגימטריא
+question  | תורה בגימטריא

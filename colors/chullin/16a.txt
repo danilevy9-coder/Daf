@@ -2,14 +2,13 @@ question  | קשיין אהדדי
 answer    | אלא לאו
 question  | אמר מר
 answer    | הא בסרנא
-ruling    | וכי הא
+statement | וכי הא
 question  | מ"ט גירי
 answer    | גירי דידיה
 story     | יתיב רב
 question  | מנין לשחיטה
 verse     | שנאמר ויקח
-verse     | ויקח את
-ruling    | אמר רבא
+statement | אמר רבא
 tannaic   | הכופה קערה
 question  | הא גופא
 answer    | א"ר אלעזר

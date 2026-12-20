@@ -2,10 +2,9 @@ answer    | אלא לא
 question  | א"ל ההוא
 tannaic   | ב] והתנן
 verse     | ת"ל ואם
-verse     | ואם האכל
 tannaic   | בשתי אכילות
 answer    | לא קשיא
-ruling    | א"ר יהודה
+statement | א"ר יהודה
 story     | ג] שמעה
 question  | וכי הכל
 statement | אמר ריב"ל

@@ -7,7 +7,6 @@ question  | וכי קנו
 statement | הרי מעמידה
 answer    | הכא במאי
 question  | אחריות דמאן
-statement | אי נימא
 answer    | אלא אחריות
 question  | וכי מסלק
 tannaic   | והתניא בני

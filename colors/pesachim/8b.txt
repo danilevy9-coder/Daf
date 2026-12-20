@@ -11,8 +11,7 @@ question  | כמאן כי
 answer    | כי האי
 tannaic   | כלפי שאמרה
 verse     | תלמוד לומר
-verse     | ופנית בבקר
-back      | מלמד שתלך
+tannaic   | מלמד שתלך
 question  | וכי מאחר
 answer    | לכדר' אמי
 statement | דא"ר אמי
@@ -20,10 +19,10 @@ tannaic   | א"ר אבין
 question  | ובמה אמרו
 answer    | הכי קאמר
 tannaic   | בש"א שתי
-ruling    | אמר רב עליונה
+statement | אמר רב עליונה
 question  | מאי טעמא
 answer    | למעוטי תתאי
-ruling    | ושמואל אמר
+statement | ושמואל אמר
 question  | מאי טעמא
 answer    | למעוטי גוייאתא
 tannaic   | רבי חייא

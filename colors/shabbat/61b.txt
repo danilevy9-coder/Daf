@@ -2,7 +2,7 @@ tannaic   | בשיר ובטבעת
 question  | והתניא איזהו
 tannaic   | איזהו קמיע
 answer    | לא קשיא
-ruling    | אמר רב
+statement | אמר רב
 inquiry   | בעי רב
 statement | תיקו איבעיא
 inquiry   | איבעיא להו

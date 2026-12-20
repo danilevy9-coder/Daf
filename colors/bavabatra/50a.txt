@@ -1,6 +1,5 @@
 statement | ואחת שיחד
 question  | למעוטי מאי
-statement | אילימא למעוטי
 answer    | כי איתמר
 tannaic   | דתניא המוכר
 statement | קסבר קנין

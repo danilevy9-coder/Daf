@@ -9,7 +9,7 @@ tannaic   | דתניא הרי
 question  | מאי בינייהו
 answer    | צד אחד
 tannaic   | וחכ"א מוכרין
-ruling    | אמר רב
+statement | אמר רב
 question  | מאי קמ"ל
 tannaic   | תנינא ר'
 question  | א"ל בשלמא

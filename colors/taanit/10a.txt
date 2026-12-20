@@ -6,7 +6,7 @@ statement | אמר מר
 question  | מנליה דא"ר
 answer    | דא"ר יצחק
 verse     | חשכת מים
-back      | וכתיב חשרת
+answer    | וכתיב חשרת
 verse     | חשרת מים
 answer    | שקול כף
 question  | ור' יהושע
@@ -14,7 +14,7 @@ answer    | סבר לה
 question  | כמאן אזלא
 tannaic   | מים העליונים
 verse     | מפרי מעשיך
-back      | כמאן כר'
+tannaic   | כמאן כר'
 answer    | ההוא במעשה
 statement | אריב"ל כל
 verse     | ונהר יוצא
@@ -33,7 +33,7 @@ ruling    | אמר רב
 tannaic   | מתני' הגיע
 question  | גמ' מאן
 answer    | אמר רב
-ruling    | ואמר רב
+statement | ואמר רב
 question  | מאי קמשמע
 tannaic   | תנינא אין
 answer    | מהו דתימא

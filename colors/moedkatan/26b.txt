@@ -1,6 +1,6 @@
-ruling    | ובאיחוי אלכסנדרי
+statement | ובאיחוי אלכסנדרי
 tannaic   | ת"ר הקורע
-ruling    | אמר רב
+statement | אמר רב
 tannaic   | ת"ר רשאי
 ruling    | אמר עולא
 proof     | תניא נמי
@@ -19,7 +19,7 @@ answer    | התם משום
 question  | אלא לאביו
 answer    | התם משום
 tannaic   | ת"ר היוצא
-ruling    | ואמר רב
+statement | ואמר רב
 tannaic   | ואין מברין
 story     | רבא איתרע
 tannaic   | תנו רבנן

@@ -2,7 +2,7 @@ tannaic   | מפני שדרכן
 answer    | א"ר יצחק
 question  | ישתה הא
 answer    | אלא ישתה
-ruling    | איתמר השוחט
+statement | איתמר השוחט
 question  | בשלמא רב
 answer    | אמר לך
 question  | מתיב רבא

@@ -3,7 +3,7 @@ question  | ות"ק אשתו
 answer    | אמר רב
 question  | עובדי כוכבים
 answer    | אימא אין
-ruling    | אמר רב
+statement | אמר רב
 question  | אין מינין
 answer    | אמר רב
 tannaic   | מכם ולא
@@ -15,10 +15,8 @@ question  | פשיטא כיון
 answer    | אמר רבא
 question  | דתניא ר'
 verse     | שנאמר ויצמדו
-verse     | ויצמדו לבעל
-back      | מה מת
+question  | מה מת
 tannaic   | מתני' השוחט
-tannaic   | גמ' השוחט
 question  | ורמינהי לעולם
 tannaic   | לעולם שוחטין
 answer    | אר"פ בשאבוקה

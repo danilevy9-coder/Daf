@@ -7,7 +7,6 @@ tannaic   | שיכול ג]
 verse     | ופר שני
 question  | אי פר
 verse     | ת"ל ועשה
-verse     | ועשה את
 question  | ואמאי מתנה
 answer    | מתנה קמייתא
 inquiry   | איבעיא להו
@@ -47,13 +46,13 @@ tannaic   | הבכור קודם
 answer    | אפ"ה קדושה
 tannaic   | מעשר קודם
 answer    | אפ"ה מין
-ruling    | אמר רבינא
+statement | אמר רבינא
 tannaic   | ותנא תונא
 question  | בשלמא אימורין
 answer    | אלא לאו
 proof     | נימא מסייע
 tannaic   | בשר קדשים
-ruling    | רבי יוחנן אמר כשר יג]
+statement | רבי יוחנן אמר כשר יג]
 answer    | ע"כ לא
 question  | והא דקא
 tannaic   | אימורי קדשים

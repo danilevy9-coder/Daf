@@ -4,7 +4,7 @@ question  | והתניא מונה
 answer    | לא קשיא
 story     | כי הא
 tannaic   | ר"ש אומר
-ruling    | א"ר חייא
+statement | א"ר חייא
 inquiry   | בעי רב
 statement | תיקו גמירי
 story     | גמירי חבריה

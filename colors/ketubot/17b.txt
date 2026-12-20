@@ -12,13 +12,12 @@ tannaic   | ומודה רבי
 question  | מודה ר'
 answer    | משום דקא
 verse     | לקחתיה ממנו
-back      | אינו נאמן
+answer    | אינו נאמן
 question  | היכי דמי
 answer    | בשלמא גבי
 question  | ורב הונא
 answer    | איבעית אימא
 question  | וליתנייה בדידיה
-answer    | ברח מחמת
 tannaic   | דתנן שלש
 question  | והוינן בה
 answer    | אמר רבי

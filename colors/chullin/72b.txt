@@ -4,5 +4,5 @@ answer    | טומאת בית
 question  | לימא ר'
 tannaic   | דתנן שלשה
 answer    | לאו איתמר
-ruling    | אבל שלש
+statement | אבל שלש
 answer    | רבינא אמר

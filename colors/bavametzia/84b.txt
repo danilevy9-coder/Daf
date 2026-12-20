@@ -1,5 +1,5 @@
 story     | ואפילו הכי
-statement | תניא אמר
+tannaic   | תניא אמר
 story     | כי הוה
 question  | בתורה מאי
 answer    | דכי הוו

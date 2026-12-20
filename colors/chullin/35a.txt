@@ -1,5 +1,5 @@
 answer    | דליכא כזית
-ruling    | א"ר יונתן
+statement | א"ר יונתן
 answer    | ואיצטריך דעולא
 story     | יתיב רב
 question  | מתיב רמי

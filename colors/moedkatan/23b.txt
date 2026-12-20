@@ -1,4 +1,4 @@
-ruling    | יש אבילות
+statement | יש אבילות
 answer    | מאן דאמר
 question  | אי סלקא
 answer    | איידי דקבעי
@@ -6,6 +6,6 @@ question  | ולמאן דאמר
 answer    | משום דקבעי
 question  | לימא כתנאי
 tannaic   | מי שמתו
-ruling    | ואמר ר'
+statement | ואמר ר'
 question  | מאי לאו
 answer    | ממאי דלמא

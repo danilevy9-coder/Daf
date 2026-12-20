@@ -4,8 +4,7 @@ statement | ורבי יוחנן
 verse     | ובחטא יחמתני
 question  | מאי משמע
 verse     | דכתיב וחטא
-verse     | וחטא את
-back      | ומתרגמינן וידכי
+answer    | ומתרגמינן וידכי
 statement | ואמר רבי
 verse     | שלחו כר
 statement | זכר זה
@@ -14,11 +13,12 @@ statement | נקבה אין
 verse     | נקבה שכרך
 story     | שאלו תלמידיו
 question  | מתקיף לה
+story     | ומפני מה
+tannaic   | תניא היה
 story     | שאלו תלמידיו
-question  | ומפני מה
 verse     | כי קולך
 none      | הדרן עלך
 tannaic   | בנות כותים
 question  | גמ' ה"ד
 answer    | אמר רבא
-question  | בסתמא דכיון
+question  | ומאן תנא

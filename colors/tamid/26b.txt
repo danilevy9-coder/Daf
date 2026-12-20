@@ -2,9 +2,8 @@ tannaic   | בית אבטינס
 inquiry   | איבעיא להו
 proof     | תא שמע
 question  | מנא הני
-proof     | דתנו רבנן
-question  | אתה אומר
-statement | א"ר יהודה
+tannaic   | דתנו רבנן
+question  | וחד שומר
 answer    | אמר אביי
 tannaic   | מוקף רובדין
 question  | רובדין מאי

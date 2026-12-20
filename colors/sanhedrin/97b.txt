@@ -7,10 +7,9 @@ tannaic   | תניא רבי
 verse     | כי עוד
 tannaic   | לא כרבותינו
 question  | מאי ויפח
-statement | א"ר שמואל
+answer    | א"ר שמואל
 verse     | אלא חכה
-verse     | אם יתמהמה
-back      | שמא תאמר
+statement | שמא תאמר
 tannaic   | ת"ל לכן
 question  | וכי מאחר
 answer    | מדת הדין
@@ -19,7 +18,7 @@ answer    | לקבל שכר
 verse     | אשרי כל
 statement | אמר אביי
 verse     | אשרי כל
-back      | לו בגימטריא
+statement | לו בגימטריא
 question  | איני והאמר
 proof     | והאמר רבא
 verse     | סביב שמנה
@@ -30,8 +29,7 @@ answer    | לא קשיא
 statement | אמר רב
 tannaic   | ר' אליעזר
 verse     | שובו בנים
-verse     | חנם נמכרתם בעבודת
-tannaic   | אמר לו
+tannaic   | אמר לו רבי אליעזר
 verse     | שובו אלי
 tannaic   | אמר ליה
 verse     | כי אנכי

@@ -1,13 +1,13 @@
 tannaic   | משיקו במים
-ruling    | אמר רבא
+statement | אמר רבא
 story     | אזל רב
 answer    | אלא מבלבלי
 tannaic   | מתני' כל
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | קנס אין מכר לא
 answer    | אימא אף
 tannaic   | מתני' כל
-ruling    | גמ' אמר
+statement | גמ' אמר
 tannaic   | מתני' כל
 question  | גמ' היכי
 answer    | אמר רב
@@ -19,8 +19,8 @@ question  | ובמוצאי שבת
 answer    | א"ר יהודה
 tannaic   | רבי דוסא
 verse     | בין קדש
-back      | ולית הלכתא
-ruling    | א"ר זירא
+tannaic   | ולית הלכתא
+statement | א"ר זירא
 verse     | המבדיל בין
 question  | מ"ט סדר
 answer    | סדר הבדלות

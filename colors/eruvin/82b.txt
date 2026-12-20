@@ -1,4 +1,4 @@
-ruling    | אמר רב
+statement | אמר רב
 answer    | כי קאמר
 question  | מיתיבי קטן
 rejection | תיובתא דרב

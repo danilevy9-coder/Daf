@@ -1,4 +1,4 @@
-ruling    | שכח אחד
+statement | שכח אחד
 question  | אמר ליה
 answer    | וכי שכח
 story     | רב חסדא
@@ -8,7 +8,7 @@ inquiry   | או דילמא
 answer    | אמר ליה
 inquiry   | מת נכרי
 answer    | אלא כי
-ruling    | אמר רב
+statement | אמר רב
 question  | מ"ט בפיתחא
 answer    | בפיתחא דמיחד
 inquiry   | איבעיא להו

@@ -3,19 +3,19 @@ answer    | אלא עדים
 question  | אחותו נמי
 answer    | אמר לך
 verse     | תחת אשר עינה האי
-back      | האי תחת
+answer    | האי תחת
 question  | ועולא נפקא
 answer    | נפקא ליה
 verse     | ונתן האיש
 answer    | הנאת שכיבה
-statement | רבי אליעזר
+tannaic   | רבי אליעזר
 proof     | אמר רבא
 question  | מתקיף לה
 answer    | הדר אמר
 question  | מתקיף לה
 answer    | אמר קרא
 verse     | משפט אחד
-back      | משפט השוה
+answer    | משפט השוה
 proof     | רב שישא
 verse     | ואם אסון
 proof     | היכי דמי

@@ -10,7 +10,7 @@ answer    | אמר רב
 question  | והא הכא
 answer    | תרגמא ר"פ
 question  | קשיא מאי
-ruling    | א"ר הונא
+answer    | א"ר הונא
 question  | ואי הנחה
 inquiry   | דאיבעיא להו
 proof     | ת"ש דאמר

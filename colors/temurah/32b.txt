@@ -9,7 +9,7 @@ tannaic   | המיוחדין לה'
 verse     | כל חלב
 question  | למה לי
 verse     | קדשי קדשים
-back      | כתיב בהו
+question  | כתיב בהו
 answer    | חרמים נמי
 tannaic   | גופא המקדיש
 question  | מיתיבי המקדיש
@@ -18,7 +18,7 @@ answer    | מדרבנן ה"נ
 question  | אלא מאי
 answer    | הכי קאמר
 tannaic   | ואם מתו
-ruling    | א"ר יוחנן
+statement | א"ר יוחנן
 question  | תנן ר"ש
 tannaic   | ר"ש אומר
 verse     | קדשי בדק
@@ -29,4 +29,4 @@ verse     | אם י]
 question  | אתה אומר
 answer    | כשהוא אומר
 verse     | אם בבהמה
-back      | הרי בהמה
+answer    | הרי בהמה

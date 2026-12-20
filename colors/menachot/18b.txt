@@ -2,7 +2,7 @@ question  | והתנן ששים
 tannaic   | ששים נבללין
 question  | כי אינם
 tannaic   | והתנן לא
-ruling    | ואמר ר'
+statement | ואמר ר'
 question  | מידי איריא
 answer    | הא כדאיתא
 tannaic   | או שפתת'
@@ -13,7 +13,6 @@ tannaic   | רבי שמעון
 verse     | המקריב את
 tannaic   | מודה בעבודה
 verse     | ת"ל מבני
-verse     | מבני אהרן
 tannaic   | עבודה המסורה
 answer    | אמר רב
 question  | אמר ליה
@@ -22,6 +21,5 @@ question  | אמר ליה
 answer    | מנקמצות כנקמצות
 question  | מ"ט דרבנן
 verse     | אמר קרא
-verse     | ויצק עליה
 answer    | מקמיצה ואילך
 question  | ורבי שמעון

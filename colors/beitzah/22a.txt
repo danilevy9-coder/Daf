@@ -10,7 +10,7 @@ answer    | אמר רב
 story     | עולא איקלע
 question  | איתיביה רב
 answer    | א"ל לאו
-ruling    | אמר רב
+statement | אמר רב
 inquiry   | בעא מיניה
 answer    | אמר לו
 question  | אין לו

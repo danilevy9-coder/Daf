@@ -4,8 +4,6 @@ question  | ולעכובי לא
 tannaic   | והתניא במכסת
 answer    | ואיתקש אוכלין
 question  | ב] וכי
-tannaic   | מיתיבי מפני
-question  | ד] במאי
 answer    | לא אי
 question  | אי הכי
 tannaic   | הא תני

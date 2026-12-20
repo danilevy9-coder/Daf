@@ -6,14 +6,12 @@ question  | א"ל רב
 answer    | אלא אמר
 tannaic   | נפסקו נאסרו
 question  | איני והאמר
-ruling    | לא שנו
+statement | לא שנו
 answer    | כי איתמר
-ruling    | אמר שמואל
+statement | אמר שמואל
 question  | היכי דמי
 answer    | לעולם דיכול
 tannaic   | דתנן קשרה
-ruling    | ואמר שמואל
+statement | ואמר שמואל
 verse     | לענין טומאה
-verse     | בחלל חרב
-verse     | חרב הרי
 answer    | אין אבל

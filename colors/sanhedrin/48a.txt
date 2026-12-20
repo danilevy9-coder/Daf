@@ -10,8 +10,7 @@ answer    | כדרב חסדא
 statement | האי סודרא
 proof     | ת"ש נפש
 tannaic   | נפש שבנאו
-question  | הכא במאי
-answer    | דרמא ביה
+answer    | הכא במאי
 question  | אי הכי
 statement | כי לא
 answer    | לא צריכא
@@ -28,8 +27,7 @@ statement | הטיל אין
 rejection | ה"ה דאע"ג
 proof     | ת"ש מותר
 tannaic   | מותר המתים
-question  | הכא במאי
-answer    | שגבו מחיים
+answer    | הכא במאי
 question  | הא לא
 tannaic   | מותר המתים
 question  | ותני עלה
@@ -37,3 +35,4 @@ tannaic   | גבו למתים
 answer    | וליטעמיך אימא
 tannaic   | ר"מ אומר
 statement | אלא אביי
+proof     | ת"ש היו

@@ -1,6 +1,6 @@
 statement | משמיה דר'
 question  | אמר רב
-statement | אלא אמר
+answer    | אלא אמר
 question  | ודלמא כסומא
 answer    | ולאו טעם
 statement | א"ר יוחנן
@@ -10,7 +10,7 @@ question  | תנוקת מאי
 story     | כי הא
 statement | א"ר אבדימי
 verse     | איש נבוב
-back      | וכתיב נבוב
+statement | וכתיב נבוב
 verse     | נבוב לוחות
 statement | אמר רב
 verse     | ותירוש ינובב

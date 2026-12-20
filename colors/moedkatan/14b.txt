@@ -2,12 +2,11 @@ question  | ואי אמרת
 tannaic   | והתניא מקרעין
 answer    | אמר רב
 story     | אמימר ואי
-ruling    | אמר שמואל
-statement | אמר רב
-answer    | אמר רב
+statement | אמר שמואל
+answer    | אמר רב אשי
 question  | מי קתני
 answer    | דלמא יש
-ruling    | אבל אינו
+statement | אבל אינו
 verse     | ושמחת בחגך
 answer    | אי אבילות
 inquiry   | מנודה מהו
@@ -27,5 +26,5 @@ verse     | והצרוע לרבות
 question  | והא כה"ג
 tannaic   | כהן גדול
 proof     | שמע מינה אבל
-ruling    | אבל אסור
+statement | אבל אסור
 verse     | מדקאמר להו

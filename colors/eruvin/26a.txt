@@ -4,7 +4,7 @@ tannaic   | איזו היא
 answer    | והאי נמי
 question  | א"ל רב
 answer    | ה"נ כיון
-ruling    | ואמר רב
+statement | ואמר רב
 question  | והאמר רב
 story     | דהא רבה
 question  | והא פירא
@@ -12,11 +12,7 @@ answer    | קרי עלייהו
 tannaic   | א"ר אלעאי
 statement | א"ר יוחנן
 verse     | ויהי ישעיהו
-verse     | כתיב העיר
-verse     | העיר וקרינן
-verse     | וקרינן חצר
-verse     | חצר מכאן
-back      | מכאן לאיסטרטיא
+statement | מכאן לאיסטרטיא
 question  | במאי קמיפלגי
 answer    | מר סבר
 question  | וישעיהו מאי

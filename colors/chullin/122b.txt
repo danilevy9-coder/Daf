@@ -11,7 +11,7 @@ tannaic   | ועור האנקה
 verse     | אלה והא
 question  | והא אלה
 verse     | אלה אכולהו
-back      | אכולהו כתיבי
+question  | אכולהו כתיבי
 answer    | אמר רב
 question  | וליחשוב נמי
 answer    | אמר רב
@@ -21,4 +21,4 @@ question  | וכולן שעיבדן
 answer    | לא טלאה
 question  | כמה כדי
 answer    | אמר רב
-ruling    | אמר רב
+statement | אמר רב

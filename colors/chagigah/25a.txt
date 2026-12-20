@@ -19,5 +19,5 @@ answer    | כאותן של
 question  | איתיביה אביי
 answer    | אלא מחוורתא
 tannaic   | עברו הגיתות
-inquiry   | עבר וקיבלה
+inquiry   | בעו מיניה
 answer    | אמר להו

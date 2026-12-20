@@ -6,7 +6,7 @@ answer    | אמר רבינא
 tannaic   | בכור בבית
 question  | היינו תנא
 answer    | מאי לאו
-ruling    | אמר רב
+statement | אמר רב
 question  | מ"ט יא]
 answer    | דלמא אזיל
 verse     | בכור זה

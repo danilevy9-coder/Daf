@@ -2,9 +2,8 @@ answer    | דמכלי שרת
 question  | ובעל מום
 tannaic   | דתניא ואם
 verse     | ואם בבהמה
-back      | הרי בהמה
+tannaic   | הרי בהמה
 verse     | ת"ל אשר
-verse     | אשר לא
 question  | מותיב רב
 tannaic   | העופות והעצים
 answer    | בשלמא עופות
@@ -14,8 +13,7 @@ question  | בשלמא לבונה
 answer    | עצים נמי
 tannaic   | כל עץ
 answer    | אמר רב
-ruling    | רב כהנא
+statement | רב כהנא
 tannaic   | רבי אלעזר
 verse     | שהרי אמרה
-verse     | מחטאתו על
-ruling    | אמר רבי
+statement | אמר רבי

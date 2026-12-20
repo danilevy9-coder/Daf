@@ -9,12 +9,9 @@ question  | בשוגג גולין פשיטא
 answer    | במזיד נהרגין
 tannaic   | תני רב
 question  | אמר ליה
-statement | אי דקא
 answer    | אמר ליה
 question  | למימרא דכה"ג
-tannaic   | ורמינהי המקדש
-question  | הכא במאי
-answer    | בשותת תא
+answer    | הכא במאי
 proof     | תא שמע
 tannaic   | מחט שהיה
 answer    | אמר רב

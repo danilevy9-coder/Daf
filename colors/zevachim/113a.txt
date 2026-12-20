@@ -7,7 +7,7 @@ question  | ולוקמה כגון
 answer    | דאמר רב
 verse     | ושחט והזה
 answer    | מה הזאתה
-ruling    | ר' יוחנן
+statement | ר' יוחנן
 answer    | אמרי לא
 question  | אמר מר
 answer    | מר סבר

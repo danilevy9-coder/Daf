@@ -5,13 +5,12 @@ question  | ותנא קמא
 tannaic   | דתניא מדין
 answer    | בעלמא דריש
 verse     | ממטות מקיש
-verse     | מקיש מטה
 statement | מה מטה
 story     | רב ניתאי
 question  | ואיהו כמאן
 answer    | כי הא
 story     | מיסתמיך ואזיל
-question  | בעא מיניה
+inquiry   | בעא מיניה
 answer    | אמר ליה
 verse     | מטות מקיש
 statement | מקיש מטה

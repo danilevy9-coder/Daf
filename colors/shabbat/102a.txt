@@ -13,7 +13,7 @@ statement | שתי אמות
 question  | ובמאי אי
 answer    | אלא במעביר
 question  | רבה אמר
-ruling    | אמר רבה
+statement | אמר רבה
 question  | קלטה אחר
 answer    | התם דלא
 statement | אמר רב

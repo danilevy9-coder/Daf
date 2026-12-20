@@ -1,27 +1,24 @@
-answer    | למטה
-tannaic   | דתניא בן תשע
-question  | מתיב רב ששת
-tannaic   | ר' שמעון אומר ד'
-question  | ואם איתא ניתני
-answer    | ואלא ארבעה מאי
+answer    | למטה דתניא
+tannaic   | דתניא בן
+question  | מתיב רב
+tannaic   | ר' שמעון
+question  | ואם איתא
 proof     | ה"נ מסתברא
-question  | מתיב רב עמרם
+question  | מתיב רב
 tannaic   | ואלו מעניקים
-question  | ואם איתא ניתני נמי מיתת אב וכי
+question  | ואם איתא
 rejection | תיובתא דריש
-question  | והא ריש לקיש
-answer    | קל וחומר פריכא
-tannaic   | תני חדא ענק
-question  | מאי לאו הא דנפקא
-answer    | לא אידי ואידי
-question  | בשלמא ענק אמה
+question  | והא ריש
+answer    | קל וחומר
+tannaic   | תני חדא
+question  | מאי לאו
+answer    | לא אידי
+question  | בשלמא ענק
 tannaic   | דתניא והתנחלתם
-question  | אלא ענק ע"ע
-answer    | אמר רב יוסף יו"ד
-answer    | אביי אמר הכי
+question  | אלא ענק
+answer    | אמר רב
 tannaic   | דתניא תוטאי
-tannaic   | גופא אלו מעניקים
-question  | מנה"מ
-tannaic   | דת"ר יכול לא יהו
-question  | בורח השלמה בעי
-tannaic   | דתניא מנין לבורח
+question  | מנה"מ דת"ר
+tannaic   | דת"ר יכול
+question  | בורח השלמה
+tannaic   | דתניא מנין

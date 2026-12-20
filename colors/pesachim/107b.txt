@@ -4,7 +4,7 @@ question  | אלא אי
 answer    | אלא סמוך
 question  | סוף סוף
 answer    | מהו דתימא
-ruling    | אמר רבי
+statement | אמר רבי
 proof     | תניא נמי
 tannaic   | ואע"פ שאין
 verse     | נירו לכם

@@ -15,14 +15,13 @@ question  | מאי אע"פ
 answer    | משום דגדול
 story     | ההוא דאתא
 verse     | אף מרחיצין
-back      | מיבעי ליה
+story     | מיבעי ליה
 inquiry   | הוו בה
 answer    | אמר להו
 question  | מתקיף לה
 rejection | דילמא בחמין
 answer    | אמר אביי
 statement | איתמר נמי
-ruling    | אמר רב
 question  | מיתיבי אין
 tannaic   | אין נותנין
 answer    | התם משום
@@ -33,5 +32,5 @@ proof     | תניא כוותיה
 tannaic   | אין נותנין
 question  | קשיא כתיתין
 answer    | לא קשיא
-ruling    | אמר אביי
+statement | אמר אביי
 tannaic   | ספק ואנדרוגינוס

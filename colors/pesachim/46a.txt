@@ -13,6 +13,5 @@ proof     | אמר רב
 tannaic   | דתנן וכולן
 question  | וכמה כדי
 answer    | א"ר (אינייא)
-ruling    | א"ר יוסי
-statement | אמר רב
+statement | א"ר יוסי
 tannaic   | מתני' כיצד

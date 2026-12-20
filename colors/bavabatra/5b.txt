@@ -2,7 +2,6 @@ answer    | כי היכי
 proof     | תנן בחזקת
 tannaic   | בחזקת שנתן
 question  | היכי דמי
-statement | אילימא דאמר
 rejection | שאני הכא
 proof     | ת"ש בחזקת
 tannaic   | בחזקת שלא

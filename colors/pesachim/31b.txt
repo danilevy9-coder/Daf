@@ -1,8 +1,6 @@
 answer    | אלא הכא
 statement | דא"ר יצחק
 verse     | שנאמר ולך
-verse     | ולך תהיה
-verse     | אם אינו
 answer    | מכאן לבעל
 question  | תנן נכרי
 answer    | לא קשיא
@@ -11,12 +9,10 @@ question  | מאי שנא
 answer    | אלא לאו
 proof     | שמע מינה ת"ר
 tannaic   | ת"ר חנות
-tannaic   | מתני' חמץ
 statement | גמ' אמר
 tannaic   | תנא כמה
 question  | אמר ליה
 answer    | אמר ליה
 question  | התם משום
-statement | אמר רפרם
+answer    | אמר רפרם
 tannaic   | מתני' האוכל
-tannaic   | גמ' תנן

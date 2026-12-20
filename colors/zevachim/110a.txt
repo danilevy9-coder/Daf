@@ -1,5 +1,5 @@
 answer    | במנא מר
-ruling    | אמר רבא
+statement | אמר רבא
 answer    | רב אשי
 tannaic   | וכולן ו]
 inquiry   | איבעיא להו

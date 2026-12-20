@@ -7,5 +7,5 @@ answer    | כגון שנתנה
 question  | ולרב ששת
 answer    | לא לרב
 question  | ולרב ששת
-ruling    | אמר רב
+answer    | אמר רב
 story     | כי אמריתה

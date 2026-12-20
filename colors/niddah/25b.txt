@@ -1,6 +1,5 @@
-statement | וטורדין אותו
-question  | כיצד בודקין
-answer    | א"ר נחמן
+tannaic   | וטורדין אותו
+statement | אבא שאול
 tannaic   | תנא אם
 question  | מתקיף לה
 tannaic   | א"ר עמרם
@@ -10,7 +9,6 @@ story     | א"ל שמואל
 question  | ומי אמר
 answer    | אמר רב
 question  | למימרא דמספקא
-story     | ואמר להו
 answer    | שאני שמואל
 tannaic   | המפלת סנדל
 ruling    | א"ר יהודה
@@ -19,4 +17,3 @@ question  | והתניא משום
 answer    | אמר רב
 question  | למה הזכירו
 answer    | אי דאתילידא
-tannaic   | מהו דתימא

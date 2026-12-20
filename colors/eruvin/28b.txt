@@ -32,5 +32,5 @@ answer    | אמר רבה
 question  | בקליא ס"ד
 answer    | אמר רב
 story     | רבי ירמיה
-ruling    | אמר רב המנונא
+statement | אמר רב המנונא
 question  | איני והאמר

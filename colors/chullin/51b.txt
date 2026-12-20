@@ -7,8 +7,8 @@ proof     | ת"ש ושוין
 tannaic   | ושוין שאם
 question  | וכי תימא
 answer    | הב"ע שהפריס
-ruling    | ואמר ר"נ
+statement | ואמר ר"נ
 story     | ההוא תורא
 ruling    | א"ר יהודה
 story     | אמר ליה
-ruling    | אמר רב
+statement | אמר רב

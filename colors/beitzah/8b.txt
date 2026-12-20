@@ -7,14 +7,13 @@ question  | אימר דאמרינן
 answer    | דבעידנא דקא
 question  | סוף סוף
 answer    | אלא אמר
-ruling    | הכניס עפר
-statement | אמרי במערבא
+statement | הכניס עפר
 answer    | תסתיים דרבא
 question  | אי הכי
 answer    | בחול אמרי
 question  | שחט באשפה
 tannaic   | תני רבי
-ruling    | אמר רבי
+statement | אמר רבי
 question  | פשיטא מהו
 answer    | מהו דתימא
-ruling    | אמר רבה
+statement | אמר רבה

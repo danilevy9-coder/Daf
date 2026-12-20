@@ -12,6 +12,4 @@ statement | כי אתא
 question  | מ"ט אף
 answer    | אף על
 statement | אמר ר'
-ruling    | אמר רבה
-statement | אביי ורבא
 question  | מאי ותופסת

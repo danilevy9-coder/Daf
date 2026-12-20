@@ -25,4 +25,4 @@ tannaic   | פר של
 answer    | לא תימא
 question  | ומאי נפקא
 answer    | דלא מייתו
-inquiry   | ת"ש דבעי
+proof     | ת"ש דבעי

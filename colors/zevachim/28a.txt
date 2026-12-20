@@ -5,10 +5,10 @@ question  | במאי אוקימתא
 tannaic   | כל השוחט
 question  | רישא ר'
 answer    | אמר ליה
-ruling    | ב] רב
+statement | ב] רב
 question  | מ"ט דרב
 verse     | חלבו האליה
-ruling    | רב חסדא
+statement | רב חסדא
 answer    | לעולם עור
 question  | כרב חסדא
 tannaic   | ד] תנינא
@@ -29,5 +29,5 @@ answer    | מסתברא חוץ
 question  | אדרבה חוץ
 answer    | אלא אמר
 verse     | שלישי בפרשת
-back      | בפרשת קדושים
+answer    | בפרשת קדושים
 verse     | ואם האכל

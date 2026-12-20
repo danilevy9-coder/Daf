@@ -9,6 +9,5 @@ story     | אמר ר'
 statement | אמר רב חסדא
 inquiry   | בעי רב
 proof     | ת"ש השבת
-ruling    | אמר רב
-statement | ופליגא דר'
+statement | אמר רב
 question  | מתקיף לה

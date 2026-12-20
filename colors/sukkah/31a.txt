@@ -5,7 +5,7 @@ answer    | אמר רב
 question  | ממאי מדקתני
 answer    | מדקתני דומיא
 story     | ההיא סבתא
-ruling    | אמר רבינא
+statement | אמר רבינא
 question  | פשיטא מאי
 answer    | מהו דתימא
 question  | ואי חברו

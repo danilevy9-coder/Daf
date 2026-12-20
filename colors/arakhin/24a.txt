@@ -12,12 +12,11 @@ story     | ההוא גברא
 question  | מאי קמ"ל
 answer    | מתני' היא
 tannaic   | מתני' אחד
-tannaic   | גמ' ת"ר
 none      | הדרן עלך
 tannaic   | אין מקדישין
 question  | גמ' ורמינהו
 tannaic   | מקדישין בין
 answer    | רב ושמואל
-ruling    | איתמר המקדיש
+statement | איתמר המקדיש
 question  | מתקיף לה
-answer    | שמואל כר"ש
+answer    | יד] שמואל

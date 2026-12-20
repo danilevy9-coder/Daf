@@ -7,7 +7,7 @@ question  | אי הכי
 answer    | אמר ליה
 question  | אבל לפני
 answer    | לדמי פסח
-question  | מתיב רב
+question  | י] מתיב
 tannaic   | והתניא המפריש
 question  | והא הכא
 answer    | אמר רבינא

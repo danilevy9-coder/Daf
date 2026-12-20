@@ -7,7 +7,7 @@ statement | גופא אמר
 question  | מאי בלאי
 answer    | אמר אביי
 tannaic   | תניא כוותיה
-ruling    | אמר רב
+statement | אמר רב
 proof     | תניא נמי
 question  | והאנן תנן
 answer    | אלא לאו

@@ -25,4 +25,4 @@ answer    | דאמר אביי
 tannaic   | ת"ר מרחץ
 question  | מאי עוברי
 answer    | דא"ר שמעון
-ruling    | אמר רבא
+statement | אמר רבא

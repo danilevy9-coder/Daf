@@ -1,5 +1,6 @@
 answer    | בתרתי תיבות
 question  | אלא מעתה
+answer    | אמרי התם
 tannaic   | אבל אמרו
 question  | ציפרתא נמי
 answer    | אמר אביי
@@ -8,7 +9,7 @@ question  | כמאן כר'
 tannaic   | כר' אליעזר
 answer    | אפי' תימא
 tannaic   | ובחגבים כל
-ruling    | אמר רב
+statement | אמר רב
 tannaic   | ת"ר אין
 verse     | אשר לא
 tannaic   | אף על
@@ -16,6 +17,4 @@ question  | מאי זחל
 answer    | אמר אביי
 tannaic   | ת"ר את
 verse     | למינו למינהו
-verse     | למינהו למינהו
-verse     | למינהו למינהו
-back      | למינהו ד'
+tannaic   | למינהו ד'

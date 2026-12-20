@@ -9,11 +9,11 @@ proof     | ת"ש במחובר
 tannaic   | במחובר לקרקע
 answer    | דלמא פרושי
 question  | אמר מר
-ruling    | אמר רב
+statement | אמר רב
 question  | והא קתני
 tannaic   | בין שהסכין
 answer    | אמר רב
-ruling    | אמר רב
+statement | אמר רב
 question  | אין שוחטין בה והתניא
 tannaic   | בכל שוחטין
 answer    | אמר רב

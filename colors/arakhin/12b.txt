@@ -7,5 +7,5 @@ question  | אי ר'
 tannaic   | דתניא שבעה
 answer    | אלא צא
 question  | ואי רבי
-answer    | הנך שני
+answer    | א] הנך
 question  | הכי נמי

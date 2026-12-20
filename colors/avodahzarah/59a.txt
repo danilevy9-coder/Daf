@@ -12,4 +12,4 @@ statement | טעמא דאינן
 inquiry   | בעו מיניה
 answer    | אמר להו
 statement | אסור משום
-proof     | איתיביה רב
+question  | איתיביה רב

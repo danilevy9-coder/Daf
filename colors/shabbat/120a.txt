@@ -1,5 +1,4 @@
 verse     | דברים שאין
-verse     | לא אהיה חובש לא
 question  | דילמא שאני
 answer    | כלל לא
 tannaic   | מתני' מצילין
@@ -15,7 +14,6 @@ answer    | אלא אמר
 question  | ולהיכן מצילין
 answer    | אמרי גבי
 tannaic   | ת"ר לובש
-tannaic   | מתני' ר'
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | מיתיבי טלית
 tannaic   | טלית שאחז

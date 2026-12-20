@@ -16,7 +16,7 @@ answer    | סלקא דעתך
 question  | אשם מצורע
 answer    | ו] אלא
 tannaic   | אשר ישיבו
-ruling    | א"ר יהושע
+statement | א"ר יהושע
 question  | מאי קרא
 verse     | כאשר יורם
 question  | וכי מה

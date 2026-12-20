@@ -1,10 +1,10 @@
-ruling    | חול הדק
+statement | חול הדק
 answer    | בחד גפא
 question  | היכי ניקום
 answer    | ומאן דשרי
 ruling    | והילכתא בתרי
 tannaic   | נשתברו רוב
-ruling    | אמר זעירי
+statement | אמר זעירי
 question  | אמרי ליה
 answer    | אמר להו
 question  | והא רב
@@ -22,5 +22,5 @@ answer    | סברי ליבעי
 question  | אי הכי
 answer    | סברי אם
 question  | אם כן
-ruling    | אמר רבה
+statement | אמר רבה
 question  | נעקרה צלע מעיקרה טרפה

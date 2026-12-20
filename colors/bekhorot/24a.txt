@@ -16,7 +16,7 @@ question  | מאי לאו
 answer    | מידי איריא
 question  | ומאי וכן
 answer    | אפטורה דבכורה
-ruling    | ארבב"ח אר"י
+statement | ארבב"ח אר"י
 question  | פטור מן
 answer    | כרשב"ג ואסור
 question  | ותו אי

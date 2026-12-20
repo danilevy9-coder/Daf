@@ -11,7 +11,7 @@ tannaic   | והתניא סיככה
 question  | וממאי דר'
 tannaic   | אין נוטלין
 answer    | כעין שמן
-ruling    | אמר רב
+statement | אמר רב
 question  | והתניא היה
 tannaic   | וכן אתה
 question  | מני אילימא

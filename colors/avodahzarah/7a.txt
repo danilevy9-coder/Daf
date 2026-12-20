@@ -13,6 +13,8 @@ answer    | כולה נזיקין
 tannaic   | ת"ר לא
 verse     | הנראה שתעמוד עמי לערב אמר
 statement | אמר רבה
+ruling    | הלכתא כרבי
 tannaic   | ת"ר הנשאל
 statement | א"ר יוסף
+ruling    | הלכתא כרבי
 tannaic   | ת"ר וכולן

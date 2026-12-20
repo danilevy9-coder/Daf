@@ -4,7 +4,7 @@ answer    | כך סימני קירבי
 question  | והיכי משכחת
 answer    | משכחת לה
 question  | אם אין
-statement | אמר רב
+answer    | אמר רב
 story     | אורי ליה
 tannaic   | ועלה של
 question  | פשיטא לא

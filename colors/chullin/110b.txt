@@ -1,4 +1,4 @@
-ruling    | טלית שאולה
+statement | טלית שאולה
 story     | אדהכי אייתוה
 tannaic   | כל מצות
 story     | אמר ליה

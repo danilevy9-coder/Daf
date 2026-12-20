@@ -1,5 +1,5 @@
 tannaic   | מל ולא
-ruling    | גמ' אמר
+statement | גמ' אמר
 tannaic   | ואם היה
 question  | מאי בינייהו
 answer    | איכא בינייהו
@@ -7,7 +7,7 @@ tannaic   | מל ולא
 verse     | אשר קידש
 tannaic   | המל את
 verse     | ברוך אתה
-back      | והמברך אומר
+tannaic   | והמברך אומר
 none      | הדרן עלך
 tannaic   | רבי אליעזר אומר
 question  | גמ' השתא

@@ -13,9 +13,9 @@ question  | ודקארי לה
 answer    | קטעי בסיפא
 tannaic   | לא ימול
 verse     | המול ימול
-back      | אפי' מאה
+tannaic   | אפי' מאה
 verse     | את בריתי
-back      | לרבות את
+tannaic   | לרבות את
 question  | מאי ואומר
 answer    | וכי תימא
 statement | הוא סבר
@@ -23,7 +23,7 @@ rejection | ולא היא
 question  | מיתיבי טומטום
 tannaic   | טומטום אין
 question  | קתני מיהת
-statement | אמר מר
+answer    | אמר מר
 question  | נשיו לטומטום
 answer    | אמר אביי
 proof     | ת"ש טומטום

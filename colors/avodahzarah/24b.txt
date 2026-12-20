@@ -6,7 +6,7 @@ question  | מאי מיטב
 answer    | דמי מיטב
 question  | ומ"ש מיטב
 answer    | כי היכי
-verse     | ת"ש ויאמר
+proof     | ת"ש ויאמר
 answer    | אמר רב
 question  | מאי מוריגים
 answer    | אמר עולא
@@ -22,7 +22,6 @@ statement | ה"נ מסתברא
 rejection | ומאי קושיא
 answer    | דלמא בבמת
 verse     | שנאמר ויקח
-verse     | ויקח שמואל
 question  | ויעלהו זכר
 answer    | אמר רב
 statement | ר' יוחנן

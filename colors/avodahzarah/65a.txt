@@ -10,7 +10,7 @@ verse     | בנות מלכים
 statement | אמר ר"נ
 tannaic   | שכרו לעשות
 statement | ואע"ג דלא
-proof     | ורמינהי השוכר
+question  | ורמינהי השוכר
 statement | טעמא דא"ל
 answer    | אמר אביי
 proof     | והתניא השוכר
@@ -19,7 +19,6 @@ question  | הא תו
 answer    | סיפא איצטריכא
 tannaic   | שכרה לישב
 question  | למימרא דלגין
-tannaic   | ורמינהי השוכר
 answer    | אמר אביי
 question  | ה"ד אי
 answer    | אמר רב

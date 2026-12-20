@@ -4,7 +4,7 @@ question  | מאי בינייהו
 answer    | א"ב דכתב
 question  | ולמ"ד שמא ימחוק
 tannaic   | והתניא לא
-ruling    | ואמר רבה
+statement | ואמר רבה
 answer    | אלא איכא
 question  | ולמ"ד שמא
 answer    | אלא איכא

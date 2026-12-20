@@ -1,5 +1,4 @@
 question  | גילוי עריות
-statement | אי במזיד
 answer    | במזיד ולא
 question  | שפיכות דמים
 statement | במזיד בר
@@ -36,6 +35,5 @@ question  | ור' שמעון
 statement | אמר מר
 tannaic   | יכול על
 verse     | ת"ל מפשעיהם
-verse     | מפשעיהם לכל
 question  | מאי ניהו
 answer    | לא צריכא

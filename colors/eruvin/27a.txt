@@ -1,5 +1,5 @@
 tannaic   | מפני שיכול
-ruling    | גמ' א"ר
+statement | גמ' א"ר
 question  | מדקאמר אפי'
 answer    | התם קאי
 question  | וכללא הוא

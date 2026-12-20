@@ -6,20 +6,17 @@ answer    | סבר כר'
 question  | ואידך ההוא
 answer    | ההוא מיבעי
 verse     | שנאמר ואיש
-verse     | ואיש אשר
 tannaic   | וטמא שאכל
 question  | בשלמא הבא
 verse     | עונש דכתיב
-verse     | את משכן
-verse     | אזהרה ולא
 question  | אלא טמא
 verse     | והנפש אשר
 question  | אלא אזהרה
 statement | ריש לקיש
 verse     | בכל קדש
-statement | רבי יוחנן
+tannaic   | רבי יוחנן
 verse     | טמא יהיה
-back      | מה להלן
+statement | מה להלן
 question  | אלא ר'
 answer    | אמר לך
 question  | וריש לקיש
@@ -30,7 +27,7 @@ question  | וריש לקיש
 answer    | ההוא מיבעי
 statement | ריש לקיש אומר לוקה בכל
 verse     | בכל קדש
-statement | רבי יוחנן
+tannaic   | רבי יוחנן
 question  | ואכתי להכי
 answer    | ההוא מיבעי
 statement | ריש לקיש אומר לוקה בכל
@@ -38,10 +35,9 @@ verse     | בכל קדש
 statement | לא שנא
 answer    | רבי יוחנן לטעמיה
 verse     | טומאתו טומאתו
-verse     | טומאתו וכי
 question  | וכי כתיב
 verse     | טומאתו לאחר
-back      | לאחר זריקה
+question  | לאחר זריקה
 answer    | ההיא מבכל
 proof     | תניא כוותיה
 tannaic   | ת"ל בכל

@@ -7,7 +7,7 @@ verse     | ושמחת בחגך
 statement | ולא באשתך
 tannaic   | מתני' מי
 question  | גמ' שלמים
-statement | אמר רב
+answer    | אמר רב
 question  | א"ל רב
 answer    | אילימא הכי
 question  | כמאן דלא

@@ -7,7 +7,6 @@ verse     | לא מראש
 question  | וליטבלו בצפרא
 answer    | א"ר יצחק
 statement | א"ר חייא
-ruling    | אמר רב
 question  | מתיב רב
 answer    | לא שפירשה
 inquiry   | בעי רב
@@ -15,10 +14,10 @@ statement | תיקו ת"ר
 tannaic   | ת"ר בששי
 answer    | אמר רבא
 verse     | ביום הזה
-back      | וכתיב התם
+answer    | וכתיב התם
 verse     | החדש הזה
-back      | מה להלן
+answer    | מה להלן
 verse     | זכור את
-back      | וכתיב התם
+answer    | וכתיב התם
 verse     | ויאמר משה
-back      | מה להלן
+answer    | מה להלן

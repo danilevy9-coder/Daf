@@ -6,7 +6,7 @@ answer    | כחצר המשכן
 question  | מנא הני
 answer    | אמר רב
 verse     | ארך החצר
-back      | אמרה תורה
+answer    | אמרה תורה
 question  | פשטיה דקרא
 answer    | אמר אביי
 tannaic   | ר"א אומר
@@ -17,10 +17,7 @@ question  | אי הכי
 answer    | איכא בינייהו
 ruling    | ר' יוסי
 answer    | ותרוייהו לקולא
-question  | ואי אשמעינן
-answer    | קמ"ל הלכה
 statement | קרפף שהוא
-ruling    | נזרע רובו אמר
 question  | כמאן כרבי
 answer    | כרבי שמעון
 tannaic   | דתנן ר'

@@ -1,5 +1,5 @@
 tannaic   | מתני' פיגל
-ruling    | גמ' אמר
+statement | גמ' אמר
 story     | א] יתיב
 tannaic   | [אבל] בא
 answer    | קתני מיהא

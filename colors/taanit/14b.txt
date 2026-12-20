@@ -1,6 +1,6 @@
 statement | גזר תלת
 answer    | רבי אמי
-ruling    | לא שנו
+statement | לא שנו
 proof     | תניא נמי
 tannaic   | כשאמרו שלש
 question  | לימא תיהוי
@@ -22,13 +22,11 @@ statement | ואמר ר'
 verse     | ויהי כשמוע
 statement | ואמר ר'
 verse     | משה ואהרן בנפילה דכתיב
-verse     | ויהושע בן
 question  | מתקיף לה
 answer    | אי הוה
 verse     | יהושע כדקאמרת
-back      | כדקאמרת השתא
+answer    | כדקאמרת השתא
 verse     | ויהושע הא
-back      | הא והא
+answer    | הא והא
 statement | ואמר ר'
 verse     | מלכים בקימה דכתיב
-verse     | כה אמר

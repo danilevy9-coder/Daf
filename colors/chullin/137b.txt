@@ -1,13 +1,13 @@
 answer    | אמר ר'
 tannaic   | ר' דוסא
 verse     | כל שהן
-ruling    | אמר רב
+statement | אמר רב
 question  | תנן וכמה
 tannaic   | משקל חמש
 answer    | בשלמא לרב
 question  | וליטעמיך ולרב
 answer    | הא איתמר
-ruling    | גופא רב
+statement | גופא רב
 question  | תרומה בששים והא
 answer    | דאורייתא אין
 question  | מאי קמ"ל

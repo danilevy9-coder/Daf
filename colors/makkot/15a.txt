@@ -19,7 +19,6 @@ statement | אם אינו
 question  | ואימא ואם
 answer    | אין הכי
 question  | במאי גמר
-statement | אי בקל
 answer    | אלא אמר
 statement | כל ימיו
 question  | א"ל רב

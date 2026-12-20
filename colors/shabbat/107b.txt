@@ -12,8 +12,7 @@ question  | אי הכי
 answer    | תני דברי
 inquiry   | בעא מיניה
 verse     | דכתיב היהפוך
-verse     | היהפוך כושי
-back      | מבעי ליה
+inquiry   | מבעי ליה
 answer    | אלא ככושי
 question  | ושאר שקצים
 answer    | א"ר ירמיה
@@ -34,7 +33,7 @@ question  | מאן תנא
 answer    | אמר רב
 statement | ואיכא דמתני
 answer    | אמר רב
-ruling    | אמר שמואל
+statement | אמר שמואל
 question  | מאי טעמא
 answer    | אמר רבא
-ruling    | אמר אביי
+statement | אמר אביי

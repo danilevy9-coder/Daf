@@ -5,7 +5,7 @@ question  | איני והא
 answer    | שאני צורבא
 statement | אמר רבי
 verse     | והמטים עקלקלותם
-back      | אפילו בשעה
+statement | אפילו בשעה
 tannaic   | תנא דבי
 question  | שמא סלקא
 answer    | אלא ודאי
@@ -13,7 +13,7 @@ tannaic   | והני מילי
 statement | ואמר ר'
 story     | אמר ליה
 question  | היכא אמר
-statement | אמר ליה
+answer    | אמר ליה
 story     | נפק דק
 question  | המספר אחר
 tannaic   | דתנן הוא
@@ -29,7 +29,7 @@ answer    | במשנתנו קאמרינן
 question  | והא ברייתא
 tannaic   | וזהו תנורו
 question  | מאי עכנאי
-statement | אמר רב
+answer    | אמר רב
 tannaic   | ותניא אותו
 answer    | אפילו הכי
 question  | אלא בכ"ד
@@ -41,8 +41,6 @@ tannaic   | שלפני המטה
 verse     | רבון העולמים
 statement | אמר אביי
 verse     | מאי קראה
-verse     | כמעט כסדום
-verse     | מאי אהדר
 tannaic   | קברו את
 question  | ורמינהו קברו
 tannaic   | קברו את

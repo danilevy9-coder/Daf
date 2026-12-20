@@ -7,9 +7,9 @@ answer    | כגון שמנה
 question  | ולישני ליה
 answer    | קסבר עשירי
 tannaic   | מתני' יצאו
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | למנינו מאי
-ruling    | רב מארי
+statement | רב מארי
 question  | תנן יצאו
 tannaic   | יצאו שנים
 answer    | בשלמא למאן

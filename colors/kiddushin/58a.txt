@@ -1,30 +1,28 @@
 tannaic   | הראוים ליקרב
-verse     | לכלב
-back      | אותו אתה משליך
-story     | אשכחינהו
-tannaic   | אמר להו תניא
+verse     | לכלב תשליכון
+tannaic   | אותו אתה
+story     | אשכחינהו מר
+tannaic   | אמר להו
 question  | אלמא חולין
-tannaic   | ורמינהו ר"ש
-story     | אישתיקו
-answer    | אמר להו פלגא
+story     | אישתיקו אתו
+answer    | אמר להו
 tannaic   | דתניא השוחט
-tannaic   | מכרן וקידש
 question  | מנלן מדגלי
-answer    | מדגלי
-question  | ונילף
+answer    | מדגלי רחמנא
+question  | ונילף מינה
 answer    | משום דהוה
 question  | שביעית מאי
 answer    | יובל היא
-question  | אי מה קודש
+question  | אי מה
 answer    | תלמוד לומר
 tannaic   | כיצד לקח
-question  | הניחא
-answer    | מיעוטי
+question  | הניחא למאן
+answer    | מיעוטי כתיבי
 tannaic   | מתני' המקדש
-statement | גמ' אמר עולא
-question  | איתיביה רבי אבא
-tannaic   | המקדש בתרומות ובמעשרות ובמתנות במי
+statement | גמ' אמר
+question  | איתיביה רבי
+tannaic   | המקדש בתרומות
 answer    | א"ל הכא
-inquiry   | בעא מיניה ר' חייא
-answer    | אמר ליה תניתוה
+inquiry   | בעא מיניה
+answer    | אמר ליה
 question  | א"ל ולאו

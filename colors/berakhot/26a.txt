@@ -9,7 +9,7 @@ question  | איני והאמר
 answer    | אלא הכא
 question  | והא מיבעי
 answer    | כי קא
-ruling    | אמר רבא
+statement | אמר רבא
 tannaic   | מתני' זב
 inquiry   | גמ' איבעיא
 answer    | כי פטר
@@ -26,7 +26,7 @@ question  | וכ"ע עד
 answer    | כולי יומא
 inquiry   | איבעיא להו
 verse     | ויהי ערב
-back      | אבל הכא
+inquiry   | אבל הכא
 proof     | ת"ש דאמר
 question  | מיתיבי מעות
 tannaic   | מעות לא

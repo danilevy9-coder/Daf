@@ -13,7 +13,7 @@ answer    | אמר ליה
 question  | ומאי נפקא
 answer    | אמר ליה
 question  | זה הכלל
-ruling    | אמר רב
+answer    | אמר רב
 question  | אמר ליה
 answer    | אמר רבה
 question  | והרי יוני

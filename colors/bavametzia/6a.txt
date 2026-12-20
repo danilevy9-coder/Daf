@@ -9,7 +9,6 @@ question  | מאי טעמא
 answer    | ממון איתיה
 inquiry   | בעי ר'
 question  | היכי דמי
-statement | אי דשתיק
 answer    | לא צריכא
 proof     | אמר רב
 tannaic   | בד"א ששניהם
@@ -20,5 +19,5 @@ answer    | ואיבעית אימא
 inquiry   | אם תמצי
 statement | כיון דאמר
 verse     | ואיש כי
-back      | מה ביתו
+statement | מה ביתו
 proof     | ת"ש דההיא

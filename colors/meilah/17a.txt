@@ -1,9 +1,8 @@
-statement | אמר ליה
+answer    | אמר ליה
 tannaic   | מתני' דם
-ruling    | גמ' אמר
+statement | גמ' אמר
 answer    | אמר רב יוסף
-question  | ומנא תימרא
-proof     | ש"מ שאל
+proof     | ומנא תימרא
 story     | שאל רבי
 verse     | וזה לכם
 story     | אמרו לו

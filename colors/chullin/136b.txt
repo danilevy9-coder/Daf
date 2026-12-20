@@ -11,7 +11,7 @@ answer    | אלא לאו
 proof     | שמע מינה אמר
 ruling    | אמר רב
 tannaic   | ר' יהודה
-ruling    | וכר' יאשיה
+statement | וכר' יאשיה
 tannaic   | רבי יאשיה
 question  | חומר בזרוע
 answer    | ר' שמעון
@@ -22,6 +22,5 @@ question  | ואי יליף
 answer    | אלא היינו
 question  | והתם מנלן
 verse     | דכתיב כל
-verse     | כל אשר
-back      | פרט לטרפה
+question  | פרט לטרפה
 answer    | מסתברא ממעשר

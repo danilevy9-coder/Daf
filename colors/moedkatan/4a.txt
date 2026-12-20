@@ -13,7 +13,7 @@ statement | גופא אמר
 question  | איתיביה רבי
 answer    | אמר ליה
 tannaic   | תנו רבנן
-ruling    | אמר רב
+statement | אמר רב
 tannaic   | ת"ר בריכה
 question  | והא עבידא
 answer    | אמר ר'

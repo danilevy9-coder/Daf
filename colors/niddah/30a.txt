@@ -4,11 +4,13 @@ question  | ולב"ה דאמרי
 answer    | עשרים ותמניא
 question  | י' שבועין
 answer    | איידי דתנא
+question  | והאיכא טבילת
+answer    | דלפני תשמיש
 question  | ולב"ש דחשיב
 answer    | בלידה קמיירי
 question  | והאיכא יולדת
-tannaic   | שבועתא קמא
-question  | הא מני
+answer    | יולדת בזוב קחשיב
+question  | שבועתא קמא
 answer    | ר"ע היא
 question  | סוף שבוע
 answer    | חד בשבוע

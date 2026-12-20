@@ -5,8 +5,7 @@ question  | בשלמא לרב
 answer    | לאפוקי מצות
 question  | ולבני מערבא
 answer    | לאפוקי ריחני
-ruling    | א"ר ינאי
-statement | כי אתא
+statement | א"ר ינאי
 tannaic   | רע"א אפילו
 answer    | א"ר אשי
 tannaic   | ת"ר טחול

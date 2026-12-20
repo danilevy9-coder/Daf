@@ -6,7 +6,7 @@ answer    | אין והתניא
 tannaic   | רצועות תפילין
 question  | והא מדקתני
 answer    | הכי קתני
-ruling    | אמר רב
+statement | אמר רב
 question  | תנן קלף
 tannaic   | קלף כדי
 answer    | למצוה ת"ש

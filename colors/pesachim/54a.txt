@@ -17,14 +17,7 @@ answer    | לא קשיא
 question  | ואור דגיהנם
 tannaic   | והא תניא
 verse     | תורה דכתיב
-verse     | בטרם הרים
-verse     | גן עדן
-verse     | ויטע ה'
-verse     | גיהנם דכתיב
-verse     | כי ערוך
-verse     | כסא הכבוד
-verse     | כסא כבוד
-back      | שמו של
+tannaic   | שמו של
 verse     | יהי שמו
 answer    | אמרי חללה
 question  | ואור דידיה בערב שבת איברי
@@ -34,7 +27,7 @@ tannaic   | ואמר רבי
 verse     | כי טוב
 tannaic   | בשני בשבת
 verse     | כי טוב
-back      | חזר וכללו
+tannaic   | חזר וכללו
 verse     | וירא אלהים
 answer    | אלא חללה
 tannaic   | דתניא ר'
@@ -43,8 +36,7 @@ tannaic   | דורשי חמורות
 verse     | אלה בני
 answer    | אלא מלמד
 question  | ודילמא תרי
-statement | אמר רבא
+answer    | אמר רבא
 verse     | אמר קרא
-verse     | הוא ענה
-back      | הוא ענה
+statement | הוא ענה דמעיקרא
 tannaic   | תנו רבנן

@@ -5,9 +5,7 @@ question  | גמ' אמאי
 answer    | מילף ילפי
 tannaic   | באדם לא
 verse     | ת"ל גרב
-verse     | גרב גרב
-verse     | גרב ג]
-back      | ילפת ילפת
+tannaic   | ילפת ילפת
 answer    | מפני דאי
 question  | לאיי אפנויי
 answer    | לאפנויי ולכתבינהו
@@ -17,10 +15,9 @@ question  | ולכתבינהו רחמנא
 answer    | אלא כתנא
 question  | אמר רבא
 answer    | צריכא דאי
-question  | חדא מחדא
+question  | ט] חדא
 answer    | לא לכתב
 tannaic   | יתר עליהן
 question  | מנא ה"מ
 answer    | א"ר יוחנן
 verse     | כל איש
-verse     | איש יב]

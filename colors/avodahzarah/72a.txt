@@ -15,13 +15,13 @@ story     | עובדא הוה
 tannaic   | פרקן והכניסן
 story     | ההוא גברא
 statement | אמר רב
+question  | מתקיף לה
 ruling    | והלכתא כרב
 statement | א"ל כדשיימי
-question  | ממאי דהני
+question  | מתקיף לה
 statement | דלמא הני
 ruling    | והלכתא כרב
 tannaic   | מתני' נטל
-tannaic   | גמ' תנן
 statement | אמר רב
 question  | אמר ליה
 statement | האשבורן חיבור

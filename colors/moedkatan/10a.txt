@@ -26,4 +26,4 @@ tannaic   | מעמידין תנור
 question  | בשלמא למאן
 answer    | כגון דקא
 story     | רב הונא
-ruling    | דרש רב
+statement | דרש רב

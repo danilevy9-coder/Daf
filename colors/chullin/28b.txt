@@ -1,6 +1,6 @@
 statement | נשחטיה והדר
 tannaic   | ר' יהודה
-ruling    | אמר רב
+statement | אמר רב
 question  | למימרא דטעמא
 tannaic   | רבי יהודה
 answer    | אימא עד
@@ -15,7 +15,7 @@ inquiry   | בעי ר'
 answer    | א"ל ההוא
 story     | אמר ליה
 tannaic   | תניא כוותיה
-ruling    | רב אמר
+statement | רב אמר
 tannaic   | תנן חצי
 question  | אי אמרת
 answer    | מדרבנן דלמא

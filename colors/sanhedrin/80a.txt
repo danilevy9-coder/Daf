@@ -1,6 +1,6 @@
 question  | אי הכי
 tannaic   | אמר ר'
-statement | אלא אמר
+answer    | אלא אמר
 tannaic   | וא"ר יוסי
 proof     | והתניא פרה
 tannaic   | פרה שהמיתה

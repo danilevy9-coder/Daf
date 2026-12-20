@@ -13,5 +13,4 @@ tannaic   | הוא לפדות
 question  | אמר ר'
 answer    | דמצוה דידיה
 tannaic   | מתני' חמש
-tannaic   | גמ' ב]
-ruling    | אמר רבי
+statement | אמר רבי

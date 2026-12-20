@@ -1,4 +1,4 @@
-ruling    | זה מטלטל
+statement | זה מטלטל
 question  | והא דרב
 story     | דרב ושמואל
 question  | ולשמואל למה

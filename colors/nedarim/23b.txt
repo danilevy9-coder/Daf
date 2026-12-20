@@ -1,4 +1,4 @@
 answer    | חסורי מיחסרא
-statement | רב הונא
+story     | רב הונא
 inquiry   | איבעיא להו
 proof     | ת"ש דתנן

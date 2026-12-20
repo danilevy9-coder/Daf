@@ -1,5 +1,5 @@
 rejection | תאמר בעדים
-statement | אלא אמר
+answer    | אלא אמר
 rejection | מה לגלגול
 answer    | פיו יוכיח
 rejection | מה לפיו
@@ -15,7 +15,7 @@ question  | אלא דקאמר
 answer    | התם למלוה
 statement | אלא כי
 verse     | אין לך
-back      | חייב מאי
+statement | חייב מאי
 tannaic   | ותנא תונא
 statement | והא הכא
 question  | מ"ט כיון

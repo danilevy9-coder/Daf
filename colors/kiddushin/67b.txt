@@ -1,27 +1,26 @@
-question  | כל מקום דסיפא
-answer    | ולטעמיך
-statement | גופא
+question  | כל מקום
+answer    | ולטעמיך לר'
+statement | גופא כי
 question  | מאי באומות
-tannaic   | כדתניא
-tannaic   | נתגיירו
-question  | במאי
+tannaic   | כדתניא מנין
+question  | במאי אילימא
 answer    | אלא בעמוני
 tannaic   | כל שאין
 question  | מנא הני
-answer    | דאמר רבי חייא
-verse     | ויצאה
-back      | לאחרים ולא לקרובים
-question  | מתקיף לה רבי אבא
+answer    | דאמר רבי
+verse     | ויצאה מביתו
+answer    | לאחרים ולא
+question  | מתקיף לה
 answer    | בן בהדיא
-question  | ואימא אידי ואידי לבן
+question  | ואימא אידי
 answer    | לכתחילה מאחות
-question  | ואימא אידי ואידי באחות
+question  | ואימא אידי
 answer    | אין הכי
-question  | שאר עריות
-answer    | ילפינן
-question  | בשלמא
+question  | אשכחן אחות
+answer    | ילפינן מאחות
+question  | בשלמא כולהו
 rejection | איכא למיפרך
-answer    | אלא א"ר יונה
-verse     | כל אשר יעשה
-back      | הוקשו כל
+answer    | אלא א"ר
+verse     | כל אשר
+answer    | הוקשו כל
 question  | אי הכי

@@ -8,8 +8,8 @@ tannaic   | כתנאי ר'
 story     | רבה בר
 verse     | וקראת לשבת
 story     | אדהכי אשכח
-ruling    | וה"מ כבדא
+statement | וה"מ כבדא
 question  | מאי טעמא
 answer    | חלב סרוכי
-ruling    | רב דימי
+statement | רב דימי
 story     | רב אשי

@@ -1,4 +1,4 @@
-ruling    | גועה והטילה
+statement | גועה והטילה
 story     | אמר להו
 question  | מאי נינהו
 answer    | אמר רב
@@ -9,18 +9,18 @@ question  | מיתיבי ר'
 tannaic   | ר' יוסי
 question  | קשיא גועה
 answer    | גועה אגועה לא
-ruling    | אמר רב
+statement | אמר רב
 question  | מאי בסוף
 answer    | באמצע שחיטה
-ruling    | אמר רב
+statement | אמר רב
 question  | מנא אמינא
 tannaic   | דתנן בהמה
 question  | אילימא בסוף
 answer    | א"ל רבא
-ruling    | ר"נ בר
+statement | ר"נ בר
 question  | מנא אמינא
 tannaic   | דתנן אמר
-ruling    | ואמר שמואל
+statement | ואמר שמואל
 answer    | אי אמרת
 question  | ודלמא שאני
 tannaic   | והתנן ר"א
@@ -29,6 +29,6 @@ story     | אמר רבינא
 question  | אמר לי
 tannaic   | והא תנן
 question  | רבנן אהייא
-ruling    | רבא אמר
+statement | רבא אמר
 question  | מנא אמינא
 tannaic   | דתניא שור

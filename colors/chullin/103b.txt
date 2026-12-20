@@ -5,12 +5,12 @@ answer    | אמר ליה
 inquiry   | מבפנים מאי
 answer    | אמר ליה
 story     | כי אתא
-ruling    | חלקו מבחוץ
+statement | חלקו מבחוץ
 question  | אלא לרבי
 answer    | אמר רב
-ruling    | ורבי אלעזר
+statement | ורבי אלעזר
 answer    | אמר רב
-ruling    | אמר רבי
+statement | אמר רבי
 question  | מ"ט הרי
 answer    | הרי נהנה
 inquiry   | בעא רבי

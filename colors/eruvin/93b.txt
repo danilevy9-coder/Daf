@@ -1,4 +1,4 @@
-ruling    | גידוד חמשה
+statement | גידוד חמשה
 question  | מיתיבי שתי
 tannaic   | פחות מכאן
 answer    | אמר (רב)

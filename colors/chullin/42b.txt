@@ -4,13 +4,13 @@ question  | אע"ג דיכולה
 answer    | לתנא דבי
 question  | והאיכא חסרון
 tannaic   | בש"א שתי
-ruling    | ואמר רב
+statement | ואמר רב
 answer    | המסס ובית
 question  | והאיכא גלודה
 answer    | סבר לה
 question  | והא איכא
 answer    | ר' יוסי
 question  | והאיכא שב
-ruling    | האי בוקא
+statement | האי בוקא
 answer    | נקובי תמניא
 question  | אי הכי

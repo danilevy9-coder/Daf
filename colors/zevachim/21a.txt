@@ -5,7 +5,7 @@ question  | אי הכי
 answer    | כעין עבודה
 inquiry   | איבעיא להו
 answer    | אמר רב
-ruling    | אמר רבי
+statement | אמר רבי
 question  | למימרא דלעבודת
 answer    | מאי אינו
 question  | [אי הכי]

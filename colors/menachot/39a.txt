@@ -5,9 +5,9 @@ ruling    | התוכף תכיפה
 question  | מאי שיריו
 answer    | לא חדא
 story     | יתיב רבה
-ruling    | אמר רבה
+statement | אמר רבה
 story     | יתיב רבא
-ruling    | איתמר נמי
+statement | איתמר נמי
 question  | וכמה שיעור
 tannaic   | תניא רבי
 story     | רב ורבה

@@ -3,7 +3,7 @@ answer    | אמר ליה
 inquiry   | כגון דהוה
 answer    | הא נמי
 tannaic   | המעלה פירותיו
-ruling    | וא"ר יוחנן
+statement | וא"ר יוחנן
 inquiry   | הכי קא
 story     | רב נחמן
 inquiry   | א"ר חייא
@@ -14,8 +14,7 @@ inquiry   | הכי קא
 answer    | ופשיט יש
 inquiry   | בעא מיניה
 verse     | שנאמר ושחט
-verse     | ושחט את
-back      | שתהא שחיטה
+inquiry   | שתהא שחיטה
 answer    | אמר לו
 verse     | (ת"ל) לרצונכם
 tannaic   | מתני' שחיטת

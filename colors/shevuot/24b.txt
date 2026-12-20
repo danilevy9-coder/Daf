@@ -1,6 +1,6 @@
 rejection | חשובי אחשביה
 question  | אלא הכא
-statement | אמר רבא
+answer    | אמר רבא
 question  | מאי טעמא
 answer    | מידי דהוה
 question  | ומאן דפטר
@@ -8,7 +8,7 @@ answer    | כי אמר
 statement | ואמר רבא
 question  | פשיטא מהו
 answer    | מהו דתימא
-proof     | מתיב רבא
+question  | מתיב רבא
 tannaic   | ר' מאיר
 statement | ואם איתא
 answer    | כי קתני

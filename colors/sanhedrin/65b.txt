@@ -1,5 +1,4 @@
-proof     | מתיב ר'
-question  | ואמאי הא
+question  | מתיב ר'
 answer    | אמר רבא
 question  | וקול לרבי
 statement | והא איתמר

@@ -2,4 +2,4 @@ tannaic   | הכתוב ומיעט
 answer    | ורבי יהודה
 question  | וכי דנין
 answer    | תנא אזאת
-ruling    | א"ר יוחנן
+statement | א"ר יוחנן

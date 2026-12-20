@@ -15,7 +15,6 @@ tannaic   | אמר מר
 question  | מאי שלשתן
 tannaic   | דתניא ואת
 verse     | ת"ל והנה
-verse     | והנה שורף
 question  | שתי דרישות
 tannaic   | אמר להו
 answer    | שפיר קאמרי
@@ -32,7 +31,7 @@ answer    | כי כתיב
 question  | ואידך נמי
 verse     | וישמע פינחס
 answer    | ההוא ליחס
-ruling    | ז] אמר
+statement | ז] אמר
 verse     | מאיל המלואים
 question  | מיתיבי והלא
 tannaic   | והלא פינחס

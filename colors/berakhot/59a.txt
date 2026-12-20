@@ -12,9 +12,9 @@ statement | א"ר קטינא
 question  | אי הכי
 answer    | ולא היא
 verse     | וגם אני
-statement | רבי נתן
+tannaic   | רבי נתן
 verse     | והניחותי חמתי
-back      | ורבנן אמרי
+statement | ורבנן אמרי
 verse     | הידד כדורכים
 statement | רב אחא
 verse     | כה אמר
@@ -22,7 +22,7 @@ statement | ועל הרעמים
 question  | מאי רעמים
 answer    | אמר שמואל
 verse     | קול רעמך
-back      | ורבנן אמרי
+answer    | ורבנן אמרי
 verse     | לקול תתו
 statement | רב אחא
 tannaic   | ועל הרוחות
@@ -52,7 +52,6 @@ verse     | והאלהים עשה
 statement | וא"ר אלכסנדרי
 verse     | כמראה הקשת
 statement | לייטי עלה
-ruling    | אבל ברוכי
 question  | מאי מברך
 answer    | ברוך זוכר
 verse     | נאמן בבריתו
@@ -60,11 +59,10 @@ ruling    | א"ר פפא
 tannaic   | על ההרים
 question  | אטו כל
 verse     | והכתיב ברקים
-verse     | ברקים למטר
 answer    | אמר אביי
 statement | אריב"ל הרואה
 verse     | ברוך עושה
-back      | אימתי אמר
+statement | אימתי אמר
 question  | כי אתא
 statement | ופליגי דרפרם
 verse     | אלביש שמים

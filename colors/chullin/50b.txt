@@ -1,12 +1,11 @@
 statement | בוקי סריקי
-ruling    | אמר אביי
 tannaic   | הכרס הפנימי
-ruling    | אמר רב
+statement | אמר רב
 question  | אי זו
 answer    | סניא דיבי
 question  | מפרעתה מאי
 answer    | אמר רב
-ruling    | בנהרדעא עבדי
+statement | בנהרדעא עבדי
 question  | א"ל רב
 answer    | א"ל כולהו
 question  | ודרב אסי
@@ -14,10 +13,10 @@ answer    | כבר פירשה
 question  | ודרבי אבינא
 answer    | הני ודאי
 tannaic   | רבי יהודה
-ruling    | לא גדולה
+statement | לא גדולה
 question  | רובא ולא הוי טפח פשיטא
 answer    | לא צריכא
-ruling    | אמר גניבא
+statement | אמר גניבא
 question  | וכמה יתר
 answer    | אמר רב
 tannaic   | המסס ובית

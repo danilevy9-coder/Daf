@@ -1,4 +1,4 @@
-ruling    | שאם הוזקקו
+statement | שאם הוזקקו
 inquiry   | בעו במערבא
 answer    | פשוט ליה
 question  | דר' יוחנן
@@ -7,7 +7,5 @@ story     | א"ל ר'
 question  | והא כי
 answer    | אלא מאי
 question  | ושחיטה עושה
-tannaic   | ורמינהי עד
-question  | ואי ס"ד
 answer    | שאני תודה
 inquiry   | א"ר ירמיה

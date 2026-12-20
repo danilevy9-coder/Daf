@@ -1,10 +1,10 @@
 answer    | טומאה היא
-ruling    | אמר רבי
+statement | אמר רבי
 question  | איתיביה רבי
 tannaic   | על טהרת תרומה אין
 answer    | אמר ליה
 question  | והא אף
-ruling    | אמר עולא
+statement | אמר עולא
 question  | מאי קמ"ל
 tannaic   | תנינא שלישי
 answer    | שני הוא

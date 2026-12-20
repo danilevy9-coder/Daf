@@ -1,11 +1,11 @@
 answer    | וכל קבוע
 question  | אלא ניכבשינהו
-ruling    | אמר רבא
+answer    | אמר רבא
 question  | א"ל ההוא
 answer    | משום שמא
 question  | ד] בעשרה
 answer    | אלא אמר
-ruling    | אמר רבא השתא
+statement | אמר רבא השתא
 question  | איתיביה רב
 tannaic   | במה דברים
 answer    | ז] אלא

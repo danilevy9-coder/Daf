@@ -11,12 +11,11 @@ answer    | אמר לך
 tannaic   | ואם היו
 story     | אמר להו
 statement | אמר רב
-ruling    | לעולם מותרות
 question  | מאי שנא
 answer    | דידע ידע דלא
-ruling    | אמר רב
+statement | אמר רב
 question  | חיצון בית
 answer    | חיצון של
 question  | במאי קמיפלגי
 answer    | מר סבר
-ruling    | א"ר נחמן
+statement | א"ר נחמן

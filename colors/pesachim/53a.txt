@@ -10,7 +10,7 @@ verse     | ויתן המלך
 tannaic   | סימן להרים
 answer    | סימן לנחלים
 tannaic   | מתני' מקום
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | ובשר לא
 tannaic   | שלחו לו
 question  | קדשים סלקא

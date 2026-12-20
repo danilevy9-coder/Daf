@@ -12,7 +12,7 @@ answer    | אין משום
 tannaic   | דתנן לא
 answer    | הא כבנין
 tannaic   | מתני' מקיפין
-ruling    | גמ' אמר
+statement | גמ' אמר
 inquiry   | בעי רב
 proof     | אמר אביי
 question  | ואי איתא

@@ -9,7 +9,7 @@ question  | א"ל רב
 answer    | כי א"ר
 question  | ומי איכא
 answer    | אין איכא
-ruling    | א"ר יוחנן
+statement | א"ר יוחנן
 question  | א"ל רב
 answer    | התם רמות
 story     | דההוא פרדשכא

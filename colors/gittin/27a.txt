@@ -1,6 +1,5 @@
 tannaic   | מתני' המביא
-tannaic   | גמ' ורמינהו
-question  | הא אמר
+question  | גמ' ורמינהו
 answer    | אמר רבה
 verse     | בשוירי מתא
 answer    | ואמר רב

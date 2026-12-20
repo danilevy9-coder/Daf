@@ -2,9 +2,8 @@ tannaic   | ומפני ביטול
 question  | אטו כולהו
 answer    | אמר רבא
 statement | אמר רב
-ruling    | אמר רבא
 rejection | לא כפה
-ruling    | אמר רבא
+statement | אמר רבא
 inquiry   | בעי רבא
 statement | בתר דאבעיא
 story     | רב הונא הוה

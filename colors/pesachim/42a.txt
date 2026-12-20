@@ -1,7 +1,6 @@
 tannaic   | רבי יהודה
 question  | אין לי
 verse     | ת"ל וידבר
-verse     | וידבר ה'
 answer    | לימד על
 story     | אמר לו
 verse     | לאמר לא
@@ -9,9 +8,9 @@ story     | לא נאמר
 answer    | בי רב
 tannaic   | מי תשמישו
 answer    | לא קשיא
-ruling    | אמר רב
+statement | אמר רב
 story     | דרשה רב
-ruling    | דרש רבא
+statement | דרש רבא
 inquiry   | איבעיא להו
 answer    | אמר מר
 question  | מנא אמינא
@@ -21,4 +20,3 @@ question  | אטו כולהו
 answer    | היכא דאיתמר
 none      | הדרן עלך
 tannaic   | ואלו עוברין
-tannaic   | גמ' ת"ר

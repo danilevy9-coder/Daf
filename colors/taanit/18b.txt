@@ -11,6 +11,6 @@ question  | מאי ניקנור
 tannaic   | דתניא ניקנור
 question  | מאי טוריינוס
 tannaic   | אמרו כשבקש
-ruling    | רב אחא
+statement | רב אחא
 none      | הדרן עלך
 tannaic   | סדר תעניות אלו

@@ -8,7 +8,6 @@ statement | אמר אביי
 story     | אביי חזייה
 tannaic   | ר' נחמיה
 statement | א"ר חנינא
-ruling    | אמר רב
 question  | אילימא לר'
 answer    | אלא ביה"ש
 question  | פשיטא מהו

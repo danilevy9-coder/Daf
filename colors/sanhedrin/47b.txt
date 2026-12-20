@@ -18,12 +18,10 @@ statement | אמר להו
 verse     | וישלך את
 statement | מקיש קבר
 verse     | אשר אתם
-verse     | על ההרים אלהיהם
 statement | הכא נמי
 question  | מיתיבי החוצב
 tannaic   | החוצב קבר
-question  | הכא במאי
-answer    | בקבר בנין
+answer    | הכא במאי
 proof     | תא שמע
 tannaic   | קבר חדש
 answer    | הכא נמי

@@ -4,13 +4,13 @@ question  | שותפות דעובד כוכבים מאי
 answer    | דלא מייחדא
 question  | ורבנן עובד
 answer    | עובד כוכבים
-ruling    | אמר רבא
+statement | אמר רבא
 verse     | דגנך דידך
-back      | דידך אין
+statement | דידך אין
 question  | כתב רחמנא
 answer    | למעוטי שותפות
 verse     | ראשית ואיכא
-back      | ואיכא למימר
+answer    | ואיכא למימר
 verse     | עריסותיכם הא
 question  | הא לאו
 answer    | כדי עריסותיכם
@@ -23,6 +23,6 @@ answer    | דידך אין
 question  | כתב רחמנא
 answer    | למעוטי שותפות
 verse     | ביתך דידך
-back      | דידך אין
+answer    | דידך אין
 question  | ואלא ביתך
 answer    | לכדרבה דאמר

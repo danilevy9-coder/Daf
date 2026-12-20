@@ -1,8 +1,6 @@
 question  | ליחול עלה
 answer    | אמר רבי
 question  | ה"ד אי
-statement | אי דאמר
-question  | ואי דלא
 verse     | ואיש כי
 answer    | אלא דאמר
 inquiry   | בעי רב
@@ -21,5 +19,5 @@ answer    | בזונה עובדת
 question  | אי דקאי
 answer    | לא צריכא
 statement | אי מייתינא
-proof     | מתיב רב
+question  | מתיב רב
 tannaic   | אומר אדם

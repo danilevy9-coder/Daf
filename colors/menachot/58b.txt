@@ -1,2 +1,2 @@
 answer    | ויש הקטרה
-ruling    | איתמר המעלה
+statement | איתמר המעלה

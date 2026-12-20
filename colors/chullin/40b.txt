@@ -3,14 +3,14 @@ question  | מכדי רב
 answer    | כעולא ועולא
 question  | אי הכי
 answer    | אלא אמר
-ruling    | אמר רב
+statement | אמר רב
 question  | מאי מעשה
 answer    | מעשה רבה
-ruling    | ואמר רב
+statement | ואמר רב
 question  | מאי טעמא
 answer    | דידיה מצי
 question  | פשיטא מהו
 answer    | מהו דתימא
-ruling    | רב נחמן
+statement | רב נחמן
 question  | מיתיבי השוחט
 tannaic   | השוחט חטאת

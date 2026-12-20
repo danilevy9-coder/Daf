@@ -1,14 +1,13 @@
 answer    | נתקו לעשה
 question  | מאי טעמא
 verse     | דאמר קרא
-verse     | מיום השמיני
-back      | מיום השמיני
+question  | מיום השמיני אין
 answer    | לאו הבא
 question  | והא מיבעיא
 verse     | והיה שבעת
-back      | הא לילה
+question  | הא לילה
 verse     | מיום השמיני
-back      | מיום השמיני
+question  | מיום השמיני
 answer    | לילה לקדושה
 verse     | כן תעשה
 question  | אמר רב
@@ -18,4 +17,4 @@ tannaic   | וקשיא לן
 answer    | ואמר רבא
 question  | ואי סלקא
 answer    | אלא אמר
-ruling    | ואזדא רבא
+statement | ואזדא רבא

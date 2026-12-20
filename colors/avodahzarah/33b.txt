@@ -20,4 +20,4 @@ statement | ירוקא לא
 question  | כי תיבעי
 statement | כי אית
 question  | כי תיבעי
-statement | אמר
+answer    | אמר

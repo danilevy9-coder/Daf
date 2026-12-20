@@ -2,7 +2,6 @@ answer    | ס"ד אמינא
 tannaic   | אמר מר
 question  | מאי טעמא
 verse     | אמר קרא
-verse     | ומעוך וכתות
 question  | ולתנא קמא
 answer    | מיבעי ליה
 question  | והא נפקא
@@ -16,8 +15,7 @@ answer    | מיבעי ליה
 tannaic   | רבי יוסי
 question  | מאי טעמא
 verse     | דכתיב ומעוך
-verse     | ומעוך וכתות
-back      | זו ז]
+question  | זו ז]
 answer    | מפקינן לבמת
 question  | ולרבי יוסי
 answer    | מיד בן
@@ -29,5 +27,5 @@ question  | אמר ליה
 answer    | אמר ליה
 question  | אלא מאי
 answer    | דיקלא בעלמא
-ruling    | אמר רבא
+statement | אמר רבא
 proof     | תניא כוותיה

@@ -16,7 +16,7 @@ question  | בשלמא לרבי
 answer    | א"ר שמעון
 statement | א"ר (אליעזר)
 tannaic   | מתני' מסככין
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | אין בהן
 answer    | א"ר פפא
 tannaic   | תנן נתן

@@ -4,7 +4,7 @@ answer    | כותי לא
 question  | א"ה מאי
 statement | תיפוק ליה
 story     | הנהו מוריקאי
-proof     | איתיביה רבינא
+question  | איתיביה רבינא
 story     | רב גביהה
 question  | והא אותביה
 answer    | לסיועי סייעיה

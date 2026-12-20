@@ -1,7 +1,8 @@
-ruling    | אלא לעדות
+statement | אלא לעדות
 inquiry   | איבעיא להו
 statement | רב אמי
 question  | א"ל רב
+answer    | אימא לעדות
 statement | רב יימר
 ruling    | והלכתא עד
 tannaic   | חלות דבש
@@ -14,7 +15,7 @@ story     | ואמר רב
 statement | אמר רב
 story     | ועוד אמר
 tannaic   | כל שלא
-ruling    | אמר רב
+statement | אמר רב
 proof     | שמע מינה
 story     | יתיב רבי
 statement | מפני מה עופות שבבבל שמנים מפני
@@ -22,12 +23,12 @@ verse     | שאנן מואב
 question  | והכא מנלן
 tannaic   | דתניא רבי
 verse     | על ההרים
-back      | בהמ"ה בגימטריא
+tannaic   | בהמ"ה בגימטריא
 statement | א"ר יעקב
 question  | מפני מה
 answer    | מפני שלא
 verse     | והשבתי כל
-back      | וכתיב חדשיכם
+answer    | וכתיב חדשיכם
 verse     | חדשיכם ומועדיכם
 question  | מאי היו
 answer    | א"ר אלעזר

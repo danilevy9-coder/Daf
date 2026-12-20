@@ -1,21 +1,19 @@
 question  | אפילו נדה
-statement | אמר אביי
-answer    | אמר חזקיה
+answer    | אמר אביי
 verse     | ותהי נדתה
-back      | אפילו בשעת
-question  | מכדי
-answer    | קולא
-answer    | רב אחא בר יעקב
+answer    | אפילו בשעת
+question  | מכדי איכא
+answer    | קולא וחומרא
 question  | אי הכי
-answer    | אמר רב פפא
-verse     | כי תהיין לאיש שתי
+answer    | אמר רב
+verse     | כי תהיין
 question  | וכי יש
 answer    | אלא אהובה
-question  | ולר"ע
-answer    | באלמנה
-tannaic   | דתניא רבי סימאי
+question  | ולר"ע דאמר
+answer    | באלמנה לכ"ג
+tannaic   | דתניא רבי
 question  | ולר' ישבב
-answer    | בבעולה
+answer    | בבעולה לכ"ג
 question  | ומאי שנא
 answer    | דהוי ליה
 question  | ורבנן אדמוקי
@@ -23,7 +21,7 @@ answer    | הני חייבי
 statement | ורבי עקיבא
 tannaic   | וכל מי
 question  | שפחה כנענית
-answer    | אמר רב הונא
+answer    | אמר רב
 verse     | שבו לכם
-back      | עם הדומה
-question  | אשכחן
+answer    | עם הדומה
+question  | אשכחן דלא

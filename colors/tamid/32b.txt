@@ -1,4 +1,4 @@
-statement | אמר להו
+story     | אמר להו
 tannaic   | תנא דבי
 verse     | קומי רוני
 statement | אמר ר"א

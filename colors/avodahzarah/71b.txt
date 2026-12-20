@@ -18,7 +18,6 @@ statement | אמר רבא
 question  | רישא מקח
 answer    | אלא אמר
 proof     | א"ל מר
-tannaic   | ת"ש המוכר
 question  | ואי אמרת
 answer    | הכא במאי
 question  | א"ה אימא

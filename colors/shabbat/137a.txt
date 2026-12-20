@@ -12,7 +12,7 @@ answer    | אמרי דבי
 question  | א"ל רב
 answer    | להאי גברא
 tannaic   | מתני' קטן
-ruling    | גמ' אמר
+statement | גמ' אמר
 inquiry   | איבעיא להו
 proof     | ת"ש דתני
 rejection | לא עדיף

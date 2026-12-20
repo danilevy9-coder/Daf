@@ -1,6 +1,6 @@
 question  | והא מאתן
 answer    | אלא ש"מ
-ruling    | ושמע מינה
+statement | ושמע מינה
 story     | אמר ר'
 tannaic   | ר' אליעזר אומר
 verse     | לא הפנו
@@ -8,23 +8,20 @@ story     | ועוד שאלתיו
 tannaic   | ר' אליעזר
 verse     | ותקראן לעם
 tannaic   | מתני' פרה
-tannaic   | גמ' תנן
 question  | מנא הני
 answer    | אמר רב
 verse     | אך בכור
 answer    | שיהא הוא
 question  | יכול אפי'
 verse     | ת"ל אך
-verse     | אך חלק
-back      | חלק והא
+question  | חלק והא
 answer    | הוא דאמר
 tannaic   | ר' יוסי
 verse     | אך בכור
 tannaic   | עד שיהא
 question  | יכול אפי'
 verse     | ת"ל אך
-verse     | אך חלק
-back      | חלק במאי
+question  | חלק במאי
 answer    | תנא דידן
 question  | ותנא דידן
 answer    | מיבעי ליה
@@ -34,13 +31,12 @@ question  | חדא מחדא
 answer    | לא ליכתוב רחמנא
 question  | ורבי יוסי
 verse     | אך בכור
-back      | בכור בכור
+question  | בכור בכור
 answer    | אלא לאו
 question  | ורבי יוסי
 answer    | מיבעי ליה
 tannaic   | ר' יוסי
 verse     | אך פדה
-back      | שומע אני
+tannaic   | שומע אני
 verse     | ת"ל פטר
-verse     | פטר חמור
-back      | פטר חמור
+tannaic   | פטר חמור אמרתי

@@ -16,8 +16,6 @@ question  | ותנן ר"מ
 answer    | אמר רב
 story     | רב חסדא
 question  | לימא קסבר
-answer    | ותסברא והא
-question  | מ"ט בשוקייהו
 answer    | בשוקייהו טרידי
 story     | רבה בר
 question  | והא רבא

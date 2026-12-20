@@ -2,7 +2,7 @@ answer    | דאית ליה
 proof     | סיפא ודאי
 tannaic   | מאיש פלוני
 answer    | התם כיון
-ruling    | אמר ר'
+statement | אמר ר'
 question  | מנא ליה
 story     | אנא בגידול
 verse     | בכור זה
@@ -27,12 +27,12 @@ question  | מי ידע
 answer    | וכי תימא
 tannaic   | מתני' בכור
 story     | גמ' רבי
-ruling    | רבי שמלאי וריב"ל
+statement | רבי שמלאי וריב"ל
 question  | מאי קמ"ל
 tannaic   | תנינא בכור
 answer    | אי ממתניתין
-ruling    | א"ר יהודה
+statement | א"ר יהודה
 question  | מאי קמ"ל
 tannaic   | תנינא הרי
 answer    | אי ממתניתין
-ruling    | אמר רב
+statement | אמר רב

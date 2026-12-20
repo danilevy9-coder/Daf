@@ -1,13 +1,12 @@
-statement | אוציא דם
-question  | לעוף ולבהמה
+tannaic   | אוציא דם
 verse     | ולבהמה אי מה בהמה
-question  | אי מה
+tannaic   | אי מה
 verse     | לעוף ולבהמה
 question  | ואימא כל
 answer    | האי תנא
 tannaic   | אמר מר
 question  | אף כל דקתני
-statement | אמר רב
+answer    | אמר רב
 question  | מאי קסבר
 answer    | מכל חלב
 question  | נבלתו מנלן
@@ -19,11 +18,9 @@ answer    | סברא מדלכל
 tannaic   | אמר מר
 question  | ורמינהי החותך
 answer    | ההוא לאסוקי
-tannaic   | מ"מ קתני
-question  | דכוותה גבי
-tannaic   | דתנן דם
-rejection | לא נצרכא
-answer    | נבלת בהמה
+question  | מ"מ קתני
+answer    | לא נצרכא
 question  | וא"ל רב
 answer    | כגון דאיכא
 question  | אי הכי
+answer    | א"ל ה"מ

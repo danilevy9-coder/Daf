@@ -15,8 +15,7 @@ question  | מדקאמר להו
 tannaic   | והתניא לאחר
 answer    | אלא לאחריו
 tannaic   | באמת אמרו
-tannaic   | מתני' המוציא
-ruling    | גמ' אמר
+statement | גמ' אמר
 proof     | תניא נמי
 question  | מנא הני
 tannaic   | דתנו רבנן

@@ -8,19 +8,17 @@ proof     | ת"ש נתכוון
 tannaic   | נתכוון שומע
 answer    | קתני משמיע
 tannaic   | שומע שומע לעצמו ומשמיע
-tannaic   | מתני' והיה
-tannaic   | גמ' ת"ר
 statement | אמר מר
 question  | פשיטא אי
 answer    | כהנים אצטריכא
 verse     | יום תרועה
-back      | מאן דליתיה
+answer    | מאן דליתיה
 verse     | ותקעתם בחצוצרות
-back      | אימא לא
+answer    | אימא לא
 question  | מי דמי
 answer    | התם חצוצרות
 tannaic   | מי שחציו
-ruling    | אמר רב
+statement | אמר רב
 question  | א"ל רב
 answer    | אלא אר"נ
 proof     | תניא נמי

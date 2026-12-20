@@ -5,12 +5,12 @@ question  | אלא דחזא
 verse     | איש כי
 answer    | אלא דאגבהינהו
 tannaic   | ר' יוחנן
-ruling    | רב אמר
+statement | רב אמר
 question  | בשלמא שמואל
 answer    | אמר לך
 story     | אמר ליה
 question  | ורמי דר'
-ruling    | דאיתמר מנה
+statement | דאיתמר מנה
 answer    | כל היכא
 question  | קשיא דריש
 answer    | דריש לקיש אדריש לקיש לא
@@ -20,7 +20,7 @@ answer    | אמר לך
 question  | והתנן האומר
 tannaic   | האומר שור
 answer    | ה"מ היכא
-ruling    | אמר רב
+statement | אמר רב
 question  | מאי טעמא
 answer    | דלא מיתמר
 question  | היכי לימא

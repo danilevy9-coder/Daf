@@ -6,7 +6,7 @@ answer    | אמר רבה
 tannaic   | ולובדקים בפרומביא
 answer    | אמר רב
 story     | לוי שדר
-ruling    | אמר רב
+statement | אמר רב
 inquiry   | נאקה באפסר
 question  | כיון דסגי
 tannaic   | אמר לפניו

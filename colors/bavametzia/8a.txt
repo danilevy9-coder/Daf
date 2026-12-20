@@ -14,8 +14,6 @@ question  | האי מאי
 answer    | אלא אימא
 statement | וכי תימא
 question  | אמר ליה
-statement | אי נימא
-question  | והא אוקימנא
 statement | אלא מסיפא
 question  | וממאי דבמציאה
 statement | איצטריך סלקא

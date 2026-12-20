@@ -15,6 +15,5 @@ story     | רבא הוה
 statement | אמר רב
 tannaic   | דתניא רבי
 statement | רב יוסף
-ruling    | פשיטא היכא
 inquiry   | היכא דליכא
 answer    | אמר רב

@@ -9,10 +9,10 @@ answer    | ה] תפשוט
 inquiry   | צריד של
 answer    | כי ו]
 tannaic   | מתני' האומר
-ruling    | גמ' וצריכא
+statement | גמ' וצריכא
 answer    | דאי אשמעינן
 tannaic   | ת"ר מה
 question  | והא תניא
 tannaic   | לא קידשום
 answer    | אמר אביי
-ruling    | ואמר אביי
+statement | ואמר אביי

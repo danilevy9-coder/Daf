@@ -2,7 +2,7 @@ question  | והלא מצרף
 answer    | ר' שמעון
 question  | מתקיף לה
 answer    | מיחם שפינהו
-ruling    | אמר רב
+statement | אמר רב
 question  | לצרף לכתחילה
 answer    | אלא אי
-ruling    | אמר רב
+statement | אמר רב

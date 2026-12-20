@@ -7,7 +7,7 @@ answer    | התם כדקתני
 tannaic   | כדתנן המקצע
 question  | טפח על טפח למאי
 answer    | ואמר רבי
-ruling    | אמר רב
+statement | אמר רב
 tannaic   | תנן נתן
 question  | בשלמא לרב
 answer    | הכא במאי

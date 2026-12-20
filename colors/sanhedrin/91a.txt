@@ -6,11 +6,10 @@ verse     | ארץ כנען לגבולותיה
 tannaic   | אמר להו
 verse     | ויאמר ארור
 tannaic   | עבד שקנה
-story     | אמר להם
 verse     | ומושב בני
 story     | תנו לנו
 verse     | ואלה תולדות
-back      | וכתיב אלה
+story     | וכתיב אלה
 verse     | אלה תולדות
 story     | אמר להן
 verse     | ויתן אברהם

@@ -1,24 +1,20 @@
 question  | מאי שנא
 answer    | שאני התם
 tannaic   | ת"ר לבשה
-question  | כיצד עברה
-rejection | לא עברה
-tannaic   | מתני' ותולה
-tannaic   | גמ' תנינא
-story     | מעשה ותלה
-tannaic   | או שישבה
+statement | גמ' תנינא
+tannaic   | מעשה ותלה
 question  | מתני' מני
+answer    | רשב"ג היא
 tannaic   | אמר רשב"ג
-question  | עד כמה
+question  | ולרבנן דאמרי
 answer    | אמר ר"נ
 tannaic   | ת"ר פשפש
 question  | מנא ידע
-ruling    | אמר רב
-tannaic   | עיר שיש
-answer    | אמר ר"נ
-question  | והא דדוקרת
+answer    | ברית כרותה
+statement | אמר רב
 tannaic   | עד כמה
+statement | אמר רב
 question  | לימא בעד
 answer    | אמר לך
-ruling    | רב הונא אמר
+statement | רב הונא אמר
 question  | מיתיבי

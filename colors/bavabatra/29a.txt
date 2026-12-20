@@ -1,12 +1,11 @@
 question  | דאי לא
 answer    | אלא עצה
 verse     | תדע דכתיב
-verse     | ונתתם בכלי
-statement | אלא אמר
+answer    | אלא אמר
 question  | אמר ליה
-statement | אלא אמר
+answer    | אלא אמר
 question  | א"ל אביי
-statement | אלא אמר
+answer    | אלא אמר
 question  | אמר ליה
 answer    | דאמר ליה חברך
 statement | אמר רב

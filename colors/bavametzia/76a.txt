@@ -3,7 +3,6 @@ statement | גמ' חזרו
 question  | היכי דמי
 answer    | דאמר ליה
 question  | היכי דמי
-statement | אי דאמר
 answer    | סבור וקביל
 statement | אי דאמר
 tannaic   | דתניא השוכר

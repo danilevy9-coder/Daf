@@ -1,13 +1,11 @@
 verse     | וכי תשגו
-verse     | והנפש אשר
-back      | הוקשו כולם
+none      | הוקשו כולם
 question  | ואלא מונבז
 answer    | כגון ששגג
 question  | ורבנן שגגה
 answer    | רבי יוחנן
 verse     | מאי טעמא
-verse     | אשר לא
-back      | עד שישגוג
+answer    | עד שישגוג
 question  | ורבי יוחנן
 answer    | מיבעי ליה
 tannaic   | מעם הארץ
@@ -21,7 +19,6 @@ answer    | דידעה בתחומין
 question  | מאן תנא
 tannaic   | יודע אני
 answer    | כמאן כמונבז
-ruling    | אמר אביי
-statement | הכל מודים מאן
+statement | אמר אביי
 question  | פשיטא כי
 answer    | סד"א הואיל

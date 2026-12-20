@@ -9,7 +9,6 @@ tannaic   | דתנן עד
 question  | מאי טעמא
 answer    | דכתיב ולבהמתך
 verse     | ולבהמתך ולחיה
-verse     | כל זמן
 answer    | כלה לחיה
 statement | אמר רבי
 verse     | כי כאשר
@@ -23,12 +22,11 @@ answer    | לא קשיא
 statement | ואמר רב
 question  | איני והכתיב
 verse     | והכתיב וגם
-verse     | וגם אנכי
 answer    | ואמר רב
 verse     | תמטר תהא
-back      | תהא מקום
+answer    | תהא מקום
 proof     | ש"מ א"ר
-ruling    | א"ר אבהו
+statement | א"ר אבהו
 question  | מאי מברך
 answer    | אמר רב
 question  | רוב ההודאות ולא

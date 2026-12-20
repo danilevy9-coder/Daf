@@ -1,12 +1,11 @@
 tannaic   | אף נשחט
-ruling    | א"ר חייא
+statement | א"ר חייא
 verse     | לא תעשה
-verse     | ולא תאפה
-ruling    | במסרס אחר
+statement | במסרס אחר
 verse     | ומעוך וכתות
-back      | אם על
+statement | אם על
 answer    | אלא להביא
-ruling    | לא נחלקו
+statement | לא נחלקו
 question  | ור' מאיר
 answer    | ההוא למעוטי
 question  | בעל מום מעיקרא ב]
@@ -15,7 +14,6 @@ question  | ורבנן נמי
 answer    | ההוא מיבעי
 tannaic   | וכל מום
 verse     | ת"ל כל
-verse     | כל מום
 tannaic   | אמר מום
-ruling    | אמר ר'
+statement | אמר ר'
 question  | ומעשה שבת

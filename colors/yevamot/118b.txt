@@ -10,6 +10,6 @@ tannaic   | מתני' האשה
 inquiry   | גמ' בעא
 answer    | אמר ליה
 inquiry   | אמר ליה
-statement | תא שמע
+proof     | תא שמע
 tannaic   | תנא וכולן
 none      | הדרן עלך

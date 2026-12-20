@@ -1,6 +1,5 @@
 statement | ובעניינא דשכיר
-verse     | לא תגנובו
-question  | א"ל רב
+question  | לא תגנובו
 answer    | א"ל לטומן
 question  | היינו גזל
 answer    | לעבור עליו
@@ -17,8 +16,7 @@ answer    | אלא אפי'
 statement | ע"כ רבית
 question  | מ"ט דרבי
 verse     | דאמר קרא
-verse     | בנשך נתן
-back      | למיתה ניתן
+question  | למיתה ניתן
 statement | רב אדא
 verse     | אל תקח
 statement | למורא ניתן

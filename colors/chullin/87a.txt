@@ -1,7 +1,6 @@
 question  | הכי השתא
 answer    | התם משתא
 tannaic   | מתני' שחט
-tannaic   | גמ' ת"ר
 verse     | שנאמר ואומר
 tannaic   | ואומר לבני
 inquiry   | איבעיא להו
@@ -17,7 +16,7 @@ question  | אמר ליה
 answer    | אמר ליה
 verse     | וכסהו כסהו
 tannaic   | כסהו הרוח
-ruling    | אמר רבה
+statement | אמר רבה
 question  | וכי חזר
 answer    | הא אידחי
 question  | ומאי שנא

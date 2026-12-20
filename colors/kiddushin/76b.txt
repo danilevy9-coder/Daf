@@ -1,45 +1,43 @@
 answer    | מוקים לה
 question  | אלא מתניתא
 answer    | לא מאי
-statement | אמר רב יהודה
-question  | איני
+statement | אמר רב
+question  | איני והאמר
 answer    | מאן דמתני
 statement | איכא דאמרי
 tannaic   | אין בודקין
-question  | מאי טעמא אי
+question  | מאי טעמא
 answer    | אי לאו
-tannaic   | ולא מן הדוכן
-question  | מאי טעמא דאמר
+tannaic   | ולא מן
+question  | מאי טעמא
 answer    | דאמר מר
 tannaic   | ולא מסנהדרין
-question  | מאי טעמא דתני
-answer    | דתני רב יוסף
+question  | מאי טעמא
+answer    | דתני רב
 statement | אמר מרימר
-question  | אימא
-answer    | אמר רב אחא
-question  | ודלמא
-answer    | אמר רב נחמן
-tannaic   | כל מי שהוחזקו
-question  | למימרא
-tannaic   | ורמינהו
+question  | אימא מומא
+answer    | אמר רב
+question  | ודלמא משום
+answer    | אמר רב
+tannaic   | כל מי
+question  | למימרא דלא
 answer    | אמר אביי
-tannaic   | וגבאי
-question  | מאי טעמא כיון
-answer    | כיון
-story     | אושפזיכניה
+tannaic   | וגבאי צדקה
+question  | מאי טעמא
+answer    | כיון דמנצו
+story     | אושפזיכניה דרב
 statement | אמר אביי
 story     | רבי זירא
-tannaic   | רבי יוסי אומר
-question  | מאי טעמא דייקי
-answer    | דייקי
-tannaic   | רבי חנינא בן
-statement | אמר רב יהודה אמר שמואל
-statement | אמר רב יוסף
+tannaic   | רבי יוסי
+question  | מאי טעמא
+answer    | דייקי ומחתמי
+tannaic   | רבי חנינא
+statement | אמר רב
 question  | וטעמא מאי
-answer    | אמר רב יהודה אמר רב כדי
+answer    | אמר רב
 question  | והאיכא צלק
-answer    | לא דיתיב בעמון
+answer    | לא דיתיב
 question  | והאיכא אוריה
-answer    | לא דיתיב בחת
+answer    | לא דיתיב
 question  | והאיכא אתי
 statement | ועוד אמר

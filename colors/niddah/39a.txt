@@ -2,17 +2,16 @@ tannaic   | ישבה לה
 question  | גמ' למאי
 answer    | אמר רב
 question  | והא מדקתני
-answer    | רב חסדא
-rejection | לא צריכא
-tannaic   | ה"מ בימי
+answer    | סיפא אתאן
+statement | רב חסדא
 question  | א"ה אמאי
-rejection | דלמא אתיא
+answer    | דלמא אתיא
 question  | הא מדקתני
-tannaic   | חסורי מחסרא
-question  | בד"א באשה
-answer    | רבא אמר
+answer    | חסורי מחסרא
+question  | הא מדסיפא
+answer    | כולה ר"מ
+statement | רבא אמר
 question  | מיתיבי הנדה
-answer    | רב הונא
+statement | רב הונא
 story     | אמר רב
-answer    | אמר רב פפא נחזי
-tannaic   | נחזי אנן
+statement | אמר רב פפא נחזי

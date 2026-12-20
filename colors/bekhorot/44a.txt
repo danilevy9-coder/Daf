@@ -5,7 +5,6 @@ question  | מנא הני
 tannaic   | דת"ר בעינו
 question  | חורוור והמים
 verse     | ת"ל איש
-verse     | איש עור
 question  | אמר רבא
 answer    | צריכי דאי
 tannaic   | סכי שמש
@@ -26,10 +25,10 @@ tannaic   | דתנן גופו
 answer    | אמר ליה
 tannaic   | חוטמו גדול
 answer    | לא הוו
-ruling    | אמר רב
+statement | אמר רב
 proof     | תניא נמי
 tannaic   | יש דברים
-ruling    | אמר רב
+statement | אמר רב
 question  | מיתיבי נטלו
 tannaic   | נטלו קרניין
 answer    | לא קשיא

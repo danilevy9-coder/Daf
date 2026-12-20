@@ -4,9 +4,9 @@ answer    | אמר רבינא
 tannaic   | השיב ר"א
 question  | בלילי ימים טובים הוא
 answer    | אלא מה
-ruling    | א"ר אבא
+statement | א"ר אבא
 tannaic   | מתני' השוחט
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | מאי טעמא
 answer    | אמר ר'
 question  | ורבי שמעון
@@ -23,4 +23,4 @@ question  | מאי טעמא
 answer    | אמר ר'
 question  | ורבי שמעון
 answer    | אשר יאכל
-ruling    | אמר רבי
+statement | אמר רבי

@@ -18,17 +18,12 @@ verse     | בחריש ובקציר
 inquiry   | מי אמרינן
 proof     | אמר רבינא
 tannaic   | לביטול מקצת
-tannaic   | מתני' הורו
-tannaic   | גמ' או
-verse     | עדה ונאמר
-back      | ונאמר כאן
+verse     | עדה ונאמר כאן
+tannaic   | ונאמר כאן
 verse     | עדה עד
-back      | עד שיהו
+tannaic   | עד שיהו
 verse     | והתיצבו שם
 tannaic   | עמך בדומין
+answer    | אלא אמר
 verse     | ונשאו אתך
-verse     | אתך בדומין
-back      | בדומין לך
-tannaic   | מתני' הורו
-tannaic   | גמ' שוגגין
-tannaic   | מתני' הורו
+tannaic   | בדומין לך

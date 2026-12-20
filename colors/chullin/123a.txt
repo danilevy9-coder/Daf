@@ -1,7 +1,6 @@
 answer    | איבו אמרה
-ruling    | א"ר יוסי
+statement | א"ר יוסי
 tannaic   | ת"ר ליגיון
-tannaic   | מתני' המפשיט
 question  | גמ' מכאן
 answer    | אמר רב
 question  | מיתיבי המפשיט
@@ -20,5 +19,5 @@ question  | והא תניא
 answer    | אמר אביי
 proof     | תניא נמי
 tannaic   | טפח כפול
-ruling    | אמר רב
+statement | אמר רב
 question  | אמר רבה שתי

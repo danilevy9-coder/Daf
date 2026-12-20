@@ -1,4 +1,4 @@
-ruling    | אמר זעירי
+statement | אמר זעירי
 story     | יתיב רב
 question  | איתיביה רבא
 answer    | לא דאמר
@@ -15,8 +15,7 @@ answer    | אמר רבא
 tannaic   | מתני' מתנדב
 story     | גמ' שאיל
 verse     | אמר ח]
-verse     | וכל מנחה
-back      | כבר אמרה
+story     | כבר אמרה
 verse     | א"ל בששים
 question  | בששים נבללין
 tannaic   | והא תנן

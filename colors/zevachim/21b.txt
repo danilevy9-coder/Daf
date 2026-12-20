@@ -14,7 +14,7 @@ question  | אי דמשקע
 answer    | משקע ליה
 question  | והא הוה
 answer    | בי תרי
-ruling    | גופא אמר
+statement | גופא אמר
 verse     | ורחצו ממנו
 question  | מיתיבי כל
 tannaic   | כל הכלי'

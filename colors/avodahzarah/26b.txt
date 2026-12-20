@@ -11,14 +11,12 @@ statement | והא הכא
 answer    | התם בעי
 statement | אמר מר
 question  | השתא אחותי
-statement | אמר רב
+answer    | אמר רב
 tannaic   | ת"ר ישראל
 question  | וסבר ר"מ
-tannaic   | ורמינהו עיר
 answer    | איפוך ר"מ
 question  | וסבר ר'
 proof     | והתניא ר'
 tannaic   | ר' יהודה
 verse     | שנא' ואתה
-verse     | ואתה את
 answer    | אלא לעולם

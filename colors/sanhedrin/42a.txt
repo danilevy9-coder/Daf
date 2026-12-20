@@ -4,8 +4,7 @@ question  | וליברכינהו לתרוייהו
 answer    | כיון דהיינו
 statement | וא"ר אחא
 verse     | כתיב הכא
-verse     | החדש הזה
-back      | וכתיב התם
+statement | וכתיב התם
 verse     | זה אלי
 tannaic   | תנא דבי
 statement | אמר אביי
@@ -22,7 +21,7 @@ statement | לא שנו
 question  | פשיטא אלא
 answer    | אלא אחד
 verse     | קודם הנץ
-back      | ואחד אומר
+answer    | ואחד אומר
 verse     | בתוך הנץ
 question  | הא נמי
 answer    | הא בגילויא
@@ -32,7 +31,6 @@ answer    | אמר אביי
 tannaic   | מצאו לו
 statement | אמר רבי
 verse     | אמר קרא
-verse     | ולרוזנים אי
 statement | העוסקין ברזו
 tannaic   | (מצאו לו
 statement | א"ר אחא
@@ -47,8 +45,6 @@ verse     | נזדקן הדין
 tannaic   | ואין אומר
 verse     | נזדקן הדין
 question  | מאי נזדקן
-statement | אילימא קש
-question  | מיתיבי גדול
 tannaic   | גדול שבדיינין
 verse     | נזדקן הדין
 statement | אי אמרת
@@ -57,8 +53,7 @@ answer    | אין אינו
 statement | איכא דאמרי
 question  | אלא אי
 verse     | והכתיב יהללך
-verse     | יהללך זר
 answer    | שאני מילתא
 verse     | איש פלוני
-back      | איש פלוני
+answer    | איש פלוני
 none      | הדרן עלך

@@ -7,11 +7,11 @@ tannaic   | דתנו רבנן
 question  | ואין לי
 answer    | כשהוא אומר
 verse     | אם זכר
-back      | לרבות ולד
+answer    | לרבות ולד
 question  | אותן ולדות
 answer    | לפני פדיונן
 question  | דלאחר פדיונן
-ruling    | אמר רב
+answer    | אמר רב
 question  | ליקרבינהו מכח
 answer    | אמרי במערבא
 question  | סמוך לפדיונן למימרא

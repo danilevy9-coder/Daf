@@ -1,7 +1,7 @@
 answer    | גזירה שמא
 question  | ולא יהא
 tannaic   | מי לא
-ruling    | ושמואל אמר
+statement | ושמואל אמר
 question  | והא קא
 answer    | בנוטה שורה
 inquiry   | אמר עולא
@@ -9,7 +9,7 @@ answer    | אמר רב
 question  | איתיביה רבינא
 tannaic   | שורה אחת
 answer    | שאני הכא
-ruling    | אמר רב
+statement | אמר רב
 question  | והא איכא
 answer    | אמרי דבי
 question  | איתיביה רבינא

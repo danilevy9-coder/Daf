@@ -3,7 +3,7 @@ question  | ור"ש מה
 answer    | אמר רבא
 verse     | על כן
 answer    | מי שגידו
-ruling    | אמר רב
+statement | אמר רב
 question  | ומאן האי
 answer    | אמר רבא
 tannaic   | רבי יוסי הגלילי אומר

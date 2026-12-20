@@ -14,5 +14,5 @@ answer    | ח] התם
 question  | הרי קומץ
 answer    | לא פליגי
 story     | כי אתא
-ruling    | רבי מאיר
+statement | רבי מאיר
 tannaic   | דתנן אמר

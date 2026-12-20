@@ -1,20 +1,18 @@
 statement | ל שקורין
-ruling    | ר' זירא
 question  | מאי בינייהו
 answer    | איכא בינייהו
 question  | וכמה עונה
-ruling    | אמר ריש
+answer    | אמר ריש
 tannaic   | ת"ר זקנה
 question  | אפי' פיחתה ולא
 answer    | תני לא
-rejection | לא שפיחתה
-answer    | ואיבעית אימא
 question  | ומני רבי
-statement | רבי דוסא
+answer    | רבי דוסא
 tannaic   | ר"א אומר
-statement | אמר להם
 question  | מאי שעת
+answer    | איכא דאמרי
 tannaic   | ת"ר מעשה
 question  | מאי לאחר
+answer    | לאחר שנזכר דלאו
 tannaic   | ת"ר תנוקת
 statement | אמר מר

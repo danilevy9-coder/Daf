@@ -1,7 +1,7 @@
 answer    | כדי שתהא
 question  | ואמאי קרי
 answer    | דטבלה כגורן
-question  | וכמה פרס
+question  | ב] וכמה
 answer    | פירש ר'
 question  | מאי משמע
 answer    | א"ר אבהו
@@ -27,4 +27,4 @@ tannaic   | נולדו לו
 question  | פשיטא מהו
 answer    | מהו דתימא
 tannaic   | כדתנן חמשה
-ruling    | אמר רבא
+statement | אמר רבא

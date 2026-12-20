@@ -3,11 +3,9 @@ question  | טעמא דנעץ
 answer    | אמר רב
 ruling    | והלכתא צדדין
 tannaic   | מתני' מתירין
-ruling    | גמ' אמר
-statement | אמר רב חסדא
+statement | גמ' אמר
 answer    | מאי טעמא
-ruling    | רב יהודה
-statement | אמר רבא
+statement | רב יהודה
 answer    | מאי טעמא
 question  | תנן אין
 answer    | אמר לך

@@ -1,7 +1,5 @@
 answer    | הני נמי
 tannaic   | ת"ר הדן
-story     | אמר לו אין
-statement | אמר לו
 question  | בשעה שאמרת
 statement | אמרתי שמא
 question  | ובשעה שאמרת
@@ -26,7 +24,6 @@ verse     | והרמותם ממנו
 statement | מעשר מן המעשר אמרתי
 question  | א"ל רב
 verse     | א"ל עליך
-verse     | מכל מתנותיכם
 question  | ומה ראית
 answer    | האי אידגן
 tannaic   | ומעשר שני

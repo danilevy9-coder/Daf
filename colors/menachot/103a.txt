@@ -1,6 +1,6 @@
-ruling    | אלא שקבען
+statement | אלא שקבען
 verse     | כאשר נדרת
-ruling    | איתמר נמי
+statement | איתמר נמי
 tannaic   | מתני' האומר
 question  | גמ' אמאי
 answer    | נדר ופתחו
@@ -8,7 +8,7 @@ question  | אמר חזקיה
 answer    | בית שמאי
 tannaic   | נזיר ובית
 answer    | ר' יוחנן
-ruling    | אמר חזקיה
+statement | אמר חזקיה
 question  | מכדי חזקיה
 answer    | כבית שמאי
 question  | מה לי

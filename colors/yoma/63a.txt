@@ -1,4 +1,4 @@
-ruling    | שחטן בחוץ
+statement | שחטן בחוץ
 question  | ומי אית
 rejection | הכי השתא
 answer    | התם בעי
@@ -9,7 +9,7 @@ answer    | ואמר לי
 story     | כי אתא
 question  | ואפי' לשמו
 tannaic   | והתנן מחוסר
-ruling    | ואמר רב
+statement | ואמר רב
 question  | לשמו מיהא
 rejection | הכי השתא
 answer    | התם בעי

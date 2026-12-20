@@ -4,7 +4,7 @@ question  | א] אבל
 answer    | הכי נמי
 question  | אדתני פיגל
 answer    | דפיגל בשחיטה
-ruling    | אמר רב
+statement | אמר רב
 question  | מיתיבי כלל
 tannaic   | כל שהיתה
 answer    | קתני מיהא
@@ -14,7 +14,6 @@ question  | אבל לינה
 answer    | הכי נמי
 question  | האי כל
 tannaic   | כל שיש
-question  | אלא אמר
-answer    | טומאה משום
+answer    | אלא אמר
 question  | מיתיבי המביא
 tannaic   | המביא אשם

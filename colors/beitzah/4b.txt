@@ -2,7 +2,7 @@ statement | איכו השתא
 ruling    | רב ורבי
 statement | אמר ר'
 answer    | ביצה משום
-ruling    | אמר רב
+statement | אמר רב
 question  | והא קא
 answer    | כיון דרובא
 question  | והא קא
@@ -12,7 +12,7 @@ answer    | הני מילי
 statement | אתמר שני
 question  | לימא קא
 answer    | רב אסי ספוקי
-ruling    | אמר ר'
+statement | אמר ר'
 answer    | ואילו בטלו
 question  | והשתא דידעינן
 answer    | משום דשלחו

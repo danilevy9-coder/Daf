@@ -1,9 +1,9 @@
 answer    | אלא בקשין
-ruling    | אמר רב
+statement | אמר רב
 tannaic   | אבל לא
 question  | סנדל המסומר מ"ט
 answer    | משום מעשה
-ruling    | אמר אביי
+statement | אמר אביי
 tannaic   | ולא מנעל
 question  | פשיטא לא
 answer    | לא נצרכא
@@ -13,7 +13,7 @@ tannaic   | זה הכלל
 story     | רב ששת
 question  | אמר ליה
 answer    | הכי קאמר
-ruling    | אמר אביי
+statement | אמר אביי
 question  | מתיב רב
 answer    | לא קשיא
 question  | אי דלא

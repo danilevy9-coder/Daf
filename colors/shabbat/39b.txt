@@ -1,5 +1,4 @@
-ruling    | ממעשה שעשו
-statement | א"ל רב
+statement | ממעשה שעשו
 tannaic   | מעשה שעשו
 question  | מאי רחיצה
 tannaic   | חמין שהוחמו מע"ש למחר

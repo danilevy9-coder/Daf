@@ -1,4 +1,4 @@
-proof     | ורמינהי עיר
+question  | ורמינהי עיר
 answer    | אמר רב
 tannaic   | מתני' האומנין
 statement | גמ' אמר

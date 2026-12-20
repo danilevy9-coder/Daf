@@ -12,9 +12,9 @@ answer    | בחד דרא
 question  | ומי איכא
 answer    | בחטי דשמעון
 tannaic   | גופא שני
-ruling    | אמר ריש
-question  | איתיביה ר'
-answer    | לא משום
+statement | אמר ריש
+question  | א] איתיביה
+answer    | ב] לא
 question  | ומי איכא
 answer    | חלחולי מחלחל
 question  | מתקיף לה

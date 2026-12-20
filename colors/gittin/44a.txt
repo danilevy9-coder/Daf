@@ -1,7 +1,6 @@
 answer    | ואי בעית
 tannaic   | ת"ר גבאו
 question  | ובחובו לא
-tannaic   | ורמינהי הרי
 answer    | שאני התם
 question  | תא שמע
 answer    | התם הוה
@@ -29,4 +28,4 @@ question  | אלא בהמה
 answer    | אלא עבד
 inquiry   | בעא מיניה
 verse     | צרם אוזן
-back      | משום דאיסורא
+inquiry   | משום דאיסורא

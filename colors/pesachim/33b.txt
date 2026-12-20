@@ -1,7 +1,6 @@
 statement | אמר אמר
 verse     | אמר קרא
-verse     | ראשית ששיריה
-back      | ששיריה ניכרין
+statement | ששיריה ניכרין
 story     | יתיב רב
 question  | אי הכי
 tannaic   | דהתנן טמא
@@ -19,6 +18,6 @@ tannaic   | והא תניא
 answer    | אמר ליה
 statement | גופא מדליקין
 tannaic   | מדליקין בפת
-ruling    | אביי אמר
+statement | אביי אמר
 question  | אפילו חיטי
 answer    | כדאמר רב

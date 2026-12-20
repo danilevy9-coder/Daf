@@ -4,7 +4,6 @@ answer    | לא ידענא
 statement | אמר רב
 tannaic   | מתני' שתי
 statement | גמ' כי
-ruling    | אפילו רגל
 question  | תנן עירבה
 answer    | אלא לאו
 tannaic   | תנן עירבה
@@ -16,4 +15,3 @@ question  | ועוד מתיב
 answer    | אלא כי
 question  | נתנו עירובן
 statement | (סימן חיצונה
-ruling    | אמר רב

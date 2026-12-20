@@ -11,13 +11,12 @@ question  | כוכבים ואידך
 answer    | תלתא צבי
 question  | ואידך מה
 answer    | מה צבי
-tannaic   | ת"ר בכור
+tannaic   | ו] ת"ר
 question  | מ"ט דב"ש
 verse     | דכתיב ובשרם
-verse     | ובשרם יהיה
-back      | מה התם
+question  | מה התם
 answer    | וב"ה הני
-tannaic   | ת"ר אין
+tannaic   | יא] ת"ר
 question  | בשלמא יום
 answer    | אמר רב
 tannaic   | ולא בפסולי

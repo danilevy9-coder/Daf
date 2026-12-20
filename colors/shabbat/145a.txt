@@ -8,7 +8,7 @@ answer    | אמר רב
 tannaic   | המפצע בזיתים
 question  | מאי לאו
 answer    | אמר רב
-ruling    | א"ר זירא
+statement | א"ר זירא
 story     | יתיב רב
 question  | א"ל אביי
 statement | והאיתמר כבשים
@@ -18,4 +18,4 @@ question  | מיתיבי סוחטין
 tannaic   | סוחטין כבשים
 question  | קשיא לרב
 answer    | רב מתרץ
-ruling    | אמר רב
+statement | אמר רב

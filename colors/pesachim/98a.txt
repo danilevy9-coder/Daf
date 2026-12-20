@@ -1,5 +1,5 @@
 tannaic   | המפריש פסחו
-ruling    | גמ' אמר
+statement | גמ' אמר
 answer    | וש"מ דחוי
 tannaic   | המפריש פסחו
 answer    | קא סבר

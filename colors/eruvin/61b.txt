@@ -1,4 +1,4 @@
-ruling    | גמ' אמר
+statement | גמ' אמר
 tannaic   | ר"א אומר
 question  | מיתיבי אמר
 tannaic   | אי אתם

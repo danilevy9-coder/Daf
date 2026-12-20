@@ -10,8 +10,6 @@ answer    | ורב זביד
 question  | מיתיבי סומכוס
 answer    | א"ל רב
 proof     | אמר רב
-tannaic   | ת"ש אמרו
-proof     | אי אמרת
 question  | ותו איהו
 proof     | אמר רב
 statement | ואת"ל נמי

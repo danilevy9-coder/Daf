@@ -11,9 +11,9 @@ question  | והתניא לוג
 tannaic   | לוג כלמטה
 answer    | התם לחומרא
 tannaic   | ניטל הטחול
-ruling    | אמר רב
+statement | אמר רב
 question  | מתיב רבי
 tannaic   | חותך מעובר
 answer    | הא בהמה
 tannaic   | ניטלו הכליות
-ruling    | אמר רכיש
+statement | אמר רכיש

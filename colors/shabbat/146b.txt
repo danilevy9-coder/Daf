@@ -1,7 +1,7 @@
 answer    | משום ריחשא
 story     | דרש רב
 tannaic   | ושוין שנוקבין
-ruling    | אמר רב
+statement | אמר רב
 question  | היכי דמי
 answer    | א"ר חסדא
 proof     | א"ל אביי
@@ -13,7 +13,6 @@ answer    | אלא דחתיכה
 story     | דרש רב
 tannaic   | ואם היתה
 statement | מאן דאסר
-ruling    | אמר טבות
 question  | מ"ט רב
 answer    | רב יימר
 question  | מאי בינייהו
@@ -28,4 +27,4 @@ tannaic   | ואת המים
 question  | פשיטא סיפא
 answer    | סיפא איצטריכא
 tannaic   | ואת הצונן
-ruling    | אמר רב הונא
+statement | אמר רב הונא

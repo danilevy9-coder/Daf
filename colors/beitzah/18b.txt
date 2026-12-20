@@ -11,7 +11,7 @@ answer    | לא יגמע ופולט
 question  | וממאי דמההיא
 answer    | לא סלקא
 question  | ושוין שמשיקין
-ruling    | אמר שמואל
+answer    | אמר שמואל
 question  | מני מתניתין
 answer    | לא רבי
 question  | מני אי

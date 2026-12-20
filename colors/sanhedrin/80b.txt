@@ -2,8 +2,7 @@ question  | אלא למ"ד
 answer    | אלא אמר
 tannaic   | כל חייבי
 statement | ש"מ מותרה
-question  | הכא במאי
-answer    | כגון שהתרו
+answer    | הכא במאי
 tannaic   | רבי יהודה
 statement | ת"ק יליף
 tannaic   | הנסקלין בנשרפין

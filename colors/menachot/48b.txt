@@ -2,7 +2,7 @@ tannaic   | תרד ותטמא
 answer    | שאני התם
 story     | כי אתא
 tannaic   | כבשי עצרת
-ruling    | אמר ב]
+statement | אמר ב]
 answer    | מר דמקיש
 tannaic   | דתני לוי
 question  | מיתיבי אשם

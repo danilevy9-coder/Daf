@@ -1,5 +1,4 @@
-ruling    | קצירה גוררת
-statement | אביי אמר
+statement | קצירה גוררת
 question  | ומי אית
 statement | אכל שני
 question  | אי הכי

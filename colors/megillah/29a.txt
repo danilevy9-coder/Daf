@@ -5,9 +5,9 @@ tannaic   | תניא ר"ש
 verse     | הנגלה נגליתי
 tannaic   | גלו לבבל
 verse     | למענכם שלחתי
-back      | ואף כשהן
+tannaic   | ואף כשהן
 verse     | ושב ה'
-back      | והשיב לא
+tannaic   | והשיב לא
 verse     | ושב מלמד
 tannaic   | מלמד שהקב"ה
 question  | בבבל היכא
@@ -16,12 +16,12 @@ story     | אמר אביי
 statement | ואהי להם
 tannaic   | תניא ר"א
 verse     | כי כתבור
-back      | והלא דברים
+tannaic   | והלא דברים
 statement | דרש בר
 verse     | למה תרצדון
-back      | יצתה בת
+statement | יצתה בת
 verse     | גבנונים וכתיב
-back      | וכתיב התם
+statement | וכתיב התם
 verse     | או גבן
 statement | אמר רב
 proof     | ש"מ האי
@@ -30,7 +30,7 @@ question  | מאי קפנדריא
 answer    | אמר רבא
 question  | מאי כשמה
 answer    | כמאן דאמר
-ruling    | א"ר אבהו
+statement | א"ר אבהו
 verse     | ובבא עם
 tannaic   | עלו בו
 question  | והתניא אינו
@@ -40,4 +40,3 @@ tannaic   | ת"ר בית
 question  | אהייא אילימא
 answer    | אלא ארישא
 tannaic   | מתני' ר"ח
-tannaic   | גמ' תנן

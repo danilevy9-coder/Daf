@@ -2,7 +2,7 @@ question  | בחולין שנעשו
 answer    | לא ס"ד
 question  | אלא מאי
 answer    | בשר בבשר
-ruling    | אמר עולא
+statement | אמר עולא
 question  | מאן חבריא
 answer    | רבה בר
 question  | מאי אהדרי

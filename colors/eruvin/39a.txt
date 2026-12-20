@@ -1,8 +1,7 @@
 tannaic   | לא יטייל
 answer    | ולא היא
 statement | גופא אמר
-ruling    | עירב בפת בראשון
-proof     | אמר רב
+proof     | אמר רב אשי
 tannaic   | מוליכו בראשון
 question  | ורבנן דילמא
 tannaic   | מתני' ר'

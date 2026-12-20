@@ -4,7 +4,7 @@ statement | א"ל רבא
 story     | לא הוו
 statement | אמר רבה
 tannaic   | מתני' שופר
-ruling    | גמ' א"ר
+statement | גמ' א"ר
 question  | והתנן שופר
 tannaic   | שופר של
 answer    | הוא דאמר

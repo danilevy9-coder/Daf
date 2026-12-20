@@ -5,13 +5,12 @@ verse     | ואכל לא
 tannaic   | מי שחלבה
 question  | א"ל רב
 answer    | אמר ליה
-ruling    | אמר רבי
+statement | אמר רבי
 inquiry   | בעי רבי
 question  | אווזין ותרנגולין
 story     | יתיב רב
 question  | מתיב רב
 verse     | ת"ל כל
-verse     | כל חלב
 question  | ואי ס"ד
 answer    | היכא דערף
 question  | ותיהני ליה

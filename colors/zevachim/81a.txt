@@ -4,7 +4,7 @@ answer    | אלא אמר
 question  | ובבלול לא
 tannaic   | לא נחלקו
 answer    | רבי יהודה
-ruling    | אמר אביי
+statement | אמר אביי
 question  | ט] מתיב
 tannaic   | קדש הם
 question  | מאי לאו

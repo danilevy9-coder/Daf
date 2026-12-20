@@ -6,4 +6,4 @@ proof     | תניא נמי
 tannaic   | תני חדא
 question  | בשלמא הא
 answer    | לא קשיא
-ruling    | אותם בני
+statement | אותם בני

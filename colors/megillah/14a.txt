@@ -3,7 +3,7 @@ answer    | לשני בני
 statement | אמר לו
 tannaic   | ת"ר ארבעים
 question  | מאי דרוש
-statement | אמר רבי
+answer    | אמר רבי
 question  | אי הכי
 answer    | לפי שאין
 question  | יציאת מצרים
@@ -13,7 +13,7 @@ question  | בין לרבא
 answer    | כיון שגלו
 question  | ותו ליכא
 verse     | ויהי איש
-back      | אחד ממאתים
+question  | אחד ממאתים
 tannaic   | מיהוה טובא
 answer    | אלא נבואה
 statement | רבי שמואל
@@ -25,18 +25,18 @@ answer    | שרה מרים
 verse     | אבי מלכה
 statement | ואמר ר'
 verse     | כל אשר
-back      | ד"א יסכה
+statement | ד"א יסכה
 verse     | ותקח מרים
 question  | ולא אחות
 verse     | ותתצב אחותו
-back      | לדעת מה
+question  | לדעת מה
 verse     | ודבורה אשה
 question  | מאי אשת
 answer    | שהיתה עושה
 question  | מאי שנא
-statement | אמר ר'
+answer    | אמר ר'
 verse     | ותתפלל חנה
-back      | רמה קרני ולא
+statement | רמה קרני ולא
 verse     | והיה היא
 question  | בסתר ההר מן
 answer    | אמר רבה

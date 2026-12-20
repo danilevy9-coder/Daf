@@ -14,4 +14,4 @@ question  | אטו חכם
 answer    | הכי קאמר
 statement | אמר אמימר
 question  | אמר רבא
-statement | אלא אמר
+answer    | אלא אמר

@@ -1,8 +1,6 @@
 question  | דילמא ביאת
 answer    | אמר רבה
 verse     | ויטהר מאי
-verse     | מאי וטהר
-verse     | וטהר טהר
 statement | טהר יומא
 proof     | מדקתני בברייתא
 statement | אמר מר
@@ -14,7 +12,7 @@ answer    | לא עני
 question  | ורמינהו מאימתי
 tannaic   | מאימתי מתחילין
 verse     | ואנחנו עושים
-back      | ואומר והיו
+tannaic   | ואומר והיו
 verse     | והיו לנו
 question  | מאי ואומר
 answer    | וכי תימא
@@ -23,8 +21,6 @@ question  | ואי אמרת
 answer    | אלא שמע
 rejection | לא עני
 question  | ועני וכהן
-tannaic   | ורמינהו מאימתי
-question  | ואי אמרת
 answer    | אלא לאו
 question  | הי מנייהו
 statement | מסתברא דעני

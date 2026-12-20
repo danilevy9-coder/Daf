@@ -30,6 +30,6 @@ answer    | הכא באשרה
 tannaic   | דיקא נמי
 proof     | שמע מינה
 tannaic   | נקטם ראשו
-ruling    | אמר רב
+statement | אמר רב
 question  | ונסדק כשר
 tannaic   | והתניא לולב

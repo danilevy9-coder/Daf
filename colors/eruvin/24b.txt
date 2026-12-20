@@ -1,4 +1,4 @@
-ruling    | אמר אמימר
+statement | אמר אמימר
 rejection | ולאו מילתא
 story     | ההיא רחבה
 ruling    | הלכך טלטולי

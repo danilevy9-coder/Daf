@@ -4,7 +4,7 @@ answer    | התם דאיתיה
 tannaic   | היתה גבוהה
 statement | א"ל רבא
 tannaic   | ת"ר נעץ
-ruling    | אמר רב
+statement | אמר רב
 inquiry   | איבעיא להו
 statement | תיקו מיתיבי
 question  | מיתיבי נעץ

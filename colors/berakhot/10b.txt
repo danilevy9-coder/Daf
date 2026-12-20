@@ -1,13 +1,12 @@
 statement | א] א"ר
 verse     | כי ברוב
-verse     | מיד ויסב
 question  | מאי קיר
-statement | אמר רשב"ל
+answer    | אמר רשב"ל
 verse     | מעי מעי
 statement | ר' לוי
 verse     | זכר נא
 question  | מאי והטוב
-statement | א"ר יהודה
+answer    | א"ר יהודה
 tannaic   | תנו רבנן
 question  | ומי לית
 answer    | אלא טעה
@@ -15,11 +14,10 @@ statement | א"ר יוחנן
 verse     | ויאמר להשמידם
 statement | חזקיהו תלה
 verse     | זכר נא
-back      | תלו לו
+statement | תלו לו
 verse     | וגנותי אל
-back      | והיינו דריב"ל
+statement | והיינו דריב"ל
 verse     | מאי דכתיב
-verse     | הנה לשלום
 statement | אפי' בשעה
 question  | בשלמא למ"ד
 verse     | קיר אלא
@@ -32,7 +30,6 @@ answer    | מעולה שבבתים
 verse     | ונשים לו
 statement | אמר אביי
 verse     | שנאמר ותשובתו
-verse     | ותשובתו הרמתה
 statement | וא"ר יוחנן
 verse     | ותאמר אל
 statement | קדוש הוא מנא
@@ -43,14 +40,13 @@ verse     | ממעמקים קראתיך
 proof     | תניא נמי
 tannaic   | לא יעמוד
 verse     | ממעמקים קראתיך
-back      | וכתיב תפלה
+tannaic   | וכתיב תפלה
 verse     | תפלה לעני
 statement | וא"ר יוסי
 verse     | ורגליהם רגל
 statement | (א"ר יצחק
 verse     | מאי דכתיב
-verse     | לא תאכלו
-statement | לא תאכלו
+statement | לא תאכלו קודם
 tannaic   | ר' יהושע
 ruling    | אמר רב
 tannaic   | הקורא מכאן

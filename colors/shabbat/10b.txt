@@ -4,12 +4,11 @@ proof     | מסייע ליה
 verse     | ויקרא לו
 question  | אלא מעתה
 verse     | האל הנאמן
-back      | וכ"ת ה"נ
+question  | וכ"ת ה"נ
 answer    | התם שם
 verse     | ויקרא לו
-ruling    | ואמר רבא
+statement | ואמר רבא
 verse     | שנאמר לדעת
-verse     | לדעת כי
 proof     | תניא נמי
 question  | מאי עביד
 answer    | אמר אביי
@@ -17,12 +16,11 @@ question  | והאידנא דחיישי'
 answer    | אמר רב
 question  | איני והאמר
 verse     | ומשה לא
-question  | לא קשיא
-answer    | והא שבת
+answer    | לא קשיא
 story     | רב חסדא
 verse     | לדעת כי
 story     | יהבה ניהליה
-ruling    | ואמר רבא
+statement | ואמר רבא
 answer    | לעולם אל
 statement | ואמר רבא
 answer    | לעולם יחזר
@@ -32,5 +30,4 @@ answer    | אלא מתוך
 statement | א"ר אבין
 question  | מאי קרא
 verse     | דכתיב אמלטה
-verse     | אמלטה נא
-back      | נ"א בגימטריא
+question  | נ"א בגימטריא

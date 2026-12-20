@@ -13,7 +13,7 @@ statement | ורבא אמר
 question  | וכמה אמר
 answer    | אמר עולא
 story     | רב יהודה
-ruling    | אמר רב
+statement | אמר רב
 story     | א"ר זירא
 tannaic   | מי שאכל
 question  | פשיטא ושכח
@@ -36,7 +36,7 @@ answer    | אמר חייא
 story     | א"ל רב
 question  | למימרא דמברך
 verse     | אמן יותר
-back      | יותר מן
+question  | יותר מן
 tannaic   | א"ל ר'
 answer    | תנאי היא
 tannaic   | דתניא אחד

@@ -1,5 +1,4 @@
 answer    | קמ"ל כל
-question  | ואי אשמעינן
 tannaic   | והתניא הביאו
 question  | ואורז לאו
 tannaic   | והתניא אלו

@@ -1,12 +1,10 @@
 answer    | הא מני
 proof     | ה"נ מסתברא
 question  | לימא כתנאי
-answer    | ותסברא האי
-question  | אי הכי
-answer    | אלא דכולי
+answer    | אלא דכולי עלמא עבדא
 question  | לימא הני
 verse     | אינן אלא
-back      | ר"מ מחייב
+question  | ר"מ מחייב
 answer    | אפי' תימא
 story     | כי סליק
 statement | גופא אמר

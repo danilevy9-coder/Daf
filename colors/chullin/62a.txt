@@ -6,9 +6,9 @@ ruling    | אמר אמימר
 story     | א"ל רב
 question  | מאי איכא
 answer    | ליתנהו בישוב
-ruling    | אמר רב
+statement | אמר רב
 answer    | כי פליגי בדחיורא
 question  | בשלמא למ"ד
 answer    | לאפוקי דבתי
-ruling    | אמר רחבה
+statement | אמר רחבה
 question  | מתיב רב

@@ -2,14 +2,14 @@ answer    | הא רבי
 tannaic   | דתניא הכניס
 question  | ולרבי יוסי
 answer    | אלא מאי
-ruling    | אמר אביי
+statement | אמר אביי
 proof     | לימא מסייע
 tannaic   | מי שהיו
 question  | מאי לאו
 answer    | התם לא
 question  | אי רבי
 answer    | אלא תלתן
-ruling    | איכא דאמרי
+statement | איכא דאמרי
 question  | מיתיבי מי
 tannaic   | מי שהיו
 question  | מאי לאו

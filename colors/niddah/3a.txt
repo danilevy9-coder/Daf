@@ -5,7 +5,7 @@ answer    | התם משום
 question  | אי מסוטה
 rejection | הכי השתא
 answer    | התם יש
-question  | הכא מאי
+question  | ורבנן הכי
 rejection | הכי השתא
 answer    | התם גברא
 question  | ומאי שנא
@@ -14,12 +14,16 @@ answer    | התם נמי
 question  | ולשמאי האיכא
 answer    | ישנה נמי
 question  | והאיכא שוטה
+answer    | מודה שמאי
+question  | הא כל
 answer    | כל הנשים פקחות
 question  | וליתני נשים
 answer    | לאפוקי מדרבי
 tannaic   | כל הנשים
 question  | והאיכא כתמים
-ruling    | אמר אביי
+answer    | אמר אביי
 question  | מ"ט בצפור
-statement | אמר אביי
+answer    | בצפור לא
+question  | משמשת במוך
+answer    | אמר אביי
 question  | ומאי איכא

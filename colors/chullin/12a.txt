@@ -1,6 +1,6 @@
 question  | פסח וקדשים
 answer    | אלא היכא
-ruling    | א"ר נחמן
+statement | א"ר נחמן
 question  | היכי דמי
 answer    | רוב מצויין
 tannaic   | מי לא

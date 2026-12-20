@@ -1,6 +1,6 @@
 answer    | מקום שאין
 tannaic   | תניא כוותיה
-ruling    | אמר רב
+statement | אמר רב
 question  | ממאי דלמא
 answer    | דלמא עד
 question  | לא אמרו

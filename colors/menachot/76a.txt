@@ -1,5 +1,4 @@
 tannaic   | מתני' כל
-tannaic   | גמ' תנא
 inquiry   | בעי רבי
 statement | תיקו שיפה
 tannaic   | שיפה ובעיטה
@@ -19,7 +18,7 @@ question  | רבי מאיר
 answer    | אי סבירא
 tannaic   | חוץ מלחמי
 answer    | לחמי תודה
-ruling    | אמר רב
+statement | אמר רב
 question  | והא בעינן
 answer    | וכי תימא
 question  | מיתיבי כל

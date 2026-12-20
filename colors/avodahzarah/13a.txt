@@ -1,5 +1,5 @@
 statement | אבל מהנה
-proof     | מיתיבי רבי
+question  | מיתיבי רבי
 tannaic   | יהודי שנמצא
 statement | קתני מיהת
 answer    | אמר רב

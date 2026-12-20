@@ -1,11 +1,8 @@
 answer    | שתי הלחם
 tannaic   | מתני' וחייב
-tannaic   | גמ' תנו
 verse     | תלמוד לומר
-verse     | כי חטאת
-back      | יכול אף
+tannaic   | יכול אף
 verse     | תלמוד לומר
-verse     | היא ומה
 tannaic   | ומה ראית
 inquiry   | בעא רבה
 proof     | תא שמע
@@ -24,10 +21,10 @@ question  | אמר רב
 answer    | רבי יהודה
 tannaic   | ועוד א"ר
 answer    | ואילו היכא
-ruling    | אמר רב
+statement | אמר רב
 question  | מאי טעמא
 answer    | לא ישים
-ruling    | ואמר רב
+statement | ואמר רב
 question  | מאי טעמא
 answer    | לא יתן
 verse     | עליה

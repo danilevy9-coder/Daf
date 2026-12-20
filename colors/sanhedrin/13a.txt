@@ -1,7 +1,6 @@
 tannaic   | רבי יוסי
 statement | מר סבר
 question  | מאי קא
-statement | אי קסברי
 answer    | אלא קסברי
 question  | מיתיבי יום
 tannaic   | יום תקופה

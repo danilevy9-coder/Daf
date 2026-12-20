@@ -11,4 +11,3 @@ answer    | אמרי מדלא
 question  | והא יו"ט
 answer    | אלא הבדלה
 statement | גופא יום
-ruling    | יום טוב

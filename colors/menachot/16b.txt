@@ -29,6 +29,6 @@ question  | אי הכי
 answer    | הא לא
 question  | בא לו
 answer    | הא לא
-ruling    | הקטיר שומשום
+statement | הקטיר שומשום
 question  | לימא ז]
 answer    | ממאי דלמא

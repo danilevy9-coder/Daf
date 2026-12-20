@@ -1,6 +1,6 @@
 answer    | תרי ירחי
 story     | לוי אקלע
-ruling    | מכריז ר'
+statement | מכריז ר'
 story     | רבי אייבו
 verse     | שמור את
 story     | שמור אביב

@@ -1,7 +1,6 @@
 tannaic   | בראשונה לא
 answer    | לא מיבעיא
 statement | מר זוטרא
-ruling    | אמר רב
 proof     | נימא מסייע
 tannaic   | אחר הפסח דלא
 answer    | לא מיבעיא
@@ -10,7 +9,7 @@ tannaic   | הסופגנין והדובשנין
 answer    | לא מיבעיא
 ruling    | אמר רבא
 verse     | על מצות
-back      | בזמן דאיכא
+statement | בזמן דאיכא
 question  | מצה נמי
 verse     | על מצות
 answer    | מצה מיהדר
@@ -29,6 +28,5 @@ tannaic   | יכול אף
 verse     | על מצות
 question  | אין לי
 verse     | ת"ל בערב
-verse     | בערב תאכלו
-back      | הכתוב קבעו
+question  | הכתוב קבעו
 tannaic   | מתני' ישנו

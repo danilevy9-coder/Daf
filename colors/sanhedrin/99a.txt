@@ -16,12 +16,12 @@ tannaic   | תניא אידך
 verse     | ויענך וירעיבך
 tannaic   | רבי דוסא
 verse     | ועבדום וענו
-back      | וכתיב התם
+tannaic   | וכתיב התם
 verse     | שמחנו כימות
 tannaic   | רבי אומר
 verse     | כי יום
 question  | מאי יום
-statement | א"ר יוחנן
+answer    | א"ר יוחנן
 tannaic   | תני אבימי
 verse     | ומשוש חתן
 statement | אמר רב
@@ -35,10 +35,9 @@ question  | מאי רחוק
 answer    | ומאי קרוב
 statement | ורבי יוחנן
 question  | מאי עין
-statement | אמר רבי
+answer    | אמר רבי
 question  | בגן ואם
 verse     | תלמוד לומר
-verse     | ונהר יוצא
 tannaic   | והאומר אין
 verse     | כי דבר
 statement | כי דבר

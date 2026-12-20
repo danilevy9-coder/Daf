@@ -4,11 +4,12 @@ question  | תנן המפריש
 tannaic   | המפריש חטאת
 question  | טעמא א]
 answer    | מילתא ב]
+tannaic   | ג] תנן
 question  | תנן המפריש
 tannaic   | המפריש מעות
 question  | טעמא דמתכפר
 answer    | לא שנא
-ruling    | א"ר אמי
+statement | א"ר אמי
 question  | אליבא דמאן
 answer    | ואלא אליבא דר"ש
 question  | ומי מצית

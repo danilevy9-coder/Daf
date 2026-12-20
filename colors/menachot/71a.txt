@@ -1,17 +1,13 @@
 statement | לרבי יאשיה
 question  | מנלן דכתיב
 verse     | דכתיב אביב
-verse     | אביב לאו
 question  | לאו מכלל
 answer    | דלאו אביב ולעולם
-question  | אלא אמר
-answer    | דלאו בר חרמש ולעולם
 question  | קמה לאו
 answer    | דלאו בר קמה ולעולם
 question  | אמר ליה
 answer    | אמר ליה
 tannaic   | מתני' ב]
-tannaic   | גמ' תניא
 verse     | וקצרתם את
 question  | הא כיצד
 answer    | ממקום שאתה

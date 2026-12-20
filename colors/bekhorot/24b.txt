@@ -1,6 +1,6 @@
 inquiry   | אחאי בריבי
 question  | מאי קמיבעיא
-answer    | כי קמיבעיא
+answer    | א] כי
 inquiry   | לבכורה ואפי'
 answer    | תיקו מתני'
 tannaic   | מתני' רבי

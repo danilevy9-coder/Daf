@@ -11,10 +11,7 @@ verse     | וכל אשר
 statement | אמרוה רבנן
 question  | דאורייתא מאי
 verse     | דכתיב הנוגע
-verse     | וכל אשר
-verse     | וכתיב והנפש
-verse     | והנפש הנוגעת
-back      | הא כיצד
+question  | הא כיצד
 answer    | כאן בחיבורין
 statement | אמר להו
 question  | והא הלכתא
@@ -24,7 +21,7 @@ tannaic   | ר' יהודה
 story     | כי אתו
 tannaic   | והשלקות מנהני
 question  | מנהני מילי
-statement | א"ר חייא
+answer    | א"ר חייא
 verse     | אמר קרא
 question  | אלא מעתה
 answer    | אלא כמים

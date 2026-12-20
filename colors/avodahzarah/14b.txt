@@ -14,5 +14,4 @@ statement | חצב קשבא
 story     | א"ל אביי
 tannaic   | מתני' מקום
 question  | גמ' למימרא
-tannaic   | ורמינהי אין
 statement | אמר רב

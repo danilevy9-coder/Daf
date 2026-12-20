@@ -3,14 +3,14 @@ inquiry   | הכא מאי
 answer    | התם הוא
 inquiry   | והכא תנן
 tannaic   | משילין פירות
-ruling    | לא שנו
+statement | לא שנו
 proof     | ותניא נמי
 inquiry   | התם מאי
 tannaic   | לא ישלשלם
 inquiry   | הכא ביום
 statement | תיקו ומכסין
 tannaic   | ומכסין את
-ruling    | אמר עולא
+statement | אמר עולא
 answer    | ואזדא ר'
 tannaic   | תנן מכסין
 answer    | הוא הדין

@@ -10,9 +10,7 @@ proof     | אי אמרת
 rejection | ודלמא קסבר
 answer    | א"כ מה
 question  | הורוה ב"ד
-statement | ר' אליעזר
-tannaic   | תניא כוותיה
-tannaic   | מתני' האשה
+tannaic   | ר' אליעזר
 question  | גמ' מאי
 answer    | אילימא ראשון
 tannaic   | ת"ר זו

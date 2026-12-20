@@ -1,4 +1,4 @@
-ruling    | ואין שוחטין
+statement | ואין שוחטין
 question  | לרב מאי
 answer    | מחוסר טבילה
 question  | טבול יום
@@ -37,6 +37,4 @@ question  | פשיטא השתא
 answer    | נדה איצטריכא
 tannaic   | דתניא יכול
 verse     | תלמוד לומר
-verse     | שבעת ימים
-back      | תהא בנדתה
-tannaic   | מתני' האונן
+tannaic   | תהא בנדתה

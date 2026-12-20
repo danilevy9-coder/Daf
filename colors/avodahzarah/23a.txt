@@ -7,6 +7,7 @@ rejection | ממאי דלמא
 answer    | דלמא לעולם
 proof     | תדע דקתני
 statement | רבי פדת
+answer    | לא קשיא
 tannaic   | דתנן גבי
 question  | מאי לאו
 rejection | ממאי דלמא

@@ -19,7 +19,7 @@ question  | היינו ת"ק
 answer    | איכא בינייהו
 question  | אי הכי
 answer    | אלא איכא
-ruling    | גופא אמר
+statement | גופא אמר
 question  | מאי טעמא
 answer    | כיון דאיכא
 question  | אי הכי

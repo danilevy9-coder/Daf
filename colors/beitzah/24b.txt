@@ -1,4 +1,4 @@
-ruling    | שוחטין מן
+statement | שוחטין מן
 tannaic   | רבי שמעון
 question  | הא גופה
 answer    | הכי קאמר

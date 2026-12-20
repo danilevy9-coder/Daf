@@ -2,7 +2,7 @@ tannaic   | חייב אינו
 verse     | זולל וסובא
 tannaic   | ואע"פ שאין
 verse     | אל תהי
-back      | ואומר כי
+tannaic   | ואומר כי
 verse     | כי סובא
 statement | אמר ר'
 verse     | וקרעים תלביש
@@ -15,14 +15,12 @@ question  | והאמר רבי
 answer    | אלא אימא
 tannaic   | מתני' היה
 question  | גמ' מאי
-statement | אילימא חייבי
 answer    | אלא בשוה
 proof     | תניא נמי
 tannaic   | רבי יהודה
 question  | מאי טעמא
 verse     | דאמר קרא
-verse     | איננו שומע
-back      | מדקול בעינן
+question  | מדקול בעינן
 tannaic   | בן סורר
 statement | דרוש וקבל
 question  | כמאן כרבי
@@ -36,8 +34,7 @@ answer    | כר' אליעזר
 tannaic   | רבי אליעזר
 question  | מאי טעמא
 verse     | אמר קרא
-verse     | ואת כל
-back      | וכיון דאי
+question  | וכיון דאי
 verse     | לא תעשון
 statement | אמר רבי
 question  | כמאן אזלא
@@ -46,8 +43,7 @@ answer    | כר' אלעזר
 tannaic   | ר' אלעזר
 question  | מאי טעמא
 verse     | כתיב קיר
-verse     | קיר וכתיב
-back      | וכתיב קירות
+question  | וכתיב קירות
 statement | הוי אומר
 tannaic   | תניא אמר
 statement | אמר רבי

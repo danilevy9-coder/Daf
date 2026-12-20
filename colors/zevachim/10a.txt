@@ -6,6 +6,9 @@ story     | כי אתא
 question  | מתיב רב
 answer    | רב ירמיה לסיועיה לרבי יוחנן ומה
 question  | ומה במקום
+answer    | אלא אמר
+question  | מתקיף לה
+answer    | אלא אמר
 statement | רבי אילא
 rejection | לא תאמר
 question  | למאי הלכתא
@@ -14,5 +17,5 @@ question  | מתקיף לה
 answer    | אם כן
 rejection | מה להנך
 answer    | ואידך ח]
-ruling    | איתמר שחטה
+statement | איתמר שחטה
 tannaic   | רבי אליעזר

@@ -6,18 +6,15 @@ question  | מנלן אמר
 answer    | אמר רב
 question  | ומנלן דמחלי
 verse     | דכתיב בהביאכם
-verse     | בהביאכם א]
 tannaic   | תנו רבנן
 verse     | תלמוד לומר
-verse     | ערל לב
 tannaic   | אם כן
 verse     | בן נכר
 tannaic   | שנתנכרו מעשיו
 verse     | תלמוד לומר
-verse     | וערל בשר
 answer    | וצריכי דאי
 tannaic   | טמא פסול
-ruling    | אמרו זקני
+statement | אמרו זקני
 question  | אי הכי
 answer    | קסברי זקני
 question  | מאי קסברי
@@ -27,7 +24,5 @@ answer    | אלא קסברי
 question  | אמר עולא
 answer    | ו] קסברי
 verse     | והכתיב איש
-verse     | איש איש
 answer    | למצוה והא
 verse     | והא כתיב
-verse     | איש

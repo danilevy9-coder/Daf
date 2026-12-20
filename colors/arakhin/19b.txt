@@ -10,12 +10,12 @@ answer    | דאורייתא קיבורית
 tannaic   | ברגל עד
 question  | בנדרים הלך
 verse     | רגלו ז]
-back      | ותנא חלצה
+question  | ותנא חלצה
 answer    | שאני התם
 verse     | מעל רגלו
 question  | אי הכי
 answer    | מעל ולא
-ruling    | אמר רב
+statement | אמר רב
 proof     | ש"מ האי
 answer    | רב אשי
 tannaic   | מתני' דמי

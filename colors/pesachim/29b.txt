@@ -6,11 +6,11 @@ question  | והא רב
 answer    | אלא הדר
 statement | רב אשי
 answer    | מאן דאמר
-ruling    | אמר רב
+statement | אמר רב
 question  | במאי עסקינן
 answer    | אלא במשהו
-ruling    | חמץ בזמנו
+statement | חמץ בזמנו
 answer    | רב גזר
-ruling    | שמואל אמר
+statement | שמואל אמר
 answer    | חמץ בזמנו במינו אסור שמואל
-ruling    | ורבי יוחנן
+statement | ורבי יוחנן

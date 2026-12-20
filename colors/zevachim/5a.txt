@@ -1,5 +1,4 @@
 answer    | לא ידע
-question  | ואי כתב
 story     | רמי ריש
 answer    | מוצא שפתיך
 story     | יתיב רבי
@@ -8,7 +7,6 @@ answer    | ב] אימא
 tannaic   | אותה לשמה
 question  | ג] יכול
 verse     | ת"ל מוצא
-verse     | מוצא שפתיך
 question  | ואימא הבא
 answer    | הבא בנדר
 question  | אמר אביי

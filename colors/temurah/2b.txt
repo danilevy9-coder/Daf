@@ -2,12 +2,12 @@ answer    | ויליף סוף
 question  | ר' יהודה
 answer    | לרבות א]
 verse     | לא יחליפנו
-back      | לרבות את
+answer    | לרבות את
 question  | ולר"מ אשה
 answer    | נפקא ליה
-ruling    | ובין ר"מ
+statement | ובין ר"מ
 question  | והאמר רב
-answer    | איצטריך מהו
+answer    | ד] איצטריך
 inquiry   | בעי רמי
 question  | היכי דמי
 answer    | אלא כי
@@ -23,4 +23,4 @@ tannaic   | א"ר יוסי
 answer    | ורמי בר
 question  | בתר מקדיש
 answer    | תיפשוט ליה
-ruling    | המקדיש מוסיף
+statement | המקדיש מוסיף

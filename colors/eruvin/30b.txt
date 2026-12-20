@@ -26,7 +26,7 @@ answer    | א"ר זירא
 question  | א] לימא
 answer    | תרגומא אחולה
 tannaic   | ולכהן בבית
-ruling    | דאמר רב
+statement | דאמר רב
 tannaic   | רבי יהודה אומר
 answer    | קא סבר
 tannaic   | הנכנס לארץ

@@ -12,6 +12,6 @@ tannaic   | ת"ר ד'
 story     | אמימר ומר
 answer    | אלא לא
 tannaic   | ת"ר ממשיכין
-ruling    | א"ר יהודה
+statement | א"ר יהודה
 tannaic   | תניא חדא
 answer    | ל"ק הא

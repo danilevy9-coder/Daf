@@ -9,14 +9,13 @@ statement | אמר רב
 tannaic   | מתני' אכל
 question  | גמ' מ"ט
 verse     | דכתיב ארץ
-verse     | ארץ חטה
-back      | וכתיב ארץ
+question  | וכתיב ארץ
 verse     | ארץ אשר
-back      | וכתיב ואכלת
+question  | וכתיב ואכלת
 verse     | ואכלת ושבעת
 question  | ורבנן ארץ
 answer    | ההוא מבעי
-ruling    | א"ר יעקב
+statement | א"ר יעקב
 story     | א"ל אביי
 question  | מאי ניהו
 answer    | א"ל אפירי

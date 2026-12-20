@@ -2,12 +2,12 @@ question  | אבל למ"ד
 answer    | אמר ליה
 question  | אלא למ"ד
 answer    | מבהמה כולה
-ruling    | אמר רבינא
+statement | אמר רבינא
 tannaic   | הא דתני
 question  | והא"ר ירמיה
-ruling    | כל הכשר
+statement | כל הכשר
 answer    | ההוא פליגא
-ruling    | אמר זעירי
+statement | אמר זעירי
 proof     | אמר רב
 question  | אמרי התם
 answer    | התם משום

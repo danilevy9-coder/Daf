@@ -25,6 +25,6 @@ answer    | כלה מאי
 question  | אמר ליה
 answer    | אמר ליה
 tannaic   | החיה תנעול
-ruling    | אמר שמואל
+statement | אמר שמואל
 tannaic   | האוכל ככותבת
 inquiry   | בעי רב

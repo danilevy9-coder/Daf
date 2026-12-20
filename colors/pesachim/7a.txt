@@ -4,7 +4,7 @@ statement | דאמר רב
 question  | ולבתר איסורא
 answer    | בשלמא שבת
 proof     | דיקא נמי
-ruling    | אמר רבה
+statement | אמר רבה
 question  | היכי דמי
 tannaic   | מי לא
 statement | ואמר רב
@@ -15,6 +15,6 @@ question  | אי הכי
 answer    | לא צריכא
 question  | ומי אזלינן
 answer    | אמר רב
-ruling    | אמר רב
+statement | אמר רב
 question  | מאי מברך
 answer    | רב פפי

@@ -13,7 +13,7 @@ rejection | אי הכי
 question  | אלא מאי
 answer    | כדאמרי אינשי
 question  | ואי היזק
-statement | א"ר אסי
+answer    | א"ר אסי
 question  | מאי קמ"ל
 tannaic   | תנינא אימתי
 answer    | אי מהתם
@@ -49,5 +49,4 @@ question  | ובמקדש שני
 answer    | כי קאי
 question  | ומנלן דהוה
 verse     | דכתיב גדול
-verse     | גדול יהיה
 statement | רב ושמואל

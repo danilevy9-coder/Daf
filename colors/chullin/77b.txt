@@ -2,13 +2,13 @@ answer    | אי לטומאת
 tannaic   | טומאת אוכלין
 answer    | טומאת נבילות
 verse     | בנבלתה [א]
-ruling    | ואמר רבה
+statement | ואמר רבה
 answer    | לא נצרכה
 tannaic   | שליא שיצתה
-ruling    | א"ר אלעזר
+statement | א"ר אלעזר
 question  | איני והא
 answer    | אלא אי
-ruling    | לא שנו
+statement | לא שנו
 tannaic   | תניא כוותיה
 question  | המבכרת שהפילה
 answer    | אמר רב
@@ -16,7 +16,7 @@ tannaic   | ובמוקדשין תקבר
 question  | מ"ט רובא
 answer    | רובא בר
 tannaic   | ואין קוברים
-ruling    | אביי ורבא
+statement | אביי ורבא
 question  | והתניא אילן
 tannaic   | אילן שמשיר
 answer    | בשלמא טוענו

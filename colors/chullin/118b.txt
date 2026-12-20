@@ -10,10 +10,10 @@ question  | מתקיף לה
 verse     | קרי כאן
 question  | ותו הא
 answer    | אלא תלתא
-ruling    | אמר רב
+statement | אמר רב
 question  | במאי קמיפלגי
 answer    | איבעית א]
 tannaic   | תניא כוותיה
-ruling    | אמר רב
+statement | אמר רב
 question  | מיתיבי ב'
 tannaic   | ב' עצמות

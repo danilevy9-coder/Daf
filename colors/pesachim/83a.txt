@@ -2,7 +2,7 @@ answer    | רבה מוסיף
 tannaic   | דתניא ריה"ג
 answer    | ורבי יוחנן
 tannaic   | מתני' העצמות
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | הני עצמות
 answer    | אלא פשיטא
 question  | אלא אי

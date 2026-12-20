@@ -4,11 +4,11 @@ tannaic   | מתני' טיפת
 ruling    | גמ' אמר
 question  | דאי סלקא
 answer    | דחדוש הוא
-ruling    | אמר רב
+statement | אמר רב
 question  | אמר ליה
 answer    | דאמר רבא
 question  | ומאי קסבר
 answer    | אלא קסבר
-ruling    | דאיתמר רב
+statement | דאיתמר רב
 question  | וסבר רב
 tannaic   | והאיתמר כזית

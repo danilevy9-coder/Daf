@@ -4,8 +4,7 @@ question  | מאי טעמא
 answer    | כדעולא דאמר
 ruling    | אמר רבי
 answer    | משום דאפכי
-ruling    | אמר ר'
-statement | ואמר ר' שפטיה א"ר יוחנן עשרה
+statement | אמר ר'
 question  | שכר כולן סלקא
 answer    | אלא אימא
 statement | ואמר ר'

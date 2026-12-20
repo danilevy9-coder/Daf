@@ -2,7 +2,7 @@ tannaic   | מתירין גמזיות
 question  | וליטעמיך ששה
 answer    | א] אלא
 tannaic   | קוצר לשחת
-ruling    | אמר רבה
+statement | אמר רבה
 story     | יתיב רבה
 question  | הכל מודים מאן
 answer    | רבי מאיר
@@ -12,6 +12,6 @@ question  | אלא רבי
 tannaic   | בזמן שהתחיל
 question  | אימר דשמעת
 answer    | דאם כן
-ruling    | רבי מאיר
+statement | רבי מאיר
 tannaic   | דתנן המנמר
 question  | איני והא

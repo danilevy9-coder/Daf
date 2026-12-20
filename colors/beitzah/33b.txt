@@ -1,4 +1,4 @@
-ruling    | אוכלי בהמה
+statement | אוכלי בהמה
 question  | איתיביה רב
 tannaic   | ולא יקטמנו
 question  | א"ל השתא
@@ -6,7 +6,7 @@ answer    | אלא כי
 question  | קשין בני
 answer    | חסורי מחסרא
 tannaic   | תני חדא
-ruling    | אמר רבי
+statement | אמר רבי
 question  | מתקיף לה
 story     | הא רבא
 answer    | לא קשיא

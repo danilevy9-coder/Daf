@@ -1,8 +1,7 @@
 answer    | דכוליה קרא
 tannaic   | ומתרין בפני
 question  | למה לי
-statement | אמר אביי
-answer    | הכי קאמר
+answer    | אמר אביי
 question  | מלקות בבן
 answer    | כדר' אבהו
 tannaic   | חזר וקלקל
@@ -37,4 +36,3 @@ question  | לאו משום
 statement | וכ"ש הכא
 rejection | האמר ליה
 tannaic   | תני תידון
-tannaic   | מתני' בן

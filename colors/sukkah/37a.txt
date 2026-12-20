@@ -6,8 +6,7 @@ tannaic   | והתניא סיככה
 answer    | מאי ארז
 verse     | אתן במדבר
 tannaic   | ר' מאיר
-ruling    | אמר להו
-statement | אמר רבא
+statement | אמר להו
 proof     | מנא אמינא
 tannaic   | אזוב קצר
 question  | אמאי ולקח

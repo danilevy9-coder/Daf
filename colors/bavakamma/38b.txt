@@ -3,8 +3,6 @@ statement | אמר רבי
 verse     | ושם אמו
 tannaic   | ת"ר שור
 question  | למימרא דסבר
-tannaic   | ורמינהי כל
-question  | אלמא קסבר
 answer    | א"ר אבהו
 question  | מתיב רבי
 answer    | אמר אביי

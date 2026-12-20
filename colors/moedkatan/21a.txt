@@ -35,5 +35,5 @@ answer    | עיקר מרירא
 ruling    | אמר עולא
 inquiry   | איבעיא להו
 proof     | ת"ש אמר
-ruling    | רבא אמר
+statement | רבא אמר
 question  | והא רבא

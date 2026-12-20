@@ -5,6 +5,6 @@ answer    | ב] רבי
 tannaic   | דתניא קרבן
 verse     | והגורלות הפלנו
 tannaic   | רבי ד]
-ruling    | ואמר רבא
+statement | ואמר רבא
 question  | סמי מיכן
 answer    | אי למעוטי

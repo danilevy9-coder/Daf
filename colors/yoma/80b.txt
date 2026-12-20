@@ -11,11 +11,10 @@ question  | מתקיף לה
 answer    | א"ל רב
 question  | ומי אמר
 verse     | והכתיב ולא
-verse     | ולא תטמאו
 statement | וא"ר פפא
 answer    | מדרבנן וקרא
 tannaic   | כל האוכלין
-ruling    | א"ר פפא
+statement | א"ר פפא
 question  | פשיטא מהו
 answer    | מהו דתימא
 statement | אמר ריש

@@ -4,14 +4,14 @@ verse     | ודמות על
 statement | עד כאן
 tannaic   | תניא אמר
 verse     | ימי שנותינו
-back      | והלא מן
-ruling    | אמר רבי
+tannaic   | והלא מן
+statement | אמר רבי
 verse     | לא עשה
 story     | א"ל רבי
 question  | מיתיבי עד
 tannaic   | רבי אומר
 verse     | וארא בתרא
-back      | בתרא ר'
+tannaic   | בתרא ר'
 verse     | החשמל עד
 tannaic   | עד וארא
 question  | ומי דרשינן
@@ -21,4 +21,4 @@ question  | אלמלא הוא
 story     | העלו לו
 tannaic   | ת"ר מעשה
 question  | מאי חשמל
-statement | אמר רב
+answer    | אמר רב

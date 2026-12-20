@@ -23,6 +23,6 @@ statement | ר' חייא
 question  | מאי אח
 answer    | אמר רב
 story     | ההוא דאמר
-ruling    | א"ר הונא
+statement | א"ר הונא
 question  | מתקיף לה
 answer    | אדרבה איפכא

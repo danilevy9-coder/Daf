@@ -5,6 +5,7 @@ proof     | דהא שני
 verse     | בשר חמורים
 proof     | ת"ש דאמר
 question  | ואלא גר
+answer    | אלא אימא
 proof     | מאי לאו
 rejection | לא דנסבא
 question  | כשהוא עובד כוכבים מאי

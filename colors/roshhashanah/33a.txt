@@ -9,7 +9,7 @@ question  | הא נשים
 tannaic   | אין מעכבין
 answer    | אמר אביי
 tannaic   | דתניא דבר
-ruling    | אמר רבי
+statement | אמר רבי
 question  | הא גופא
 tannaic   | מתעסקין בהן
 answer    | לא קשיא

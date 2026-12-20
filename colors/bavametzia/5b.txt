@@ -12,7 +12,7 @@ question  | ונימא שבועה
 rejection | השתא נמי
 answer    | דאמר כולה
 question  | וכי מאחר
-statement | אמר ר'
+answer    | אמר ר'
 verse     | שלי הוא
 question  | ונימא מיגו
 answer    | לא אמרינן

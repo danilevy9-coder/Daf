@@ -2,14 +2,11 @@ tannaic   | שהרי עונשן
 verse     | השמר לך
 tannaic   | מכאן ואילך
 verse     | ג] שנא'
-verse     | למען אשר
-back      | שהתרתי לך
+tannaic   | שהתרתי לך
 verse     | ת"ל ולא
-verse     | ולא יזבחו
 tannaic   | יכול יהא
 verse     | ת"ל חוקת
-question  | אלא אמר
-answer    | אתא לקמיה
+answer    | אלא אמר
 rejection | מה לנבלה
 answer    | משרצים טמאין
 rejection | מה לשרצים

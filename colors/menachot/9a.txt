@@ -3,13 +3,13 @@ question  | והא למה
 answer    | לימא בחצר
 verse     | בחצר אהל
 answer    | ולא יהא
-ruling    | איתמר בללה
+statement | איתמר בללה
 verse     | ויצק עליה
-back      | והדר והביאה
+statement | והדר והביאה
 tannaic   | תניא כוותיה
-ruling    | איתמר מנחה
+statement | איתמר מנחה
 question  | איתיביה ר'
-ruling    | איתמר שירים
+statement | איתמר שירים
 answer    | אליבא דר'
 tannaic   | דתנן נטמאו
 answer    | מאן דפסל

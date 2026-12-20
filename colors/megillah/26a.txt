@@ -1,9 +1,9 @@
 tannaic   | יקחו ספרים
-ruling    | גמ' בני
+statement | גמ' בני
 question  | ור' מנחם
 answer    | הואיל והעם
 tannaic   | בית הכנסת
-ruling    | אמר רבי
+statement | אמר רבי
 question  | מיתיבי א"ר
 tannaic   | מעשה בבית
 answer    | ההיא בי
@@ -20,4 +20,4 @@ answer    | והאי תנא
 tannaic   | דתניא אין
 statement | אמר אביי
 proof     | ש"מ אורח
-ruling    | אמר רבא
+statement | אמר רבא

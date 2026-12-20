@@ -2,7 +2,7 @@ answer    | הכא בקטלא
 tannaic   | ר' יהודה
 ruling    | אמר רב
 question  | א"ל אביי
-ruling    | איתמר אמר
+statement | איתמר אמר
 proof     | תניא נמי
 tannaic   | ר' יהודה
 question  | אמר רב

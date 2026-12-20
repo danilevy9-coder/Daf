@@ -7,7 +7,7 @@ tannaic   | רבי יוסי
 answer    | מי לא
 question  | ממאי דלמא
 answer    | דלמא עד
-ruling    | איתמר שחט
+statement | איתמר שחט
 question  | ומי אמר
 answer    | איבעית אימא
 question  | א"ל רבינא
@@ -15,6 +15,6 @@ answer    | א"ל לאו
 question  | לאו היינו
 tannaic   | דאיתמר שמע
 answer    | ועד כאן
-ruling    | אמר ח]
+statement | אמר ח]
 inquiry   | בעי רבא
 answer    | פשיטא שלש

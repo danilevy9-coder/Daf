@@ -9,15 +9,13 @@ question  | אימא מעיל
 answer    | תפשת מרובה
 question  | ואימא כיפה
 verse     | ושמת אותו
-verse     | אמר קרא
-verse     | הוא ובניו
 answer    | דבר השוה
 question  | אבנט נמי
 answer    | הניחא למאן
 question  | אלא למאן
 answer    | שם אבנט
 tannaic   | לא הספיק
-ruling    | גזז ומכר
+statement | גזז ומכר
 question  | תנן הלוקח
 tannaic   | הלוקח גז
 question  | אמאי כל

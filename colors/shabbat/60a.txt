@@ -11,7 +11,7 @@ tannaic   | מתני' לא
 question  | גמ' סנדל
 answer    | אמר שמואל
 story     | נהפך סנדלו
-statement | רבי אילעאי
+tannaic   | רבי אילעאי
 question  | אי הכי
 answer    | מעשה כי
 question  | ביום טוב

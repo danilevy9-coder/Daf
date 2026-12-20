@@ -1,4 +1,4 @@
-ruling    | א"ר זירא
+statement | א"ר זירא
 question  | והאיכא צדדין
 answer    | בית השחיטה
 inquiry   | איבעיא להו
@@ -11,5 +11,5 @@ answer    | חדוד שאני
 proof     | ת"ש ליבן
 tannaic   | ליבן שפוד
 answer    | התם נמי
-ruling    | אמר רב
+statement | אמר רב
 question  | ותיפוק ליה

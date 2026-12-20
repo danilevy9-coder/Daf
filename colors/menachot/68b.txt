@@ -17,7 +17,7 @@ story     | אמר רבינא
 tannaic   | מתני' העומר
 question  | גמ' יתיב
 story     | אמר לפניו
-ruling    | אמר רב
+statement | אמר רב
 question  | פשיטא מהו
 answer    | מהו דתימא
 inquiry   | בעי רמי
@@ -28,8 +28,8 @@ answer    | אמר רבה
 proof     | ת"ש ואם
 tannaic   | רבי אליעזר
 verse     | אביב במצרים
-back      | במצרים ונאמר
+tannaic   | במצרים ונאמר
 verse     | אביב לדורות
-back      | לדורות מה
+tannaic   | לדורות מה
 answer    | ואם איתא
 question  | מי סברת

@@ -1,5 +1,5 @@
 tannaic   | ומנחת כהנים
-ruling    | גמ' אמר
+statement | גמ' אמר
 tannaic   | אם אחרים
 question  | מאי קאמר
 answer    | הכי קאמר
@@ -9,5 +9,5 @@ tannaic   | ג] הלן
 question  | ואלא דאם
 answer    | לא צריכא
 question  | הא נמי
-ruling    | לא שנו
+statement | לא שנו
 answer    | מהו דתימא

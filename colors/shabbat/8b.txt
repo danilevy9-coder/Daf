@@ -5,8 +5,7 @@ tannaic   | דתנן אם
 question  | בשלמא רקק
 answer    | אלא לאו
 proof     | ש"מ אמר
-ruling    | אמר רב
-statement | אמר מר
+statement | אמר רב
 question  | אילימא אסקופת
 answer    | אלא אסקופת
 statement | אמר מר

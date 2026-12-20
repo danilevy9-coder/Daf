@@ -16,7 +16,7 @@ tannaic   | עוכלא תבלין
 statement | ואמר גורסק
 question  | והני נמי
 answer    | הני חשיבי
-ruling    | אמר רב
+statement | אמר רב
 tannaic   | דתנן אין
 statement | ואמר רב
 question  | ומאי אולמיה

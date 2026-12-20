@@ -1,6 +1,4 @@
 answer    | דהא עצים
-question  | ואי כתב
-answer    | צריכא אמר
 tannaic   | אמר מר
 question  | מאי משמע
 answer    | אמר אביי

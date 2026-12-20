@@ -6,3 +6,4 @@ proof     | ת"ש דא"ר
 rejection | תנא ושייר
 question  | ומאי שייר
 answer    | שייר מצורע
+ruling    | והלכתא מגלח

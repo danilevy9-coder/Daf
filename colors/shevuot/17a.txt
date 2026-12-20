@@ -13,4 +13,3 @@ answer    | התם בדלא
 inquiry   | בעא מיניה
 answer    | א"ל לא
 question  | מתקיף לה
-statement | אי דלא

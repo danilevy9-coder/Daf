@@ -8,13 +8,14 @@ question  | אלא לענין
 answer    | כיון דאיתקיש
 statement | אמר רב
 verse     | וישלך את
-back      | מה מת
+statement | מה מת
 question  | ורבנן למאי
 answer    | אימא לחומרא
 question  | למאי הלכתא
 answer    | טומאת עבודה
 tannaic   | מתני' מנין
 question  | גמ' פשיטא
+answer    | הא קמ"ל
 tannaic   | תניא חנניה
 answer    | לאפוקי ספינה
 question  | וריקן מאי

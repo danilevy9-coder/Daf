@@ -6,7 +6,7 @@ answer    | אמרוה רבנן
 question  | מאי הוי
 answer    | א"ל רבה
 proof     | ת"ש דתניא
-ruling    | ושלימה היתה
+statement | ושלימה היתה
 inquiry   | בעי רבי
 answer    | אמר רבא
 question  | ה"ד דמת
@@ -19,7 +19,7 @@ answer    | הרי היא
 question  | מאי הוי
 answer    | אמר ר"נ
 proof     | ת"ש דתניא
-ruling    | א"ר יוחנן
+statement | א"ר יוחנן
 question  | במאי קמיפלגי
 answer    | אבא יוסי
 inquiry   | בעי רבי

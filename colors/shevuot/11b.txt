@@ -16,7 +16,7 @@ question  | וכי פודין
 answer    | אמר רב
 question  | וקיימי ב"ד
 answer    | אמר רב
-proof     | איתיביה אמרו
+question  | איתיביה אמרו
 tannaic   | אמרו לו
 question  | ואמאי לימא
 answer    | ר' שמעון

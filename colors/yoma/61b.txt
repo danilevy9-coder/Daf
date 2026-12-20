@@ -1,4 +1,4 @@
-ruling    | אשם מצורע
+statement | אשם מצורע
 answer    | ר' מאיר דאמר
 question  | מתקיף ליה
 tannaic   | תניא כוותיה
@@ -8,9 +8,9 @@ answer    | אין והתניא
 statement | וא"ר אבינא
 tannaic   | רבי אלעזר
 verse     | ונתן מה
-back      | מה נתינה
+tannaic   | מה נתינה
 verse     | כי כחטאת
-back      | מה חטאת
+tannaic   | מה חטאת
 inquiry   | בעא מיניה
 answer    | א"ל וכי
 question  | וכי עדרו

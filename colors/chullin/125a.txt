@@ -1,5 +1,4 @@
 tannaic   | וקולית המוקדשין
-tannaic   | גמ' נוגע
 question  | היכי דמי
 answer    | דליכא כזית
 question  | ואי דאיכא
@@ -9,7 +8,7 @@ answer    | אמר רב
 question  | במאי אוקימתא
 answer    | דליכא כזית
 question  | אי הכי
-answer    | מילי מילי
+answer    | הא לא
 question  | מוקדשין מאי
 answer    | שימוש נותר
 question  | ואי מוח

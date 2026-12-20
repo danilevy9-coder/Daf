@@ -4,7 +4,6 @@ tannaic   | ומלקטין עצים
 statement | לא אמרן
 tannaic   | ומלקטין עשבים
 question  | למימרא דתלתן
-tannaic   | ורמינהי תלתן
 answer    | אמר רב
 statement | א"ר פפא
 tannaic   | וקוטמין נטיעה

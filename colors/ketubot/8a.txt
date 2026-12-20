@@ -3,9 +3,9 @@ story     | לוי איקלע
 question  | לימא בהא
 answer    | לא דכ"ע
 verse     | ויברא אלהים
-back      | וכתיב זכר
+answer    | וכתיב זכר
 verse     | זכר ונקבה
-back      | הא כיצד
+answer    | הא כיצד
 story     | רב אשי
 statement | משבעה ועד
 question  | וכי א"ל
@@ -13,6 +13,7 @@ answer    | אמר רב
 question  | ומעיקרא מאימת
 answer    | אמר רב
 question  | איני והא
+answer    | שאני רב
 story     | רבינא איעסק
 ruling    | ולית הלכתא
 story     | רב חביבא

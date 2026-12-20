@@ -1,4 +1,4 @@
-ruling    | אלא גוייתא
+statement | אלא גוייתא
 question  | א"ל רבא
 answer    | אלא ל"ש
 ruling    | ואמר רב

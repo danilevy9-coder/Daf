@@ -1,4 +1,4 @@
-ruling    | לא שנו
+statement | לא שנו
 question  | וכי לא
 answer    | אמר רב
 none      | הדרן עלך
@@ -12,5 +12,5 @@ question  | והרי כותל
 answer    | אמר רב
 tannaic   | וחכ"א כל
 answer    | במחיצות הניכרות
-ruling    | רב אמר
+statement | רב אמר
 question  | תנן וחכמים

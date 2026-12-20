@@ -6,7 +6,6 @@ question  | פשיטא לא
 answer    | לא צריכא
 statement | אמר ר"נ
 question  | למאי אי
-statement | אי להיזק
 answer    | לעולם לנתפס
 question  | מיתיבי אם
 tannaic   | אם היה

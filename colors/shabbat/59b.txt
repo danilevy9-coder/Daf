@@ -8,7 +8,7 @@ verse     | ותגזר אומר
 statement | דרש לוי
 inquiry   | א"ל רבינא
 answer    | א"ל תרי
-ruling    | אמר רב
+statement | אמר רב
 tannaic   | ולא בקטלא
 answer    | מאי קטלא
 tannaic   | ולא בטבעת

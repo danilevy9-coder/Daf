@@ -1,5 +1,4 @@
 tannaic   | מתני' הכותב
-tannaic   | גמ' דיו
 question  | לאתויי מאי
 answer    | לאתויי הא
 tannaic   | תני ר'
@@ -10,7 +9,7 @@ answer    | א"ר חסדא
 tannaic   | דתניא הרי
 question  | אמר רבא
 answer    | ר' אליעזר
-ruling    | א"ר אמי
+statement | א"ר אמי
 question  | והתנן כתב
 tannaic   | כתב על
 answer    | התם מחוסר

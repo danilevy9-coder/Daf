@@ -9,7 +9,7 @@ verse     | לתת לו
 answer    | מקיש חלק
 tannaic   | רבי אלעזר
 answer    | סבר לה
-ruling    | אמר רבי
+statement | אמר רבי
 question  | מותיב רב
 answer    | אמר ליה
 question  | מתקיף לה

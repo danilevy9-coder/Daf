@@ -5,11 +5,8 @@ question  | כל לאתויי
 answer    | לאתויי הא
 tannaic   | מביאין כלי
 verse     | ואף שלמה
-verse     | וכן הוא
-verse     | וזריתי פרש
-ruling    | אמר רב
+statement | אמר רב
 tannaic   | מתני' אין
-tannaic   | גמ' תנו
 verse     | ומוראכם וחתכם
 tannaic   | כל זמן
 question  | אמר רב
@@ -30,7 +27,7 @@ story     | אמר לה
 verse     | כי בגלל
 tannaic   | ותנא דבי
 verse     | ונתן לך
-back      | כל המרחם
+tannaic   | כל המרחם
 verse     | עד אשר
 statement | אמר שמואל
 question  | מאי קא

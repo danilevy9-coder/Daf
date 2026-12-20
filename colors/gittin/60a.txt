@@ -16,7 +16,7 @@ answer    | הכא במאי
 tannaic   | כתנאי אין
 statement | א"ר יוחנן
 verse     | אז אמרתי
-statement | ר"ש בן
+tannaic   | ר"ש בן
 verse     | לקוח את
 question  | ואידך נמי
 answer    | ההוא לבתר

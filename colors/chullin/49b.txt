@@ -6,7 +6,7 @@ question  | מאי חזית
 answer    | שאני הכא
 question  | אי הכי
 answer    | כר' עקיבא
-ruling    | אמר רב חלב
+statement | אמר רב חלב
 inquiry   | בעי רבי
 answer    | אמר אביי
 question  | מאי תיבעי
@@ -14,9 +14,9 @@ answer    | נהי דשרי
 story     | ההוא נקב
 question  | רבי שמעון
 tannaic   | דתניא חמשה
-ruling    | אמר רב
+statement | אמר רב
 question  | היכא אמרי
 answer    | אמרי לה
-ruling    | אמר רבא
+statement | אמר רבא
 question  | הי חימצא
 proof     | ת"ש דאמר

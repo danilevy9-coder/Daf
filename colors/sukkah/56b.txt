@@ -2,11 +2,11 @@ question  | והני תרתי
 answer    | אמר ר'
 question  | ונימא ליה
 answer    | אמר אביי
-ruling    | אמר רב
+statement | אמר רב
 question  | מיתיבי משמרה
 tannaic   | משמרה היוצאת
 answer    | האי תנא
-ruling    | אמר רבא
+statement | אמר רבא
 question  | והא תנא
 tannaic   | דתנא דבי
 question  | תיובתא דרב
@@ -14,5 +14,5 @@ tannaic   | הנכנסין חולקין
 question  | בשלמא למ"ד
 answer    | אמר אביי
 question  | ומשום אבוה
-statement | אמר אביי
+answer    | אמר אביי
 none      | הדרן עלך

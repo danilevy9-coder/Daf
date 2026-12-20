@@ -8,7 +8,7 @@ question  | למטה עד
 answer    | אמר רב
 question  | איני והאמר
 answer    | כי קא
-ruling    | אמר רב
+statement | אמר רב
 question  | מתקיף לה
 answer    | בשלמא מתניתין
 question  | והאמר רבה

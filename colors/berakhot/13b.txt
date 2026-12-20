@@ -21,7 +21,6 @@ question  | הכא נמי
 verse     | על לבבך
 answer    | ה"ק עד
 verse     | על לבבך
-verse     | ודברת בם
 answer    | התם נמי
 verse     | על לבבכם
 answer    | ההוא בדברי
@@ -44,7 +43,7 @@ question  | א"ל בר
 answer    | כדי להזכיר
 story     | אמר ר'
 question  | אמר ליה רב יוסף
-statement | אמר ליה
+answer    | אמר ליה
 question  | מקרא הוא
 answer    | אמרי מיגנא
 question  | והא ר'
@@ -58,4 +57,3 @@ tannaic   | דתנן ר"י
 question  | באמצע שואל
 answer    | חסורי מחסרא
 tannaic   | בפרקים שואל
-statement | רבי יהודה

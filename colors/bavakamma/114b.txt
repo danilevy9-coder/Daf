@@ -6,8 +6,7 @@ tannaic   | נטלו מוכסין
 question  | מני אי
 proof     | אי אמרת
 rejection | לא רבי
-question  | הב"ע בלסטים
-answer    | בלסטים מזויין
+answer    | הב"ע בלסטים
 question  | אי הכי
 answer    | תרי גווני
 proof     | ת"ש הגנב
@@ -17,8 +16,6 @@ answer    | בלסטים מזויין
 question  | אי הכי
 answer    | תרי גווני
 proof     | א"ל רב
-tannaic   | ת"ש דמתני
-proof     | טעמא מפני
 tannaic   | וכן נחיל
 question  | מאי וכן
 answer    | הכי קאמר
@@ -37,7 +34,6 @@ question  | ואכתי דאורייתא
 statement | והא כי
 answer    | בשבויה הקילו
 tannaic   | אבל לא
-tannaic   | מתני' המכיר
 question  | גמ' וכי
 answer    | א"ר יהודה
 statement | רב כהנא

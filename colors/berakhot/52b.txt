@@ -30,7 +30,7 @@ answer    | ב"ה סברי
 ruling    | א"ר יוסי
 tannaic   | בש"א נר
 story     | רב הונא
-ruling    | וא"ר יוחנן
+statement | וא"ר יוחנן
 tannaic   | בש"א שברא
 statement | אמר רבא
 question  | מתיב רב

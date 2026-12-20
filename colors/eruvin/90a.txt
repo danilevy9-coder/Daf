@@ -9,10 +9,8 @@ question  | וכי מאחר
 answer    | אכסדרה לא
 inquiry   | אם תימצי
 statement | תיקו גגין
-ruling    | רב אמר מותר לטלטל בכולו קשיא
-question  | מותר לטלטל
+question  | מותר לטלטל בכולו קשיא
 answer    | התם לא
-ruling    | ושמואל אמר
+statement | ושמואל אמר
 answer    | התם לא
 statement | איתמר ספינה
-ruling    | רב אמר

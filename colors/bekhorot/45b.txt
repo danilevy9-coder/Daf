@@ -14,12 +14,11 @@ answer    | אלא כושי
 question  | קפח י]
 verse     | ואנכי השמדתי
 answer    | אמר רב
-ruling    | אמר ר"ל
+statement | אמר ר"ל
 tannaic   | החרש השוטה
 question  | שכור יג]
 answer    | בשאר דברים
 tannaic   | ודלא כר'
-tannaic   | מתני' אלו
 question  | גמ' ואלו
 answer    | לעולם כ]
 tannaic   | והנושא נשים

@@ -1,13 +1,13 @@
 tannaic   | לגיגית תקצץ
-ruling    | א"ר יוחנן
+statement | א"ר יוחנן
 proof     | תניא נמי
-ruling    | ואמר מר
+statement | ואמר מר
 story     | דביתהו דזעירי
-ruling    | ואמר מר
+statement | ואמר מר
 inquiry   | איבעיא להו
 answer    | אמר רב
 story     | כי הוינא
-ruling    | אמר רבא
+statement | אמר רבא
 story     | רבינא איקלע
 statement | דאמר רב אדא
 tannaic   | ת"ר רוחצים
@@ -15,7 +15,7 @@ question  | ורמינהו רוחצים
 answer    | א"ר יוחנן
 tannaic   | דתנן כל
 verse     | ולמקוה המים
-back      | דברי ר"מ
+tannaic   | דברי ר"מ
 verse     | ימים אלא
 tannaic   | אלא שיש
 question  | מתקיף לה

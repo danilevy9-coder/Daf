@@ -4,7 +4,6 @@ answer    | דאי מהתם
 question  | טומאת אוכלין
 answer    | א"ר אבהו
 verse     | דאמר קרא
-verse     | מכל האוכל
 answer    | אוכל הבא
 question  | מחוסר שחיטה
 answer    | טעון קריעה
@@ -26,7 +25,7 @@ verse     | אלה המצות
 tannaic   | שאין נביא
 answer    | אלא שכחום
 tannaic   | השותה מלא
-ruling    | אמר רב
+statement | אמר רב
 question  | והא אנן
 answer    | אימא כמלא
 question  | מיתיבי כמה

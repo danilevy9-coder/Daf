@@ -1,28 +1,27 @@
 answer    | קרא לתשיעי
 verse     | עשירי ולעשירי
-back      | ולעשירי תשיעי
+answer    | ולעשירי תשיעי
+tannaic   | א]
 verse     | עשירי ולעשירי
-back      | ולעשירי תשיעי
+answer    | ולעשירי תשיעי
 verse     | ת"ל וכל
-verse     | וכל מעשר
 question  | יכול שאני
 answer    | אמרת הואיל
 question  | והתניא מה
 tannaic   | מה הוא
-question  | תאני תנא
-answer    | ר' אלעזר
-tannaic   | ר' אלעזר
+answer    | תאני תנא
+tannaic   | ר' אלעזר ב"ר שמעון אומר
 answer    | סבר לה
-ruling    | אמר רבא
+statement | אמר רבא
 question  | מ"ט ג]
 answer    | עשירי קא
-ruling    | יצאו שנים
+statement | יצאו שנים
 question  | הא תו
 answer    | היינו הך
 story     | יתיב רב
 question  | בזה אחר זה בהדיא
 verse     | עשירי ולעשירי
-back      | ולעשירי עשירי
+question  | ולעשירי עשירי
 answer    | לא לאיתויי
 question  | אי משום
 answer    | דקדים חד
@@ -33,7 +32,7 @@ answer    | אפי' תימא
 question  | מאי רבי
 tannaic   | דתניא קרא
 verse     | אחד עשר
-back      | ולאחד עשר
+tannaic   | ולאחד עשר
 answer    | אמר רבא
 tannaic   | יצאו שנים
 answer    | לא קשיא

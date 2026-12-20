@@ -3,7 +3,7 @@ question  | וסבר ר'
 tannaic   | והתניא הזב
 answer    | ההיא ר'
 tannaic   | מתני' נכרי
-ruling    | גמ' א"ר
+statement | גמ' א"ר
 verse     | כל המכבה
 statement | נימא מסייע
 tannaic   | נכרי שבא

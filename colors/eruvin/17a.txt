@@ -1,6 +1,6 @@
 question  | רישא רבי
 answer    | אין משום
-ruling    | אמר רב
+statement | אמר רב
 story     | אמרו ליה
 statement | אמר רב אשי
 question  | מאי קשיא
@@ -21,7 +21,6 @@ tannaic   | וחכמים אומרים
 question  | היינו ת"ק
 answer    | איכא בינייהו
 tannaic   | מתני' ארבעה
-tannaic   | גמ' ת"ר
 question  | מותרין בגזל עצים יבשים האי
 tannaic   | דאמר מר
 answer    | התם בהיזמי

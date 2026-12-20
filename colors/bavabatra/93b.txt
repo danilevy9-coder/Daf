@@ -1,6 +1,5 @@
 tannaic   | נותן לו
 question  | מאן תנאי
-statement | אילימא רבי
 answer    | תרוייהו בתר
 statement | אלא אי
 tannaic   | ת"ר מהו
@@ -19,5 +18,3 @@ question  | ודלמא כולה
 tannaic   | המוכר פירות
 proof     | אלא הא
 tannaic   | רשב"ג אומר
-tannaic   | מתני' המוכר
-tannaic   | גמ' תאני

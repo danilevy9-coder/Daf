@@ -3,9 +3,9 @@ answer    | לחיורא דתותי
 ruling    | א"ר נחוניא
 question  | מתקיף לה
 answer    | אין אומרים
-ruling    | ומים זכין
+statement | ומים זכין
 tannaic   | (ניטל לחי
-ruling    | א"ר זירא
+statement | א"ר זירא
 tannaic   | ניטלה האם
 question  | תנו רבנן
 tannaic   | כל שצמקה
@@ -23,11 +23,10 @@ tannaic   | אמר מר
 answer    | אמר רב
 inquiry   | איבעיא להו
 proof     | תא שמע
-ruling    | רבה בר
+statement | רבה בר
 tannaic   | רבי אלעזר
 inquiry   | בעי רבי
 statement | תיקו אמר
-ruling    | אמר רב
 inquiry   | בעא מיניה
 answer    | אמר ליה
 question  | אמר ליה

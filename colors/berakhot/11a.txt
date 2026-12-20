@@ -15,14 +15,12 @@ question  | אי הכי
 answer    | האי טריד
 question  | אי משום
 verse     | פאר שנאמר
-back      | שנאמר פארך
+question  | שנאמר פארך
 verse     | פארך חבוש
 answer    | התם טריד
 question  | א] וב"ש
 answer    | ההוא מבעי
 tannaic   | ת"ר בה"א
-story     | אמר לו
-statement | אמר להם
 question  | מאי ולא
 answer    | וכי תימא
 tannaic   | תני רב
@@ -30,6 +28,5 @@ statement | רב יוסף
 tannaic   | דתנן מי
 statement | רב נחמן
 tannaic   | דתנן אמר
-tannaic   | מתני' בשחר
 question  | גמ' מאי
-statement | אמר ר'
+answer    | אמר ר'

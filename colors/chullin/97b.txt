@@ -6,9 +6,9 @@ question  | וכ"ת מאי
 answer    | כרותח דמבושל
 question  | והא מדקאמר
 answer    | קשיא אמר
-ruling    | אמר רבי
+statement | אמר רבי
 story     | אמר ליה
-ruling    | אמר רב
+statement | אמר רב
 story     | אמר רב
 question  | כי משערינן
 answer    | פשיטא דבדידיה

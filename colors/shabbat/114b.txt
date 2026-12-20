@@ -7,14 +7,13 @@ question  | ושבות קרובה
 tannaic   | מוצאי שבת
 question  | ליתקע כי
 answer    | אלא מחוורתא
-ruling    | אמר רבי
-statement | אמר רב מנא
+statement | אמר רבי
 verse     | שבתון שבות
 question  | שבות למאי
 verse     | לא תעשה
 answer    | אלא לאו
 proof     | ש"מ אמר
-ruling    | אמר רבי
+statement | אמר רבי
 question  | מיתיבי מנין
 verse     | שבתון שבות
 question  | שבות למאי

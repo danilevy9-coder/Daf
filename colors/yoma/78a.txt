@@ -1,16 +1,14 @@
 verse     | מפכין עתידין
-verse     | ביום ההוא
 statement | אמר רב
 ruling    | ולית הילכתא
 question  | (תינח יום
 answer    | אמר נחמיה
 question  | תינח מנעל
 answer    | אמר רב
-ruling    | רב אשי
+statement | רב אשי
 story     | ריש גלותא
 tannaic   | תני יהודה
 statement | אמר רבי
-ruling    | אמר רב
 story     | רב יהודה מצטנן
 statement | אמר רב
 story     | זעירא בר

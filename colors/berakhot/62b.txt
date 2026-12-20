@@ -9,14 +9,12 @@ story     | רבי אלעזר
 statement | אמר רבי
 question  | ומאי היא
 verse     | דכתיב ויבא
-verse     | ויבא אל
 tannaic   | תנא גדר
 statement | אמר ר'
 verse     | והמלך דוד
-verse     | אם ה'
 statement | אמר ליה
 verse     | כי תשא
-back      | מיד ויעמוד
+statement | מיד ויעמוד
 verse     | ויסת את
 statement | וכיון דמנינהו
 verse     | ויתן ה'
@@ -26,7 +24,7 @@ statement | אמר רבי
 question  | ובהשחית ראה
 answer    | אמר רב
 verse     | ויאמר יעקב
-back      | ושמואל אמר
+answer    | ושמואל אמר
 verse     | אלהים יראה
 statement | רבי יצחק
 verse     | ולקחת את
@@ -35,8 +33,7 @@ verse     | בהר ה'
 statement | פליגי בה
 verse     | אשר יאמר
 tannaic   | לא יכנס
-ruling    | אמר רבא
-statement | אמר רב
+statement | אמר רבא
 verse     | ובבא עם
 tannaic   | ורקיקה מקל
 statement | אמר רב
@@ -45,5 +42,5 @@ answer    | אמר ליה
 question  | תנא יליף
 tannaic   | דתניא לא
 verse     | כי אין
-back      | והלא דברים
+tannaic   | והלא דברים
 answer    | אמר ליה

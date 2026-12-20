@@ -1,7 +1,7 @@
 answer    | שפצעה בפניה
 statement | אמר רב
 verse     | והתנחלתם אותם
-back      | אותם לבניכם ולא
+statement | אותם לבניכם ולא
 question  | שקוד מנו
 answer    | אימא אף
 ruling    | אמר מר
@@ -13,6 +13,6 @@ answer    | רבה ורב
 question  | מתיב רבא
 answer    | אלא אי
 question  | ומיגבא מאימת
-statement | אמר רב
+answer    | אמר רב
 question  | ומי אמר
 answer    | ולטעמיך תיגבי

@@ -7,5 +7,5 @@ question  | גמ' מאי
 answer    | לא מיבעיא
 tannaic   | תני ר'
 question  | אנוס דמתניתין
-answer    | אלא בישן
+answer    | לפי שאין
 question  | והאמר רב

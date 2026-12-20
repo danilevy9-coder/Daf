@@ -18,9 +18,9 @@ answer    | לא כיחו
 question  | והא תניא
 tannaic   | כיחו שנתלש
 answer    | אלא מחוורתא
-ruling    | אמר ר"ל
+statement | אמר ר"ל
 verse     | כל משנאי
-back      | אל תקרי
+statement | אל תקרי
 question  | והא מינס
 answer    | כיח ורק
 tannaic   | מתני' לא
@@ -29,5 +29,5 @@ answer    | אמר רב
 inquiry   | איבעיא להו
 answer    | אמר אביי
 question  | היא גופא
-statement | אמר אביי
+answer    | אמר אביי
 proof     | מנא אמינא

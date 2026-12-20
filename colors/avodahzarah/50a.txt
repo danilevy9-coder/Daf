@@ -2,7 +2,7 @@ statement | במקורבות נמי
 question  | והא בצד
 answer    | בצד ארבע
 statement | רבי ישמעאל
-proof     | ורמינהי אבנים
+question  | ורמינהי אבנים
 answer    | אמר רבא
 question  | וסבר ר'
 tannaic   | והתניא ר'
@@ -16,6 +16,5 @@ answer    | רבי מנחם
 question  | מ"ט דמאן
 answer    | סבר לה
 verse     | שנאמר ויצמדו
-verse     | ויצמדו לבעל
-back      | מה מת
+answer    | מה מת
 tannaic   | אמר רב

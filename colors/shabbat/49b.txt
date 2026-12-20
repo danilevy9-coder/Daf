@@ -23,5 +23,5 @@ tannaic   | דתניא אין
 question  | מרה"י לרשות
 answer    | אביי ורבא
 tannaic   | בגיזי צמר
-ruling    | אמר רבא
+statement | אמר רבא
 question  | איתיביה ההוא

@@ -4,8 +4,7 @@ tannaic   | עיסה של
 question  | לימא מסייע
 answer    | היא היא
 verse     | עריסותיכם עריסותיכם
-verse     | עריסותיכם תרי
-back      | תרי זימני
+answer    | תרי זימני
 tannaic   | של תרומה
 answer    | דלית בה
 tannaic   | ושל תרומה
@@ -24,11 +23,11 @@ answer    | למ"ד מפני
 tannaic   | ואם נטל
 answer    | למ"ד מפני
 tannaic   | עלתה חזזית
-ruling    | אמר רב
+statement | אמר רב
 question  | אמר ליה
 answer    | אלא אי
-ruling    | אמר רב
+statement | אמר רב
 tannaic   | נטלה פטמתו
-ruling    | אמר רבא
+statement | אמר רבא
 question  | והא אנן
 answer    | לא קשיא

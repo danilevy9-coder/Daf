@@ -6,7 +6,7 @@ answer    | מהו דתימא
 question  | ואימא הכי
 answer    | עץ עבות
 tannaic   | ת"ר יבשו
-ruling    | ואמר רב
+statement | ואמר רב
 tannaic   | נקטם ראשו
 inquiry   | בעי רבי
 question  | ותפשוט ליה
@@ -24,11 +24,11 @@ answer    | לא אמרינן
 question  | מאי טעמא
 answer    | יליף לקיחה
 verse     | ולקחתם לכם
-back      | וכתיב התם
+answer    | וכתיב התם
 verse     | ולקחתם אגודת
-back      | מה להלן
+answer    | מה להלן
 question  | מאן תנא
 answer    | לעולם רבנן
 tannaic   | או שהיו
-ruling    | אמר רב
+statement | אמר רב
 question  | א"ל רבא

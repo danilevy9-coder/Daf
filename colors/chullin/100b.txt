@@ -3,7 +3,6 @@ tannaic   | מתני' נוהג
 question  | גמ' וסבר
 tannaic   | ר' יהודה אומר
 verse     | תלמוד לומר
-verse     | נבלה וטרפה
 tannaic   | מי שאיסורו
 question  | וכי תימא
 tannaic   | והתניא האוכל
@@ -17,5 +16,5 @@ question  | וקשיא לן
 answer    | וא"ר יוחנן
 proof     | דיקא נמי
 tannaic   | א"ר יהודה
-ruling    | גופא האוכל
+statement | גופא האוכל
 tannaic   | האוכל גיד

@@ -8,11 +8,11 @@ statement | ולא עוד
 verse     | כל צורריו
 question  | איני והאמר
 verse     | עוזבי תורה
-back      | ותניא ר'
+question  | ותניא ר'
 verse     | אל תתחר
 answer    | מי שלבו
 verse     | אל תתחר
-back      | להיות כמרעים
+answer    | להיות כמרעים
 verse     | אל יקנא
 answer    | לא קשיא
 statement | דאמר רב
@@ -21,7 +21,7 @@ statement | צדיק ממנו בולע
 answer    | ואי בעית
 statement | אמר עולא
 tannaic   | מתני' קראו
-ruling    | גמ' הא
+statement | גמ' הא
 question  | מני מתני'
 answer    | לא תנא
 tannaic   | דתניא קראו

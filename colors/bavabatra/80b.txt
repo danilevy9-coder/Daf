@@ -16,21 +16,15 @@ answer    | אמר לך
 proof     | תניא כוותיה
 tannaic   | זיתים לקוץ
 question  | ובתולת השקמה
-tannaic   | ורמינהי אין
 statement | מעם הארץ הוא
 answer    | אמר אביי
 tannaic   | בדקלים ובארזים
 question  | וארז אין
 proof     | והא דריש
 verse     | צדיק כתמר
-verse     | אם נאמר
-verse     | אילו נאמר
-verse     | לכך נאמר
-verse     | ואם נאמר
-verse     | לכך נאמר
 answer    | אלא הב"ע
 statement | דאמר רבה
 verse     | אתן במדבר
-back      | ארז ארזא
+statement | ארז ארזא
 question  | הני ז'
 answer    | כי אתא

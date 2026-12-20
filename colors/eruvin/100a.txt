@@ -1,8 +1,8 @@
 answer    | משום דהוי
 tannaic   | שרשיו גבוהין
-ruling    | רבה אמר מותר להשתמש בהן דכל
+statement | רבה אמר מותר להשתמש בהן דכל
 story     | ההוא דיקלא
-ruling    | אמר רב
+statement | אמר רב
 question  | פשיטא מהו
 answer    | מהו דתימא
 tannaic   | תנן שרשיו

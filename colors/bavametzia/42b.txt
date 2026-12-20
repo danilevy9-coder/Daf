@@ -3,7 +3,6 @@ question  | נימא לה
 answer    | לא אמר
 question  | נימא ליה
 answer    | אמר כ"ש
-statement | אלא אמר
 story     | ההוא אפוטרופא
 question  | מכדי בקרא
 answer    | הכי נמי

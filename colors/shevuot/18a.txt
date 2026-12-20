@@ -1,6 +1,5 @@
 statement | ואי בעם
 question  | ואלא בשאין
-statement | אילימא בתלמיד
 answer    | לעולם בסמוך
 statement | אמר רבא
 tannaic   | היה משמש

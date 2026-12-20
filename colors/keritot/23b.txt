@@ -1,7 +1,6 @@
 tannaic   | דתניא אשר
-statement | רבי אומר
 verse     | כל חלב
-statement | ומעילה איסור
+answer    | ומעילה איסור
 question  | והא תניא
 answer    | אלא תנאי
 question  | ולמ"ד בקדשים
@@ -11,4 +10,4 @@ tannaic   | המביא אשם
 question  | גמ' במאי
 answer    | ר"מ סבר
 tannaic   | תנא בין
-ruling    | א"ר ששת
+statement | א"ר ששת

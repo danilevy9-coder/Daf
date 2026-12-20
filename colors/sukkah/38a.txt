@@ -1,6 +1,6 @@
 statement | שירי מצוה
 story     | רב אחא
-ruling    | ולאו מלתא
+statement | ולאו מלתא
 tannaic   | מתני' מי
 question  | גמ' אמרת
 answer    | אמר רב
@@ -12,6 +12,4 @@ question  | מאי קושיא
 answer    | דלמא מצוה
 proof     | דיקא נמי
 tannaic   | מי שבא
-tannaic   | מתני' מי
-tannaic   | גמ' ת"ר
-ruling    | אמר רבא
+statement | אמר רבא

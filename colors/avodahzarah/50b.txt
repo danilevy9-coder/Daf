@@ -20,4 +20,4 @@ answer    | היינו דקא"ל
 statement | אמר רב
 question  | א"ל אביי
 answer    | אמר ליה
-proof     | איתיביה ספת
+question  | איתיביה ספת

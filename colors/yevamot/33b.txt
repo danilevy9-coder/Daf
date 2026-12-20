@@ -2,8 +2,6 @@ answer    | ואיסור כולל
 question  | מיתיבי זר
 answer    | אמר רב
 question  | אי הכי
-answer    | מתקיף לה
-question  | למאי נפקא
 answer    | לקוברו בין
 tannaic   | מתני' שנים
 question  | גמ' החליפו

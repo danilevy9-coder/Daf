@@ -20,4 +20,4 @@ question  | מכלל דביצים
 answer    | אין דאמר
 statement | דאמר רב
 tannaic   | ב"ה אומרים
-ruling    | אמר רב
+statement | אמר רב

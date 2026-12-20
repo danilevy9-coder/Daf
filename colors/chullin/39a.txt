@@ -1,5 +1,5 @@
 answer    | לא ילפינן
-ruling    | אתמר השוחט
+statement | אתמר השוחט
 question  | מתיב רב
 tannaic   | א"ר יוסי
 question  | מאי אין

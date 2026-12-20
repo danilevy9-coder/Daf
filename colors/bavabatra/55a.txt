@@ -8,5 +8,6 @@ statement | רב הונא
 question  | א"כ בטלת
 answer    | אלא מה
 statement | אמר רב
+ruling    | הלכתא כרב
 question  | פאה מאי
 tannaic   | דתנן ואלו

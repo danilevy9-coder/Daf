@@ -1,5 +1,5 @@
 tannaic   | מי שזמן
-ruling    | גמ' אתמר
+statement | גמ' אתמר
 question  | לימא רב
 tannaic   | רבי אומר
 ruling    | ואמר רב

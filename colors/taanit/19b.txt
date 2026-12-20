@@ -1,4 +1,4 @@
-ruling    | בצורתא מדינתא
+statement | בצורתא מדינתא
 story     | דא"ר יוחנן
 tannaic   | ירדו לצמחין
 answer    | בשלמא לצמחים

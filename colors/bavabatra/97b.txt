@@ -5,9 +5,7 @@ tannaic   | מפיה ומשוליה
 question  | ואלא למעוטי
 proof     | והא תניא
 question  | ואלא למעוטי
-statement | אי למעוטי
 answer    | אלא למעוטי
 inquiry   | בעא מיניה
 answer    | אמר ליה
 tannaic   | קנקנים בשרון
-tannaic   | מתני' המוכר

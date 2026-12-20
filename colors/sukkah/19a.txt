@@ -5,7 +5,7 @@ answer    | תרגמה רבא
 statement | בסורא מתני
 ruling    | והלכתא כלישנא
 story     | רב אשי
-ruling    | נראה מבחוץ ושוה מבפנים נידון
+statement | נראה מבחוץ ושוה מבפנים נידון
 tannaic   | תנא פסל
 question  | מאי פסל
 answer    | אמר עולא

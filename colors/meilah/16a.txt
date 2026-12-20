@@ -1,6 +1,4 @@
-rejection | לא שנו
-tannaic   | פליגא אדרב
-rejection | לא פליגא
+statement | לא שנו
 question  | מיתיבי מיתת
 answer    | אימא הא
 question  | אבל מיתת

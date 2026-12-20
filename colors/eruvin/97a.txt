@@ -5,7 +5,7 @@ question  | וליענבינהו מיענב
 answer    | אמר רב
 question  | טעמא דעניבה
 answer    | דעניב להו
-ruling    | אמר רב
+statement | אמר רב
 question  | מה נפשך
 answer    | לעולם מחד
 question  | איני והא

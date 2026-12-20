@@ -1,14 +1,13 @@
 question  | יתעשרו מזה
 answer    | א"ל אמר
 verse     | אמר קרא
-verse     | העשירי תן
 answer    | תן עשירי
 question  | אי הכי
 answer    | וצאן משמע
 question  | הכא נמי
 answer    | אמר אביי
 verse     | כל מעשר
-back      | הוי אמינא
+answer    | הוי אמינא
 question  | ואתי בק"ו
 answer    | בקר וצאן הוא
 verse     | דגן למעוטי
@@ -21,10 +20,9 @@ tannaic   | מתני' מעשר
 question  | גמ' מנא
 answer    | אמר רבה
 verse     | דאמר קרא
-verse     | עוד תעבורנה
 answer    | וקים להו
 question  | היו בין
 tannaic   | והא קתני
 answer    | ט"ז מיל
 question  | וכמה אמר
-ruling    | אמר רב
+answer    | אמר רב

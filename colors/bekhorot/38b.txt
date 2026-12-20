@@ -15,10 +15,9 @@ question  | איזהו תבלול
 tannaic   | לבן הפוסק
 answer    | רבי יוסי
 tannaic   | ר' יוסי
-ruling    | אמר רב
+statement | אמר רב
 question  | מ"ט דרבי
 verse     | דכתיב יצא
-verse     | יצא מחלב
 answer    | תרבא דעינא
 question  | ור"מ מ"ט
 answer    | דבר המבלבל
@@ -35,5 +34,5 @@ proof     | תא שמע
 answer    | דלמא פירי
 question  | וכמה מאכילין
 answer    | אמר רבי
-ruling    | אמר טז]
+statement | אמר טז]
 inquiry   | בעי במערבא

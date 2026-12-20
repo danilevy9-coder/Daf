@@ -1,5 +1,4 @@
 statement | אין זקוק
-ruling    | א"ר זירא
 question  | מאי טעמא
 answer    | קסבר כבתה
 story     | אמרוה רבנן
@@ -12,7 +11,7 @@ answer    | אמר רבה
 tannaic   | ת"ר מצות
 statement | אמר עולא
 tannaic   | ת"ר נר
-ruling    | אמר רבא
+statement | אמר רבא
 question  | מאי חנוכה
 tannaic   | דתנו רבנן
 statement | אמר רבינא

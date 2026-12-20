@@ -12,14 +12,15 @@ answer    | רב אחא
 question  | אי הכי
 answer    | אלא אמר
 verse     | בני ישראל
-back      | בני ישראל
+answer    | בני ישראל
 verse     | [איש] הכא
 answer    | הכא בני
 verse     | איש אמרי
 question  | אמרי אי
+answer    | אימא בני
 verse     | איש א"ר
 answer    | א"ר יוחנן
 verse     | נזיר עולם
 question  | אימא בני
 verse     | איש האמר
-back      | האמר רבי
+question  | האמר רבי

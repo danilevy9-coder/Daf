@@ -10,7 +10,7 @@ answer    | אלא אסקופה
 question  | בין שחזר
 answer    | אלא אסקופה
 tannaic   | דתניא המוציא
-ruling    | לא שנו
+statement | לא שנו
 answer    | אלמא קסבר
 statement | ור' יוחנן
 question  | כחזקיה לא

@@ -15,4 +15,4 @@ statement | א"ר אבא
 question  | מיתיבי רשב"ג
 tannaic   | עלה והסיב
 answer    | אצטרופי מצטרף
-ruling    | איתמר נמי
+statement | איתמר נמי

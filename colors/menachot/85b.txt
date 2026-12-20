@@ -3,7 +3,7 @@ answer    | הא לא
 question  | א] מאי
 proof     | תא שמע
 tannaic   | ניר חציה
-ruling    | אמר רבי
+statement | אמר רבי
 tannaic   | תניא ג]
 story     | רב חלקיה
 tannaic   | ואם התליעה
@@ -12,7 +12,7 @@ statement | תיקו בעי
 inquiry   | בעי רבא
 statement | תיקו תנן
 tannaic   | תנן התם
-ruling    | אמר שמואל
+statement | אמר שמואל
 inquiry   | ה] בעי
 statement | תיקו מתני'
 tannaic   | מתני' תקוע

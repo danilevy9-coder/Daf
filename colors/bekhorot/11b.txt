@@ -1,4 +1,4 @@
-ruling    | ממורחין מן
+statement | ממורחין מן
 question  | דמרחינהו מאן
 answer    | אלא דמרחינהו
 tannaic   | תנן התם
@@ -7,7 +7,6 @@ story     | יתיב רב
 rejection | דלמא כאן
 question  | אזכרתן מילתא
 verse     | שנאמר ואל
-verse     | ואל הלוים
 answer    | טבלים שאתה
 tannaic   | ואם מת
 question  | דמית היכא

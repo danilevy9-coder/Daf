@@ -1,6 +1,6 @@
 answer    | בהשג יד
 question  | אמר רב
-ruling    | אמר רב
+answer    | אמר רב
 question  | פשיטא מהו
 answer    | מהו דתימא
 story     | רבי יהודה
@@ -9,7 +9,7 @@ question  | וכמה תלתא
 answer    | תלתא זוזי
 question  | קשיא הלכתא
 answer    | לא קשיא
-ruling    | אמר רבי
+statement | אמר רבי
 question  | מי שיש
 answer    | אלא לרבי
 story     | רב אחא
@@ -17,7 +17,7 @@ ruling    | רבי יהודה
 question  | וסתם לן
 answer    | אלא אפי'
 story     | רב ב]
-ruling    | אמר רב
+statement | אמר רב
 inquiry   | איבעיא להו
 proof     | אר"נ ת"ש
 question  | מני אילימא
@@ -26,6 +26,6 @@ question  | ואי ס"ד
 answer    | ותו לא
 tannaic   | אחת ביכרה
 proof     | מסייע ליה
-ruling    | ואמר רב
+statement | ואמר רב
 answer    | וצריכא דאי
-ruling    | אמר רבי
+statement | אמר רבי

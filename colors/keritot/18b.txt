@@ -2,23 +2,20 @@ answer    | ר' אליעזר
 tannaic   | ת"ר אכל
 verse     | על שגגתו
 tannaic   | אפילו על
-ruling    | אמר ר'
+statement | אמר ר'
 question  | א"ל אביי
 rejection | דילמא והוא
 question  | מה אילו
 rejection | דילמא כוליה
 question  | והא בין
-statement | אמרי כי
+answer    | אמרי כי
 question  | והא מדסיפא
-statement | רבי היא דתניא
+answer    | רבי היא דתניא
 question  | איתיביה רבא
 answer    | ת"ל תמעול
 verse     | תמעול מעל
-back      | ריבה ואמאי
-statement | אמרי כי
-answer    | ואיבעית אימא
-ruling    | וכן אמר
+question  | ריבה ואמאי
+answer    | אמרי כי
+statement | וכן אמר
 answer    | אלא הכי
 question  | בשלמא לרבי
-answer    | אלא לריש
-tannaic   | הלך בראשון

@@ -1,6 +1,5 @@
 tannaic   | ובא ואוכלן
 question  | מתיב רב
-tannaic   | ורמינהי הפיגם
 answer    | הוא מותיב
 tannaic   | בכדי מן
 statement | וכן אמר

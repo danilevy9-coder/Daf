@@ -5,7 +5,6 @@ answer    | הקב"ה עושה
 verse     | על כן
 question  | ושמא תאמר
 verse     | ת"ל וקווי
-verse     | וקווי ה'
 question  | ונילף ממתים
 answer    | סבר לה
 tannaic   | דתניא ר"א
@@ -13,9 +12,9 @@ question  | מתים שהחיה
 verse     | ה' ממית
 tannaic   | ר' יהושע
 question  | ומאן נינהו
-statement | אמר רב
+answer    | אמר רב
 verse     | ובני אפרים
-back      | וכתיב ויתאבל
+statement | וכתיב ויתאבל
 verse     | ויתאבל אפרים
 statement | ושמואל אמר
 verse     | ויאמר אלי
@@ -23,7 +22,7 @@ statement | ר' ירמיה
 verse     | העצמות היבשות
 statement | ר' יצחק
 verse     | ואבוא ואראה
-back      | וכתיב התם
+statement | וכתיב התם
 verse     | והעבירני עליהם
 statement | ר' יוחנן
 story     | אמרו לבעליהן
@@ -33,9 +32,9 @@ statement | א"ר יצחק
 tannaic   | ת"ר ששה
 statement | וכולהו גמרא
 verse     | ונבוכדנצר מלכא
-back      | וכתיב איתי
+statement | וכתיב איתי
 verse     | איתי גוברין
-back      | וכתיב ומתכנשין
+statement | וכתיב ומתכנשין
 verse     | ומתכנשין אחשדרפניא
 tannaic   | תני דבי
 verse     | באדין גבריא

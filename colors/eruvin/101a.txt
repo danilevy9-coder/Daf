@@ -7,12 +7,12 @@ answer    | אביי מתרץ
 tannaic   | ת"ר סוכי
 question  | היכי דמי
 answer    | איכא דאמרי
-ruling    | אמר רב
+statement | אמר רב
 story     | א"ל ההוא
 verse     | טובם כחדק
 story     | אמר ליה
 verse     | ישר ממסוכה
-back      | ואלא מאי
+story     | ואלא מאי
 verse     | קומי ודושי
 tannaic   | מתני' לא
 question  | גמ' ורבנן

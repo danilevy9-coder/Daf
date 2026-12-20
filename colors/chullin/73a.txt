@@ -14,7 +14,7 @@ answer    | אמר רבא
 tannaic   | וכי מי
 proof     | תניא נמי
 tannaic   | אמר להן
-ruling    | אמר רשב"ל
+statement | אמר רשב"ל
 question  | מ"ט דר'
 answer    | האי אית
 question  | מיתיבי אמר

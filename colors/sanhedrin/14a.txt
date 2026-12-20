@@ -5,7 +5,6 @@ proof     | והא אמר
 answer    | סמכיה ר'
 statement | אמר רבי
 question  | מאי אין
-statement | אילימא דלא
 answer    | אלא דלא
 statement | פשיטא סומכין
 question  | אלא סומכין
@@ -15,18 +14,17 @@ statement | דא"ר שמואל
 verse     | לא יהיה
 question  | מאי זקן
 verse     | אילימא זקן
-verse     | כל מרבית
 answer    | אלא סמיכה
 story     | רבי זירא
 tannaic   | עריפת עגלה
 verse     | זקניך שנים ואין
-back      | שנים ואין
+tannaic   | שנים ואין
 question  | ור"ש האי
 answer    | ההוא מיבעי
 question  | ור' יהודה
 answer    | מזקני זקניך
 verse     | זקניך הוה
-back      | הוה אמינא
+answer    | הוה אמינא
 question  | אי יליף
 answer    | אלא וי"ו
 question  | אלא מעתה

@@ -6,12 +6,12 @@ tannaic   | תורמין בצל
 question  | מאי לאו
 answer    | היכא דאיכא
 tannaic   | דתנן כל
-ruling    | אמר רב
+statement | אמר רב
 story     | מר בריה
-ruling    | אמר רב
+statement | אמר רב
 question  | מאי טעמא
 verse     | לחם עוני
-ruling    | א"ר אבא
+statement | א"ר אבא
 question  | מ"ט לחם
 verse     | לחם משנה
 story     | א"ר אשי

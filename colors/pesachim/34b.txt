@@ -13,7 +13,7 @@ answer    | אלמא אין
 story     | יתיב רב
 question  | אמר ליה
 answer    | אמר ליה
-ruling    | הקדישן ואח"כ
+statement | הקדישן ואח"כ
 question  | והא ענבים
 answer    | אמר רב
 question  | דרכן ואפילו

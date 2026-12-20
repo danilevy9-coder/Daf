@@ -7,7 +7,7 @@ question  | ואי זו
 answer    | נשבע לשנות
 statement | אמר רב
 question  | נשבע מנלן
-statement | א"ר יוחנן
+answer    | א"ר יוחנן
 verse     | לא תשא
 statement | ב"ד של
 question  | א"ל רב
@@ -15,7 +15,7 @@ statement | דלמא הכי
 verse     | לא ינקה
 answer    | אי כתיב
 verse     | כי לא
-back      | כדקאמרת השתא
+answer    | כדקאמרת השתא
 verse     | כי לא
 question  | אשכחן שבועת
 statement | ר' יוחנן
@@ -25,6 +25,5 @@ statement | ר' יוחנן
 answer    | וא"ר אבהו
 question  | ומאי שנא
 answer    | אמר רבא
-proof     | איתיביה רבי
-question  | זו היא למעוטי
+question  | איתיביה רבי
 answer    | לא למעוטי

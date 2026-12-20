@@ -5,6 +5,6 @@ statement | גופא אמר
 story     | הוה עובדא
 statement | אמר אמימר
 question  | אמר ליה
-answer    | א"ל תולה
+answer    | א"ל לא
 question  | א"ל רב
 answer    | א"ל תנינא

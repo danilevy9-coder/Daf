@@ -20,10 +20,8 @@ answer    | אמר רב
 tannaic   | ת"ר שבעה
 statement | אמר רב
 verse     | מאי דכתיב
-verse     | מעשה ידיו
 statement | כל הנוטל
 tannaic   | חמשה דברים
-story     | אמר לו
 statement | וכשאתה מלמד
 question  | מאי היא
 answer    | אמר רבא

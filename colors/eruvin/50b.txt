@@ -1,8 +1,8 @@
 answer    | ומ"ס לקרבן
-ruling    | אמר אביי
+statement | אמר אביי
 question  | מתקיף לה
 answer    | אלא אמר
-ruling    | לא שנו
+statement | לא שנו
 tannaic   | תניא כוותיה
 verse     | שביתתי במקום פלוני בד"א
 tannaic   | בד"א כשסיים

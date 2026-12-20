@@ -1,7 +1,6 @@
 question  | צריך לשקועיה
 answer    | ודילמא לעולם
 statement | ואמר רב
-ruling    | לא נישהי
 story     | אדבריה רב
 answer    | אמרי כיון
 statement | אמר רבא

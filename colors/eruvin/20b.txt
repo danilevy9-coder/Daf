@@ -32,7 +32,7 @@ question  | והתניא בהמה
 answer    | מידי גבי
 proof     | תנ"ה ר"א
 tannaic   | ר"א אוסר
-ruling    | א"ר יצחק
+statement | א"ר יצחק
 question  | והתניא לא
 tannaic   | לא הותרו
 answer    | מאי בהמה

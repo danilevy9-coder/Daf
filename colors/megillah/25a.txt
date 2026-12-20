@@ -8,14 +8,11 @@ verse     | ועתה ישראל
 question  | מכלל דיראה
 answer    | אין לגבי
 statement | קטן ואין
-ruling    | אמר רבי
 question  | מיתיבי הקורא
 tannaic   | הקורא את
 question  | מגונה הוא
 answer    | לא קשיא
 story     | א"ל רב
 tannaic   | המכנה בעריות
-tannaic   | מתני' מעשה
-tannaic   | גמ' תנו
 question  | פשיטא מהו
 answer    | מהו דתימא

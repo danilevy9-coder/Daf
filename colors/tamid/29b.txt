@@ -1,11 +1,10 @@
 statement | או גרגיר
 tannaic   | החלו מעלין
 question  | חוץ משל
-statement | רב פפא
+answer    | רב פפא
 question  | מיתיבי על
 tannaic   | כל העצים כשרים חוץ
-statement | רבי אליעזר
-question  | אלא למאן
-tannaic   | בתאנה דלא
+question  | בשלמא למאן
+answer    | בתאנה דלא
 question  | ומי איכא
 answer    | אין כדרחבה

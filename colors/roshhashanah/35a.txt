@@ -12,5 +12,5 @@ question  | ולא מיבעיא
 answer    | אדרבה הני
 tannaic   | דתני אבא
 answer    | אלא כי
-ruling    | אמר רבי
+statement | אמר רבי
 none      | הדרן עלך

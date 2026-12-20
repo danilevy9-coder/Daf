@@ -12,8 +12,7 @@ answer    | אלא אמר
 question  | ומתניתין במאי
 answer    | אביי ורבא
 tannaic   | מתני' נתגלגל
-tannaic   | גמ' נתגלגל
-ruling    | אמר רבא
+statement | אמר רבא
 tannaic   | נפל עליו
 question  | לימא מתניתין
 answer    | אפילו תימא

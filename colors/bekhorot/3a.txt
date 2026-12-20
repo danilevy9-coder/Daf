@@ -16,9 +16,9 @@ answer    | משום דקא
 tannaic   | וחכמים אומרים
 answer    | ושניהם מקרא
 question  | וכמה תהא
-ruling    | אמר רב
+answer    | אמר רב
 question  | מתקיף לה
-ruling    | איתמר רב
+statement | איתמר רב
 question  | במאי קמיפלגי
 answer    | בטריפה חיה
 question  | אמרוה רבנן

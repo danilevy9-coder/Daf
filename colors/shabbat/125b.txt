@@ -1,6 +1,5 @@
 tannaic   | זמורה שהיא
-tannaic   | גמ' תנן
-ruling    | אמר רבה
+statement | אמר רבה
 question  | אמר רבה
 answer    | ולא היא
 question  | אמר רב
@@ -16,7 +15,7 @@ answer    | אמר רב
 question  | אי הכי
 answer    | למטה מג'
 tannaic   | פקק החלון
-ruling    | לא נחלקו
+statement | לא נחלקו
 tannaic   | וחכ"א בין
 question  | מאי בין
 answer    | אמר ר'

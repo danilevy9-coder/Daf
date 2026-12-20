@@ -1,7 +1,6 @@
 tannaic   | וכן ערב
 ruling    | ואמר עולא
 question  | ומי עבדינן
-tannaic   | ורמינהי אין
 answer    | בדורו של
 question  | ובדורו של
 tannaic   | והתניא א"ר

@@ -12,7 +12,7 @@ answer    | א"ל לא
 statement | איתמר אמר
 tannaic   | חזרה שבועה
 question  | להיכן חזרה
-statement | א"ר אמי
+answer    | א"ר אמי
 tannaic   | רבותינו שבבבל רב ושמואל דתנן
 question  | אילימא מלוה
 answer    | אלא הכי

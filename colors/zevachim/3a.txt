@@ -7,7 +7,6 @@ rejection | דילמא שאני
 answer    | אלא מהא
 statement | ואמר רב
 question  | תו רמי
-tannaic   | ורמינהי כל
 answer    | ושני גט
 question  | מי אמר
 tannaic   | והתניא תוכו

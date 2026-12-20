@@ -10,12 +10,11 @@ inquiry   | איבעיא להו
 proof     | ת"ש עוד
 tannaic   | נשאו קל
 verse     | ובאו [ועלו]
-back      | אימתי משארות
+tannaic   | אימתי משארות
 statement | רבי יוסי
 verse     | כי בצל
 tannaic   | מתני' מקום
-tannaic   | גמ' תנא
 statement | אמר רב
 answer    | דרש רבא
-ruling    | אמר רב
+statement | אמר רב
 story     | אמר ליה

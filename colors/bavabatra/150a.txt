@@ -13,7 +13,6 @@ statement | אי אמרת
 question  | אלא אי
 answer    | [אלא] מאי
 proof     | א"ל רבינא
-tannaic   | תא שמע
 statement | ואמר רב
 question  | ואמר ליה
 answer    | עבדא מטלטלא

@@ -5,7 +5,6 @@ question  | מאי משרבו
 answer    | דאמרי אבידתא
 story     | רבי אמי
 tannaic   | ת"ר אבן
-tannaic   | מתני' אמר
 statement | גמ' אתמר
 proof     | תנן אמר
 tannaic   | אמר את
@@ -16,11 +15,10 @@ story     | כי הא
 statement | אמר רבה
 tannaic   | מתני' כל
 question  | גמ' ולעולם
-statement | אמר רב
+answer    | אמר רב
 tannaic   | תניא נמי
 statement | אמר רב
 tannaic   | תניא נמי
 question  | קשיא עגלים
 answer    | עגלים וסייחין אעגלים וסייחין לא
 tannaic   | ושאינו עושה
-statement | רבי טרפון

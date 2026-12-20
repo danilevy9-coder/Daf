@@ -9,10 +9,10 @@ story     | פרי בטנה
 verse     | פרי בטנך
 proof     | תניא נמי
 verse     | וברך פרי
-back      | פרי בטנה
+proof     | פרי בטנה
 verse     | פרי בטנך
 story     | אדהכי שמעה
-ruling    | א"ר אסי
+statement | א"ר אסי
 question  | מאי כוס
 answer    | א"ר נחמן
 verse     | הכון לקראת
@@ -22,7 +22,6 @@ tannaic   | האוכל ומהלך
 ruling    | והלכתא בכולהו
 none      | הדרן עלך
 tannaic   | אלו דברים
-tannaic   | גמ' תנו
 question  | מאי ד"א
 answer    | וכי תימא
 ruling    | והלכה כדברי

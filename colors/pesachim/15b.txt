@@ -5,7 +5,7 @@ question  | ואמאי אינה
 answer    | מדה ומדה
 question  | מתקיף לה
 answer    | א"ל ההוא
-ruling    | א"ר אסי
+statement | א"ר אסי
 question  | א"ל רבי
 answer    | א"ל אין
 proof     | לימא מסייע

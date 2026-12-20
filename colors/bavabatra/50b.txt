@@ -2,11 +2,9 @@ tannaic   | שניהם ישנן
 statement | ואמר רבא
 question  | מאי טעמא
 verse     | אמר קרא
-verse     | לא יוקם
-back      | כספו המיוחד
+question  | כספו המיוחד
 tannaic   | ולא לאיש
 question  | והאמר רב
-statement | אילימא באחר
 answer    | אמר רבא
 question  | והאמר רב
 answer    | אימא אין

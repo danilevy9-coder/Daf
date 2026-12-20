@@ -6,7 +6,7 @@ answer    | א"ל טומאה
 question  | מתיב רב
 answer    | תנאי היא
 tannaic   | חולין שנעשו
-ruling    | אמר רב
+statement | אמר רב
 proof     | לימא מסייע
 question  | מאי לאו
 answer    | לא אף
@@ -25,7 +25,6 @@ question  | אבל דם
 answer    | דם מגפתו איצטריכא
 question  | ומאי שנא
 verse     | דכתיב ודם
-verse     | ודם חללים
 question  | דם שחיטה
 verse     | על הארץ
 answer    | ההוא למישרי

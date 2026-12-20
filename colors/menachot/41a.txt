@@ -13,9 +13,9 @@ answer    | שאני חסידים
 story     | ופליגא דמלאכא
 question  | אי אמרת
 answer    | אלא הכי
-ruling    | אמר רב
+statement | אמר רב
 question  | מ"ט אשר
 answer    | אשר תכסה
-ruling    | אמר רחבה
+statement | אמר רחבה
 proof     | תניא נמי
 tannaic   | טלית שנקרעה

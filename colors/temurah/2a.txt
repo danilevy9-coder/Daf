@@ -14,5 +14,5 @@ verse     | קרבנו ההוא
 answer    | ההוא מיבעי
 question  | מאי טעמא
 answer    | דהא לא
-question  | ור"מ דאמר
+question  | ט] ור"מ
 answer    | אמר לך

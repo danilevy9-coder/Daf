@@ -11,7 +11,7 @@ statement | אחד מכל עריות
 question  | והא הכא
 answer    | כיון דמזידה
 statement | אמר רבא
-tannaic   | ת"ש בן
+proof     | ת"ש בן
 question  | והא הכא
 answer    | כיון דמזיד
 proof     | תא שמע

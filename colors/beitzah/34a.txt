@@ -1,6 +1,6 @@
 answer    | שצריך לבדקן
 tannaic   | תנן התם
-ruling    | א"ר אלעזר
+statement | א"ר אלעזר
 inquiry   | בעא מיניה
 answer    | אמר ליה
 question  | מאי קא
@@ -12,4 +12,3 @@ answer    | לא קשיא
 question  | בשלמא כולהו
 answer    | אמר רבי
 tannaic   | ת"ר תנור
-tannaic   | מתני' ועוד

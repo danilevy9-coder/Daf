@@ -28,7 +28,7 @@ question  | א"ה בימות
 answer    | התם מאי
 ruling    | אמר אביי
 tannaic   | וכן שתי
-ruling    | אמר רבא
+statement | אמר רבא
 question  | אמר (ליה)
 answer    | אלא אי
-ruling    | אמר רבא
+statement | אמר רבא

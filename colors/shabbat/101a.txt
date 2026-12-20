@@ -2,7 +2,7 @@ tannaic   | ר' יהודה
 question  | מ"ש מן
 answer    | אלא לאו
 proof     | ש"מ אמר
-ruling    | אמר רב
+statement | אמר רב
 question  | ואי מלינהו
 tannaic   | מי לא
 answer    | ה"נ נימא

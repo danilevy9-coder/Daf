@@ -3,16 +3,13 @@ verse     | לכן שמעי
 question  | מיתיבי שיכור
 tannaic   | שיכור מקחו
 answer    | מאי יכולני
-ruling    | אמר רבי
-statement | א"ר חנינא
+statement | אמר רבי
 verse     | גאוה אפיקי
 question  | מאי משמע
 verse     | דכתיב אחי
-verse     | אחי בגדו
 statement | ר' יוחנן
 question  | מאי משמע
 verse     | דכתיב ויראו
-verse     | ויראו אפיקי
 question  | מכדי קראי
 answer    | איכא בינייהו
 statement | אמר רב

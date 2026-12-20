@@ -2,14 +2,14 @@ question  | מי מצטרף
 answer    | עד כאן
 question  | א"ל רב
 answer    | דלמא לעולם
-ruling    | אמר רב
+statement | אמר רב
 proof     | שמע מינה
 question  | מאי טעמא
 answer    | ישראל דבשחיטה
 story     | אמר רב
 tannaic   | תניא דלא
 proof     | מסייע ליה
-ruling    | הרוצה שיבריא
+statement | הרוצה שיבריא
 tannaic   | מתני' השוחט
 question  | גמ' טעמא
 answer    | ידים שניות
@@ -17,6 +17,5 @@ question  | וממאי דבחולין
 answer    | הוא עצמו
 question  | ותו אי
 verse     | שנאמר על
-verse     | על הארץ
-back      | דם שנשפך
+question  | דם שנשפך
 answer    | א"ר נחמן

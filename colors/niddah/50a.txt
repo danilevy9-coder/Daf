@@ -1,16 +1,14 @@
-statement | רבי מאיר
+answer    | רבי מאיר
 verse     | על פיהם
-question  | וכי מה
+tannaic   | וכי מה
 verse     | וביום הראות
-back      | אף ריבים
+tannaic   | אף ריבים
 verse     | לכל מראה
-back      | אף ריבים
+tannaic   | אף ריבים
 verse     | ת"ל והובא
-verse     | והובא אל
-back      | הא למדת
+tannaic   | הא למדת
 story     | ההוא סמיא
 question  | היכי עביד
-statement | ואמר רבי
 answer    | רבי יוחנן סתמא
 question  | ומאי אולמיה
 answer    | איבעית אימא
@@ -21,4 +19,4 @@ tannaic   | מתני' כל
 question  | גמ' לאתויי
 answer    | לאתויי תאנה
 tannaic   | דתנן כלל
-ruling    | אמר רבה
+statement | אמר רבה

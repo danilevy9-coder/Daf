@@ -3,7 +3,7 @@ answer    | אמר עולא
 verse     | ואני נתתיו
 answer    | א] שלכם
 verse     | לכפר לכפרה
-back      | לכפרה נתתיו
+answer    | לכפרה נתתיו
 verse     | הוא הוא
 answer    | הוא לפני
 question  | אימא לאחר
@@ -15,9 +15,8 @@ answer    | משום דהוי
 question  | הניחא למאן
 answer    | ב] תרי
 verse     | הכא כתיב
-verse     | הערופה והתם
-back      | והתם כתיב
+answer    | והתם כתיב
 verse     | ושמו ותלתא
 question  | ותלתא קראי
 answer    | ג] למעוטי
-ruling    | אמר רבי
+statement | אמר רבי

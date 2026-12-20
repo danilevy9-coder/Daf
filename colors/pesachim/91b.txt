@@ -6,8 +6,7 @@ question  | וכי תימא אי
 answer    | אהני ככל
 question  | ורבי יוסי
 verse     | דכתיב בראשון
-verse     | במכסת נפשות
-back      | למעוטי מאי
+question  | למעוטי מאי
 answer    | למעוטי קטן
 verse     | איש איש
 answer    | איש אין
@@ -22,11 +21,10 @@ question  | ומאי איש
 answer    | אמר לך
 question  | כמאן אזלא
 answer    | אלא אימא
-ruling    | א"ר יעקב
+statement | א"ר יעקב
 tannaic   | ת"ר פסח
 question  | אהייא קאי
 verse     | לא תאכל
-back      | כל שישנו
+question  | כל שישנו
 answer    | אלא אימא
 tannaic   | ר' שמעון
-tannaic   | מתני' אונן

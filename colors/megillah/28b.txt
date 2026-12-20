@@ -2,11 +2,11 @@ tannaic   | ואין ניאותין
 question  | עשבים מאן
 answer    | חסורי מיחסרא
 tannaic   | א"ר יהודה
-ruling    | א"ר אסי
+statement | א"ר אסי
 question  | אמר רב
 answer    | לא סגי
 tannaic   | ואין ניאותין
-ruling    | אמר רבא
+statement | אמר רבא
 tannaic   | ואין נכנסין
 story     | כי הא
 question  | אי אצטריך
@@ -20,4 +20,4 @@ statement | ואמר עולא
 story     | כי הא
 tannaic   | תנא דבי
 verse     | הליכות עולם
-back      | אל תקרי
+tannaic   | אל תקרי

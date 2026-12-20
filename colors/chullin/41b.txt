@@ -8,28 +8,26 @@ answer    | אמר אביי
 question  | אמר ליה
 answer    | אלא אמר
 tannaic   | תניא כוותיה
-tannaic   | מתני' השוחט
-tannaic   | גמ' השוחט
-question  | אשם תלוי
+question  | אשם תלוי בר
 answer    | אמר ר'
 question  | הא מני
 answer    | רבי אלעזר
 question  | פסח בר
 answer    | זמנא קביעא
-ruling    | א"ר ינאי
+statement | א"ר ינאי
 tannaic   | השוחט לשם
-ruling    | א"ר יוחנן
+statement | א"ר יוחנן
 question  | והא לא
 answer    | אמר ר'
 tannaic   | לשם תמורה
-ruling    | אמר ר"א
+statement | אמר ר"א
 question  | והא לא
 answer    | א"ר אבהו
 tannaic   | זה הכלל
 question  | לאתויי מאי
 answer    | לאתויי עולת
 question  | ושאינו נידר
-ruling    | א"ר אלעזר
+statement | א"ר אלעזר
 question  | והא לא
 answer    | א"ר אבהו
 question  | פשיטא

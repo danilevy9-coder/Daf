@@ -1,4 +1,4 @@
-ruling    | קרפיפות רשות
+statement | קרפיפות רשות
 tannaic   | תניא כוותיה
 story     | אמר רבי
 tannaic   | אמר רבי

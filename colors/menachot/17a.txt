@@ -3,10 +3,10 @@ proof     | אמר רבא
 question  | מאי לאו
 answer    | לא הנך
 story     | יתיב רב
-ruling    | איתמר נמי
+statement | איתמר נמי
 question  | מ"ט לאו
 answer    | לא התם
-ruling    | אמר רב
+statement | אמר רב
 question  | מאי קמ"ל
 answer    | אמר רב
 story     | תני תנא
@@ -16,10 +16,9 @@ question  | ולימא ה"ז
 answer    | ה"ז פגול
 none      | הדרן עלך
 tannaic   | הקומץ את המנחה לאכול
-ruling    | גמ' א"ר
+statement | גמ' א"ר
 question  | מ"ט דר"א
 verse     | אמר קרא
-verse     | ואם האכל
 answer    | בשתי אכילות
 question  | מ"ט מדאפקינהו
 answer    | מדאפקינהו רחמנא

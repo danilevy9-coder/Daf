@@ -1,5 +1,5 @@
 proof     | ובית נמי
-ruling    | ל"א אמרי
+statement | ל"א אמרי
 question  | מיתיבי הישן
 tannaic   | הישן בכילה
 answer    | הכא במאי
@@ -8,7 +8,7 @@ tannaic   | הא גבוהין
 answer    | שאני נקליטין
 question  | אי קביעי
 answer    | לגבי קינופות
-ruling    | דרש רבה
+statement | דרש רבה
 tannaic   | דתנן א"ר
 question  | ולימא הלכה
 answer    | אי אמר

@@ -4,14 +4,14 @@ question  | מאי בינייהו
 answer    | אמר רב
 tannaic   | כי תבאו
 verse     | אל ארץ
-back      | ו] הרי
+tannaic   | ו] הרי
 verse     | כי תבאו
-back      | להטעינה נסכים
+tannaic   | להטעינה נסכים
 verse     | אל ארץ
 tannaic   | כשתמצא לומר
 answer    | לדברי רבי
 tannaic   | רבי נחמיה
-ruling    | א"ר יוחנן
+statement | א"ר יוחנן
 question  | מיתיבי רבי
 tannaic   | רבי נחמיה
 question  | ואם איתא

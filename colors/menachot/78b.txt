@@ -9,13 +9,13 @@ question  | מנא הני
 tannaic   | דתנו רבנן
 question  | מאי מצה
 answer    | אמר רב
-ruling    | אמר רבא
+statement | אמר רבא
 answer    | הכא לחם
 verse     | לחם כתיב מהו
-back      | כתיב מהו
+answer    | כתיב מהו
 verse     | אחד אמר
 answer    | אמר רחמנא
-ruling    | איתמר תודה
+statement | איתמר תודה
 answer    | אביי אמר
 tannaic   | מתני' שחטה
 question  | גמ' מתני'

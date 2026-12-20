@@ -3,7 +3,7 @@ question  | גמ' למימרא
 answer    | אמר אביי
 question  | אמר ליה
 answer    | דלא קביל
-ruling    | א"ר הונא
+statement | א"ר הונא
 question  | תנן העמיד
 tannaic   | העמיד ולדות
 answer    | טעמא דהעמיד

@@ -8,7 +8,7 @@ statement | וכן אמר
 inquiry   | בעא מיניה
 answer    | אמר ליה
 question  | אדרבה הרי
-statement | אמר רב
+answer    | אמר רב
 question  | אמר ליה
 statement | כלום פריש מטומאה
 answer    | אלא לא

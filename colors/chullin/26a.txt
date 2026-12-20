@@ -1,4 +1,4 @@
-ruling    | בשהחמיץ מחלוקת
+statement | בשהחמיץ מחלוקת
 question  | מ"ט איגלאי
 answer    | איגלאי מילתא
 question  | אלא מתניתין

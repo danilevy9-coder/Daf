@@ -13,10 +13,10 @@ verse     | ולא אותי
 answer    | לא קשיא
 tannaic   | ת"ר ודברת
 verse     | ודברת בם עשה
-back      | עשה אותן
-ruling    | אמר רבא
+tannaic   | עשה אותן
+statement | אמר רבא
 verse     | ודברת בם
-back      | בם ולא
+statement | בם ולא
 verse     | כל הדברים
 tannaic   | מתני' בקש
 question  | גמ' מאי

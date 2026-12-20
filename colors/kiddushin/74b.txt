@@ -1,17 +1,15 @@
 answer    | הכי קאמר
-question  | ונוקמה
+question  | ונוקמה בבת
 answer    | א"כ מצידה
 question  | הרי פחותה
-question  | והרי אלמנה
-question  | ותו הא
-answer    | אלא אמר רב נתן
-question  | הרי חלל שנשא בת
+answer    | אלא אמר
+question  | וכללא הוא
 answer    | לא קשיא
-question  | והרי חלל שנשא חללה
-answer    | אלא אמר רב נחמן
+question  | והרי חלל
+answer    | אלא אמר
 question  | מאי קמ"ל
 tannaic   | איזהו ממזר
-answer    | אלא אמר רבא
+answer    | אלא אמר
 question  | אי הכי
 answer    | ה"ק אע"פ
 tannaic   | תנו רבנן

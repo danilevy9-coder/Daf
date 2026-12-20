@@ -13,7 +13,7 @@ answer    | רבי יוסי
 verse     | ותאמר אסתר
 tannaic   | תנא אגרא
 answer    | הוא תני
-ruling    | בלא נטילת
+statement | בלא נטילת
 story     | רב יצחק
 tannaic   | תניא בית
 question  | מאי מקנח

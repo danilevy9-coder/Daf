@@ -8,7 +8,7 @@ verse     | האשה וילדיה
 question  | קרא מאי
 answer    | אמר רבא
 verse     | האשה וילדיה
-back      | בזמן שהאשה
+answer    | בזמן שהאשה
 question  | מאי לאו
 answer    | אמר לך
 verse     | האשה וילדיה

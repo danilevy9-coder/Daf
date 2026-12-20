@@ -1,5 +1,5 @@
 tannaic   | הבעלים נותנין
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | תנן חזר
 tannaic   | חזר בו
 question  | אמאי ליתן
@@ -25,7 +25,7 @@ answer    | לא דק
 question  | ולא והא
 answer    | אלא אמר
 tannaic   | שאין מוסיפין
-ruling    | לא שנו
+statement | לא שנו
 tannaic   | תניא נמי
 question  | היכי דמי
 answer    | אלא דנישום

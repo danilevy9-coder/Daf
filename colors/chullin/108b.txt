@@ -5,10 +5,10 @@ answer    | גדי אסרה
 question  | וסבר רב
 answer    | כגון שנפל
 question  | סוף סוף
-ruling    | גופא חצי
+statement | גופא חצי
 question  | חצי זית
 answer    | לעולם לא
-ruling    | ולוי אמר
+statement | ולוי אמר
 answer    | בבשול שאחרים
 tannaic   | טפת חלב
 question  | מאי לא

@@ -8,7 +8,7 @@ answer    | ההוא משום
 statement | אמר רב
 question  | למאן אילימא
 answer    | אלא אמר
-ruling    | אמר ר"ל
+statement | אמר ר"ל
 question  | א"ל ר'
 answer    | הא איהו
 statement | אתמר ר'

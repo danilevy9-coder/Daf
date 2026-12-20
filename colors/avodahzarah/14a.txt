@@ -1,6 +1,6 @@
 question  | מאי איצטרובלין
 answer    | תורניתא ורמינהו
-tannaic   | ורמינהו הוסיפו
+question  | ורמינהו הוסיפו
 answer    | אלא אמר
 tannaic   | בנות שוח
 statement | אמר רבה
@@ -16,11 +16,7 @@ statement | א"ר יונה
 proof     | תנן רבי
 tannaic   | רבי יהודה
 question  | היכי דמי
-statement | אילימא דקאמר
-question  | אלא לאו
 answer    | אמר רב
-question  | הכא במאי
-answer    | כגון דאמר
 proof     | תניא נמי
 tannaic   | אימתי בזמן
 question  | (והתניא) עובד
@@ -28,4 +24,3 @@ tannaic   | עובד כוכבים
 statement | אותו היום ואותו האיש מיהא
 tannaic   | תנן ושאר
 question  | מאי סתמן
-statement | אילימא סתמא

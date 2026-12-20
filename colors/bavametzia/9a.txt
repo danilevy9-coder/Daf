@@ -14,7 +14,7 @@ answer    | זה קנה
 question  | בשלמא רכוב
 answer    | אימא זה
 question  | האי מאי
-statement | אמר רב
+answer    | אמר רב
 question  | והא דר'
 statement | אלא הא
 proof     | ת"ש ר'

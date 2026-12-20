@@ -9,7 +9,7 @@ proof     | ת"ש הורו
 tannaic   | הורו ב"ד
 question  | טעמא דאמר
 answer    | אמרי ה"נ
-proof     | מתיב רב
+question  | מתיב רב
 statement | ואמר רב
 question  | מאי קרא
 verse     | במארה אתם

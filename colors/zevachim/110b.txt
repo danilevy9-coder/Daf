@@ -1,10 +1,10 @@
 tannaic   | חייב ר"א
-ruling    | גמ' אמר
+statement | גמ' אמר
 tannaic   | דתניא רבי
 answer    | רבי אלעזר בשטת
 tannaic   | דתניא רבי
 verse     | ונסכיה בשני
-back      | בשני ניסוכים
+tannaic   | בשני ניסוכים
 question  | אמר ליה
 answer    | [ור"א] בחג
 tannaic   | תנו רבנן

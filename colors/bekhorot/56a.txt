@@ -12,8 +12,8 @@ question  | אי מה
 inquiry   | לקח עשרה
 answer    | אמר רבא
 verse     | תעשה בשעת
-back      | בשעת עשייה
-ruling    | גופא א"ר
+answer    | בשעת עשייה
+statement | גופא א"ר
 question  | והא אנן
 tannaic   | הלקוח או
 answer    | א"ר אלעזר

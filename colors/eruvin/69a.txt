@@ -9,5 +9,5 @@ answer    | אימא עד
 question  | כמאן אזלא
 answer    | אלא מומר
 story     | ההוא דנפק
-ruling    | אמר רב
+statement | אמר רב
 question  | א"ל רב

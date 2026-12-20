@@ -3,9 +3,9 @@ question  | כיצד א]
 tannaic   | ישראל שהפריש
 question  | ותנא מאי
 answer    | אמר לך
-ruling    | אמר רבא
+statement | אמר רבא
 story     | רב חמא
-ruling    | אמר שמואל
+statement | אמר שמואל
 story     | רבה מבטלה
-ruling    | ואמר שמואל
+statement | ואמר שמואל
 story     | רב נחמן

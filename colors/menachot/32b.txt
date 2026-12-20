@@ -5,12 +5,12 @@ question  | מ"ט מיגרס
 answer    | מיגרס גריסין
 story     | אמר רב
 answer    | קסבר אסור
-ruling    | אמר רב
+statement | אמר רב
 question  | מ"ט אתיא
 answer    | אתיא כתיבה
-ruling    | ואמר רב
+statement | ואמר רב
 proof     | תניא נמי
 tannaic   | של בית
-ruling    | ואמר רב
+statement | ואמר רב
 question  | פשיטא בשעריך
 answer    | ס"ד אמינא

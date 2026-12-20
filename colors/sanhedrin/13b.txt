@@ -3,7 +3,7 @@ tannaic   | אחרים אומרים
 question  | מאי קסברי
 answer    | אמר רב
 verse     | שמור את
-back      | שמור אביב
+answer    | שמור אביב
 question  | וליעבריה לאדר
 answer    | אמר רב
 statement | תנא מלמעלה
@@ -14,11 +14,11 @@ tannaic   | סמיכת זקנים
 verse     | עדה אי
 tannaic   | אי עדה
 verse     | עדה יכול
-back      | יכול קטני
+tannaic   | יכול קטני
 verse     | העדה מיוחדין
 tannaic   | מיוחדין שבעדה
 verse     | זקני שנים ואין בית
-back      | שנים ואין
+tannaic   | שנים ואין
 question  | ור' שמעון
 answer    | ההוא מיבעי
 question  | ורבי יהודה
@@ -28,9 +28,7 @@ tannaic   | תנא סמיכה
 question  | מאי סמיכה
 answer    | א"ר יוחנן
 question  | א"ל אביי
-statement | אילימא מדכתיב
-question  | אמר ליה
-answer    | אמר ליה
+answer    | אמר ליה סמכין
 question  | וחד לא
 proof     | והא אמר
 answer    | אלא

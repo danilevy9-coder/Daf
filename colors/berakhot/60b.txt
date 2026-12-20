@@ -15,14 +15,11 @@ verse     | אלהי נשמה
 tannaic   | כי שמע
 question  | אילימא כשם
 verse     | הטוב והמטיב על
-back      | על בשורות
+question  | על בשורות
 verse     | ברוך דיין
 answer    | אמר רבא
-rejection | לא נצרכה
 statement | אמר ר'
 verse     | מאי קרא
-verse     | חסד ומשפט
-verse     | אם חסד
 statement | רבי שמואל
 answer    | לעולם יהא
 verse     | כל דעביד

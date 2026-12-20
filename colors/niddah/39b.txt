@@ -1,6 +1,4 @@
-answer    | ואמר רב
-story     | א"ל רב
-answer    | אלא הא
-question  | אשה קובעת לה וסת בתוך ימי נדותה ה"ד
-rejection | לא הכי
+statement | ואמר רב
+question  | א"ל רב
+answer    | לא הכי
 none      | הדרן עלך

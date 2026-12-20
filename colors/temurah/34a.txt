@@ -1,5 +1,4 @@
 tannaic   | אשם תלוי
-tannaic   | גמ' ב]
 story     | רמי ליה
 tannaic   | תנן שער
 answer    | א"ל כאן
@@ -16,6 +15,7 @@ answer    | סתם לן
 question  | תרומה טמאה
 answer    | אוכלין בשרפה
 tannaic   | חטאת העוף הבאה
+question  | י]
 answer    | משום דנקברין
 question  | ונקברין אפרן
 answer    | לא טהורין

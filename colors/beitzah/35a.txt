@@ -19,5 +19,5 @@ tannaic   | לא יגמור
 answer    | התם כדקתני
 tannaic   | לא כשאמר
 story     | כי אתא
-ruling    | אחד שבת
+statement | אחד שבת
 tannaic   | המעמר פירות

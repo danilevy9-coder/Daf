@@ -2,10 +2,9 @@ answer    | ומעשה נמי
 question  | והא גבי
 tannaic   | שפתו העליונה
 verse     | איש איש
-back      | איש ששוה
+tannaic   | איש ששוה
 answer    | אמר רב
 tannaic   | מתני' אוזן
-tannaic   | גמ' ת"ר
 answer    | אמר רב
 tannaic   | או שאין
 question  | מיתיבי בגדי
@@ -25,5 +24,4 @@ question  | אלא אידי
 answer    | לא קשיא
 tannaic   | עינו אחת
 question  | אזנו אחת
-answer    | תניא אחרים
-tannaic   | מתני' זנב
+tannaic   | תניא אחרים

@@ -2,25 +2,23 @@ tannaic   | קדשים שהוא
 question  | גמ' מנהני
 tannaic   | דתנו רבנן
 verse     | וכי תמכרו ממכר שגופו
-back      | שגופו מכור
+tannaic   | שגופו מכור
 question  | פשיטא לאפוקי
 answer    | לאפוקי מדרב
 question  | יש אונאה
 verse     | אמר קרא
-verse     | אחיו אחיו
-back      | אחיו ולא
+question  | אחיו ולא
 verse     | ידו ידו
-back      | ידו ממש
+question  | ידו ממש
 verse     | אלא מעתה
-verse     | ויקח את
 statement | הכי נמי
 answer    | אלא מרשותו
 question  | וכל היכא
 verse     | ידו לאו
-back      | לאו ידו
+question  | לאו ידו
 tannaic   | והתניא אם
 verse     | אם המצא תמצא מ"מ
-back      | מ"מ טעמא
+tannaic   | מ"מ טעמא
 statement | טעמא דכתב
 tannaic   | ותו תניא
 verse     | ונתן מ"מ
@@ -29,12 +27,9 @@ answer    | אלא כל
 inquiry   | בעי רבי
 answer    | אמר ליה
 verse     | מי כתיב
-verse     | ממכר לעולם
-verse     | ממכר סתמא
-back      | סתמא כתיב
+answer    | סתמא כתיב
 inquiry   | בעי רבא
 question  | היכי דמי
-statement | אילימא דאמר
 inquiry   | כמאן דשדי
 question  | היכי דמי
 tannaic   | דתנן אם

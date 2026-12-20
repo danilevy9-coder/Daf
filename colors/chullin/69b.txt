@@ -8,18 +8,15 @@ tannaic   | אמר רבי
 question  | למאן קא
 tannaic   | והתניא יכול
 verse     | תלמוד לומר
-verse     | כל אשר
 tannaic   | ממנו קדש
 verse     | תלמוד לומר
-verse     | יהיה בהוייתה
-back      | בהוייתה תהא
+tannaic   | בהוייתה תהא
 verse     | תלמוד לומר
-verse     | יהיה לרבות
 tannaic   | לרבות את
 question  | למאן אי
 answer    | אלא לאו
 tannaic   | מתני' המבכרת
-ruling    | גמ' אתמר
+statement | גמ' אתמר
 answer    | קסבר מכאן
-ruling    | יצא שליש
+statement | יצא שליש
 answer    | רב הונא לטעמיה

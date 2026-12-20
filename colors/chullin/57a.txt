@@ -1,7 +1,7 @@
 statement | באחוזת עינים
 tannaic   | נשתברו רגליה
 story     | ההוא צנא
-ruling    | אמר רב
+statement | אמר רב
 question  | מאי אין
 answer    | אלא דלא
 tannaic   | טרפות שמנו
@@ -9,5 +9,5 @@ question  | אלא אין
 answer    | אמר רב
 question  | והא מדא"ר
 answer    | אלא אמרי
-ruling    | אמר רב
+statement | אמר רב
 story     | א"ל רבה

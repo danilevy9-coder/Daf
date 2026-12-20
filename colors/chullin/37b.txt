@@ -7,7 +7,7 @@ answer    | מסוכנת ואיבעית
 verse     | הנה נפשי לא מטומאה שלא
 question  | אי אמרת
 answer    | אמר רב
-ruling    | רב חנינא
+statement | רב חנינא
 question  | היכי דמיא
 answer    | אמר רב
 story     | אשכחינהו שמואל

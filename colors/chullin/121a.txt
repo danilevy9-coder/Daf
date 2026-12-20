@@ -8,7 +8,7 @@ answer    | באלל דקרא
 proof     | ת"ש ר'
 question  | בשלמא למ"ד
 answer    | עץ בעלמא
-ruling    | ר' יוחנן
+statement | ר' יוחנן
 question  | האי בשר
 answer    | אי דחשיב
 tannaic   | תנן התם

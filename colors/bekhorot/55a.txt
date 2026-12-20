@@ -5,7 +5,7 @@ answer    | תרגמה שמואל
 inquiry   | בעי רב
 answer    | תיקו ר"מ
 tannaic   | ר"מ אומר
-ruling    | א"ר אמי
+statement | א"ר אמי
 answer    | אלמא משום
 question  | מיתיבי היו
 tannaic   | היו לו
@@ -25,8 +25,8 @@ answer    | (לימא) כתנאי
 verse     | כי אתם
 tannaic   | ר' שמעון
 verse     | מעבר לירדן
-back      | מה ירחו
-ruling    | אמר רבב"ח
+tannaic   | מה ירחו
+statement | אמר רבב"ח
 question  | למאי הלכתא
 answer    | אלא למעשר
 proof     | תניא נמי
@@ -34,7 +34,7 @@ tannaic   | ירדן יוצא
 question  | א"ר חייא
 answer    | שיורד מדן
 story     | א"ל ר'
-ruling    | וא"ר יצחק
+statement | וא"ר יצחק
 answer    | זכרותא דדמא
 tannaic   | כבד שנימוח
 answer    | זכרותא דמיא

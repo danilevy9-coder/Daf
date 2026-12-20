@@ -8,6 +8,7 @@ answer    | איהו הוא
 question  | אלמנה מן
 answer    | אלא במקום
 question  | אמר ליה
+answer    | לאפוקי מדרבי
 proof     | דיקא נמי
 question  | ואלא מדתני
 answer    | מתה אינו יורשה איצטריכא

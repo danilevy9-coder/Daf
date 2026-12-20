@@ -2,7 +2,6 @@ answer    | כמאן דקטלה
 question  | במאי פליגי
 answer    | ברגל שדרסה
 tannaic   | תניא כוותיה
-tannaic   | מתני' שור
 question  | גמ' וכי
 answer    | אמר רבה
 question  | ומועד לבהמה
@@ -17,15 +16,15 @@ question  | מאי ה"ל
 answer    | משום דאמרי
 tannaic   | וזה וזה
 verse     | סקל יסקל
-back      | איני יודע
+tannaic   | איני יודע
 verse     | לא יאכל
 tannaic   | מגיד לך
 verse     | ובעל השור
 question  | מאי משמע
 answer    | שמעון בן
 question  | וממאי דלא
+answer    | אימא דהיכא
 verse     | לא יאכל לא
-verse     | לא תאכל
 question  | לא תאכלו
 answer    | אמרי הני
 question  | מתקיף לה

@@ -9,17 +9,14 @@ statement | למאן דאמר
 question  | מתקיף לה
 tannaic   | דתניא ר'
 verse     | ועשה מאחת
-back      | פעמים שחייב
+tannaic   | פעמים שחייב
 question  | מאי טעמא
 verse     | דכתיב ועשה
-verse     | ועשה מאחת
-back      | אחת מאחת
+question  | אחת מאחת
 statement | אחת שהיא
 question  | חילוק מלאכות דעבודת
 answer    | אחת זביחה
 question  | האי שגגת
-statement | אי קסבר
-question  | אלא לרבא
 answer    | אלא באומר
 inquiry   | תפשוט דבעא
 statement | תיפשוט דאינו

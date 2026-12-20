@@ -11,4 +11,4 @@ question  | אי אמרת
 answer    | הניחא אי
 question  | אלא אי
 answer    | דידע לה
-ruling    | אמר רבא
+statement | אמר רבא

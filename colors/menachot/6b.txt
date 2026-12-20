@@ -3,7 +3,7 @@ answer    | סד"א הואיל
 question  | אי הכי
 tannaic   | א] אחד
 answer    | אלמא כיון
-ruling    | אמר רב
+statement | אמר רב
 question  | מאי פסל
 answer    | פסל עד
 question  | אי הכי
@@ -13,7 +13,7 @@ answer    | בן בתירא אומר יחזיר ויביא
 question  | מאי שנא
 answer    | זר נמי
 question  | ולא והא"ר
-ruling    | והא"ר זירא
+statement | והא"ר זירא
 answer    | ז] שאני
 question  | ולאו כל
 answer    | אמר רב
@@ -23,11 +23,10 @@ answer    | תנא אזאת
 question  | ט] אלא
 tannaic   | רבי יוסי
 verse     | ת"ל וקמץ
-verse     | וקמץ משם
-back      | ממקום שקמץ
+tannaic   | ממקום שקמץ
 question  | וכיון דקרא
 answer    | אלא הא
-ruling    | רבי יוסי
+statement | רבי יוסי
 question  | כמאן כהני
 answer    | כהני תנאי
 question  | מתקיף לה

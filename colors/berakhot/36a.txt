@@ -19,14 +19,13 @@ answer    | אצטריך סד"א
 statement | קורא רב
 question  | וכל היכא
 verse     | בורא פרי
-back      | ועל האביונות
+question  | ועל האביונות
 verse     | בורא פרי
 answer    | אמר רב
 ruling    | ואע"ג דקלסיה
 question  | למימרא דאביונות
-tannaic   | ורמינהו על
 verse     | בורא פרי
-back      | ועל האביונות
+tannaic   | ועל האביונות
 verse     | בורא פרי
 answer    | הוא דאמר
 tannaic   | דתנן רבי

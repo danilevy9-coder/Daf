@@ -1,10 +1,9 @@
-statement | מלמדין את
+question  | מלמדין את
 ruling    | ואמר רב יהודה אמר שמואל הלכה כר"א
 proof     | ש"מ ומאי
 question  | ומאי אולמיה
 answer    | משום דקאי
 tannaic   | דתנן רבי
-statement | רבי אלעזר
 question  | ומי קאי
 answer    | אלא משום
 tannaic   | דתניא רבי
@@ -14,16 +13,10 @@ question  | אי הכי
 answer    | אלא מדהכא
 proof     | ש"מ וכן
 question  | ותו ליכא
-statement | רבי אליעזר
-question  | ומי איכא
-statement | ר"א וא"ר
-question  | חזי דמינך
-statement | ר"א ואבוך
 answer    | אלא קשיא
-statement | רבי אלעזר אומר
+tannaic   | רבי אלעזר אומר
 question  | ומי קאי
 answer    | אלא משום
 question  | ותו ליכא
 answer    | א"ר אבא
-story     | ההוא דאמר
-statement | רבי עקיבא
+tannaic   | רבי עקיבא

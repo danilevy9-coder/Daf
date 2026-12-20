@@ -4,7 +4,7 @@ statement | אמר רבא
 verse     | בשנת אחת
 statement | מדקאמר בינותי
 verse     | מלאות לבבל
-back      | וכתיב לחרבות
+statement | וכתיב לחרבות
 verse     | לחרבות ירושלם
 statement | אמר רבא
 verse     | כה אמר
@@ -15,7 +15,7 @@ answer    | אלא א"ל
 verse     | למלכי מדי
 statement | אמר רבא
 verse     | יקר תפארת
-back      | וכתיב התם
+statement | וכתיב התם
 verse     | לכבוד ולתפארת
 statement | ובמלאות הימים
 story     | שאלו תלמידיו
@@ -31,5 +31,5 @@ verse     | אבני נזר
 statement | ודר וסוחרת
 question  | אמר רבא
 verse     | איש יהודי
-back      | המן איש
-statement | אמר רבא
+question  | המן איש
+answer    | אמר רבא

@@ -2,7 +2,6 @@ tannaic   | מתני' הערלה
 question  | גמ' ומי
 answer    | תני אין
 tannaic   | מתני' הבגד
-tannaic   | גמ' תנא
 question  | מאי לאחיזה
 answer    | אמר ר"ל
 none      | הדרן עלך
@@ -10,8 +9,8 @@ tannaic   | הנהנה מן
 answer    | גמ' תנא
 tannaic   | תנא ה]
 question  | במאי קא
-statement | אמר רבא
+answer    | אמר רבא
 tannaic   | ת"ר נפש
 verse     | איש איש
-back      | ואומר וימעלו
+tannaic   | ואומר וימעלו
 verse     | וימעלו באלהי

@@ -6,13 +6,10 @@ tannaic   | ולא עוד
 statement | ואי ר'
 tannaic   | דתניא מנין
 verse     | ת"ל ואם
-verse     | ואם את
 tannaic   | רבי מאיר
 verse     | תלמוד לומר
-verse     | ואם את
 statement | ואילו רבי
 question  | מנא להו
-statement | אי מהאי
 answer    | אמר רב
 verse     | ואם את
 answer    | אי נמי

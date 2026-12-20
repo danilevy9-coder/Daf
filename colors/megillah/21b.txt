@@ -2,7 +2,7 @@ tannaic   | תנא מה
 question  | מאי טעמא
 answer    | כיון דחביבה
 tannaic   | מקום שנהגו
-ruling    | אמר אביי
+statement | אמר אביי
 answer    | דאמר רב
 question  | מאי משמע
 answer    | אמר רב

@@ -1,9 +1,7 @@
 tannaic   | תקנתם את
 verse     | לא תוהו
 tannaic   | אלא מפני
-tannaic   | מתני' האומר
-tannaic   | גמ' פשיטא
-answer    | שחט גדי
+answer    | שחט גדי יאכל אע"ג
 question  | והא תניא
 tannaic   | אין נמנין
 answer    | מתניתין במלך
@@ -12,7 +10,7 @@ story     | באו ושאלו את ר"ג
 tannaic   | שכח מה
 answer    | אמר אביי
 tannaic   | שכח רבו
-ruling    | לא שנו
+statement | לא שנו
 question  | אמר מר
 answer    | משום דלא
 question  | היכי ליעביד

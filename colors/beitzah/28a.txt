@@ -1,7 +1,7 @@
 tannaic   | מתני' ר'
 question  | גמ' מאי
 answer    | אמר רב
-ruling    | אמר רב
+statement | אמר רב
 story     | ר' חייא
 question  | כמאן לא
 answer    | לא כרבי
@@ -13,7 +13,7 @@ answer    | ודלמא לא
 question  | למימרא דקפדי
 answer    | אמר רב
 tannaic   | מתני' אין
-ruling    | גמ' אמר
+statement | גמ' אמר
 answer    | מכלל דבשל
 question  | מאן תנא
 answer    | אמר רב

@@ -11,4 +11,4 @@ question  | וכי קדושה
 answer    | אמר רבה
 question  | א"ל אביי
 answer    | לא קשיא
-proof     | איתיביה אביי
+question  | איתיביה אביי

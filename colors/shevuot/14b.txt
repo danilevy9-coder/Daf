@@ -14,7 +14,6 @@ question  | מאי כיון
 statement | כיון דידע
 inquiry   | בעי רבי
 question  | אליבא דמאן
-statement | אי אליבא
 answer    | לא צריכא
 statement | אליבא דרבי
 question  | מאי כיון

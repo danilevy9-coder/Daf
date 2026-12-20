@@ -3,10 +3,6 @@ tannaic   | וחכמים אומרים
 statement | בשלמא (לרבא)
 question  | אלא לעולא
 answer    | אמר רבא
-question  | הכא במאי
-answer    | שהביא הבעל
-question  | הכא במאי
-answer    | כגון דאתרו
 tannaic   | והאי תנא
 answer    | רב פפא
 statement | הכא באשה

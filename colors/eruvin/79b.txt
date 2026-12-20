@@ -14,6 +14,4 @@ tannaic   | וכן אתה
 question  | פשיטא לא
 answer    | לא צריכא
 tannaic   | מתני' כיצד
-ruling    | גמ' אמר
-statement | סבור מינה
-ruling    | אמר רב כל
+statement | גמ' אמר

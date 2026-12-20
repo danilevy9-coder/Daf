@@ -4,14 +4,14 @@ answer    | התם ליכא
 story     | א"ל רב
 answer    | מתניתין היא
 tannaic   | המסס ובית
-ruling    | אמר רב
+statement | אמר רב
 story     | ההוא גדיא
-ruling    | אמר רב
+statement | אמר רב
 question  | מתקיף לה
 answer    | בדקוה אשכחוה
 ruling    | ואפ"ה הלכתא
 question  | אמר רב מנשי
 answer    | כי שדו
-ruling    | אהדרינהו ודאי
+statement | אהדרינהו ודאי
 question  | א"ל רבא
 tannaic   | תניא דמסייע

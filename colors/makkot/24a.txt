@@ -14,14 +14,13 @@ statement | בא ישעיהו
 verse     | כי ידעתיו
 statement | ודובר מישרים
 verse     | וכתיב הוא
-verse     | הוא מרומים
 statement | [וגו'] בא
 verse     | הגיד לך
 statement | עשות משפט זה
 verse     | כה אמר
-back      | בא עמוס
+statement | בא עמוס
 verse     | כה אמר
-statement | מתקיף לה
+question  | מתקיף לה
 verse     | וצדיק באמונתו
 statement | אמר ר'
 verse     | [וגו'] משה
@@ -29,6 +28,5 @@ statement | משה אמר פוקד
 verse     | ואבדתם בגוים מתקיף
 question  | מתקיף לה
 verse     | דלמא כאבידה
-verse     | תעיתי כשה
 answer    | אלא מסיפא
 story     | וכבר היה

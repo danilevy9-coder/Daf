@@ -1,6 +1,6 @@
 question  | אי דעבידא
 answer    | הב"ע דעבדה
-ruling    | אמר רבי
+statement | אמר רבי
 question  | מ"ט הואיל
 answer    | הואיל ואויר
 question  | מתקיף לה

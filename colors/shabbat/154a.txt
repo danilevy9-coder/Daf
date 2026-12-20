@@ -1,5 +1,4 @@
 statement | רב זביד
-ruling    | אמר רמי
 question  | מתיב רבא
 tannaic   | הא אין
 question  | מי קתני
@@ -8,7 +7,5 @@ statement | רבא אחוה
 question  | ללישנא בתרא
 answer    | דילמא תרי
 statement | הוה מתני
-ruling    | אמר רבי
-statement | בשוגג לא
 tannaic   | הא אין
 statement | בלאו נמי

@@ -6,7 +6,6 @@ answer    | אלא דכולי
 question  | דכוותיה גבי
 answer    | אלא בהא
 tannaic   | מתני' קוצץ
-tannaic   | גמ' שומרי
 statement | אמר רב
 question  | מתיב רב
 answer    | אמר רבה
@@ -15,7 +14,6 @@ answer    | אמר רב
 proof     | אמר רב
 tannaic   | אימא סיפא
 question  | מאי אינן
-statement | אילימא שאין
 answer    | ומאי ניהו
 tannaic   | מתני' ארבעה
 question  | גמ' מאן

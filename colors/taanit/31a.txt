@@ -5,7 +5,7 @@ statement | אמר רב
 question  | (תני רב
 answer    | אמר רב
 tannaic   | שבהן בנות
-ruling    | אמר רבי
+statement | אמר רבי
 tannaic   | בנות ישראל
 statement | אמר עולא
 verse     | ואמר ביום

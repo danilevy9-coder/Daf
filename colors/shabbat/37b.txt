@@ -9,10 +9,9 @@ question  | אי הכי
 answer    | הובערה אצטריכא
 question  | היינו הך
 answer    | גחלים של
-ruling    | אמר רב
+statement | אמר רב
 answer    | קסבר מתניתין
 statement | אמר רבא
-ruling    | אמר רב
 story     | אמר ליה
-ruling    | אמר רב נחמן
+statement | אמר רב נחמן
 inquiry   | בעו מיניה

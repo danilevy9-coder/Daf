@@ -9,7 +9,7 @@ question  | א"ה מוגמר
 answer    | התם לא
 question  | אונין של
 answer    | התם כיון
-ruling    | אמר שמואל
+statement | אמר שמואל
 answer    | ביורה עקורה
 question  | וניחוש שמא
 answer    | בעקורה וטוחה
@@ -23,5 +23,5 @@ answer    | התם דברחא
 statement | איכא דאמרי
 question  | ולרב אשי
 answer    | התם בבשרא
-ruling    | אמר רבינא
+statement | אמר רבינא
 tannaic   | ב"ש אומרים

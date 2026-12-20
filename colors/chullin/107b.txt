@@ -21,7 +21,7 @@ tannaic   | מתני' צורר
 question  | גמ' וכי
 answer    | אמר אביי
 tannaic   | רשבג"א שני
-ruling    | לא שנו
+statement | לא שנו
 proof     | תניא נמי
 tannaic   | ולא אסרו
 question  | תפיסה אחת

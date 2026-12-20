@@ -3,7 +3,6 @@ answer    | אלא אמר
 ruling    | בסוריא עבדי
 story     | רב אחא
 statement | אמר רבינא
-ruling    | לא ניכרוך
 question  | מאן תנא
 answer    | הלל היא
 tannaic   | דתניא אמרו
@@ -11,7 +10,7 @@ verse     | על מצות
 answer    | אמר א]
 tannaic   | דתניא יכול
 verse     | על מצות
-back      | אפילו זה
+tannaic   | אפילו זה
 question  | מתקיף לה
 answer    | אלא אמר
 verse     | על מצות

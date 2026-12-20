@@ -5,7 +5,7 @@ ruling    | גמ' אמר
 answer    | דהא שתי
 none      | הדרן עלך
 tannaic   | המנחות והנסכים
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | מאי טעמא
 answer    | כמה דלא
 question  | והא נטמאו

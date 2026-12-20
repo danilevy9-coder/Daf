@@ -1,8 +1,6 @@
 answer    | איכא דנפקא
 tannaic   | במתניתא תנא
 answer    | ואיצטריך למכתב
-question  | ואי אשמעינן
-answer    | צריכא חטאת
 question  | חטאת מה
 answer    | אמר רב
 verse     | והקריב אהרן
@@ -12,4 +10,4 @@ answer    | כדי נסבה
 question  | בידו הימנית
 answer    | כדי נסבה
 tannaic   | אשם מה
-ruling    | אמר רבא
+statement | אמר רבא

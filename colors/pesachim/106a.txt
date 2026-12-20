@@ -5,13 +5,11 @@ answer    | משום דכוס
 story     | רבי יעקב
 tannaic   | ת"ר זכור
 verse     | ת"ל זכור
-verse     | זכור את
 question  | בלילה מנין
 answer    | ה"ק זכור
 verse     | זכור את
-back      | זוכרהו על
+answer    | זוכרהו על
 verse     | ת"ל זכור
-verse     | זכור את
 question  | ביום מאי
 answer    | אמר רב
 story     | רב אשי
@@ -19,4 +17,4 @@ tannaic   | אמרי בני
 question  | ועד כמה
 answer    | א"ר זירא
 story     | כי הא
-ruling    | א"ר יעקב
+statement | א"ר יעקב

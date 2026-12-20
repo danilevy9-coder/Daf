@@ -1,6 +1,6 @@
 tannaic   | במסיבה ההולכת
 question  | גמ' מנא
-statement | אמר אביי
+answer    | אמר אביי
 verse     | דאמר קרא
 statement | אמרי אין
 answer    | אין שימור

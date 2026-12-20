@@ -1,5 +1,5 @@
 answer    | התם לא
-ruling    | אמר רב
+statement | אמר רב
 story     | רב אדא
 tannaic   | מתני' ב"ש
 question  | גמ' מאי

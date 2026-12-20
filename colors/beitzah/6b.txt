@@ -5,7 +5,7 @@ answer    | אמר ליה
 tannaic   | תניא כותיה
 question  | כמאן אזלא
 tannaic   | לכל השרץ
-ruling    | אמר רב
+statement | אמר רב
 question  | מאי עם
 tannaic   | והתניא השוחט
 answer    | אלא עם

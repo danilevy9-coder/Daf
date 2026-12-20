@@ -10,6 +10,7 @@ story     | שלח ליה
 statement | ואפי' לר'
 question  | מתקיף לה
 statement | אדרבה אפי'
+ruling    | הלכתא בכל
 question  | אמר ליה
 answer    | א"ל אין
 question  | ואלא הלכתא

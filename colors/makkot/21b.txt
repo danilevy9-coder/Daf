@@ -3,8 +3,6 @@ statement | גמ' (אמר
 story     | מחוי רב
 statement | רב אשי
 tannaic   | יש חורש
-story     | אמר להן
-tannaic   | החורש בשור
 question  | לאו דמיכסי
 answer    | א"ל אי
 statement | אמר ליה
@@ -13,7 +11,6 @@ tannaic   | דתניא המנכש
 question  | מאי טעמא
 tannaic   | דתניא שדך
 verse     | ת"ל (בהמתך
-verse     | (בהמתך לא
 story     | אמר ליה
 statement | אמר רבא
 question  | איתיביה אביי

@@ -6,23 +6,19 @@ verse     | ויען אחד
 statement | ואמר רב
 story     | בכולהו אמר
 verse     | ובכל אשר
-back      | ובדוד כתיב
+story     | ובדוד כתיב
 verse     | ובכל אשר
 question  | מנלן דדואג
 verse     | כתיב הכא
-verse     | ויען אחד
-back      | מיוחד שבנערים
+question  | מיוחד שבנערים
 verse     | ושם איש
-verse     | משיח דכתיב
-verse     | ונחה עליו
-back      | וכתיב והריחו
+question  | וכתיב והריחו
 verse     | והריחו ביראת
 statement | אמר רבי
 verse     | ולא למראה
-back      | ושפט בצדק
+statement | ושפט בצדק
 story     | בר כוזיבא
 verse     | דניאל חנניה
-verse     | אשר אין
 question  | מאי אשר
 answer    | אמר רבי
 question  | מאי ואשר
@@ -37,7 +33,6 @@ verse     | וחבל לא
 question  | אלא למאן
 answer    | חבלא דנורא
 verse     | והכתיב וריח
-verse     | וריח נור
 question  | בשלמא למאן
 verse     | כה אמר
 question  | אלא למאן
@@ -47,7 +42,7 @@ verse     | בביתי ובחומותי
 question  | אלא למאן
 answer    | אמר רב
 question  | מאי שם
-statement | אמר ר'
+answer    | אמר ר'
 question  | מכדי כל
 answer    | אמר רבי
 verse     | זכרה לי
@@ -55,9 +50,8 @@ question  | דוד נמי
 answer    | דוד רחמי
 statement | רב יוסף
 verse     | והפחות הראשונים
-back      | ואף על
+statement | ואף על
 question  | ומנלן דגדול
 verse     | דכתיב וראיתי
-verse     | וראיתי אני
 question  | והאנשים אשר היו עמי לא ראו את המראה ומאן
 answer    | אמר רבי

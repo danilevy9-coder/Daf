@@ -2,13 +2,13 @@ question  | אי הכי
 answer    | תיפוק לי
 tannaic   | דתניא רבי
 verse     | כי עם
-back      | ולהלן הוא
+tannaic   | ולהלן הוא
 verse     | ואנשי קודש
-back      | מה להלן
+tannaic   | מה להלן
 answer    | חדא ועוד
 question  | וטעמא מאי
 answer    | אמרוה רבנן
-question  | ולרבנן מי
+question  | ב] ולרבנן
 answer    | רבי שמעון
 proof     | תא שמע
 tannaic   | נבלת בהמה

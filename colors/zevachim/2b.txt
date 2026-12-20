@@ -6,7 +6,7 @@ rejection | לא הוית
 question  | מאי מילי
 tannaic   | תנן כל
 answer    | טעמא דשלא
-tannaic   | ורמינהי כל
+question  | ורמינהי כל
 answer    | ושני זבחים
 question  | וזבחים בסתמא
 answer    | אילימא מהא

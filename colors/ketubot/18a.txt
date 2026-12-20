@@ -1,6 +1,6 @@
 answer    | דסתם יהודה
 question  | וליתני מודה
-answer    | אם יש
+answer    | משום דקא
 question  | וליתני מודה
 answer    | אליבא דמאן
 tannaic   | דתניא רבי

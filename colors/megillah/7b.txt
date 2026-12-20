@@ -2,16 +2,15 @@ statement | קיימת בנו
 story     | רבה שדר
 statement | אמר אביי היינו
 story     | אביי בר
-ruling    | אמר רבא
+statement | אמר רבא
 story     | רבה ורבי
-ruling    | אמר רבא
+statement | אמר רבא
 story     | רב אשי
 tannaic   | מתני' אין
 answer    | גמ' הא
 tannaic   | אין בין
 question  | מ"ט דת"ק
 verse     | אמר קרא
-verse     | הוא ולא
 answer    | ולא מכשיריו
 question  | ואידך נמי
 answer    | לכם ולא
@@ -19,7 +18,7 @@ question  | ואידך נמי
 verse     | הוא כתיב
 answer    | כתיב הוא
 verse     | הוא וכתיב
-back      | וכתיב לכם
+answer    | וכתיב לכם
 verse     | לכם כאן
 answer    | כאן במכשירין
 tannaic   | מתני' אין
@@ -28,8 +27,8 @@ question  | מני מתניתין
 answer    | רבי נחוניא
 tannaic   | ר' נחוניא
 verse     | ונקלה אחיך
-back      | כיון שלקה
-ruling    | אמר ר'
+tannaic   | כיון שלקה
+statement | אמר ר'
 answer    | אמר רבא
 tannaic   | דתניא רבי
 answer    | רב אשי

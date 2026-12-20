@@ -13,7 +13,7 @@ question  | פשיטא מהו
 answer    | מהו דתימא
 tannaic   | הולד ממזר
 question  | מאי לא
-statement | א"ר חסדא
+answer    | א"ר חסדא
 question  | מאי שנא
 answer    | שוגג אמזיד
 question  | ורמי שוגג

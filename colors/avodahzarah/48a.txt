@@ -3,7 +3,7 @@ statement | גמ' אמרי
 question  | והאנן גידעו
 answer    | אלא כי
 statement | אמר שמואל
-proof     | מתיב רבי
+question  | מתיב רבי
 statement | גידעו ופיסלו אין
 answer    | אמר לך
 statement | רבנן היא
@@ -12,7 +12,7 @@ statement | דלמא תוספת
 verse     | ואשריהם תשרפון
 statement | ורבנן סברי
 verse     | ואשירהם תגדעון
-back      | איזהו אילן
+statement | איזהו אילן
 verse     | הוי אומר
 statement | וכי תימא
 question  | אם כן

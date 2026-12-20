@@ -4,12 +4,11 @@ tannaic   | ולא ענש
 question  | מנהני מילי
 answer    | אמר ר'
 verse     | דאמר קרא
-verse     | ויצו ה'
 statement | ויצו אלו
 verse     | כי ידעתיו
 statement | ה' זו
 verse     | לא יהיה
-back      | על האדם
+statement | על האדם
 verse     | לאמר הן
 statement | מכל עץ
 tannaic   | כי אתא
@@ -26,12 +25,11 @@ question  | אין בית
 answer    | אמר רב
 statement | לא למעוטי
 question  | גיפוף ונישוק דמאי
-statement | אילימא כדרכה
 answer    | אלא למעוטי
 question  | דינין בני
 tannaic   | והתניא עשר
 verse     | שם שם
-back      | שבת וכיבוד
+tannaic   | שבת וכיבוד
 verse     | כאשר צוך
 statement | ואמר רב
 answer    | אמר רב

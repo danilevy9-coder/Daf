@@ -9,11 +9,9 @@ answer    | אלא אמר
 verse     | כהקיר ביר
 statement | גופא לא
 tannaic   | לא כל
-tannaic   | מתני' שרץ
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | מאי טעמא
 verse     | אמר קרא
-verse     | מזכר ועד
 answer    | מי שיש
 proof     | לימא מסייע
 tannaic   | מזכר עד

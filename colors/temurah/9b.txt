@@ -9,12 +9,11 @@ question  | אמר אביי
 answer    | קדושה אחרת
 inquiry   | מי אמרינן
 answer    | תיקו א"ר
-ruling    | א"ר יהושע
+statement | א"ר יהושע
 answer    | אמר רב
 question  | מאי טעמא
 verse     | אמר קרא
-verse     | ואם המקדיש
-back      | מקדיש ולא
+question  | מקדיש ולא
 inquiry   | בעי רבי
 answer    | אמר אביי
 question  | מאי קא

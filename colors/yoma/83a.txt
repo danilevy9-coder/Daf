@@ -1,11 +1,11 @@
 verse     | זורו רשעים
 statement | נפק מינה
 tannaic   | חולה מאכילין
-ruling    | אמר ר'
+statement | אמר ר'
 answer    | מ"ט לב
 question  | פשיטא מהו
 answer    | מהו דתימא
-ruling    | רופא אומר
+statement | רופא אומר
 answer    | מ"ט תונבא
 tannaic   | תנן חולה
 question  | ע"פ בקיאין אין
@@ -22,7 +22,6 @@ question  | טעמא דליכא
 answer    | ה"ק בד"א
 verse     | לב יודע
 tannaic   | מתני' מי
-tannaic   | גמ' ת"ר
 answer    | אמר אביי
 tannaic   | ת"ר מי
 answer    | אמר רבה

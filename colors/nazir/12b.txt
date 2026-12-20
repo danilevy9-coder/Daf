@@ -1,6 +1,7 @@
 answer    | אלא הכי
 rejection | אמרי לא
 question  | ולא ת"ש
+proof     | ת"ש האומר
 verse     | אישה יקימנו
 question  | טעמא דאמר
 answer    | ודלמא אליבא

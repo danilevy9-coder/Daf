@@ -2,14 +2,11 @@ statement | ואמר רחמנא
 question  | איתיביה אביי
 tannaic   | איש אין
 verse     | ת"ל ואיש
-verse     | ואיש א"ל
 answer    | א"ל יש
 tannaic   | דבי חזקיה
 question  | א"ל רב
 verse     | דכתיב ויזד
-verse     | ויזד יעקב
 question  | והא תנא
-statement | אילימא דאיעבר
 proof     | והא א"ר
 answer    | אלא לאו
 rejection | לא לעולם
@@ -25,7 +22,7 @@ story     | אהדרוה קמיה
 question  | א"ל ובדיני
 proof     | והתנן אחד
 verse     | בשנים בחדש
-back      | ואחד אומר
+proof     | ואחד אומר
 statement | ואי ס"ד
 answer    | אלא לאו
 statement | אמר רבי

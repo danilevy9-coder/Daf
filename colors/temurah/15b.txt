@@ -7,14 +7,14 @@ answer    | אלא היינו
 question  | ודלמא מתו
 answer    | אלא לאו
 verse     | ורבים מהכהנים
-question  | ודילמא הנך
+question  | ח] ודילמא
 answer    | לא מצית
 verse     | (ולא הכירו
 question  | והיכי מקרבי
 answer    | אמר רבי
 question  | הכי נמי
 answer    | אלא הוראת
-tannaic   | תנן התם
+tannaic   | י] תנן
 question  | איש שהכל
 answer    | ואמר רב
 question  | והאמר רב

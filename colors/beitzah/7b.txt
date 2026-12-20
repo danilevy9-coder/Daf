@@ -25,12 +25,12 @@ question  | מכלל דרישא
 answer    | אמר רבה
 question  | א"ל אביי
 verse     | ושפך את
-back      | עפר לא
+question  | עפר לא
 verse     | בעפר מלמד
 tannaic   | מלמד שהשוחט
 question  | דמר אית
 answer    | א"ל בין
 tannaic   | ומודים שאם
-ruling    | אמר רבי
+statement | אמר רבי
 question  | והא קא
 answer    | אמר רב

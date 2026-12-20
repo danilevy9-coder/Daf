@@ -10,7 +10,6 @@ story     | דרש רבא
 question  | א"ל רב
 tannaic   | הכיבוס במקום
 verse     | ת"ל ואם
-verse     | ואם בכלי
 tannaic   | זה חומר
 question  | והאיכא ז]
 answer    | בחטאות החיצונו'
@@ -23,4 +22,4 @@ question  | וליטעמיך האיכא
 answer    | אלא חד
 tannaic   | מתני' בגד
 question  | גמ' מתקיף
-ruling    | ל"ש אלא
+statement | ל"ש אלא

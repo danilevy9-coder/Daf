@@ -14,7 +14,7 @@ question  | לאו מכלל
 rejection | ודילמא ת"ק
 question  | אם כן
 answer    | דילמא ה"ק
-ruling    | אמר ר'
+statement | אמר ר'
 verse     | אשה כי
 question  | א"ל אביי
 answer    | א"ל נתנה

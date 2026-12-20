@@ -5,12 +5,11 @@ question  | מי קתני
 answer    | בחמה מפני
 tannaic   | ונותנין כלי
 story     | בי רחיא
-ruling    | אמר שמואל
+statement | אמר שמואל
 answer    | סבור מינה
 proof     | ת"ש דההוא
 story     | דההוא עכברתא
 tannaic   | מתני' כל
-tannaic   | גמ' לא
 answer    | אלא גזרה
 tannaic   | ולא שטין
 question  | והא מצוה

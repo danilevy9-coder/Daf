@@ -4,10 +4,10 @@ answer    | כדר' אבא
 tannaic   | שאפר כירה
 question  | אפר כירה
 answer    | אמר רבה
-ruling    | אמר רב
+statement | אמר רב
 proof     | תניא נמי
 tannaic   | כשאמרו אפר
-ruling    | ואמר רב
+statement | ואמר רב
 question  | מיתיבי כוי
 tannaic   | כוי אין
 question  | ואי איתא

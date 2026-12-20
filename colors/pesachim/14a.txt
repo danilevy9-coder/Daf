@@ -1,5 +1,4 @@
 tannaic   | שתי פרות
-tannaic   | מתני' רבי
 question  | גמ' מכדי
 answer    | אמר רב
 question  | והא אין
@@ -7,9 +6,9 @@ tannaic   | דתניא יכול
 verse     | וכי יתן
 tannaic   | הוא טמא
 question  | הניחא לאביי
-ruling    | לא שנו
+statement | לא שנו
 question  | ולרב אדא
-ruling    | לא שנו
+statement | לא שנו
 question  | אלא לרבינא
 answer    | הכא במאי
 question  | אי הכי

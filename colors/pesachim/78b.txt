@@ -3,12 +3,11 @@ answer    | אלא רואה
 question  | דיעבד אפילו
 answer    | הא בטומאה
 tannaic   | מתני' נטמא
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | והא בעינן
 answer    | אכילה לא
 question  | והא כתיב
 verse     | איש לפי
-verse     | למצוה ולעכב
 question  | ולעכב לא
 tannaic   | והתניא במכסת
 verse     | איש לפי

@@ -1,6 +1,5 @@
 tannaic   | בגדו של
-tannaic   | מתני' מקום
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | למימרא דסבר
 answer    | וכי תימא
 question  | למעוטי מאי
@@ -9,7 +8,7 @@ proof     | נימא מסייע
 tannaic   | אין בין
 question  | מאי ספיקו
 answer    | לא כדאמר
-ruling    | דרש רבא
+statement | דרש רבא
 question  | ומי אמר
 answer    | לא למלאכה
 question  | מלאכה תנינא

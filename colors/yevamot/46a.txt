@@ -9,7 +9,7 @@ verse     | או לעקר
 question  | ואמר מר
 answer    | כוכבים אלא
 question  | פריך רב
-statement | אמר שמואל
+answer    | אמר שמואל
 story     | כי האי
 question  | א"ל רב
 answer    | א"ל איכו
@@ -18,3 +18,4 @@ question  | הא בני
 answer    | ר' יוחנן
 tannaic   | ת"ר גר
 question  | ורבי יהושע
+answer    | א"ל אע"פ

@@ -1,5 +1,4 @@
 tannaic   | דיני ממונות
-tannaic   | גמ' מאי
 question  | בתלתא סגי
 answer    | הכי קאמר
 question  | ואפילו לוה
@@ -28,7 +27,6 @@ question  | והא עדים
 tannaic   | ואמר ר"מ
 answer    | הא איתמר
 question  | עדו למאי
-statement | אילימא לממון
 answer    | לעולם לממון
 question  | מאי קמ"ל
 proof     | תנינא אמר

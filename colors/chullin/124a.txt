@@ -11,13 +11,13 @@ answer    | אמרי התם
 tannaic   | אמר מר
 question  | שיריו ברובו
 answer    | לא קשיא
-ruling    | אמר רב
+statement | אמר רב
 question  | איתיביה רבי
 answer    | הכא במאי
 tannaic   | מתני' עור
-ruling    | גמ' אמר
+statement | גמ' אמר
 story     | אמר ליה
-ruling    | א"ר יוחנן
+statement | א"ר יוחנן
 story     | א"ל מר
 question  | ואלא קשיא
 answer    | כדאמר רב

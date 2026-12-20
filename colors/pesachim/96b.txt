@@ -2,7 +2,7 @@ answer    | אלא אחמץ
 question  | מכלל דפסח
 tannaic   | והתניא רבי
 verse     | לא יאכל
-back      | וסמיך ליה
+tannaic   | וסמיך ליה
 answer    | אלא ה"ק
 tannaic   | מתני' א"ר
 question  | גמ' ולימא
@@ -11,7 +11,7 @@ statement | איתמר רבה
 question  | ולרבי זירא
 answer    | אימא קודם
 tannaic   | הפסח שנמצא
-ruling    | לא שנו
+statement | לא שנו
 question  | איתיביה אביי
 verse     | אם כשב לרבות
 tannaic   | לרבות תמורת
@@ -25,7 +25,6 @@ tannaic   | לרבות פסח
 verse     | ואם עז
 tannaic   | הפסיק הענין
 statement | איכא דמתני
-ruling    | אמר רבא
 answer    | מאי טעמא
 question  | איתיביה אביי
 tannaic   | לרבות תמורת

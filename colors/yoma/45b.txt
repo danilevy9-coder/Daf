@@ -1,6 +1,5 @@
 tannaic   | שסודרן על
 verse     | ת"ל אשר
-verse     | אשר תאכל
 question  | ור' מאיר
 answer    | עיכולי עולה
 verse     | אשר תאכל
@@ -9,11 +8,8 @@ answer    | נפקא להו
 question  | אש תמיד
 tannaic   | מבעי ליה
 verse     | ת"ל אש
-verse     | אש תמיד
-back      | אש תמיד
+tannaic   | אש תמיד שאמרתי
 verse     | תלמוד לומר
-verse     | ולקח מלא
 tannaic   | איזהו מזבח
 question  | ואיצטריך למיכתב
 answer    | מאי מזבח
-question  | ואי כתב

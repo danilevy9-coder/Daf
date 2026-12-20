@@ -10,7 +10,7 @@ question  | והא איכא
 answer    | לשיתין אזלי
 question  | ומאי בזו
 answer    | לאפוקי מדשמואל
-ruling    | המתנדב יין
+statement | המתנדב יין
 proof     | מסייע ליה
 tannaic   | שתי הלחם
 question  | ותו ליכא

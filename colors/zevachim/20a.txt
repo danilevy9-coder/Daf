@@ -19,7 +19,7 @@ question  | אלא מאי
 answer    | לוקמה מקיר
 question  | אלא מאי
 answer    | הכא נמי
-ruling    | אמר רבי
+statement | אמר רבי
 question  | למאן אי
 answer    | אמר אביי
 question  | מיתיבי ראוהו

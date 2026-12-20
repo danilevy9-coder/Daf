@@ -15,6 +15,7 @@ rejection | רב פפא לפנים
 proof     | ת"ש דההוא
 rejection | התם נמי
 question  | אי הכי
+answer    | אמר ליה אין
 ruling    | והלכתא זבין
 tannaic   | מתני' אלמנה
 question  | גמ' בשלמא

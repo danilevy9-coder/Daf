@@ -7,7 +7,7 @@ answer    | לרבות אימורין
 question  | אימורין מהתם
 tannaic   | והנפש אשר
 answer    | התם טומאת
-ruling    | א"ר אבהו
+statement | א"ר אבהו
 question  | למעוטי מאי
 answer    | אמר רב
 statement | איכא דאמרי
@@ -16,10 +16,10 @@ statement | אתמר נמי
 proof     | אמר ר'
 question  | מאי טעמא
 answer    | אמר ליה
-ruling    | אמר אביי
+statement | אמר אביי
 question  | מיתיבי איסי
 tannaic   | נאמר כאן
 verse     | כי עם
-back      | ונאמר להלן
+tannaic   | ונאמר להלן
 verse     | ואנשי קדש
-back      | מה להלן
+tannaic   | מה להלן

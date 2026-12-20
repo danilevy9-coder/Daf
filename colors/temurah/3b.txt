@@ -2,10 +2,10 @@ answer    | אין מנקין
 question  | א"ל רב
 answer    | א"ל אם
 verse     | לא ינקה
-back      | ולישתוק ה'
+answer    | ולישתוק ה'
 question  | אשכחן ב]
 answer    | רבי יוחנן
-question  | מתקיף לה
+question  | ג] מתקיף
 tannaic   | והאיתמר שבועה
 answer    | אלא א"ר
 question  | ומאי שנא
@@ -23,12 +23,9 @@ tannaic   | המקלל את
 question  | מנלן א"ר
 answer    | א"ר אלעזר
 verse     | אמר קרא
-verse     | אם לא
-verse     | וכתיב והפלא
-verse     | והפלא ה'
 answer    | הפלאה זו
 verse     | והפילו השופט
-back      | הוי אומר
+answer    | הוי אומר
 question  | אימר אפילו
 answer    | בהדיא כתיב
 verse     | שבועת ה'
@@ -36,7 +33,6 @@ question  | אימר הני
 answer    | לא מצית
 question  | מנין שנשבעין
 verse     | שנאמר נשבעתי
-verse     | נשבעתי ואקיימה
 answer    | הכתיב קרא
 verse     | ובו תדבק
 answer    | אלא למאי

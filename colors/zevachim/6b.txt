@@ -2,12 +2,12 @@ statement | לא כיפר
 tannaic   | מי לא
 question  | מאי כאילו
 answer    | אלא כיפר
-tannaic   | ת"ש ר'
+proof     | ת"ש ר'
 question  | ג] והא
 rejection | אי דאפרשינהו
 answer    | הכא במאי
 question  | ד] וליקו
 answer    | אמר רב
-ruling    | קרבנות צבור ה]
+statement | קרבנות צבור ה]
 story     | אמר ליה
 question  | ומי אית

@@ -5,7 +5,7 @@ answer    | למעוטי חלבו
 question  | חלבו דמאי
 answer    | אילימא חלבו
 tannaic   | דתניא גיד
-ruling    | וא"ר אלעזר
+statement | וא"ר אלעזר
 answer    | אלא חלבו
 tannaic   | גיד הנשה
 answer    | אלא אי
@@ -16,13 +16,13 @@ answer    | א"ר זירא
 question  | למאן קאמרי
 answer    | לרבי יהודה
 inquiry   | איבעיא להו
-ruling    | מר זוטרא
+statement | מר זוטרא
 question  | א"ל רב
 answer    | אי מה
 verse     | תפדה תפדה
 question  | אי תפדה
 inquiry   | איבעיא להו
-ruling    | ר' יוחנן
+statement | ר' יוחנן
 question  | איתיביה ר"ש
 tannaic   | וחכ"א מגע
 question  | בשלמא לדידי

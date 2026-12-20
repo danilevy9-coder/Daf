@@ -1,5 +1,4 @@
 tannaic   | וצבי לגינה
-tannaic   | גמ' תנן
 question  | ורמינהו ביברין
 tannaic   | ביברין של
 question  | קשיא חיה
@@ -22,5 +21,5 @@ tannaic   | ת"ר הצד
 inquiry   | איבעיא להו
 proof     | ת"ש הצד
 tannaic   | מתני' צבי
-ruling    | גמ' א"ר
+statement | גמ' א"ר
 tannaic   | מתני' ישב

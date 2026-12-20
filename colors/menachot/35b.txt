@@ -1,6 +1,6 @@
 answer    | וא"נ כל
 story     | א] אביי
-ruling    | אמר רב
+statement | אמר רב
 answer    | התם הוא
 question  | מכלל דאית
 answer    | אמר רמי
@@ -8,7 +8,6 @@ story     | רבה קטר
 ruling    | אמר רב
 story     | רב אשי
 verse     | וראו כל
-verse     | והסרותי את
-ruling    | אמר רב יהודה
+statement | אמר רב יהודה
 question  | אמר רב
 answer    | אביי ורבא

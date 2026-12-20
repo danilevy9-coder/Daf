@@ -2,12 +2,10 @@ tannaic   | בעיגול של
 question  | במאי קמיפלגי
 answer    | בהאי קרא
 verse     | ואם נפש
-verse     | אחת תחטא בעשותה
 answer    | ורבי יהודה
 question  | ור"מ מי
 verse     | נפש תחטא
-verse     | אחת תחטא
-back      | בעשותה תחטא
+question  | בעשותה תחטא
 answer    | תרי מעוטי
 statement | אמר מר
 tannaic   | זה יכול
@@ -15,7 +13,7 @@ question  | הי מנייהו
 answer    | אמר רב
 question  | אמר ליה
 answer    | אמר ליה
-ruling    | אמר רב
+statement | אמר רב
 question  | היה יושב
 answer    | אמר רב
 tannaic   | מי לא

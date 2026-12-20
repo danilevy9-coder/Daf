@@ -8,5 +8,5 @@ story     | תהי בה
 statement | אמר רבי
 question  | מאי תהייא
 answer    | אמר רב
-ruling    | דאמר שמואל
+statement | דאמר שמואל
 question  | לאתויי מאי

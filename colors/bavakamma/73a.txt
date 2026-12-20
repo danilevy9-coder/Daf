@@ -2,13 +2,13 @@ statement | משום פסידא
 question  | מאי בינייהו
 answer    | דאסהידו ביה
 statement | להך לישנא
-ruling    | והלכתא כוותיה
+ruling    | הלכתא כוותיה
 question  | תנן גנב
 tannaic   | גנב על
 question  | מאי לאו
 answer    | אמרי הכא
 question  | אמרי סוף
-answer    | והלכתא שהעידו
+ruling    | והלכתא שהעידו
 question  | לימא כתנאי
 tannaic   | היו שנים
 question  | מאי בשתי

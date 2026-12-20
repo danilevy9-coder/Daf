@@ -6,7 +6,6 @@ question  | מנהני מילי
 answer    | אמר עולא
 verse     | ויהושע בן
 question  | מאי חיו
-statement | אילימא חיו
 verse     | ולא נותר
 answer    | אלא מאי
 tannaic   | מתלוננין ועדת
@@ -19,11 +18,10 @@ question  | וא"ל רב
 answer    | א"ל מתלוננים
 question  | וא"ל רב
 verse     | ויפלו חבלי
-back      | שיתא דשיתא
+question  | שיתא דשיתא
 rejection | וליטעמיך ולמ"ד
 answer    | אלא מאי
 tannaic   | דתניא נתן
 verse     | נתן תתן ולמ"ד
 statement | ולמ"ד תרי
 question  | וא"ל רב
-statement | אי טפלים

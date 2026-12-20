@@ -2,10 +2,8 @@ answer    | נטושים דבע"כ
 verse     | אם על
 tannaic   | תנא וכולם
 question  | אהייא אילימא
-statement | אילימא אשבויין
 answer    | אלא אנטושים
 question  | למאן אילימא
-statement | אילימא לרבנן
 answer    | כשבויין ולא
 question  | ומאי שנא
 tannaic   | המוציא הוצאות
@@ -13,7 +11,6 @@ answer    | הא לא
 question  | וכולן שמין
 answer    | לאיתויי הא
 question  | בורח מחמת
-statement | אילימא מחמת
 answer    | אמר רב
 question  | ולוקים אפוטרופא
 answer    | אפוטרופא לדיקנני

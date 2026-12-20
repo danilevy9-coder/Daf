@@ -2,8 +2,7 @@ question  | שהשתיקה מקיימת
 answer    | לא בשותק
 question  | היינו קיים
 answer    | אלא בשותק
-statement | אשכחן חומר
-question  | מתיב רב
+question  | אשכחן חומר
 verse     | כי החריש
 question  | הרי בשותק
 answer    | קראי יתירי

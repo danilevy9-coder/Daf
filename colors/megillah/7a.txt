@@ -1,11 +1,9 @@
 answer    | השנית ואיצטריך
-question  | ואי אשמועינן
-answer    | מיבעי ליה
 story     | אמר רב
 statement | רב ורב
 tannaic   | כתב זאת מה
 verse     | כתב זאת מה שכתוב כאן ובמשנה
-back      | מה שכתוב
+tannaic   | מה שכתוב
 statement | אמר רב
 question  | למימרא דסבר
 answer    | נאמרה לקרות
@@ -15,9 +13,6 @@ answer    | הוא דאמר
 tannaic   | תניא ר'
 question  | וכי זו
 verse     | והלא כבר
-verse     | וידבר שלשת
-verse     | ואומר אל
-verse     | אל תוסף
 question  | מאי ואומר
 answer    | וכי תימא
 tannaic   | תניא ר'
@@ -30,7 +25,7 @@ tannaic   | רבי יוסי
 verse     | ובבזה לא
 statement | אמר שמואל
 verse     | קימו וקבלו
-back      | קימו למעלה
+statement | קימו למעלה
 answer    | דרבי אליעזר
 question  | והא דרבי
 statement | אמר רבינא

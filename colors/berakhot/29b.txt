@@ -1,8 +1,7 @@
 answer    | הא דאדכר
-ruling    | אמר רבי
+statement | אמר רבי
 story     | אמר רב פפא
-ruling    | אמר רב
-statement | איכא דאמרי
+statement | אמר רב
 tannaic   | ר' אליעזר
 statement | א"ר יעקב
 verse     | מאי קראה
@@ -14,7 +13,7 @@ tannaic   | ת"ר המהלך
 verse     | עשה רצונך
 tannaic   | ר' יהושע
 verse     | שמע שועת
-statement | רבי אלעזר
+tannaic   | רבי אלעזר
 verse     | שמע צעקת
 statement | אחרים אומרים
 ruling    | אמר רב

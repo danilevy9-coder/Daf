@@ -7,7 +7,7 @@ story     | ההוא שכיב
 tannaic   | והיא בתוך
 statement | אמר עולא
 question  | והא היא
-answer    | והיא כמי שבתוך חצרה
+answer    | ה"ק והיא
 question  | לימא בהא
 answer    | לא דכולי
 story     | ההוא גברא

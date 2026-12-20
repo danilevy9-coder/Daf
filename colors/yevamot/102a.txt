@@ -20,3 +20,4 @@ question  | טעמא דשמט
 answer    | לא היינו
 statement | מסייע ליה
 inquiry   | בעי ר'
+answer    | לא צריכא

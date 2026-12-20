@@ -3,7 +3,6 @@ question  | אי אמרת
 answer    | ועוד מדקא
 proof     | ש"מ והשתא
 statement | והשתא דאמרינן
-ruling    | אמר רב
 story     | א"ר זירא
 statement | א"ר יהושע
 story     | אמר אביי
@@ -12,7 +11,6 @@ inquiry   | איבעיא להו
 proof     | ת"ש דתני
 tannaic   | כל השמנים
 statement | רב שמואל
-ruling    | אמר רב יהודה
 question  | מאי ממעט
 answer    | ממעט זמן
 question  | ונימעוט נס
@@ -27,7 +25,7 @@ question  | ואי אמרת
 answer    | אמר אביי
 question  | והא יו"ט
 answer    | התם כי
-ruling    | אמר רב
+statement | אמר רב
 question  | מ"ט אילימא
 answer    | לעולם משום
 question  | ומנא תימרא

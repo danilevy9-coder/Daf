@@ -10,6 +10,5 @@ answer    | הא לא
 question  | מ"מ קשיא
 answer    | כדאמרי בי
 statement | דאיתמר אכסדרה
-ruling    | רב אמר
 answer    | בעשר כולי
 question  | והא דאמר

@@ -17,4 +17,4 @@ answer    | א"ל אף כילה
 inquiry   | אף כילה
 answer    | א"ל כילה
 story     | אמר רב
-ruling    | אמר רב
+statement | אמר רב

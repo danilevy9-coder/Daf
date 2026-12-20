@@ -5,11 +5,11 @@ question  | שחיטה נמי
 answer    | הא מני
 tannaic   | דתניא ושחט
 verse     | ושחט את
-ruling    | אמר עולא
+statement | אמר עולא
 verse     | בכל קדש
 question  | איתיביה רב
 tannaic   | אמרו חכמים
-ruling    | ורבי יוחנן
+statement | ורבי יוחנן
 verse     | ויעמד יהושפט
 question  | מאי חצר
 answer    | ה] אמר

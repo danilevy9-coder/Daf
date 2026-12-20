@@ -3,11 +3,9 @@ question  | מאן תנא
 answer    | אמר רב
 tannaic   | רבי יהודה
 statement | אמר מר
-ruling    | אמר רב
 question  | כמאן דלא
 answer    | אפי' תימא
 statement | איכא דאמרי
-ruling    | לא תימא
 question  | כמאן כר"ע
 answer    | אפילו תימא
 question  | אבל הכא

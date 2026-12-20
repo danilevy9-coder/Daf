@@ -5,12 +5,12 @@ answer    | אלא לאו
 question  | והא מדקתני
 tannaic   | רבי נחמיה
 proof     | שמע מינה
-ruling    | אמר רב
+statement | אמר רב
 question  | וניטלטל בכולה
 answer    | שמא ימשך
 question  | באלפים מיהת
 answer    | משום דהוי
-ruling    | חייא בר
+statement | חייא בר
 question  | כמאן דלא
 answer    | אימא מטלטל
 question  | אי הכי

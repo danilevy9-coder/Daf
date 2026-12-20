@@ -6,11 +6,9 @@ answer    | משום ב]
 tannaic   | כדתניא המתפיס
 question  | א"ל רב
 tannaic   | והתנן כל
-ruling    | ואמר רב
+statement | ואמר רב
 verse     | דאמר קרא
-verse     | אותה אותה
-verse     | אותה למעוטי
-back      | למעוטי בעל
+statement | למעוטי בעל
 tannaic   | אבל חכמים
 question  | א"ל מאן
 answer    | תנא דבי

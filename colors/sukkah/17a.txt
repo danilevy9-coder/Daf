@@ -1,5 +1,4 @@
 tannaic   | מתני' הרחיק
 question  | גמ' כל
 answer    | צריכא דאי
-question  | ואי אשמעינן
 story     | אמר רבה

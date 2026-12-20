@@ -1,6 +1,6 @@
 tannaic   | מתני' בהמה
 question  | גמ' אמר
-ruling    | בארכובה הנמכרת
+statement | בארכובה הנמכרת
 question  | אמר ליה
 answer    | אמר ליה
 question  | והא נחתכו
@@ -9,15 +9,15 @@ question  | מ"ט לא
 answer    | הדר אמר
 question  | ולא אמרי
 answer    | הכא נמי
-ruling    | רב פפא
+statement | רב פפא
 question  | ומי איכא
 answer    | אמר רב
 question  | ואלו הן
 answer    | רבה אמר
 story     | יתיב ההוא
-ruling    | אמר רב יהודה אמר
+statement | אמר רב יהודה אמר
 story     | א"ל ההוא
-ruling    | שמואל צומת
+statement | שמואל צומת
 question  | וכמה אמר
 answer    | אמר אביי
 question  | בדקה מאי

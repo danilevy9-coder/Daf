@@ -17,7 +17,6 @@ question  | א"ל רב
 statement | זבון וזבין
 tannaic   | תנא אחד
 question  | מאי לפקטים
-statement | אילימא כי
 answer    | אלא כי
 question  | ומי מקבל
 tannaic   | והתניא ר"י

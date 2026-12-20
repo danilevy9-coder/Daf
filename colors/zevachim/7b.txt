@@ -4,7 +4,6 @@ answer    | איבעית אימא
 verse     | מוצא שפתיך
 answer    | איבעית אימא
 statement | ואמר רבא
-ruling    | שחטה בשינוי
 story     | ורב פנחס
 statement | ואמר רבא
 question  | היכי דמי
@@ -12,12 +11,11 @@ answer    | אלא ש"מ
 proof     | תניא נמי
 tannaic   | למה באה לכפר
 verse     | דכתיב שמור
-verse     | שמור את
-back      | שיהו כל
+tannaic   | שיהו כל
 question  | ג] אשכחן
 answer    | דכתיב ואמרתם
 verse     | ואמרתם זבח
-back      | שתהא זביחה
+answer    | שתהא זביחה
 question  | אשכחן למצוה
 answer    | אמר קרא
 verse     | וזבחת פסח
@@ -25,31 +23,28 @@ question  | מתקיף לה
 answer    | האי מיבעי
 tannaic   | מנין למותר
 verse     | שנאמר וזבחת
-verse     | וזבחת פסח
 tannaic   | והלא אין
 answer    | אלא אמר
 verse     | שמור את
-verse     | ואמרתם זבח
 answer    | הוא לעכב
 question  | ואשכחן זביחה
 answer    | הואיל וגלי
 statement | רב אשי
 question  | אלא [עבודות]
 verse     | דכתיב זאת
-verse     | זאת התורה
 tannaic   | ותניא ביום
 verse     | הוא בזביחה
-back      | בזביחה אינו
+tannaic   | בזביחה אינו
 question  | אלא הוא
 answer    | כדתניא ז]
 tannaic   | ז] נאמר
 verse     | הוא בשחיטה
-back      | בשחיטה לעכב
+tannaic   | בשחיטה לעכב
 verse     | הוא אלא
 answer    | אלא לאחר
 question  | חטאת מנלן
 answer    | דכתיב ושחט
 verse     | ושחט אותה
-back      | שתהא שחיטה
+answer    | שתהא שחיטה
 question  | אשכחן שחיטה
 verse     | דכתיב

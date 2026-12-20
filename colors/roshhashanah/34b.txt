@@ -1,4 +1,4 @@
-ruling    | תשע תקיעות
+statement | תשע תקיעות
 proof     | תניא נמי
 tannaic   | מט' בני
 question  | ומי אמר

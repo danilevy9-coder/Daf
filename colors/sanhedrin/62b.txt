@@ -1,14 +1,10 @@
 tannaic   | הכי תנא
 statement | אמר מר
 question  | היכי דמי
-statement | אילימא דעבד
-question  | אלא גבי
-statement | דאכל חלב
+statement | דאכל חלב וחלב
 question  | מאי קושיא
 answer    | דילמא לעולם
 question  | שוגג בלא
-statement | אי דקסבר
-question  | אלא לרבא
 answer    | אלא באומר
 statement | עד כאן
 question  | מאי קושיא

@@ -15,10 +15,8 @@ answer    | אמר ליה
 question  | ומאי שנא
 tannaic   | ביצי נבלת
 answer    | תלוש עבידי
-ruling    | אמר רב
+statement | אמר רב
 answer    | אמר אביי
 question  | בשלמא אי
 answer    | דמדרבנן הויא
 tannaic   | תנינא תרם
-tannaic   | מתני' החיטין
-tannaic   | גמ' תנא

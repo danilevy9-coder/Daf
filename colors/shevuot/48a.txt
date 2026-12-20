@@ -9,12 +9,14 @@ answer    | הכי קאמר
 statement | רב ושמואל
 story     | שלחוה קמיה
 statement | אי אשכחינן
+answer    | אלא אמר
 question  | מתקיף לה
 statement | מעידנא דשכיב
+answer    | אלא אמר
 question  | אלמא מספקא
 proof     | והאמר רב
 answer    | לדבריו דרבי
-proof     | מתיב רב
+question  | מתיב רב
 tannaic   | מתה יורשיה
 answer    | הכא במאי
 proof     | תא שמע
@@ -23,4 +25,4 @@ answer    | ה"נ שנשבעה
 proof     | ת"ש אבל
 tannaic   | אבל יורשיו
 answer    | אמר רב
-proof     | מתיב רב
+question  | מתיב רב

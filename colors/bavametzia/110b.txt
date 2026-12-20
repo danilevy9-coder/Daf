@@ -13,7 +13,6 @@ statement | אי אית
 question  | אלא למ"ד
 answer    | הכא במאי
 tannaic   | מתני' המקבל
-tannaic   | גמ' ת"ר
 verse     | לא תלין
 tannaic   | ומנין לשכיר
 verse     | ביומו תתן
@@ -21,10 +20,10 @@ question  | ואימא איפכא
 answer    | שכירות אינה
 tannaic   | ת"ר ממשמע
 verse     | לא תלין
-back      | איני יודע
+tannaic   | איני יודע
 verse     | עד בקר
-back      | מלמד שאינו
+tannaic   | מלמד שאינו
 question  | מכאן ואילך
-statement | אמר רב
+answer    | אמר רב
 verse     | מאי קראה
 tannaic   | ת"ר האומר

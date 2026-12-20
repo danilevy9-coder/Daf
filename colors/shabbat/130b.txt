@@ -5,6 +5,5 @@ answer    | אלא אמר
 tannaic   | דתנן ר"ש
 inquiry   | בעא מיניה
 story     | זימנין אשכחיה
-ruling    | איתמר אמר
-statement | אמר אביי
+statement | איתמר אמר
 question  | אמר ליה

@@ -2,14 +2,14 @@ story     | אבל זה
 statement | איתמר מבוי
 question  | א"ל רבא
 answer    | אלא אמר
-ruling    | אמר רב
+statement | אמר רב
 question  | ואימא טעמא
 answer    | אמר רב
 inquiry   | איבעיא להו
 statement | רב ורבי
 question  | לימא בהא
 answer    | לא דכולי
-ruling    | אמר רב
+statement | אמר רב
 inquiry   | בעא מיניה
 answer    | א"ל לדברי
 question  | איתיביה רב

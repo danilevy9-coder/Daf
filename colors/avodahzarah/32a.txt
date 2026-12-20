@@ -10,8 +10,7 @@ statement | חד אסר
 question  | מיתיבי הדרדורין
 tannaic   | הדרדורין והרוקבאות
 question  | אסור לעשות
-statement | אמר רבא
-answer    | גזירה שמא
+answer    | אמר רבא
 question  | ולמ"ד רוצה
 answer    | אמר לך
 tannaic   | ולא הודו

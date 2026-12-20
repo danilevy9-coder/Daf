@@ -5,4 +5,4 @@ tannaic   | סולם קבוע אין
 question  | מ"ט לאו
 answer    | לאו משום
 question  | מתקיף לה
-ruling    | אמר רב
+statement | אמר רב

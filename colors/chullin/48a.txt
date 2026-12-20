@@ -1,5 +1,5 @@
 tannaic   | שלפוחית שלה
-ruling    | אמר רב
+statement | אמר רב
 question  | היכי עבדינן
 answer    | אמר רבא
 story     | רב נחמיה
@@ -9,7 +9,7 @@ question  | ומי אמר
 answer    | לא קשיא
 question  | והיכא מקום
 answer    | חיתוכי דאוני
-ruling    | גופא אמר
+statement | גופא אמר
 question  | אמר ליה
 answer    | טרפה אלמא
 question  | אי הכי

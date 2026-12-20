@@ -3,13 +3,9 @@ question  | גמ' השתא
 verse     | אחד קדשי
 question  | דהאי קדושת
 answer    | משום דקתני
-ruling    | א"ר ינאי
-tannaic   | מחוורתא אין
+statement | א"ר ינאי
 question  | מ"ט דאמר
-verse     | דאמר קרא
-verse     | נפש כי
-verse     | קדשים המיוחדין
-verse     | אבל קדשי
+answer    | דאמר קרא
 question  | תנן קדשי
 answer    | מדרבנן ומדאורייתא
 question  | ומדאורייתא לא

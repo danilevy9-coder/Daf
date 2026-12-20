@@ -1,14 +1,14 @@
 inquiry   | מיבעיא לי
 statement | תיקו מתני'
 tannaic   | מתני' מתנדבין
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | פשיטא מהו
 answer    | מהו דתימא
 tannaic   | אין שנים
 question  | מאי טעמא
 answer    | אילימא משום
 verse     | תקריב עולה
-back      | עולה נמי
+answer    | עולה נמי
 verse     | יקריב אלא
 answer    | אלא עולה
 verse     | נפש תניא
@@ -19,8 +19,7 @@ verse     | נפש אמר
 statement | אמר הקדוש
 none      | הדרן עלך
 tannaic   | הרי עלי
-tannaic   | גמ' פשיטא
-answer    | עשרונות יביא
+answer    | עשרונות יביא שתים
 question  | הא נמי
 answer    | מיעוט עשרונות
 tannaic   | פירשתי ואיני

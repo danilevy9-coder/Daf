@@ -3,13 +3,13 @@ tannaic   | אמר מר
 question  | מ"ט דר'
 tannaic   | דתניא ספר
 verse     | וכתב לה
-back      | מכל מקום
+tannaic   | מכל מקום
 verse     | ספר לומר
 tannaic   | לומר לך
 question  | ורבנן אי
 answer    | אי כתב
 verse     | ספר לספירת
-back      | לספירת דברים
+answer    | לספירת דברים
 question  | האי וכתב
 answer    | ההוא מיבעי
 question  | ורבי יוסי
@@ -21,7 +21,7 @@ answer    | מכרת כריתות
 question  | ואידך כרת
 answer    | כרת כריתות
 tannaic   | מתני' העושה
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | תנן העושה
 tannaic   | העושה סוכתו
 question  | והא קאזיל

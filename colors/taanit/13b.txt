@@ -5,7 +5,7 @@ answer    | אלא לאו
 proof     | לימא מסייע
 answer    | אמרי התם
 tannaic   | דתניא תכפוהו
-ruling    | אמר רב
+statement | אמר רב
 question  | מאי שנא
 answer    | התם לפכוחי
 proof     | לימא מסייע

@@ -8,7 +8,7 @@ answer    | בחצר חצר
 question  | חצר נמי
 answer    | באשפה שבחצר
 tannaic   | ועל עקרב
-ruling    | א"ר יהושע
+statement | א"ר יהושע
 question  | מתיב רב
 answer    | אלא לאו
 question  | אמר ר'
@@ -19,7 +19,7 @@ story     | א"ל ואותן
 statement | ופליגא דרב
 story     | דרב הונא חזייה
 tannaic   | ת"ר נזדמנו
-ruling    | אמר עולא
+statement | אמר עולא
 story     | א"ר אבא
 statement | אמר רבי
 inquiry   | איבעיא להו

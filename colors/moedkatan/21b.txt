@@ -18,5 +18,4 @@ question  | התם נמי
 answer    | אין ה"נ
 tannaic   | ת"ר אבל
 statement | אמר מר
-ruling    | א"ר חייא
 inquiry   | איבעיא להו

@@ -7,7 +7,7 @@ question  | דכותה גבי
 answer    | אמרי המוני
 question  | אמר מר
 answer    | תרגמא רב
-ruling    | אמר רב
+statement | אמר רב
 question  | מיתיבי הראש
 tannaic   | הראש שלי
 question  | מאי לאו

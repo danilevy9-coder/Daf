@@ -3,7 +3,7 @@ question  | זו היא
 answer    | אלא זו
 proof     | שמע מינה
 inquiry   | איבעיא להו
-statement | רבי חנינא
+tannaic   | רבי חנינא
 verse     | בפר ולא
 statement | ולא בדמו
 question  | איתיביה רבי
@@ -14,6 +14,4 @@ question  | מתיב מר
 answer    | שאני התם
 question  | אי מה
 verse     | ת"ל תפדה
-verse     | תפדה תפדה
-verse     | תפדה ריבה
-back      | ריבה אי
+question  | ריבה אי

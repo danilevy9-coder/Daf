@@ -2,13 +2,13 @@ answer    | הא הפילו
 question  | אמאי ולקחו
 verse     | ולקחו ונתן
 answer    | אלא לאו
-ruling    | ואמר רבה
+statement | ואמר רבה
 question  | מ"ט הדס
 answer    | הדס דלריחא
-ruling    | ואמר רבה
+statement | ואמר רבה
 question  | מ"ט הדס
 answer    | הדס דלהריח
-ruling    | ואמר רבה
+statement | ואמר רבה
 question  | מ"ט הני
 answer    | הני תלתא
 story     | א"ל ר'

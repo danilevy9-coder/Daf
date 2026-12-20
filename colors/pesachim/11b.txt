@@ -7,10 +7,7 @@ answer    | התם דאי
 question  | ור' יהודה
 answer    | לחם בלחם
 tannaic   | מתני' ר"מ
-tannaic   | גמ' תנן
-ruling    | אמר אביי
+statement | אמר אביי
 question  | והא דקאמר
-ruling    | לדברי רבי
-statement | איכא דאמרי
-ruling    | לדברי ר"מ
-story     | מעשה כי
+statement | לדברי רבי
+story     | מעשה כי הוה או

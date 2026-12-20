@@ -1,4 +1,4 @@
-ruling    | וכן ביעתא
+statement | וכן ביעתא
 tannaic   | ואין סומכין
 question  | בדלת ס"ד
 answer    | אלא אימא
@@ -11,4 +11,4 @@ ruling    | והלכתא יבשתא
 question  | למימרא דרבא
 answer    | התם כיון
 tannaic   | מתני' ר'
-ruling    | גמ' אמר
+statement | גמ' אמר

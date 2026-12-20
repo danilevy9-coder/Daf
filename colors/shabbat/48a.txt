@@ -1,6 +1,7 @@
 answer    | אסוקי הבלא
 story     | רבה ורבי
 question  | אמאי אמר
+answer    | א"ל התם
 tannaic   | ולא בתבן
 inquiry   | בעא מיניה
 answer    | א"ל וכי
@@ -14,5 +15,5 @@ question  | איתיביה רב
 answer    | לא קשיא
 proof     | תניא נמי
 tannaic   | אין נותנין
-ruling    | אמר רב
+statement | אמר רב
 question  | מתקיף לה

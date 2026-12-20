@@ -7,11 +7,10 @@ question  | גמ' כי
 answer    | א"ר זירא
 tannaic   | רקק בפניה
 question  | מנה"מ אמר
-statement | אמר חזקיה
+answer    | אמר חזקיה
 verse     | והיה כי
-back      | וכתיב בתריה
+statement | וכתיב בתריה
 verse     | ואל ארץ
-verse     | דאע"ג דקלל
 tannaic   | מכרה או
 statement | ביטל [וכו']
 inquiry   | איבעיא להו

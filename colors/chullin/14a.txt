@@ -1,5 +1,5 @@
 tannaic   | מתני' השוחט
-ruling    | גמ' אמר
+statement | גמ' אמר
 question  | הי רבי
 answer    | א"ר אבא
 tannaic   | רבי יהודה אומר
@@ -10,4 +10,4 @@ answer    | אמר לו
 question  | והא לית
 tannaic   | הלוקח יין
 verse     | שני לוגין
-back      | ומיחל ושותה
+tannaic   | ומיחל ושותה

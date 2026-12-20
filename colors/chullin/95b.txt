@@ -10,9 +10,9 @@ question  | מ"ט אי
 answer    | אלא סעודת
 story     | רב בדיק
 tannaic   | תניא רבי
-ruling    | אמר ר'
+statement | אמר ר'
 verse     | יוסף איננו
 story     | בעא מיניה
-ruling    | אמר רב
+statement | אמר רב
 story     | רב נחמן
-ruling    | אמר רבא
+statement | אמר רבא

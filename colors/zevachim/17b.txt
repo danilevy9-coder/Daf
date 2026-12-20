@@ -6,9 +6,7 @@ verse     | והזה הטהור
 answer    | מר סבר
 tannaic   | מחוסר בגדים
 question  | מנלן אמר
-statement | אמר רבי
+answer    | אמר רבי
 verse     | וחגרת אותם
-verse     | בזמן שבגדיהם
 question  | והא מהכא
 verse     | תלמוד לומר
-verse     | יין ושכר

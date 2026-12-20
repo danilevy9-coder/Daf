@@ -1,5 +1,3 @@
-statement | בנמל אע"ג
+answer    | בנמל אע"ג
 story     | אבוה דשמואל
-ruling    | אמר רב
-question  | אמר מר
-ruling    | אמר שמואל
+statement | אמר רב

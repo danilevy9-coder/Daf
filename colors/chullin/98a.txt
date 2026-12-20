@@ -14,15 +14,15 @@ story     | ההוא כזיתא
 question  | אטו דהיתרא
 story     | ההוא פלגא
 question  | אמר ליה
-ruling    | ועוד האמר
+statement | ועוד האמר
 story     | אמר רבי זירא
 question  | ואיבעיא להו
 answer    | ולא פשיט
-ruling    | אתמר אמר
+statement | אתמר אמר
 story     | ההוא דאתא
 question  | טעמא דליכא
-ruling    | אמר ר'
+answer    | אמר ר'
 story     | אמר לפניו
-ruling    | ושניהם לא
+statement | ושניהם לא
 verse     | ולקח הכהן
-back      | ותניא בשלה
+statement | ותניא בשלה

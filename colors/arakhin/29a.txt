@@ -8,7 +8,6 @@ answer    | מיבעיא ליה
 tannaic   | כשדה החרם
 question  | בשל אחרים
 verse     | ת"ל כשדה
-verse     | כשדה החרם
 question  | וכי מה
 answer    | הרי זה
 question  | ואידך מחרם
@@ -30,7 +29,7 @@ question  | אימר ה]
 answer    | הני מילי
 question  | אי הכי
 answer    | פרסומי מלתא
-ruling    | אמר עולא
+statement | אמר עולא
 answer    | אלמא קסבר
 question  | מיתיבי אין
 tannaic   | אין עבד
@@ -39,12 +38,12 @@ tannaic   | ואין שדה
 verse     | ויצא ביובל
 tannaic   | ר"ש בן
 verse     | והיה השדה
-back      | ר"ש בן
+tannaic   | ר"ש בן
 answer    | אמר רב
 question  | מ"ט אתיא
 answer    | אתיא טוב
 verse     | כי טוב
-back      | וכתיב התם
+answer    | וכתיב התם
 verse     | בטוב לו
 answer    | לא קשיא
 question  | והא מעשה
@@ -52,7 +51,6 @@ answer    | מקרקעי דחוצה
 tannaic   | מתני' רבי
 question  | גמ' ורבנן
 verse     | שנאמר הזכר
-verse     | הזכר תקדיש
 question  | ורבי ישמעאל
 answer    | קדושתו מרחם
 none      | הדרן עלך

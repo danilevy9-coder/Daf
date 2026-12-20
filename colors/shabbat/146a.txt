@@ -4,7 +4,7 @@ answer    | א"ל אע"ג
 verse     | את אשר
 statement | ופליגא דר'
 tannaic   | מתני' שובר
-ruling    | גמ' א"ר
+statement | גמ' א"ר
 question  | ומפורדות לא
 tannaic   | מביא אדם
 answer    | ההיא רבנן
@@ -21,7 +21,7 @@ question  | מיתיבי רשב"ג
 tannaic   | מביא אדם
 answer    | התם ודאי
 tannaic   | אין נוקבין
-ruling    | לא יקבנה
+statement | לא יקבנה
 question  | והא דקתני
 tannaic   | תנו רבנן
 question  | ותנא קמא

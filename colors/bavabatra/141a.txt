@@ -10,7 +10,6 @@ answer    | לענין ירושה
 statement | אמר רב
 answer    | ואיבעית אימא
 question  | הי רבי
-statement | אילימא רבי
 tannaic   | וה' ברך
 question  | אימור דשמעת
 answer    | אלא הא

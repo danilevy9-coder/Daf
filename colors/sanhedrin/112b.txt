@@ -27,14 +27,13 @@ question  | מאי קאמר
 answer    | ה"ק כל
 tannaic   | תרומות ירקבו
 statement | אמר רב
-proof     | מתיב רב
+question  | מתיב רב
 statement | והא מעשר
 answer    | אלא אי
 statement | אמר רב
 tannaic   | תנן התם
 statement | אמר רב
-proof     | מתיב רב
-question  | אילימא בירושלים
+question  | מתיב רב
 tannaic   | והתניא עשרה
 answer    | הא קלטוהו
 question  | אלא לאו
@@ -43,8 +42,6 @@ question  | ולפרקיה דא"ר
 proof     | דא"ר אלעזר
 question  | מניין למעשר
 verse     | ת"ל לא
-verse     | לא תוכל
-back      | ואין שאת
+question  | ואין שאת
 verse     | וישא משאת
-question  | הכא במאי
-answer    | בלקוח
+answer    | הכא במאי

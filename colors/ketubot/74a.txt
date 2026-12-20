@@ -2,7 +2,7 @@ question  | משום רבי
 answer    | התם נמי
 statement | אתמר נמי
 question  | איתיביה רב
-answer    | א"ל בר
+answer    | אלא אמר
 question  | והא ביאה
 answer    | התם משום
 statement | אמר רב

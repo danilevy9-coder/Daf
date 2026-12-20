@@ -8,10 +8,9 @@ rejection | דילמא בחול
 verse     | והמלאכה היתה
 answer    | גמר העברה
 verse     | כתיב הכא
-verse     | ויעבירו קול
-back      | וכתיב התם
+answer    | וכתיב התם
 verse     | והעברת שופר
-back      | מה להלן
+answer    | מה להלן
 question  | אשכחן הוצאה
 answer    | סברא היא
 question  | ומכדי אהא
@@ -39,7 +38,7 @@ tannaic   | והתניא לודא
 verse     | איש איש
 question  | ותו מעביר
 answer    | אלא כל
-ruling    | אמר רב
+statement | אמר רב
 question  | למאי נפקא
 answer    | לכדרב דאמר
 question  | אחת ותו
@@ -48,6 +47,6 @@ answer    | אימא אינו
 statement | רב יהודה
 tannaic   | ת"ר מקושש
 verse     | ויהיו בני
-back      | ולהלן הוא
+tannaic   | ולהלן הוא
 verse     | אבינו מת
-back      | מה להלן
+tannaic   | מה להלן

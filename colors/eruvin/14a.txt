@@ -1,6 +1,6 @@
 question  | גמ' טפח
 answer    | כיון דרחב
-ruling    | אמר רבה
+statement | אמר רבה
 tannaic   | ת"ר קורה
 statement | אמר אביי
 answer    | ר' יוסי
@@ -21,7 +21,6 @@ answer    | סיפא איצטריכא
 tannaic   | כל שיש
 question  | מנא הני
 verse     | א"ר יוחנן
-verse     | ויעש את
 question  | והא איכא
 answer    | אמר רב
 verse     | ועביו טפח

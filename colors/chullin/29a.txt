@@ -13,8 +13,6 @@ tannaic   | רוב אחד
 question  | תנינא חדא
 tannaic   | רובו של
 answer    | אמר רב
-question  | ואי אשמועינן
-answer    | אמר רב
 question  | ממאי מדקתני
 answer    | הא ל"ק
 question  | אלא מאי

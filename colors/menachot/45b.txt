@@ -1,6 +1,4 @@
 tannaic   | אילים מרובין
-tannaic   | מתני' הפר
-tannaic   | גמ' תנו
 verse     | על הלחם מלמד
 tannaic   | מלמד שלא
 question  | ודלמא פרים
@@ -24,4 +22,4 @@ answer    | הוי אומר
 question  | ור"ע מי
 verse     | קדש יהיו
 answer    | לה' לכהן
-ruling    | אמר ר'
+statement | אמר ר'

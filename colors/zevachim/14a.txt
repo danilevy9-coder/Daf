@@ -6,10 +6,10 @@ answer    | אצטריך סלקא
 verse     | ולקח ואי
 question  | ואי אתי
 verse     | וטבל דמי
-back      | דמי [קמ"ל]
+question  | דמי [קמ"ל]
 answer    | [קמ"ל] ב]
 verse     | וטבל דמשמע
-back      | דמשמע הכי
+answer    | דמשמע הכי
 tannaic   | רבי שמעון
 statement | א"ר שמעון
 question  | והאמר רבי
@@ -17,7 +17,7 @@ tannaic   | כל שאינו
 answer    | ה] א"ר
 question  | ו] ואשכחן
 answer    | ז] (חיוב)
-ruling    | אמר רבא
+statement | אמר רבא
 story     | א"ל אביי
 verse     | כשרה ומקרא
-tannaic   | מתיב רב
+question  | מתיב רב

@@ -15,12 +15,11 @@ statement | אמר רבי
 verse     | שבר ה' מטה רשעים אלו
 statement | שבט מושלים
 verse     | מאי דכתיב
-verse     | כי כפיכם
-statement | כי כפיכם
+statement | כי כפיכם נגואלו בדם אלו
 verse     | ולקדקד נזיר
 statement | ר' יוסי
 verse     | וישתו וישכרו
-back      | מכלל דעד
+statement | מכלל דעד
 story     | שלחו ליה
 question  | ולישלח להו
 answer    | לפי שאינן
@@ -32,5 +31,5 @@ question  | וליתן ליה
 answer    | אתי למיסרך
 question  | וליתן ליה
 answer    | אתי לאיחלופי
-ruling    | מת לא
+statement | מת לא
 question  | איני והאמר

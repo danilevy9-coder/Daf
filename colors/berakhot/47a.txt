@@ -7,19 +7,19 @@ question  | למאי נפקא
 answer    | שחייב אדם
 tannaic   | ת"ר שנים
 story     | רבה בר
-ruling    | רב חסדא
+statement | רב חסדא
 question  | א"ל רמי
 answer    | שאני אומר
 verse     | אמן יותר
-back      | יותר מדאי
+answer    | יותר מדאי
 tannaic   | ת"ר אין
 verse     | אמן יתומה יהיו
-back      | יתומה יהיו
+tannaic   | יתומה יהיו
 story     | רב ושמואל
 ruling    | והלכתא גדול
 tannaic   | אכל דמאי
 answer    | כיון דאי
-ruling    | ואמר רב
+statement | ואמר רב
 tannaic   | תנא ב"ש
 question  | פשיטא לא
 answer    | לא צריכא

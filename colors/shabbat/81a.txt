@@ -8,14 +8,14 @@ story     | זונין על
 tannaic   | תניא רבי
 statement | אמר רפרם
 answer    | התם מתני'
-ruling    | אמר רב
+statement | אמר רב
 tannaic   | אבל לא
 question  | מאי פאייס
 answer    | אמר רבי
-ruling    | אמר רבא
+statement | אמר רבא
 question  | מתקיף לה
 answer    | כלאחר יד
-ruling    | אמר רבי
+statement | אמר רבי
 question  | מיתיבי עשרה
 tannaic   | עשרה דברים
 answer    | לא קשיא

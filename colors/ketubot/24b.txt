@@ -9,9 +9,10 @@ question  | ואלא הא
 answer    | דסמיכא לרשות
 inquiry   | איבעיא להו
 verse     | אני פלוני
-back      | מאן קא
+inquiry   | מאן קא
+answer    | לא צריכא
 verse     | אני פלוני
-back      | וחתימו סהדי
+inquiry   | וחתימו סהדי
 statement | רב הונא
 inquiry   | איבעיא להו
 statement | רב חסדא

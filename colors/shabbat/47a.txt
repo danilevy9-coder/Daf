@@ -1,5 +1,5 @@
 answer    | הנח לנר
-ruling    | א"ר זירא
+statement | א"ר זירא
 question  | א"ל רבי
 tannaic   | והתנן נוטל
 statement | ואמר רבה

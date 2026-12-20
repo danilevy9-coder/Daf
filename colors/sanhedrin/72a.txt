@@ -1,5 +1,4 @@
 tannaic   | גמ' תניא
-tannaic   | מתני' הבא
 statement | גמ' אמר
 question  | מאי טעמא
 answer    | חזקה אין
@@ -16,9 +15,9 @@ answer    | הא קמ"ל
 question  | מאי קמ"ל
 tannaic   | תנינא אדם
 statement | קשיא מתיב
-proof     | מתיב רב
+question  | מתיב רב
 tannaic   | הגונב כיס
-answer    | והלכתא דשדנהו
+ruling    | והלכתא דשדנהו
 story     | רבא איגנבו
 tannaic   | ת"ר אין
 question  | וכי השמש

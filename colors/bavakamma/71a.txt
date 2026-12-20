@@ -20,11 +20,12 @@ answer    | אמרי סבר
 tannaic   | דתנן המבשל
 question  | מ"ט דר'
 answer    | כדדריש רבי
+question  | אי מה
 verse     | לכם שלכם
-back      | שלכם יהא
+answer    | שלכם יהא
 verse     | מחלליה מות
-back      | במזיד אמרתי
+answer    | במזיד אמרתי
 statement | פליגי בה
 verse     | קדש הוא
-back      | הוא קדש
+statement | הוא קדש
 question  | בשלמא למ"ד

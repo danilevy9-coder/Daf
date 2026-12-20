@@ -13,12 +13,11 @@ inquiry   | ולא יקרא
 proof     | ת"ש אין
 question  | מי אלימא
 proof     | ת"ש אין
-ruling    | אמר רב
-statement | אמר רבא
+statement | אמר רב
 tannaic   | ת"ר אין
 ruling    | אמר רב
 story     | רבה מקטע
 tannaic   | תניא רשב"א
 verse     | שבת היא
-back      | ור"מ אומר
+tannaic   | ור"מ אומר
 verse     | יכולה היא

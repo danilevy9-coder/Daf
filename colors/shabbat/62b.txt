@@ -8,7 +8,7 @@ answer    | דהא אין
 statement | רב אשי
 verse     | וראשית שמנים
 question  | מתיב רב
-statement | אמר ליה
+answer    | אמר ליה
 verse     | ולטעמיך הא
 question  | הכא נמי
 answer    | אלא כל
@@ -21,14 +21,12 @@ statement | א"ר אבהו ואמרי
 tannaic   | המשתין מים בפני מטתו ערום אמר
 statement | לא אמרן
 verse     | ויאמר ה'
-back      | שהיו מהלכות
+statement | שהיו מהלכות
 question  | מאי פורענותיהם
 verse     | כדדריש רבה
 statement | כי תחת
 verse     | (וספח) ה'
-verse     | ושפח וכתיב
-back      | וכתיב התם
+statement | וכתיב התם
 verse     | לשאת ולספחת
-verse     | וה' פתהן
 statement | רב ושמואל
 question  | אמר רב
