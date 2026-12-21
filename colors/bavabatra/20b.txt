@@ -7,6 +7,7 @@ question  | והא בעי
 answer    | שם תהא
 statement | (ואמר) רב
 tannaic   | מרחיקין את
+question  | מאי טעמא
 answer    | משום טיריא
 question  | והא תניא
 tannaic   | ושל חמור
@@ -18,7 +19,7 @@ tannaic   | מתני' לא
 question  | גמ' והתניא
 tannaic   | בתנור ארבעה
 answer    | אמר אביי
-tannaic   |  לא יפתח
+tannaic   | לא יפתח
 inquiry   | בעי אביי
 tannaic   | באמת ביין
 statement | אמר רב

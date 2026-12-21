@@ -29,10 +29,12 @@ tannaic   | ואחר כך
 question  | והתניא אם
 answer    | אמר אביי
 tannaic   | מצאו לו
+question  | יין מאי
 statement | אמר רבי
 verse     | אמר קרא
 statement | העוסקין ברזו
 tannaic   | (מצאו לו
+question  | לא ראו
 statement | א"ר אחא
 question  | א"ל רב
 answer    | א"ל הכי

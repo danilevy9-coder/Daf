@@ -3,6 +3,7 @@ tannaic   | מתני' אמר
 question  | גמ' ד]
 answer    | דברים שבלב
 tannaic   | שילח ביד
+question  | והא לאו
 answer    | א"ר אלעזר
 tannaic   | שלח ביד
 question  | ואע"ג דלא

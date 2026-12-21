@@ -25,7 +25,6 @@ verse     | בבית דינו
 question  | מנא ידע
 statement | אמר רבא
 question  | ממאי דלמא
-statement | דלמא יהודה
 verse     | ישראל נושע
 statement | שלמה נמי
 question  | מאי קרא

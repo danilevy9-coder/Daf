@@ -6,7 +6,7 @@ answer    | וכי איצטריך
 question  | מתקיף לה
 tannaic   | מתני' כל
 verse     | ת"ל אשר
-question  | יכול שאני
+tannaic   | יכול שאני
 verse     | ת"ל בית
 tannaic   | דברי רבי
 verse     | בית אין

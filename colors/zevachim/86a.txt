@@ -12,8 +12,6 @@ verse     | ועשית עולותיך
 tannaic   | מיעט הא
 statement | לא שנו
 answer    | אמר רבה
-statement | לא שנו
-answer    | סבר לה
 verse     | לו יהיה
 answer    | בעולה ונאמר
 verse     | לו יהיה

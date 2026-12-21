@@ -15,4 +15,3 @@ proof     | תניא כוותיה
 tannaic   | מתני' הניח
 statement | גמ' אמר
 question  | איני והא
-proof     | והא אמר

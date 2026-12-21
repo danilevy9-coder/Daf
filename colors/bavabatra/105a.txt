@@ -8,4 +8,3 @@ question  | זו ולא
 proof     | והא רב
 answer    | אלא זו
 question  | ומי סבירא
-proof     | והאמר שמואל

@@ -8,7 +8,7 @@ proof     | ת"ש המקבל
 tannaic   | המקבל שדה
 answer    | א"ר הונא
 tannaic   | מרתף של
-question  | אי דא"ל
+question  | היכי דמי
 statement | אי דאמר
 answer    | לעולם דא"ל
 question  | ובסתם מי

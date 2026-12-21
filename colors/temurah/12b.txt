@@ -2,6 +2,7 @@ tannaic   | והן טהורין
 question  | מכלל דרבנן
 answer    | לא רבנן
 tannaic   | דתניא שלשת
+question  | מאן תנא
 answer    | אמר רבי
 tannaic   | דתניא הקדים
 question  | מאי טעמא

@@ -6,16 +6,13 @@ answer    | אין הכי
 statement | אמר רב
 question  | מאי טעמא
 verse     | דאמר קרא
-verse     | ואכלו אותם
-back      | לאחר כפרה
+question  | לאחר כפרה
 statement | לאו הבא
 question  | מתיב רבא
 answer    | אלא אי
 verse     | ואכלו אותם
 statement | כל היכא
 question  | ומי אמר
-proof     | והא אמר
-question  | מאי לאו
 answer    | כדרבי זירא
 statement | ר' אחא
 question  | ומי אמר
@@ -25,7 +22,7 @@ answer    | קרייה אקרייה לא
 question  | מאי רבי
 tannaic   | דתניא ר'
 verse     | והנחתו זו
-back      | זו תנופה
+tannaic   | זו תנופה
 verse     | והניחו הרי
 tannaic   | הרי הנחה
 question  | ומאן תנא
@@ -33,7 +30,7 @@ answer    | ר' אליעזר
 question  | מאי טעמא
 answer    | אתיא יד
 verse     | ולקח הכהן
-back      | וכתיב ידיו
+answer    | וכתיב ידיו
 verse     | ידיו תביאינה
-back      | מה כאן
+answer    | מה כאן
 statement | אמר רבא

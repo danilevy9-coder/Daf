@@ -1,5 +1,6 @@
 verse     | ואם מך
 tannaic   | אבל לא
+question  | מ"ט הוא
 answer    | הוא מערכך
 tannaic   | רבי ב]
 question  | ורבנן הנהו

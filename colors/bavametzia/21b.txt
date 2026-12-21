@@ -5,7 +5,7 @@ question  | פירות מפוזרין
 answer    | הכא במכנשתא
 proof     | ת"ש מעות
 tannaic   | מעות מפוזרות
-question  | הא לא
+question  | אמאי הא
 answer    | התם נמי
 proof     | ת"ש עיגולי
 tannaic   | עיגולי דבילה
@@ -13,7 +13,7 @@ question  | אמאי והא
 answer    | התם נמי
 proof     | ת"ש ולשונות
 tannaic   | ולשונות של
-question  | הא לא
+question  | ואמאי הא
 answer    | התם נמי
 proof     | ת"ש המוצא
 tannaic   | המוצא מעות

@@ -5,9 +5,9 @@ answer    | לרבות נבלת
 question  | הא אמרת
 answer    | משום דמיעוטא
 verse     | או כי
-statement | דבר נגיעה
+answer    | דבר נגיעה
 verse     | בה מיעוטא
-statement | מיעוטא הוה
+answer    | מיעוטא הוה
 tannaic   | יש בה
 verse     | למען טמא
 tannaic   | בגילוי עריות

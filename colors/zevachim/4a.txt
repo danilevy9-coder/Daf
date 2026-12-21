@@ -28,8 +28,7 @@ statement | ואמר מר
 question  | ז] ואשכחן
 answer    | אמר רב
 verse     | ובשר זבח
-statement | שתהא זביחה
-answer    | תנהו ענין
+answer    | שתהא זביחה
 question  | והאי להכי
 tannaic   | תודה קרויה
 answer    | אנן מזבח

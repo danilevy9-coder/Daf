@@ -3,14 +3,12 @@ answer    | לא קשיא
 question  | מה נפשך
 answer    | אין כדר'
 verse     | כל דבר
-verse     | אפי' דיבור
 question  | במאי אוקימתא
 tannaic   | ולא בזוג
 question  | אי דלית
 tannaic   | העושה זגין
 answer    | ה"מ בתינוק
-statement | אמר מר
-tannaic   | ניטלו עינבליהן
+tannaic   | אמר מר
 question  | למאי חזו
 answer    | אמר אביי
 question  | מתיב רבא

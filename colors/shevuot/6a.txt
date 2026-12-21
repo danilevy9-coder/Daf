@@ -8,5 +8,4 @@ rejection | ודלמא שאת
 statement | אלא מדרבי
 rejection | אימור דשמעת
 question  | וכי תימא
-proof     | והתניא רבי
 statement | אלא של

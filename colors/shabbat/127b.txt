@@ -12,12 +12,14 @@ question  | ובשעה שאמרתי
 statement | אמרתי שמא
 story     | ת"ר מעשה
 tannaic   | מפנין תרומה
+question  | פשיטא לא
 answer    | לא צריכא
 question  | ודמאי (וכו')
 answer    | כיון דאי
 tannaic   | דתנן מאכילין
 statement | ואמר רב
 tannaic   | תנא ב"ש
+question  | פשיטא לא
 answer    | לא צריכא
 statement | וכי הא
 verse     | והרמותם ממנו
@@ -27,6 +29,7 @@ verse     | א"ל עליך
 question  | ומה ראית
 answer    | האי אידגן
 tannaic   | ומעשר שני
+question  | פשיטא לא
 answer    | לא צריכא
 tannaic   | והתורמס היבש
 question  | מ"ט כיון

@@ -14,5 +14,4 @@ verse     | ת"ל (בהמתך
 story     | אמר ליה
 statement | אמר רבא
 question  | איתיביה אביי
-proof     | והתנן המבשל
 tannaic   | לוקה משום

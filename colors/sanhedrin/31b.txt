@@ -30,7 +30,6 @@ question  | מאי קרא
 verse     | וקראו לו
 ruling    | אמר אמימר
 question  | א"ל רב
-proof     | והא אמר
 answer    | הני מילי
 story     | שלחו ליה
 question  | הא גופא

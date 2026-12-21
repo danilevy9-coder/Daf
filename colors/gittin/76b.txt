@@ -3,6 +3,7 @@ answer    | אמר אביי
 question  | הרי זה
 answer    | אמר אביי
 tannaic   | ה"ז גיטך
+question  | והא לא
 statement | אמר רב
 tannaic   | תניא כוותיה
 question  | וליחוש שמא
@@ -12,7 +13,6 @@ question  | וליחוש שמא
 answer    | אמר רבה
 statement | מאן דמתני
 tannaic   | מתני' ה"ז
-tannaic   | גמ' תנא
 question  | מאן רבותינו
 answer    | אמר רב
 statement | א"ר אבא

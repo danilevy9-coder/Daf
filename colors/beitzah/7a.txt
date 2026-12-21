@@ -17,7 +17,6 @@ answer    | אמר רב
 question  | א"ל אביי
 answer    | דלמא אשכול
 tannaic   | ת"ר כל
-statement | אמר מר
 question  | למאי נפקא
 answer    | לכדרב מרי
 question  | והלא בדק

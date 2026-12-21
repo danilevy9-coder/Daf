@@ -11,6 +11,7 @@ tannaic   | אכלו ואין
 question  | למה לי
 answer    | מלתא אגב
 tannaic   | בארבעה פרקים
+question  | והא לא
 answer    | אמר רב
 question  | אי הכי
 answer    | אמר ר'

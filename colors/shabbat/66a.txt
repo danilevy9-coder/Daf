@@ -14,8 +14,6 @@ answer    | אמר רב
 statement | ( אמר
 answer    | מאן לא
 tannaic   | דתנן כוורת
-statement | אמר מר
-tannaic   | סנדל של
 question  | הא לאו
 answer    | אמר רב
 tannaic   | ואם יש

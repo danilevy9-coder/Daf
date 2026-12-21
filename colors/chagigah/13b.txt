@@ -34,7 +34,7 @@ answer    | לא קשיא
 question  | הי מינייהו
 answer    | אמר רב
 verse     | ובשתים יעופף
-statement | וכתיב התעיף
+answer    | וכתיב התעיף
 verse     | התעיף עיניך
 statement | ורבנן אמרי
 verse     | ורגליהם רגל

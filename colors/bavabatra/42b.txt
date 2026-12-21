@@ -1,6 +1,5 @@
 statement | גמ' אבוה
 question  | רמי ליה
-proof     | והאמר שמואל
 answer    | לא קשיא
 statement | גופא אמר
 question  | מאי קמ"ל

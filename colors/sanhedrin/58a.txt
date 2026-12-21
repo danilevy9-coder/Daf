@@ -6,9 +6,7 @@ tannaic   | דתניא על
 verse     | אביו אחות
 tannaic   | אחות אביו
 verse     | אביו אשת
-back      | אשת אביו
-statement | אמר מר
-tannaic   | רבי אליעזר
+tannaic   | אשת אביו
 verse     | אביו אחות
 question  | אחות אביו
 answer    | היינו ודבק

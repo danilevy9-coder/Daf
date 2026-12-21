@@ -1,5 +1,6 @@
 story     | חכים יתקרי
 tannaic   | הכל כמנהג
+question  | הכל לאתויי
 answer    | לאתויי באתרא
 tannaic   | מעשה ברבן
 answer    | חסורי מחסרא

@@ -19,7 +19,6 @@ question  | מתקיף לה
 ruling    | והלכתא כרב
 statement | א"ל כדשיימי
 question  | מתקיף לה
-statement | דלמא הני
 ruling    | והלכתא כרב
 tannaic   | מתני' נטל
 statement | אמר רב

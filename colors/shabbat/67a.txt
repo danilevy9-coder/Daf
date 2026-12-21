@@ -6,7 +6,7 @@ tannaic   | ובני מלכים
 question  | מאן תנא
 answer    | א"ר אושעיא
 tannaic   | מתני' יוצאין
-tannaic   | גמ' יוצאין
+question  | משום רפואה דברי רבי
 statement | אביי ורבא
 question  | הא אין
 tannaic   | והתניא אילן

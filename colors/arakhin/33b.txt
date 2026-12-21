@@ -23,9 +23,8 @@ verse     | ושדה מגרש
 question  | מאי לא
 answer    | לא ישנה
 tannaic   | הכהנים והלוים
-question  | גאולת עולם
 verse     | לפי שנאמר
-question  | יכול אף
+tannaic   | יכול אף
 verse     | תלמוד לומר
 tannaic   | לפי שנאמר
 verse     | והיה השדה
@@ -39,7 +38,6 @@ question  | בשלמא הני
 answer    | אמר רב
 question  | וכי האי
 tannaic   | והתניא ואיש
-question  | יכול אפילו
 verse     | נאמר כאן
 question  | ונאמר להלן
 verse     | חומה מה

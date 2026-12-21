@@ -28,7 +28,7 @@ tannaic   | הקורא את
 question  | גמ' מה"מ
 answer    | אמר רבא
 verse     | ככתבם וכזמנם
-statement | מה זמנם
+answer    | מה זמנם
 rejection | מידי קריאה
 verse     | להיות עושים
 answer    | אלא מהכא

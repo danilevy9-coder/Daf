@@ -13,7 +13,7 @@ question  | גמ' כלל
 answer    | אמר רפרם
 statement | ואיכא דאמרי
 tannaic   | אחותה שהיא
-question  | אילימא דאיסור
+question  | אחותה דמאן
 answer    | אלא אחותה
 tannaic   | איסור מצוה
 question  | אמאי קרי

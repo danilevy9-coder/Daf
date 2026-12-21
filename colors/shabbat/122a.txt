@@ -8,8 +8,7 @@ answer    | מעשה דרבן
 tannaic   | ת"ר נכרי
 question  | איני והאמר
 answer    | דקאים לה
-statement | אמר מר
-tannaic   | בד"א שאין
+tannaic   | אמר מר
 question  | הא רבן
 answer    | אמר אביי
 question  | מיתיבי אמר

@@ -1,6 +1,6 @@
 answer    | ואי מייתי
 tannaic   | נשפכה או
-question  | ליעביר במסננת
+question  | ואמאי ליעביר
 tannaic   | אמר רבי
 answer    | אפילו תימא
 verse     | הקריבהו נא

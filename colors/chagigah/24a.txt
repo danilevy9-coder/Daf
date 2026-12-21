@@ -2,7 +2,6 @@ answer    | לא נצרכא
 question  | תינח סלת
 answer    | אמר רב
 tannaic   | הרביעי בקדש
-question  | שלישי לקדש מן התורה מנין
 verse     | דכתיב והבשר
 answer    | מי לא
 tannaic   | רביעי מקל

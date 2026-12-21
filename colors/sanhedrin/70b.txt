@@ -1,12 +1,10 @@
 tannaic   | שאין לך
 verse     | ויתפרו עלה
-verse     | דברי למואל
 statement | אמר ר'
 verse     | אל למלכים
 statement | אל למלכים אמרה
 verse     | דכתיב כי
-verse     | כי בער
-statement | כי בער
+statement | כי בער אנכי מאיש מנח
 verse     | ויחל נח
 statement | ולא בינת
 tannaic   | אכל בחבורת
@@ -17,7 +15,6 @@ question  | טעמא דמצוה
 answer    | הא קמ"ל
 tannaic   | אכל בעיבור
 question  | למימרא דבשר
-proof     | והתניא אין
 answer    | הא קמ"ל
 tannaic   | תנו רבנן
 question  | והתניא אין
@@ -35,7 +32,6 @@ tannaic   | אכל דבר
 answer    | דבר מצוה
 question  | וטעמא מאי
 verse     | אמר קרא
-verse     | איננו שומע
 tannaic   | אכל כל
 question  | דתניא אכל
 tannaic   | אכל דבילה

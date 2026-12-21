@@ -18,6 +18,7 @@ answer    | מודה רבי
 question  | אי הכי
 answer    | אין הכי
 tannaic   | מצאן צבתים
+question  | מאי צבתים
 answer    | אמר רב
 tannaic   | מחשיך עליהן
 question  | ואמאי לעיילינהו

@@ -9,7 +9,6 @@ answer    | לא עירבו חצירות
 question  | והא לא
 answer    | מאי לא
 tannaic   | ואמרו ליה
-statement | אמר מר
 question  | לימא מסייע
 answer    | משנה יתירא
 question  | אמר ליה

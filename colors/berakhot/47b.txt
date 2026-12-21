@@ -18,10 +18,13 @@ statement | לא נח
 question  | והתניא אחרים
 answer    | שאני רב
 tannaic   | אכל טבל
+question  | טבל פשיטא
 answer    | לא צריכא
 tannaic   | מעשר ראשון
+question  | פשיטא לא
 answer    | לא צריכא
 tannaic   | מעשר שני
+question  | פשיטא לא
 answer    | לא צריכא
 tannaic   | והשמש שאכל
 question  | פשיטא איידי

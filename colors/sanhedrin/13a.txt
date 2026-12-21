@@ -7,9 +7,8 @@ tannaic   | יום תקופה
 statement | קשיא אמר
 question  | היינו רבי
 answer    | יום תקופה
-statement | אמר מר
+tannaic   | אמר מר
 question  | אלא לרבי
-proof     | והאמר ששה
 answer    | לא אידי
 tannaic   | ר"ש אומר
 question  | היינו תנא

@@ -11,6 +11,7 @@ answer    | ל"ק כאן
 question  | קטן שהגיע
 answer    | מדרבנן וקרא
 tannaic   | קטן שאינו
+question  | היכי דמי
 answer    | אמרי דבי
 tannaic   | רבי (שמעון)
 question  | אלא (אימא)

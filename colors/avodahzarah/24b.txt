@@ -25,7 +25,7 @@ verse     | שנאמר ויקח
 question  | ויעלהו זכר
 answer    | אמר רב
 statement | ר' יוחנן
-proof     | איתיביה כל
+question  | איתיביה כל
 verse     | ואת הפרות
 question  | מתקיף לה
 tannaic   | (והתניא) פרה

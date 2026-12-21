@@ -7,7 +7,7 @@ statement | ואמר אביי
 question  | ואם למדו
 answer    | אמר רבא
 verse     | וברכה לראש
-statement | ואין משביר
+answer    | ואין משביר
 verse     | ויוסף הוא
 statement | אמר רב
 verse     | ומרוה גם

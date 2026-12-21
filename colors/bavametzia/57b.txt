@@ -11,10 +11,10 @@ question  | רבית דהקדש
 answer    | אמר רב
 tannaic   | אין בהן
 verse     | הקדשות אמר
-verse     | רעהו רעהו
 statement | רעהו ולא
 tannaic   | ולא תשלומי
-statement | תשלומי ד' וה' אמר
+question  | מאי טעמא
+statement | תשלומי ד'
 tannaic   | שומר חנם
 verse     | רעהו רעהו
 statement | רעהו ולא

@@ -9,8 +9,6 @@ verse     | לפר לרבות
 tannaic   | לרבות פר
 verse     | לפר זה
 tannaic   | זה פר
-statement | אמר מר
-tannaic   | ומה במקום
 question  | מאי לא
 rejection | מה להנך
 answer    | אלא פר

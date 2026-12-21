@@ -6,15 +6,13 @@ tannaic   | ב] בזביחה
 verse     | הוא הוא
 tannaic   | הוא לשמו
 verse     | היא בשחיטה
-back      | בשחיטה היא
+tannaic   | בשחיטה היא
 verse     | הוא בזביחה
-back      | בזביחה הוא
+tannaic   | בזביחה הוא
 verse     | הוא אלא
 tannaic   | אלא לאחר
 verse     | כחטאת כאשם
 tannaic   | ד] מה
-statement | אמר מר
-tannaic   | אמר לו
 question  | ה] ולמיהדר
 answer    | משום דאיכא
 tannaic   | אמר ו]
@@ -39,7 +37,6 @@ rejection | לא ראי
 question  | ולפרוך מה
 answer    | אלא היינו
 verse     | הכהן המחטא
-verse     | אותה דמה
 question  | אי הכי
 answer    | ההוא אותה
 question  | ואי בעית

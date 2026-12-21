@@ -12,9 +12,7 @@ tannaic   | בכור נוטל
 question  | למאן אילימא
 answer    | אלא לרבי
 question  | ולרבי ברבית
-proof     | והתניא רבי
 answer    | לעולם רבנן
 question  | אמר ליה
 answer    | א"ל נהרדעי
-statement | דאמר רבה
 question  | אמר ליה

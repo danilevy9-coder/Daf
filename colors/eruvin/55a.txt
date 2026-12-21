@@ -2,7 +2,6 @@ statement | והיינו דאמר
 verse     | לא בשמים
 statement | רבא אמר
 tannaic   | תנו רבנן
-statement | אמר מר
 question  | פשיטא לא
 answer    | לא צריכא
 tannaic   | מרובעת אין

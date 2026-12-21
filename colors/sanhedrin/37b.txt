@@ -1,7 +1,5 @@
 tannaic   | מה לנו
 question  | והאי בר
-proof     | והאמר רב
-question  | לא בטלו והא
 answer    | אלא דין
 statement | מי שנתחייב
 answer    | אמרי ההוא
@@ -10,7 +8,6 @@ tannaic   | מאומד וכו'
 question  | כמאן כר'
 tannaic   | כר' אחא
 question  | וליטעמיך עד
-proof     | והתנן אם
 statement | אלמא אף
 answer    | הכא נמי
 tannaic   | הוו יודעים

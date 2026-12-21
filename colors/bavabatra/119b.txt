@@ -2,11 +2,11 @@ tannaic   | שמגלגלים זכות
 question  | ואי סלקא
 answer    | היא גופה
 verse     | ונתתי אותה
-statement | ופשטו ליה
+answer    | ופשטו ליה
 verse     | תביאמו ותטעמו
-back      | תביאנו לא
+answer    | תביאנו לא
 verse     | תביאמו מלמד
-back      | מלמד שמתנבאין
+answer    | מלמד שמתנבאין
 verse     | ותעמדנה לפני
 answer    | אלא סרס
 question  | במאי קמיפלגי
@@ -25,6 +25,5 @@ answer    | אמר ר'
 statement | צדקניות הן
 tannaic   | תני רבי
 question  | איני והא
-proof     | והא אמר
 answer    | אלא מתוך
 verse     | וילך איש

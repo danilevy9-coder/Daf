@@ -12,7 +12,6 @@ statement | מעיקרא סבור
 tannaic   | תנא עוד
 statement | רועים מעיקרא
 question  | ומי אמר
-proof     | והאמר רבא
 answer    | ההוא במגדלים
 question  | ה"נ מסתברא
 answer    | לא לדינא

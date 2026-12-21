@@ -26,7 +26,6 @@ verse     | דמיהם בם
 tannaic   | ונאמר באוב
 verse     | דמיהם בם
 tannaic   | מה להלן
-statement | אמר מר
 question  | מנלן אתיא
 answer    | אתיא טו]
 verse     | לא תעשו

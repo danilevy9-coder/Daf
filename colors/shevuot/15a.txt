@@ -6,7 +6,7 @@ verse     | וימשחם ויקדש
 question  | אימא אותם
 answer    | אמר רב
 verse     | אשר ישרתו
-statement | תלאן הכתוב
+answer    | תלאן הכתוב
 question  | השתא דכתב
 answer    | אי לא
 tannaic   | ובשתי תודות

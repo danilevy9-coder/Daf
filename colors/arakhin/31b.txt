@@ -4,6 +4,7 @@ question  | פשיטא מהו
 answer    | מהו דתימא
 verse     | ואיש כי
 tannaic   | מת הלוקח
+question  | פשיטא מהו
 answer    | מהו דתימא
 verse     | לקונה אותו
 tannaic   | אין מונין

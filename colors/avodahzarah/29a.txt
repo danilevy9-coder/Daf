@@ -9,7 +9,6 @@ statement | לליבא בחמרא
 story     | רב אחא
 statement | אמר רב
 tannaic   | תנו רבנן
-statement | אמר מר
 question  | היכי דמי
 answer    | לעולם ברה"י
 story     | רב חנא

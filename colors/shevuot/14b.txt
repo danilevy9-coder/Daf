@@ -19,5 +19,6 @@ statement | אליבא דרבי
 question  | מאי כיון
 statement | כיון דידע
 tannaic   | אחד הנכנס
+question  | מנא הני
 statement | אמר רב
 verse     | ככל אשר

@@ -9,6 +9,7 @@ question  | כמאן כר'
 tannaic   | כר' אליעזר
 answer    | אפי' תימא
 tannaic   | ובחגבים כל
+question  | מאי רובו
 statement | אמר רב
 tannaic   | ת"ר אין
 verse     | אשר לא

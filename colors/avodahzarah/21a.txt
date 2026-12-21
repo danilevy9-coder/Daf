@@ -2,6 +2,7 @@ tannaic   | משכירין להם
 question  | גמ' מאי
 answer    | אמר רב
 tannaic   | בסוריא משכירין
+question  | מאי שנא
 answer    | משום מכירה
 question  | אי הכי
 answer    | היא גופה
@@ -9,11 +10,13 @@ question  | והא שכירות
 answer    | התם לאו
 statement | כיבוש יחיד
 tannaic   | בחוץ לארץ
+question  | מ"ט שדות
 statement | שדות דאית
 tannaic   | ובסוריא מוכרין
-question  | קסבר כיבוש
+question  | מ"ט קסבר
 answer    | כיבוש יחיד
 tannaic   | ובחו"ל מוכרין
+question  | מאי טעמא
 answer    | כיון דמרחק
 ruling    | אמר רב
 statement | אמר רב

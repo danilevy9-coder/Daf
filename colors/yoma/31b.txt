@@ -3,6 +3,7 @@ answer    | שערים דבית
 question  | והא איכא
 answer    | כיון דלא
 tannaic   | פרסו סדין
+question  | מאי שנא
 answer    | כדאמר רב
 tannaic   | מתני' פשט
 statement | גמ' אמרוה

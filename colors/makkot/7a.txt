@@ -4,7 +4,7 @@ statement | גמ' לפני
 answer    | אמר אביי
 tannaic   | דתניא רבי
 verse     | והיו אלה
-question  | א"כ מה
+tannaic   | א"כ מה
 verse     | בשעריך בשעריך
 answer    | בשעריך אתה
 tannaic   | סנהדרין ההורגת

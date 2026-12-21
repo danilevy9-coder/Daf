@@ -9,6 +9,5 @@ question  | אי הכי
 answer    | הא שלח
 rejection | תיובתא דכולהו
 question  | לימא נמי
-proof     | והא אמר
 answer    | לא קשיא
 ruling    | והלכתא כל

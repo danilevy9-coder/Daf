@@ -20,7 +20,6 @@ question  | ואימא ואם
 answer    | אין הכי
 question  | במאי גמר
 answer    | אלא אמר
-statement | כל ימיו
 question  | א"ל רב
 answer    | א"ל משום
 question  | אי הכי

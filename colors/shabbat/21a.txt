@@ -1,6 +1,7 @@
 question  | למאי נפקא
 answer    | למקח וממכר
 tannaic   | ת"ר כל
+question  | מאי שמן
 answer    | אמר שמואל
 statement | אמר רבה פתילות
 inquiry   | בעא מיניה

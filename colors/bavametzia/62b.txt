@@ -3,7 +3,7 @@ answer    | אמר ליה
 question  | אלא כל
 answer    | הכי אתא
 tannaic   | כיצד לקח
-question  | והתניא אין
+question  | וכי אין
 answer    | אמר רבה
 tannaic   | וכדתניא הרי
 question  | א"ל אביי

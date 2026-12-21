@@ -30,5 +30,4 @@ answer    | א"ר יוחנן
 question  | א"ל אביי
 answer    | אמר ליה סמכין
 question  | וחד לא
-proof     | והא אמר
 answer    | אלא

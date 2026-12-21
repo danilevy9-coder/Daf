@@ -14,7 +14,7 @@ tannaic   | ר' יהושע
 question  | ומאן נינהו
 answer    | אמר רב
 verse     | ובני אפרים
-statement | וכתיב ויתאבל
+answer    | וכתיב ויתאבל
 verse     | ויתאבל אפרים
 statement | ושמואל אמר
 verse     | ויאמר אלי

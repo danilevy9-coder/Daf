@@ -7,7 +7,6 @@ answer    | היינו דרב
 statement | גופא אמר
 answer    | תני עדו
 question  | איני והאמר
-proof     | והאמר עולא
 statement | אמר רבינא
 answer    | הכי קאמר
 story     | כי הא
@@ -19,10 +18,9 @@ statement | יצהר אמר
 verse     | ואשא עיני
 statement | א"ר יוחנן
 question  | וגסות הרוח לבבל
-proof     | והאמר מר
 answer    | אין לבבל
 verse     | דיקא נמי
-statement | ש"מ והאמר
+answer    | ש"מ והאמר
 question  | והאמר מר
 answer    | מאי עניות
 verse     | עניות תורה

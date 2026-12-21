@@ -6,6 +6,7 @@ story     | כי ב]
 question  | מאי טעמא
 answer    | התם גברא
 tannaic   | אמר שמעון
+question  | למה לי
 answer    | דכולהו בחדא
 statement | אמר רב
 question  | מאי טעמא

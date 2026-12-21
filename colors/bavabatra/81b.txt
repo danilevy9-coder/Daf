@@ -1,8 +1,6 @@
 question  | מאי טעמא
 answer    | אמר לו
 question  | אמר רבה
-statement | דלמא ר"מ
-question  | ומי מספקא
 tannaic   | והא קתני
 answer    | אימא שמא
 question  | וליחוש דדלמא
@@ -15,8 +13,6 @@ tannaic   | רבי אלעזר
 question  | ודלמא בכורים
 answer    | קרייה לא
 question  | ולא והאמר
-proof     | והאמר ר'
 answer    | דעביד להו
 question  | מאי טעמא
 verse     | דכתיב ולקחת
-verse     | ולקחת והבאת

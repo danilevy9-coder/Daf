@@ -1,5 +1,6 @@
 answer    | התם ידיע
 tannaic   | וטרית טרופה
+question  | מאי חילק
 statement | אמר רב
 tannaic   | תנו רבנן
 statement | אכריז רבי

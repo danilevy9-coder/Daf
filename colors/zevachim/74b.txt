@@ -12,4 +12,5 @@ answer    | אמרי דבי
 question  | יב] נפולה
 answer    | עמדה צריכה
 tannaic   | קדשים בקדשים
+question  | והא בעי
 statement | אמר רב

@@ -3,7 +3,6 @@ tannaic   | מתני' שום
 question  | גמ' מאי
 answer    | אמר רב
 tannaic   | תנינא להא
-statement | אמר מר
 question  | מאי משמע
 answer    | אמר רבה
 question  | מאי ניהו

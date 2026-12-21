@@ -25,7 +25,6 @@ statement | רישא רבותא
 question  | כבש מנלן
 answer    | אמר שמואל
 verse     | דאמר קרא
-verse     | או באיבה
-statement | לרבות את
+answer    | לרבות את
 story     | ההוא גברא
 statement | רבינא מחייב קל

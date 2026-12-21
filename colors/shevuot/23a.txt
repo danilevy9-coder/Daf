@@ -1,10 +1,8 @@
 verse     | ותירוש חמרא
-verse     | ואכלת ודלמא
 question  | ודלמא על
 statement | דאמר רבה
 answer    | אלא אמר
 verse     | יין חמרא
-verse     | ואכלת ודלמא
 question  | ודלמא ה"נ
 answer    | שכר כתיב
 question  | ודלמא דבילה
@@ -23,6 +21,7 @@ question  | אבל אמר
 answer    | אלא לעולם
 statement | אמר רב
 tannaic   | שבועה שלא
+question  | ואמאי הא
 statement | הא שבועה
 rejection | דלמא דאמר
 tannaic   | שבועה שלא אוכל ואכל

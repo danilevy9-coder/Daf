@@ -9,7 +9,7 @@ tannaic   | לא כרבותינו
 question  | מאי ויפח
 answer    | א"ר שמואל
 verse     | אלא חכה
-statement | שמא תאמר
+answer    | שמא תאמר
 tannaic   | ת"ל לכן
 question  | וכי מאחר
 answer    | מדת הדין
@@ -20,11 +20,9 @@ statement | אמר אביי
 verse     | אשרי כל
 statement | לו בגימטריא
 question  | איני והאמר
-proof     | והאמר רבא
 verse     | סביב שמנה
 answer    | לא קשיא
 question  | ומי נפישי
-proof     | והאמר חזקיה
 answer    | לא קשיא
 statement | אמר רב
 tannaic   | ר' אליעזר

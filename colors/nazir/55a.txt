@@ -2,9 +2,9 @@ question  | לימא כתנאי
 rejection | לא דכולי
 question  | והתניא רבי
 answer    | אלא דכולי
-proof     | והתניא הנכנס
+question  | והתניא הנכנס
 answer    | ואיבעית אימא
-proof     | והתניא ר'
+question  | והתניא ר'
 tannaic   | ומתחיל ומונה
 statement | אמר רב
 question  | מתיב רב

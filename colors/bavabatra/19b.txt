@@ -1,5 +1,4 @@
 question  | לצדדין קא
-proof     | והא תנן
 tannaic   | המבריך את
 answer    | אמר רבי
 tannaic   | ואת מי

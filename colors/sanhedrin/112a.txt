@@ -2,7 +2,7 @@ statement | קשיא איבעיא
 inquiry   | איבעיא להו
 proof     | ת"ש הדיחוה
 tannaic   | הדיחוה נשים
-question  | ליהוי כהודחו
+question  | אמאי ליהוי
 answer    | הנך בתר
 tannaic   | עד שיודח
 question  | היכי עבדינן
@@ -11,7 +11,6 @@ question  | א"ל עולא
 answer    | אלא אמר
 statement | איתמר רבי
 question  | איני והאמר
-proof     | והאמר ר'
 answer    | אלא מרבין
 verse     | הכה תכה
 question  | ורמינהי כמה
@@ -19,7 +18,7 @@ answer    | אמר רבא
 tannaic   | והתניא המודר
 answer    | ביושבי העיר
 verse     | החרם אותה
-statement | שללה ולא
+answer    | שללה ולא
 tannaic   | אמר ר"ש
 question  | מי גרם
 answer    | ממונם לפיכך

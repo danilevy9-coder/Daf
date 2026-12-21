@@ -15,6 +15,5 @@ answer    | אלא אי
 question  | ורבי יוסי
 answer    | בחוזק תקרה
 question  | איני והאמר
-proof     | והאמר רב
 answer    | דפסקי מיא
 tannaic   | מתני' הבית

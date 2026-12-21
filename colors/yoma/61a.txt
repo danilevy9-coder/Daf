@@ -9,7 +9,7 @@ tannaic   | תניא אמר
 question  | ולא והתניא
 tannaic   | רבי אלעזר
 answer    | אימא לי
-statement | אמר מר
+tannaic   | אמר מר
 question  | מאי טעמא
 verse     | והנותר מן
 question  | אלא מעתה

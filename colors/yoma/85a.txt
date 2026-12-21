@@ -10,6 +10,7 @@ answer    | אמר ריש
 question  | היכי דמי
 answer    | לא צריכא
 tannaic   | מי שנפל
+question  | מאי קאמר
 answer    | לא מיבעיא
 tannaic   | מצאוהו חי
 question  | מצאוהו חי

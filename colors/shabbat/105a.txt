@@ -19,6 +19,7 @@ question  | שתים והאנן
 tannaic   | והאנן תנן
 answer    | ג' לא
 tannaic   | תניא האורג
+question  | מאי [בנירין]
 answer    | אמר אביי
 tannaic   | בקירוס מאי
 question  | מאי בקירוס

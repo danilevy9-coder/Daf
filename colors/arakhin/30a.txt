@@ -7,7 +7,6 @@ answer    | מסתברא היכא
 question  | היתה שנת
 answer    | נרה איצטריך
 tannaic   | רבי אליעזר
-question  | מנין שאם
 verse     | תלמוד לומר
 question  | פעמים שאדם
 tannaic   | מתני' מכרה

@@ -5,4 +5,5 @@ statement | אמר רב
 question  | פשיטא נשתנו
 answer    | לא צריכא
 tannaic   | וכן שפסקו
+question  | מאי מכת
 statement | אמר רב

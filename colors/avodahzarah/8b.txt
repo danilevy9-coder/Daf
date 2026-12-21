@@ -7,9 +7,10 @@ question  | ולבתר תריסר
 story     | והא רב
 answer    | שאני רב
 tannaic   | וקרטסים וכו'
+question  | מאי קרטסים
 statement | אמר רב
 answer    | יום שתפסה
-proof     | והתניא קרטסים
+question  | והתניא קרטסים
 answer    | אמר רב
 story     | דכי אתא
 question  | מעיקרא מאי
@@ -20,14 +21,12 @@ story     | כשחלה רבי
 question  | למאי הלכתא
 answer    | א"ר יצחק
 question  | דיני קנסות סלקא
-proof     | והאמר רב
 answer    | לגרסינהו אלא
 story     | אלא בטלו
 statement | אמר רב
 question  | מ"ט כיון
 answer    | כיון דחזו
 verse     | דכתיב ועשית
-verse     | ועשית על
-statement | מלמד שהמקום
+answer    | מלמד שהמקום
 question  | מאה ושמנים
 tannaic   | והתני רבי

@@ -7,8 +7,7 @@ answer    | איידי דתנא
 question  | ולחשוב נמי
 tannaic   | סרטיא ופלטיא
 answer    | אמר אביי
-statement | אמר מר
-tannaic   | אם הוציא
+tannaic   | אמר מר
 question  | בשוגג חייב חטאת פשיטא
 answer    | במזיד ענוש
 question  | הא נמי
@@ -18,7 +17,6 @@ tannaic   | והוינן בה
 question  | מנינא למה
 tannaic   | ואמר רבי
 answer    | אלא אימא
-statement | אמר מר
-tannaic   | אבל ים
+tannaic   | אמר מר
 question  | ובקעה אינו
 answer    | אמר עולא

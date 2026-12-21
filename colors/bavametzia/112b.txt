@@ -1,4 +1,5 @@
 tannaic   | שכיר בזמנו
+question  | שכיר אמאי
 statement | אמר רב
 question  | הני הלכתא
 answer    | אלא אמר

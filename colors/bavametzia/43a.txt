@@ -22,5 +22,3 @@ question  | מ"ט השתא
 answer    | השתא לא
 tannaic   | תנן בית
 question  | מאי כשעת
-proof     | והא תנן
-question  | ואי ביתר

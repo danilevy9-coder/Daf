@@ -1,5 +1,4 @@
-statement | אמר מר
-tannaic   | חצירו של
+tannaic   | אמר מר
 question  | והא אנן
 answer    | לא קשיא
 question  | ומאי קסבר

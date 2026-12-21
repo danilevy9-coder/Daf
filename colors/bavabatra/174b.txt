@@ -10,7 +10,6 @@ story     | ההוא ערבא
 tannaic   | וכן היה
 story     | רב הונא
 question  | ומי אמר
-proof     | והא אמר
 answer    | בנו שאני
 question  | והא ערב
 answer    | קבלן הוה

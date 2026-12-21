@@ -9,9 +9,8 @@ statement | אמר רב
 question  | נשבע מנלן
 answer    | א"ר יוחנן
 verse     | לא תשא
-statement | ב"ד של
+answer    | ב"ד של
 question  | א"ל רב
-statement | דלמא הכי
 verse     | לא ינקה
 answer    | אי כתיב
 verse     | כי לא

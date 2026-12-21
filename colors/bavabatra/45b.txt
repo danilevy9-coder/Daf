@@ -5,7 +5,6 @@ verse     | מה טיבו
 tannaic   | אתה מכרתו
 question  | מאי שנא
 answer    | אמר רבה
-statement | סיפא ביוצא
 question  | היכי דמי
 statement | אלא לאו
 answer    | לא לעולם

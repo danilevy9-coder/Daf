@@ -30,7 +30,7 @@ verse     | קר"א וזכ"ה
 question  | מאי קאמר
 answer    | א"ר יצחק
 verse     | א"ל ביעקב
-statement | ביוסף כתיב
+answer    | ביוסף כתיב
 verse     | ויברך ה'
 statement | ביתא דההוא
 verse     | מאד ובעובדיהו

@@ -15,6 +15,7 @@ story     | שמואל בדק
 statement | שמואל לטעמיה
 story     | שמואל מייחד
 tannaic   | רבי יוסי
+question  | מאי עוקץ
 verse     | עוקץ אמר
 answer    | אמר שמואל
 tannaic   | ת"ר אלו

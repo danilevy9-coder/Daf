@@ -6,7 +6,6 @@ answer    | ההוא מבעי
 tannaic   | בשבתך בביתך
 question  | מאי משמע
 answer    | אמר רב
-statement | כי דרך
 question  | מי לא
 answer    | לקרי אם
 question  | אם כן

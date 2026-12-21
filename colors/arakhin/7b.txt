@@ -25,6 +25,7 @@ answer    | כל ערכין
 tannaic   | ולא יתר
 verse     | חמשים היו
 tannaic   | היו ט]
+question  | מ"ט דר"מ
 verse     | כתיב חמשים
 tannaic   | וכתיב שקל
 verse     | שקל או

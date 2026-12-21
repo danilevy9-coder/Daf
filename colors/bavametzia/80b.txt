@@ -1,7 +1,6 @@
 tannaic   | שש עשרה
 answer    | הא שלשת
 tannaic   | ת"ר קב
-statement | אמר מר
 question  | אם איתא
 answer    | אמר אביי
 tannaic   | כור לספינה

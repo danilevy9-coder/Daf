@@ -1,6 +1,5 @@
 answer    | זיקת נשואה
-proof     | והתנן נפלו
-question  | אמר ליה
+question  | והתנן נפלו
 answer    | אלא אמר
 question  | איתיביה אביי
 answer    | קסברי ב"ש

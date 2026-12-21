@@ -14,6 +14,4 @@ answer    | חסורי מיחסרא
 tannaic   | צדוקי הרי
 question  | והתניא הדר
 tannaic   | ומעשה בצדוקי
-statement | אמר מר
-tannaic   | הוציאו מה
 question  | למימרא דכי

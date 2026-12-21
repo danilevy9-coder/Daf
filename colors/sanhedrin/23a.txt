@@ -2,7 +2,6 @@ tannaic   | דיני ממונות
 question  | בתלתא סגי
 answer    | הכי קאמר
 question  | ואפילו לוה
-proof     | והאמר ר'
 answer    | כדאמר רבי
 statement | מי קא
 question  | תנן וחכ"א

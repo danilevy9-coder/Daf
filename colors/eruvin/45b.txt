@@ -13,8 +13,7 @@ answer    | אלא לאו
 story     | כי אתא
 question  | ואמאי לא
 answer    | הא כרגלי
-statement | אמר מר
-tannaic   | ביום טוב
+tannaic   | אמר מר
 question  | ואמאי ליקני
 answer    | ליקני שביתה
 question  | לימא דלא

@@ -15,13 +15,13 @@ answer    | האי עד
 question  | ויחזירו בהקדש
 answer    | אמר קרא
 verse     | ושכב בשלמתו
-back      | יצא הקדש
+answer    | יצא הקדש
 question  | ולא והכתי'
 verse     | והכתי' ואכלת
 answer    | אלא אמר
 verse     | ולך תהיה
-statement | מי שצריך
+answer    | מי שצריך
 story     | אשכחיה רבה
 verse     | ואם מך
-back      | גבי ב"ח
+story     | גבי ב"ח
 verse     | וכי ימוך

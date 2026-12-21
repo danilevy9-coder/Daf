@@ -11,7 +11,7 @@ verse     | ואחיכם כל
 question  | מאי דבר
 answer    | ר' זירא
 verse     | בשלום תמות
-statement | אלמלא תרגומיה
+answer    | אלמלא תרגומיה
 verse     | בעידנא ההוא
 answer    | והלא דברים
 verse     | והמלך היה

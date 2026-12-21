@@ -1,7 +1,6 @@
 answer    | אלמא קסבר
 question  | אמר מר
 answer    | אמר עולא
-statement | חזקיה אמר
 proof     | תניא כוותיה
 verse     | כאשר יברכך
 proof     | תניא כוותיה
@@ -10,5 +9,4 @@ question  | ביום טוב
 answer    | אמר רב
 question  | מאי משמע
 verse     | דכתיב וישם
-verse     | וישם המלך
 tannaic   | ישראל יוצאין

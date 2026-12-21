@@ -9,18 +9,16 @@ answer    | היינו הך
 inquiry   | מי אמרינן
 answer    | בתר דבעיא
 tannaic   | מכות בשלשה
+question  | מנהני מילי
 answer    | אמר רב
 verse     | אמר קרא
-verse     | ושפטום שנים
-back      | שנים ואין
+answer    | שנים ואין
 question  | אלא מעתה
 answer    | ההוא מיבעי
 question  | רמז לעדים זוממין והא
 verse     | והא כתיב
-verse     | כאשר זמם
 question  | אלא רמז
 verse     | דכתיב והצדיקו
-verse     | והצדיקו את
 statement | משום דהצדיקו
 question  | ותיפוק ליה
 answer    | משום דהוה
@@ -28,13 +26,12 @@ tannaic   | משום ר'
 question  | מ"ט דרבי
 answer    | אמר אביי
 verse     | והיה אם
-back      | וכתיב התם
+answer    | וכתיב התם
 verse     | אשר הוא
-back      | מה להלן
+answer    | מה להלן
 question  | אמר רב
 answer    | א"ל אמר
 verse     | אמר קרא
-verse     | ונקלה אחיך
-statement | כי מחית
+answer    | כי מחית
 question  | אלא הא
 tannaic   | אמדוהו לקבל

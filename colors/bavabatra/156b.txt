@@ -1,5 +1,5 @@
 tannaic   | אמרו לו
-tannaic   | גמ' תניא
+question  | מאי טעמא
 statement | אמר רב
 question  | בשלמא כרכום
 answer    | אמר רבי

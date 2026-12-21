@@ -9,14 +9,13 @@ question  | מיתיבי אכל
 tannaic   | אכל פרעוש
 statement | והא הכא
 answer    | התם בעי
-statement | אמר מר
+tannaic   | אמר מר
 question  | השתא אחותי
 answer    | אמר רב
 tannaic   | ת"ר ישראל
 question  | וסבר ר"מ
 answer    | איפוך ר"מ
 question  | וסבר ר'
-proof     | והתניא ר'
-tannaic   | ר' יהודה
+tannaic   | ר' יהודה אומר
 verse     | שנא' ואתה
 answer    | אלא לעולם

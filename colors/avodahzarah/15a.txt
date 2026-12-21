@@ -3,6 +3,7 @@ question  | מאי טעמא
 answer    | עובד כוכבים
 statement | ואף רב
 tannaic   | ובכל מקום
+question  | מ"ט נהי
 answer    | נהי דלרביעה
 question  | וניעביד כיון
 answer    | גזירה משום

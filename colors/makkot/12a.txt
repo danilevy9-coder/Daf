@@ -9,6 +9,7 @@ verse     | ומגרשיהם יהיו
 statement | שם תהא
 answer    | רוצח שאני
 tannaic   | כשם שהעיר
+question  | ורמינהו וישב
 answer    | אמר אביי
 question  | לדור תיפוק
 statement | תיפוק ליה
@@ -24,7 +25,7 @@ statement | לא כר'
 answer    | הוא דאמר
 tannaic   | ר' אליעזר
 verse     | עד עמדו
-question  | מה ת"ל
+tannaic   | מה ת"ל
 verse     | לפי שנאמר
 question  | ורבי יוסי
 answer    | ההוא מיבעי
@@ -38,7 +39,7 @@ statement | אמר אביי
 tannaic   | תני חדא
 question  | לימא הא
 statement | בין למ"ד
-proof     | והאמר רבה
+question  | והאמר רבה
 answer    | אלא לא
 tannaic   | מתני' אילן
 question  | גמ' ורמינהי

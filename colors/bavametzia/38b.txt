@@ -11,13 +11,12 @@ answer    | אמוראי נינהו
 statement | מדרבן שמעון
 rejection | וממאי דלמא
 question  | למימרא דתרי
-proof     | והאמר רב
 answer    | לא תרי
 proof     | הכי נמי
 statement | אלא ש"מ
 question  | מיתיבי ר"א
 verse     | וחרה אפי
-back      | יודע אני
+question  | יודע אני
 verse     | והיו נשיכם
 tannaic   | מלמד שנשותיהם
 answer    | אמר רבא

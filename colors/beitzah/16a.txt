@@ -14,7 +14,7 @@ verse     | לדעת כי
 answer    | לא קשיא
 question  | שבת נמי
 answer    | מתן שכרה
-statement | אמר מר
+tannaic   | אמר מר
 question  | מאי עביד
 answer    | שייף ליה
 question  | והאידנא דחיישינן

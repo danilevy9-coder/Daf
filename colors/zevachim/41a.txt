@@ -8,10 +8,8 @@ proof     | תניא כוותיה
 verse     | לפר לפי
 tannaic   | לפי שנאמר
 verse     | והם הביאו
-back      | חטאתם אלו
+tannaic   | חטאתם אלו
 verse     | לפר זה
 tannaic   | זה פר
-statement | אמר מר
-tannaic   | חטאתם אלו
 question  | תיפוק ליה
 answer    | אמר רב

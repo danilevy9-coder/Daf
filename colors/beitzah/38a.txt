@@ -1,6 +1,7 @@
 answer    | והוינן בה
 ruling    | דרש מר
 tannaic   | השואל כלי
+question  | פשיטא לא
 answer    | לא צריכא
 proof     | מסייע ליה
 tannaic   | השואל כלי

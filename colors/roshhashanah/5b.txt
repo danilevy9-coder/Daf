@@ -1,12 +1,10 @@
 answer    | כפסח דמו
 question  | מנהני מילי
 tannaic   | דתנו רבנן
-question  | נדבה מנין
-tannaic   | נאמר כאן
 verse     | נדר ונאמר
-back      | ונאמר להלן
+tannaic   | ונאמר להלן
 verse     | אם נדר
-back      | מה להלן
+tannaic   | מה להלן
 question  | חילופי מאי
 answer    | אלא מאי
 tannaic   | דתני רבי
@@ -20,7 +18,6 @@ tannaic   | והיה בך
 question  | והא מהכא
 tannaic   | מדאחרים נפקא
 verse     | תלמוד לומר
-verse     | ואכלת לפני
-back      | מקיש בכור
+tannaic   | מקיש בכור
 answer    | איצטריך סלקא
 question  | ואכתי

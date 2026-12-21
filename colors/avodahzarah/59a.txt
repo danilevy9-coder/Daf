@@ -6,10 +6,8 @@ answer    | לא צריכא
 story     | ר' חייא
 statement | צא והכרז
 question  | טעמא דאינן
-proof     | והאמר רב
 answer    | ר' יוחנן
 statement | טעמא דאינן
 inquiry   | בעו מיניה
 answer    | אמר להו
-statement | אסור משום
 question  | איתיביה רב

@@ -2,7 +2,6 @@ statement | אמר חזקיה
 question  | א"ל רבי
 tannaic   | דתנן שאור
 question  | ותסברא והאמר
-proof     | והאמר אביי
 statement | לא שנו
 answer    | אלא הכא
 question  | ומי אית

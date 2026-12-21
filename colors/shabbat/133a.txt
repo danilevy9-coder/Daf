@@ -1,6 +1,4 @@
 tannaic   | תנאי היא
-statement | אמר מר
-tannaic   | בשר אע"פ
 question  | הא למה
 answer    | אמר אביי
 question  | ואביי לית
@@ -17,8 +15,7 @@ question  | תינח גדול
 answer    | אמר רב
 question  | ואי איכא
 answer    | דאמר ר"ש
-statement | אמר מר
-tannaic   | יום טוב
+tannaic   | אמר מר
 question  | מנא הני
 answer    | אמר חזקיה
 verse     | לא תותירו

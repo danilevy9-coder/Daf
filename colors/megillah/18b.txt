@@ -10,9 +10,10 @@ question  | מיתיבי היו
 tannaic   | היו בה
 answer    | לא קשיא
 tannaic   | ת"ר השמיט
+question  | היכי דמי
 answer    | אמר רב
 tannaic   | היה כותבה
-question  | אי דקא
+question  | היכי דמי
 answer    | על פה
 question  | ומי יצא
 answer    | אלא דמנחה
@@ -24,7 +25,7 @@ story     | מעשה בר'
 answer    | א"ר אבהו
 story     | אמר ליה
 verse     | התעיף עיניך
-back      | ואפילו הכי
+story     | ואפילו הכי
 question  | מדקאמר כל
 answer    | שעת הדחק
 story     | אביי שרא

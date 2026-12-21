@@ -11,7 +11,7 @@ question  | אי רבי
 tannaic   | והתניא ר"ש
 statement | ואמר ר"ל
 answer    | אלא שאני
-statement | אמר מר
+tannaic   | אמר מר
 question  | וכי פודין
 answer    | אמר רב
 question  | וקיימי ב"ד

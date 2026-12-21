@@ -14,7 +14,6 @@ verse     | הילך מעותיך
 tannaic   | רצה אומר
 verse     | הילך קרקע
 tannaic   | מהיכן מגביהו
-statement | אמר מר
 question  | ולא יהא
 answer    | א"ר נחמן
 tannaic   | רשב"ג אומר

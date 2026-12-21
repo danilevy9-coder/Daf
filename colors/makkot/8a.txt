@@ -28,7 +28,7 @@ answer    | א"ל כיון
 question  | איתיביה רבינא
 answer    | התם אע"ג
 verse     | יסר בנך
-statement | הדר אמר
+answer    | הדר אמר
 verse     | לאו מילתא
 question  | אמר ליה
 verse     | אשר דאי

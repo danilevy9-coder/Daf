@@ -1,5 +1,6 @@
 story     | הוה סיים
 tannaic   | ר"ש אומר
+question  | מ"ט הא
 statement | הא דאמר
 tannaic   | דן רב כר"מ דתניא
 statement | ופסק הלכתא

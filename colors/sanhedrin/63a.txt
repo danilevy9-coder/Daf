@@ -2,7 +2,6 @@ statement | אמר ר'
 question  | מ"ט דר'
 verse     | אמר קרא
 question  | הכתוב עשאן
-proof     | והאמר אביי
 statement | אחת לכדרכה
 answer    | לדבריו דרבי
 statement | גופא אמר
@@ -13,7 +12,6 @@ statement | אמר רב
 question  | למאי אי
 answer    | אלא לקרבן
 question  | ואפילו לרבנן
-proof     | והתניא אינו
 statement | ואמר ריש
 answer    | ר' עקיבא
 question  | לר' עקיבא פשיטא
@@ -35,7 +33,7 @@ question  | מניין שאין
 verse     | ת"ל לא
 tannaic   | ר' עקיבא
 verse     | ת"ל לא
-question  | (אמר רבי
+tannaic   | (אמר רבי
 verse     | ת"ל לא
 statement | וא"ר אבין
 question  | מאי שנא

@@ -10,7 +10,6 @@ answer    | נוגע בעדותו
 statement | ר' מאיר
 inquiry   | אמרו לפניו
 question  | אין שם אלא כת אחת והאמרת
-proof     | והאמרת אבל
 answer    | אלא נמצאת
 statement | איכא דאמרי
 question  | נימא בפלוגתא

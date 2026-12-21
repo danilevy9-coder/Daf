@@ -26,6 +26,5 @@ answer    | אמר ליה
 statement | ולא אמרן
 story     | כי הא
 question  | ובבא בן
-proof     | והאמר רב
 answer    | אי בעית
 story     | הורדוס עבדא

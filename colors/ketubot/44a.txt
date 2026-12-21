@@ -1,5 +1,5 @@
 answer    | הכא נמי
-statement | אמר מר
+tannaic   | אמר מר
 question  | לימא פליגא
 answer    | לאו מי
 statement | גופא אמר

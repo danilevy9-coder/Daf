@@ -1,7 +1,6 @@
 answer    | דומיא דקמיע
 proof     | ש"מ אמר
-statement | אמר מר
-tannaic   | ולא בקמיע
+tannaic   | אמר מר
 question  | והא אנן
 tannaic   | ולא בקמיע
 answer    | ה"נ שאינו
@@ -26,8 +25,7 @@ question  | ולבהמה מי
 tannaic   | והתניא היתה
 answer    | ולא גזרינן
 ruling    | דרש רבא
-statement | אמר מר
-tannaic   | לא יצא
+tannaic   | אמר מר
 question  | והתניא יוצאות
 answer    | אמר רב
 tannaic   | תנאי היא
@@ -55,4 +53,3 @@ question  | ממאי מדקתני
 answer    | מדקתני סיפא
 question  | מאי משמע
 verse     | דכתיב והנה
-verse     | והנה אשה

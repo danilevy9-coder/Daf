@@ -16,7 +16,7 @@ question  | ולמאן דאמר
 answer    | ולימרו ליה
 statement | ריש לקיש
 tannaic   | גמרו את
-question  | אילימא לבעלי
+question  | למאן אילימא
 answer    | אלא לעדים
 question  | כמאן דלא
 tannaic   | דלא כרבי
@@ -28,17 +28,15 @@ tannaic   | גופא לעולם
 question  | במאי קמיפלגי
 answer    | איבעית אימא
 verse     | ואיבעית אימא קרא
-verse     | והוא עד
 tannaic   | ותניא ממשמע
 verse     | לא יקום
-back      | איני יודע
+tannaic   | איני יודע
 verse     | אחד זה
 tannaic   | זה בנה
 verse     | עד הרי
-back      | הרי כאן
+tannaic   | הרי כאן
 statement | ואפקיה רחמנא
 tannaic   | ואין עדותן
 question  | במאי קמיפלגי
 answer    | איבעית אימא
 verse     | ואיבעית אימא
-verse     | אם לא

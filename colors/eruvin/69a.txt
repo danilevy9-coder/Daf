@@ -2,8 +2,6 @@ question  | והתנן מי
 answer    | אמר רב
 question  | והתניא עד
 tannaic   | רבי יהודה
-statement | אמר מר
-tannaic   | ר' יהודה
 question  | והא אנן
 answer    | אימא עד
 question  | כמאן אזלא

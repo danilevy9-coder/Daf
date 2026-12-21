@@ -2,8 +2,6 @@ statement | אבל עיברו
 question  | הכי השתא
 answer    | התם מעיקרא
 inquiry   | בעי ר"ל
-statement | באילן שנטעו
-inquiry   | כי תיבעי לך אליבא
 statement | כי אתא
 proof     | תפשוט ליה
 tannaic   | כיסהו ונתגלה
@@ -18,8 +16,6 @@ inquiry   | בעי רב
 question  | תכלת דמאי
 answer    | אין ה"נ
 inquiry   | צמרה מהו
-statement | אליבא דמ"ד
-inquiry   | כי תיבעי
 statement | תיקו בעי
 inquiry   | בעי רבה
 question  | מאי קא

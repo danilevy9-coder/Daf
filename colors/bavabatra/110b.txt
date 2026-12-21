@@ -11,11 +11,13 @@ answer    | יעדה בת
 rejection | שדה אחוזה
 answer    | אלא מחוורתא
 verse     | ואי בעית
-statement | בניכם ולא
+answer    | בניכם ולא
 question  | אלא מעתה
 answer    | ברכה שאני
 tannaic   | והאחין מן
+question  | מנלן אמר
 statement | אמר רבה
 question  | ולמה לי
 answer    | אין הכי
 tannaic   | והאיש את
+question  | מנא הני

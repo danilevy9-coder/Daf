@@ -6,13 +6,11 @@ answer    | עד כאן
 statement | מידי דהוה
 question  | א"ל רב
 answer    | מהשתחואה נפקא
-statement | ס"ד אמינא
 question  | אלא הא
 verse     | שנאמר ולא
-verse     | ולא יזבחו
 statement | אם אינו
 verse     | איכה יעבדו
-back      | תניהו ענין
+statement | תניהו ענין
 answer    | התם בזובח
 story     | רב המנונא
 proof     | תנן העובד

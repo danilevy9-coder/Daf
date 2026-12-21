@@ -4,8 +4,7 @@ tannaic   | משום רבי
 question  | מנהני מילי
 answer    | אמר רב
 verse     | דאמר קרא
-verse     | אך את
-statement | מיד כל
+answer    | מיד כל
 tannaic   | משום רבי
 question  | מאי טעמיה
 verse     | דכתיב שופך
@@ -15,20 +14,17 @@ statement | ותנא קמא
 tannaic   | כל מיתה
 question  | מתיב רב
 verse     | והכתיב כי
-verse     | כי ידעתיו
 statement | הוא מותיב
 question  | אמר ליה
 answer    | אמר ליה
-statement | הכי אמר
 question  | אימא בת
 statement | בת נח
 verse     | על כן
 question  | ולא אשה
 answer    | א"ל הכי
-statement | הכי אמר
 tannaic   | ת"ר איש
 verse     | איש מה
-back      | מה תלמוד
+tannaic   | מה תלמוד
 verse     | איש איש
 tannaic   | לרבות את
 question  | והא מהכא
@@ -39,9 +35,7 @@ answer    | אמר רב
 statement | לא נצרכה
 question  | מגרע גרע
 answer    | אלא א"ר
-statement | לא נצרכה
 question  | אבל אשת
-proof     | והתניא בא
 statement | ואי בדינא
 answer    | אמר רב
 question  | מאי אשת
@@ -52,4 +46,3 @@ tannaic   | בא על
 question  | ונחשוב נמי
 answer    | האי תנא
 question  | וסבר רבי
-proof     | והא תניא

@@ -2,7 +2,7 @@ tannaic   | בברייתו של
 verse     | עד לא
 tannaic   | א"י משקה
 verse     | הנותן מטר על פני ארץ וגו' משל
-statement | אמר מר
+tannaic   | אמר מר
 question  | מנליה דא"ר
 answer    | דא"ר יצחק
 verse     | חשכת מים

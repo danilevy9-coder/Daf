@@ -20,7 +20,7 @@ answer    | נגמר דינו
 statement | נגמר דינו
 proof     | תא שמע
 tannaic   | בן נח
-question  | נימא הואיל
+question  | ואמאי נימא
 rejection | דינו ומיתתו
 question  | בשלמא רוצח
 answer    | בנערה המאורסה

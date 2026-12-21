@@ -5,6 +5,7 @@ tannaic   | זה הכלל
 question  | זה הכלל
 answer    | לאתויי דחק
 tannaic   | רשב"ג אומר
+question  | מאי קעביד
 answer    | רבה ורב
 question  | אלא מעתה
 answer    | אלא אביי

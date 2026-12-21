@@ -1,8 +1,6 @@
 tannaic   | וההקדשות שבה
 verse     | בהמתה ולא
 tannaic   | ולא בהמת
-statement | אמר מר
-tannaic   | היו בה
 question  | ואמאי ימותו
 statement | ירעו עד
 answer    | ר' יוחנן
@@ -20,7 +18,7 @@ verse     | זבח רשעים
 question  | אלא ר"ל
 answer    | אמר לך
 tannaic   | ר"ש אומר
-question  | אילימא בתמימין
+question  | במאי עסקינן
 answer    | אמר רבינא
 statement | יצאו אלו
 question  | מאי קאמר

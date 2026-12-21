@@ -19,7 +19,7 @@ tannaic   | נגמר הדין
 question  | עומדין מנלן
 answer    | א"ר יצחק
 verse     | דאמר קרא
-statement | והלא דברים
+answer    | והלא דברים
 question  | קורעין מנלן
 verse     | דכתיב ויבא
 tannaic   | לא מאחין
@@ -32,7 +32,7 @@ answer    | ממשמע שנאמר
 verse     | ויקרעם לשנים
 answer    | איני יודע
 verse     | ומה ת"ל
-statement | מלמד שהן
+answer    | מלמד שהן
 tannaic   | ת"ר אחד
 question  | וכי קרעו
 answer    | לא ס"ד

@@ -23,7 +23,7 @@ story     | הנהו תרי
 question  | ומאי שנא
 answer    | דמתילי כנסת
 verse     | כנפי יונה
-statement | מה יונה
+answer    | מה יונה
 tannaic   | עד אימתי
 question  | כמה שיעור
 answer    | א"ר יוחנן

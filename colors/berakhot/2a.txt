@@ -2,13 +2,13 @@ tannaic   | קורין את
 question  | גמ' תנא
 answer    | תנא אקרא
 verse     | בשכבך ובקומך
-statement | והכי קתני
+answer    | והכי קתני
 tannaic   | זמן קריאת
 answer    | ואי בעית
 verse     | ויהי ערב
 question  | אי הכי
 answer    | תנא פתח
-statement | אמר מר
+tannaic   | אמר מר
 question  | מכדי כהנים
 answer    | מלתא אגב
 statement | והא קמשמע

@@ -29,7 +29,6 @@ proof     | תא שמע
 tannaic   | נמצא אתה
 answer    | הכא נמי
 question  | וקבר הנמצא
-statement | דילמא מת
 answer    | שאני מת
 statement | איתמר האורג
 question  | מאי טעמא

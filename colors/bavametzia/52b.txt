@@ -5,7 +5,7 @@ question  | מיתיבי עד
 tannaic   | בסלע עד
 question  | מאי לאו
 answer    | לא דנפיל
-statement | אמר מר
+tannaic   | אמר מר
 question  | ורמינהי לא
 tannaic   | לא יעשנה
 answer    | אמר ר'
@@ -24,10 +24,9 @@ tannaic   | בא לפורטה
 question  | מאי קאמר
 answer    | הכי קאמר
 question  | למימרא דסבר
-proof     | והאמר חזקיה
 answer    | מאי ביפה
 statement | גופא אמר
 verse     | הוא וחומשו
-back      | לפי שאי
+statement | לפי שאי
 question  | מיתיבי התרומה
 tannaic   | התרומה והביכורים

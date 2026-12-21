@@ -12,8 +12,6 @@ answer    | שעבודא לאו
 question  | אי הכי
 answer    | התם לית
 question  | ומי אמר
-proof     | והא אמר
-question  | וכי תימא
 answer    | (אלא) רבה
 statement | רב ושמואל
 question  | מ"ט שעבודא

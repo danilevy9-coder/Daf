@@ -5,7 +5,7 @@ question  | וליתקע כי
 answer    | אמר רב
 question  | ושבות קרובה
 tannaic   | מוצאי שבת
-question  | ליתקע כי
+question  | ואמאי ליתקע
 answer    | אלא מחוורתא
 statement | אמר רבי
 verse     | שבתון שבות

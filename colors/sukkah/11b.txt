@@ -19,14 +19,15 @@ answer    | לא אמרינן
 question  | מ"ט דרבי
 answer    | יליף לקיחה
 verse     | ולקחתם אגודת
-back      | וכתיב הכא
+answer    | וכתיב הכא
 verse     | ולקחתם לכם
-back      | מה להלן
+answer    | מה להלן
 question  | כמאן אזלא
 answer    | לעולם רבנן
 verse     | זה אלי
-back      | התנאה לפניו
+answer    | התנאה לפניו
 tannaic   | זה הכלל
+question  | מה"מ אמר
 answer    | אמר ריש
 verse     | ואד יעלה
 answer    | מה אד
@@ -35,4 +36,4 @@ tannaic   | דתניא כי
 verse     | כי בסוכות
 answer    | כי אתא
 verse     | חג הסוכות
-back      | מקיש סוכה
+answer    | מקיש סוכה

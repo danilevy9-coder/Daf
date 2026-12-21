@@ -6,7 +6,6 @@ tannaic   | בבור בין
 question  | תיובתא דרב
 answer    | אמר רב
 tannaic   | תני רב
-statement | אמר מר
 question  | ואמאי נימא
 answer    | אמר רב
 tannaic   | דתניא שור

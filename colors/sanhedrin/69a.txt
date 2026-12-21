@@ -20,7 +20,6 @@ question  | אמר ליה
 verse     | התורה אמרה
 story     | אהדרוה קמיה
 question  | א"ל ובדיני
-proof     | והתנן אחד
 verse     | בשנים בחדש
 proof     | ואחד אומר
 statement | ואי ס"ד

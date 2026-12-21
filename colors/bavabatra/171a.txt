@@ -1,5 +1,4 @@
 question  | בשלמא בי
-proof     | והא אמר
 answer    | רב יוסף
 question  | מאי ברייתא
 tannaic   | דתניא הרי

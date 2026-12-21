@@ -2,7 +2,6 @@ story     | שית שנין
 statement | אמר רב
 tannaic   | דתניא ר'
 question  | מתקיף לה
-statement | דלמא ליציאת
 answer    | אמר רב חסדא
 tannaic   | ותנן באחד
 answer    | ואמר רב
@@ -12,6 +11,7 @@ statement | למלכי עובדי כוכבים מתשרי
 question  | אלא לאו
 answer    | ש"מ ויום
 tannaic   | ויום גינוסיא
+question  | מאי ויום
 answer    | אמר רב
 question  | והתניא יום
 tannaic   | יום גינוסיא

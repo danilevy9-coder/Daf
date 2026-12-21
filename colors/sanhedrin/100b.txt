@@ -8,7 +8,7 @@ question  | א"ל אביי
 statement | לא תינטוש
 answer    | אי מפשטיה
 verse     | לא תשחית
-statement | אי מדרשא
+answer    | אי מדרשא
 question  | ואלא משום
 verse     | בת לאביה
 question  | הא רבנן

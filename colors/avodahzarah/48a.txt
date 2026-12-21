@@ -8,7 +8,6 @@ statement | גידעו ופיסלו אין
 answer    | אמר לך
 statement | רבנן היא
 question  | מתקיף לה
-statement | דלמא תוספת
 verse     | ואשריהם תשרפון
 statement | ורבנן סברי
 verse     | ואשירהם תגדעון
@@ -18,7 +17,6 @@ statement | וכי תימא
 question  | אם כן
 statement | לא רבנן
 answer    | אי בעית
-statement | ס"ד אמינא
 tannaic   | מתני' איזו
 question  | גמ' איזהו
 answer    | ה"ק שתים

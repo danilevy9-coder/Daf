@@ -3,6 +3,7 @@ statement | אמר רבי
 story     | אמר רב פפא
 statement | אמר רב
 tannaic   | ר' אליעזר
+question  | מאי קבע
 statement | א"ר יעקב
 verse     | מאי קראה
 statement | לייטי עלה

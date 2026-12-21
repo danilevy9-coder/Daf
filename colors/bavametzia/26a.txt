@@ -7,7 +7,7 @@ tannaic   | תנא אם
 question  | פשיטא לא
 answer    | לא צריכא
 tannaic   | אם היה
-question  | ליזיל בתר
+question  | ואמאי ליזיל
 proof     | מי לא
 statement | ואמר ר'
 question  | מאי טעמא

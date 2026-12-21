@@ -2,15 +2,14 @@ inquiry   | אף בראשונה
 answer    | אמר ליה
 statement | אתמר נמי
 question  | שילם אין
-proof     | והאמר ר'
 answer    | אימא מודה
 tannaic   | מתני' אמר
 statement | גמ' אלמא
 question  | ורמינהי שנים
 verse     | שלי מאתים
-back      | וזה אומר
+question  | וזה אומר
 verse     | שלי מאתים
-back      | נותן לזה
+question  | נותן לזה
 answer    | א"ל פקדון
 question  | ורמי פקדון
 tannaic   | או אביו

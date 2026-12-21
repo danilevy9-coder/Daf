@@ -18,7 +18,7 @@ verse     | ועליו מפורש
 question  | מאי כעבות
 answer    | א"ר אסי
 verse     | אלוף לוטן
-statement | וכל אלוף
+answer    | וכל אלוף
 story     | בעיא לאיגיורי
 question  | מאי טעמא
 answer    | דלא איבעי

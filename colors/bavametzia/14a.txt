@@ -3,8 +3,6 @@ statement | תיובתא דשמואל
 question  | מ"ט דרבנן
 answer    | סברי אחריות
 question  | א"ל רבא
-proof     | והאמר שמואל
-question  | לימא מאן
 answer    | לא קשיא
 story     | כי ההיא
 statement | אמר אביי

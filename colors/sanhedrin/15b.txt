@@ -10,8 +10,7 @@ verse     | לא תקחו
 rejection | אדרבה משום
 answer    | אלא אמר
 verse     | אמר קרא
-verse     | מות יומת
-back      | על רציחתו
+answer    | על רציחתו
 inquiry   | איבעיא להו
 proof     | תא שמע
 verse     | אם בהמה
@@ -27,7 +26,7 @@ proof     | תניא כוותיה
 tannaic   | אחד שור
 answer    | איכא בינייהו
 tannaic   | אין דנין
-question  | אילימא שבט
+question  | האי שבט
 answer    | אלא בשבט
 question  | למימרא דבדינא
 statement | לא כרבי

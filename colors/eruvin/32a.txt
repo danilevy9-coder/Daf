@@ -16,7 +16,6 @@ statement | אמר רב
 proof     | מנא אמינא
 tannaic   | מלא לך
 answer    | עד כאן
-statement | אמר מר
-tannaic   | במה דברים
+tannaic   | אמר מר
 question  | האי עם
 answer    | אמר רבינא

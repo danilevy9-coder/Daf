@@ -1,6 +1,5 @@
 statement | היינו דקאתו
 question  | אלא אי
-proof     | והא תנן
 answer    | לאו איתמר
 statement | אמר רבא
 question  | וכי לא

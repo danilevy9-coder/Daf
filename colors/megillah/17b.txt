@@ -38,7 +38,7 @@ answer    | אמר רבי
 question  | ומה ראו
 answer    | אמר רבי
 verse     | שבור זרוע
-statement | ודוד כי
+answer    | ודוד כי
 question  | ומה ראו
 verse     | דכתיב ואתם
 question  | וכיון שנתקבצו

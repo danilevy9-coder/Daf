@@ -6,7 +6,7 @@ statement | למי שמשים
 question  | אמרה מדת
 answer    | אמר לה
 verse     | ולא תהיה
-statement | ואין פליליה
+answer    | ואין פליליה
 verse     | ונתן בפלילים
 question  | א"ר לוי
 verse     | הצילה מחרב
@@ -28,9 +28,9 @@ story     | אשכחיה רבה
 question  | ויספר להם
 answer    | אמר רב
 verse     | שבעים בלחם
-statement | אל תקרי
+answer    | אל תקרי
 verse     | ורוב בניו
-statement | בגימטריא מאתן
+answer    | בגימטריא מאתן
 verse     | בלילה ההוא
 statement | אמר רבי
 question  | מאי דקמן

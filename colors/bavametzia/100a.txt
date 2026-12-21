@@ -16,5 +16,5 @@ statement | בשלמא לרבא
 question  | אלא לרבה
 answer    | מודה סומכוס
 tannaic   | היו לו
-question  | מה שטענו
+question  | אמאי ישבע
 answer    | אמר רב

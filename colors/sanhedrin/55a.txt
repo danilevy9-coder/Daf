@@ -4,8 +4,6 @@ question  | מתקיף לה
 statement | אדרבה אשה
 tannaic   | תניא (דלא
 inquiry   | א"ל רבינא
-statement | המערה בזכור משכבי
-inquiry   | אלא המערה
 answer    | א"ל אם
 question  | מכדי בהמה
 statement | לכתביה גבי

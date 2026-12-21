@@ -2,7 +2,7 @@ statement | מה להיא
 question  | אי מה
 answer    | אמר אביי
 verse     | אשת בנך
-back      | משום אשת
+answer    | משום אשת
 statement | למאן דאמר דון מינה ומינה
 rejection | הוא בעצמו
 answer    | אלא מה
@@ -18,22 +18,17 @@ verse     | ובת איש
 question  | אי מה
 answer    | אמר אביי
 verse     | אמר קרא
-verse     | את אביה
-statement | מי שמחללת
-answer    | רבא אמר
+answer    | מי שמחללת
 statement | בשלמא התם
 question  | הכא אדינא
 statement | בשלמא לאביי
 question  | אלא לדתני
 answer    | אמר רבי
 verse     | אמר קרא
-verse     | אל תחלל
 question  | מתקיף לה
 answer    | האי מיבעי
 verse     | ת"ל להזנותה
-verse     | להזנותה בחילול
-statement | בחילול שבזנות
-answer    | אם כן
+answer    | בחילול שבזנות
 verse     | אל תחל
 question  | מאי אל
 statement | שמע מינה

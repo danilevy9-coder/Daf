@@ -9,7 +9,6 @@ question  | אי הכי
 answer    | אמר רבא
 proof     | תניא נמי
 tannaic   | אין מעברין
-statement | אמר מר
 question  | ולית ליה
 answer    | טעה בדשמואל
 proof     | תניא נמי

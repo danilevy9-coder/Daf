@@ -3,7 +3,7 @@ tannaic   | ת"ר המשכיר
 question  | מעשה לסתור
 answer    | אמר רב
 tannaic   | הזבל של
-question  | אילימא בחצר
+question  | במאי עסקינן
 answer    | לא צריכא
 proof     | מסייע ליה
 question  | מיתיבי אם
@@ -31,7 +31,7 @@ question  | אי הכי
 answer    | אאמן ואיבעית
 statement | והשתא דאמר
 verse     | שלח תשלח
-back      | והדר את
+statement | והדר את
 question  | א"ה אסורות
 answer    | בקטן דלאו
 question  | קטן בר

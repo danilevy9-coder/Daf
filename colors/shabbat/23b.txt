@@ -11,6 +11,7 @@ tannaic   | תניא לא
 story     | סברה לאקדומה
 statement | אמר רבא
 tannaic   | ולא בשמן
+question  | מאי שמן
 answer    | אמר רבה
 question  | ובשבת מ"ט
 answer    | מתוך שמצוה

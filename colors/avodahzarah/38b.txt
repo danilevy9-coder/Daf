@@ -16,14 +16,11 @@ tannaic   | אחת יורה
 answer    | לא קשיא
 statement | אמר רב
 inquiry   | בעו מיניה
-statement | חוליי לא
-inquiry   | כי תיבעי
 answer    | אמר להו
 question  | ומנו לוי
 answer    | לוי שתיתאה
 statement | שתיתאה רב
 verse     | תרי מיני
-verse     | משכב וספות
 statement | והשתא הוא
 tannaic   | וכבשין שדרכן
 statement | אמר חזקיה

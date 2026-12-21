@@ -1,6 +1,5 @@
 answer    | לעולם בתי
-statement | אמר מר
-tannaic   | והבנים נטלו
+tannaic   | אמר מר
 question  | והתניא בזכות
 tannaic   | בזכות עצמן
 answer    | לא קשיא
@@ -14,4 +13,4 @@ answer    | אלא אמר
 question  | מיתיבי אמר
 tannaic   | וראויה היתה
 verse     | מחלליה מות
-back      | אבל לא
+tannaic   | אבל לא

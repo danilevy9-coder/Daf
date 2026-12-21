@@ -5,9 +5,9 @@ answer    | לא תשחט
 question  | איפוך אנא
 answer    | מצוה דגופיה
 tannaic   | הראשון טעון
+question  | מנא הני
 answer    | א"ר יוחנן
 verse     | אמר קרא
-verse     | השיר יהיה
 answer    | לילה המקודש
 question  | זה וזה
 answer    | איבעית אימא
@@ -21,12 +21,11 @@ question  | דוחה את הטומאה כמאן
 answer    | כר' יהודה
 question  | ולרבי יהודה
 verse     | ופנית בבקר
-back      | וכתיב ששת
+question  | וכתיב ששת
 verse     | ששת ימים
 tannaic   | הנאכל לששה
 answer    | תרי תנאי
 tannaic   | מתני' הפסח
-tannaic   | גמ' ת"ר
 verse     | כל טהור
 tannaic   | נאכל לטהורים
 verse     | וישלחו מן
@@ -34,7 +33,7 @@ tannaic   | בזמן שטמאי
 inquiry   | בעי רב
 answer    | אמר רבא
 verse     | וישלחו מן
-back      | אפילו מקצת
+answer    | אפילו מקצת
 verse     | וישלחו מן
 answer    | כל היכא
 inquiry   | בעי רב

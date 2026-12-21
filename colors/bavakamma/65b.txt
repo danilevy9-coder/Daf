@@ -18,7 +18,7 @@ answer    | א"ל רחמנא
 question  | אמר ליה
 answer    | אמר רבא
 verse     | שור או
-statement | איל בן
+answer    | איל בן
 verse     | ואילי צאנך
 question  | אילים הוא
 answer    | אלא לאו

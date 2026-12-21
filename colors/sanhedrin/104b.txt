@@ -14,7 +14,7 @@ verse     | ויגדל עון
 question  | וכי משוא
 answer    | אמר רבא
 verse     | הנה זה
-statement | בשביל מרגלים
+answer    | בשביל מרגלים
 verse     | אוכלי עמי
 statement | אמר רבא
 verse     | ה' לא

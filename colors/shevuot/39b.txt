@@ -6,24 +6,23 @@ tannaic   | אם אמר
 question  | בשלמא ההוא
 answer    | (ההוא מיבעי
 tannaic   | וכשמשביעין אותו
+question  | למה לי
 answer    | משום קניא
 tannaic   | הטענה שתי
 statement | אמר רב
 verse     | וקראי כותיה דשמואל דכתיב
-verse     | כי יתן
 statement | מה כלים
 verse     | כי הוא
 statement | ורב ההוא
 question  | ושמואל כתיב
 verse     | הוא וכתיב
-back      | וכתיב זה
+question  | וכתיב זה
 verse     | זה דאי
 statement | דאי כפר
 question  | ורב חד
 answer    | אלא אמר
 verse     | כי יתן
-statement | אם אינו
-answer    | ושמואל אמר
+answer    | אם אינו
 statement | אי כתב
 answer    | קמ"ל תנן
 proof     | תנן שתי

@@ -23,7 +23,7 @@ answer    | מה להלן
 question  | והתם מנא
 answer    | אמר רב
 verse     | דאמר קרא
-statement | בגימטריא תלתין
+answer    | בגימטריא תלתין
 question  | אמר ליה
 answer    | אמר ליה
 verse     | אי כתיב
@@ -32,8 +32,6 @@ verse     | ופרע פרע
 question  | אי הכי
 answer    | דומיא דיין
 question  | ויין שלא
-proof     | והתניא רבי
-question  | ואמר אביי
 answer    | כרבי מכלל
 statement | מכלל דרבנן
 answer    | התם היינו

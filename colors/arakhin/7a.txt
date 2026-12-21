@@ -26,6 +26,7 @@ answer    | לרבות את
 question  | והאי מיבעי
 answer    | כי קאמרת
 tannaic   | ישבה על
+question  | מ"ט כיון
 answer    | כיון דעקר
 statement | אמר רב
 question  | למימרא דהיא

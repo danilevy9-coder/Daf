@@ -1,7 +1,6 @@
 question  | אמאי נוגעין
 answer    | הכא במאי
 question  | וכי כתב
-proof     | והתניא האומר
 answer    | הכא במאי
 question  | וכי קנו
 statement | הרי מעמידה

@@ -1,5 +1,4 @@
 tannaic   | שהכל מצויין
-tannaic   | מתני' מאימתי
 statement | גמ' אמר
 verse     | זולל וסובא
 statement | ואמר רב
@@ -11,7 +10,7 @@ question  | בשר מליח עד
 answer    | אמר רבי
 question  | ויין מגיתו
 answer    | כל זמן
-proof     | והתניא יין
+question  | והתניא יין
 answer    | שלשה ימים
 question  | הכא מאי
 answer    | התם משום
@@ -19,23 +18,17 @@ statement | א"ר חנן
 verse     | תנו שכר
 statement | א"ר יצחק
 verse     | מאי דכתיב
-verse     | אל תרא
-statement | אל תרא
+statement | אל תרא יין שמאדים
 verse     | כתיב תירש
-verse     | תירש וקרינן
-back      | וקרינן תירוש
+statement | וקרינן תירוש
 verse     | תירוש זכה
 statement | זכה נעשה
 verse     | כתיב ישמח
-verse     | ישמח וקרינן
-verse     | וקרינן ישמח
-verse     | ישמח זכה
 statement | זכה משמחו
 verse     | מאי דכתיב
-verse     | למי אוי
 statement | כי אתא
 verse     | וירא חם אבי כנען את ערות אביו וכתיב
-back      | וכתיב התם
+statement | וכתיב התם
 verse     | וירא אותה
 question  | בשלמא למ"ד
 answer    | נלטייה בהדיא

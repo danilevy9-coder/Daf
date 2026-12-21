@@ -19,7 +19,6 @@ answer    | הוא דאמר
 tannaic   | ר' יוסי
 verse     | אך בכור
 tannaic   | עד שיהא
-question  | יכול אפי'
 verse     | ת"ל אך
 question  | חלק במאי
 answer    | תנא דידן

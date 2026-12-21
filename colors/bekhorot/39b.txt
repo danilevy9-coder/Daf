@@ -4,7 +4,6 @@ question  | הפר שהיה
 answer    | אלא כאן
 question  | ולאחר קבלה
 tannaic   | והתניא שה
-question  | ומנין בקבלה
 verse     | ת"ל יהיה
 question  | שיהו כל
 answer    | תרגמא אבן

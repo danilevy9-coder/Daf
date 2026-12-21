@@ -9,6 +9,7 @@ verse     | עד אנה
 tannaic   | ויש אומרים
 ruling    | אמר אביי
 tannaic   | [במעמדות] במעשה
+question  | מנהני מילי
 answer    | א"ר אמי
 verse     | אם לא
 question  | אמר אברהם

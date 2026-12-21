@@ -5,23 +5,22 @@ question  | מנלן דתנו
 tannaic   | דתנו רבנן
 verse     | כי יתן
 tannaic   | ר"מ אומר
-question  | כל המחובר
+question  | מכלל דרבי
 answer    | (אלא) א"ר
 statement | הכא בענבים
 tannaic   | אין נשבעין
 statement | לא שנו
 question  | א"ל רבא
 verse     | עד הזיז
-back      | וזה אומר
+question  | וזה אומר
 verse     | עד החלון
-back      | חייב ליפלוג
+question  | חייב ליפלוג
 answer    | אלא אמר
-statement | לעולם אינו
 tannaic   | תניא כוותיה
 verse     | אין לך
-back      | פטור מנורה
+tannaic   | פטור מנורה
 verse     | אין לך בידי אלא לתך
-back      | חייב מנורה
+tannaic   | חייב מנורה
 question  | כללו של דבר לאתויי
 answer    | מה שטענו
 question  | אי הכי

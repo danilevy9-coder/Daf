@@ -4,7 +4,7 @@ answer    | דכתב הרי
 question  | ודלמא איתרמי
 answer    | כולי האי
 tannaic   | חתמו עדים
-question  | והא רב
+question  | איני והא
 answer    | התם בשגגו
 question  | אלא הא
 answer    | התם דרמי

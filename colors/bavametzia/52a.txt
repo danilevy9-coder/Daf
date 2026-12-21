@@ -5,7 +5,6 @@ question  | מאי שנא
 answer    | אמר רבא
 statement | גופא עד
 tannaic   | עד כמה
-statement | אמר מר
 question  | מאי שנא
 answer    | אמר אביי
 proof     | אמר רבא
@@ -14,6 +13,7 @@ answer    | מלתא אגב
 proof     | מסייע ליה
 statement | דא"ר אמי
 tannaic   | פחות מכן
+question  | מאי קאמר
 statement | אמר אביי
 question  | אמר ליה
 answer    | אלא אמר

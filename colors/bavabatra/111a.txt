@@ -5,7 +5,7 @@ question  | ותנא קמא
 tannaic   | דתניא מדין
 answer    | בעלמא דריש
 verse     | ממטות מקיש
-statement | מה מטה
+answer    | מה מטה
 story     | רב ניתאי
 question  | ואיהו כמאן
 answer    | כי הא

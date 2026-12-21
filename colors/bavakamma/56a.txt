@@ -1,5 +1,5 @@
 answer    | בכותל רעוע
-statement | אמר מר
+tannaic   | אמר מר
 question  | היכי דמי
 answer    | אילימא דמטיא
 statement | ורב אשי

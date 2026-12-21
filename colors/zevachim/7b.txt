@@ -10,6 +10,7 @@ question  | היכי דמי
 answer    | אלא ש"מ
 proof     | תניא נמי
 tannaic   | למה באה לכפר
+question  | פסח מנלן
 verse     | דכתיב שמור
 tannaic   | שיהו כל
 question  | ג] אשכחן

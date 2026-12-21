@@ -5,7 +5,7 @@ question  | קתני מיהת
 answer    | לא דנסבה
 question  | מאי למימרא
 answer    | מהו דתימא
-statement | אמר מר
+tannaic   | אמר מר
 question  | השתא אפוקי
 answer    | התם קאי
 statement | מתה אשתו

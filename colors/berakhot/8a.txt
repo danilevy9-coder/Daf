@@ -21,11 +21,11 @@ question  | שני פתחים סלקא
 answer    | אלא אימא
 verse     | על זאת
 story     | במערבא כי
-question  | מצא או
+statement | מצא או
 verse     | מצא דכתיב
-question  | מוצא דכתיב
+statement | מוצא דכתיב
 verse     | ומוצא אני
-question  | וגו' ר'
+statement | וגו' ר'
 tannaic   | ר' נתן
 verse     | לעת מצא
 statement | זו תורה

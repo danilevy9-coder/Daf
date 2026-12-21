@@ -2,9 +2,9 @@ tannaic   | רבי יהודה
 verse     | המקום ירחם
 tannaic   | רבי יוסי
 verse     | המקום ירחם
-back      | שבנא איש
+tannaic   | שבנא איש
 verse     | שלום וביציאתו
-back      | וביציאתו אומר
+tannaic   | וביציאתו אומר
 verse     | שבת היא
 question  | כמאן אזלא
 statement | מי שיש
@@ -37,5 +37,5 @@ answer    | אמר רב
 ruling    | ור' ירמיה
 story     | ר' ירמיה
 tannaic   | באמת אמרו
-question  | מאי לאו
+question  | והאמרת רישא
 answer    | לא לסדר

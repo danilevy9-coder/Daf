@@ -9,11 +9,9 @@ question  | מידי מקוה
 answer    | אלא אמר
 tannaic   | וטומאתו עליו בטומאת
 verse     | ואכל בטומאת
-back      | בטומאת הגוף
-statement | אמר מר
-tannaic   | רבי אומר
+tannaic   | בטומאת הגוף
 verse     | ואכל בטומאת
-back      | בטומאת הגוף
+tannaic   | בטומאת הגוף
 question  | מאי משמע
 answer    | אמר רבא
 tannaic   | מתניתא דתניא

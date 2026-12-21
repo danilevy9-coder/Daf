@@ -1,7 +1,6 @@
 question  | אין לי
 verse     | ת"ל נפשות
 tannaic   | ד"א נפשות
-answer    | שיכול נדר
 verse     | והיה ערכך
 tannaic   | לרבות טומטום
 answer    | נדר בערכך

@@ -26,7 +26,7 @@ question  | מאי טעמא
 answer    | הוי דבר
 tannaic   | יכול אף
 verse     | על מצות
-question  | אין לי
+tannaic   | אין לי
 verse     | ת"ל בערב
 question  | הכתוב קבעו
 tannaic   | מתני' ישנו

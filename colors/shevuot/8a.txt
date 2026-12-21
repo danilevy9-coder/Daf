@@ -3,8 +3,7 @@ answer    | במזיד ולא
 question  | שפיכות דמים
 statement | במזיד בר
 answer    | במזיד ולא
-statement | אמר מר
-tannaic   | יכול על
+tannaic   | אמר מר
 verse     | ת"ל מטומאות
 tannaic   | מטומאות ולא
 question  | מאי חלק
@@ -32,8 +31,7 @@ verse     | וכפר על
 question  | ורבי שמעון
 answer    | ורבי יהודה
 question  | ור' שמעון
-statement | אמר מר
-tannaic   | יכול על
+tannaic   | אמר מר
 verse     | ת"ל מפשעיהם
 question  | מאי ניהו
 answer    | לא צריכא

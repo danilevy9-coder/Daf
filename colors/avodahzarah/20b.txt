@@ -6,8 +6,7 @@ question  | הא קא
 rejection | ולטעמיך הא
 statement | מין במינו
 answer    | אלא בעבידתיה
-statement | אמר מר
-tannaic   | ממנה מת
+tannaic   | אמר מר
 question  | נימא פליגא
 statement | אמר לי
 answer    | דלמא ההיא
@@ -17,9 +16,9 @@ tannaic   | ת"ר ונשמרת
 verse     | אז דברת
 statement | ופליגא דרבי
 verse     | רוח ה'
-back      | חסידים לא
+statement | חסידים לא
 verse     | ענוים הא
-back      | הא למדת
+statement | הא למדת
 tannaic   | אין מוכרין
 statement | וצריכא דאי
 inquiry   | איבעיא להו
@@ -27,4 +26,3 @@ question  | התם טעמא
 statement | דלאו ברשותיה
 proof     | ת"ש דתניא
 tannaic   | בהמה ע"מ
-tannaic   | מתני' אין

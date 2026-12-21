@@ -18,7 +18,7 @@ answer    | דבר המביא
 question  | ור"ע עבודת
 answer    | אמר עולא
 verse     | פסילי אלהיהם
-statement | משפסלו נעשה
+answer    | משפסלו נעשה
 question  | ואידך ההוא
 tannaic   | מנין לעובד
 verse     | שנאמר פסילי
@@ -31,14 +31,14 @@ statement | פסלו לאלוה
 question  | ור"ע אשכחן
 answer    | אמר רב
 verse     | ושם בסתר
-statement | עד שיעשה
+answer    | עד שיעשה
 question  | ואידך ההוא
 answer    | ההוא מיבעיא
 verse     | שנאמר ושם
 question  | ואידך נפקא
 answer    | נפקא ליה
 verse     | שנאמר לא
-statement | מה מזבח
+answer    | מה מזבח
 question  | ואידך ההוא
 answer    | ההוא מיבעי
 verse     | לא תטע

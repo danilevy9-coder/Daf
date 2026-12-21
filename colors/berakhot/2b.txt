@@ -3,10 +3,10 @@ answer    | אמר רבה
 verse     | ויטהר מאי
 statement | טהר יומא
 proof     | מדקתני בברייתא
-statement | אמר מר
+tannaic   | אמר מר
 question  | ורמינהו מאימתי
 tannaic   | מאימתי קורין
-statement | סיפא ודאי
+answer    | סיפא ודאי
 question  | רישא מי
 answer    | לא עני
 question  | ורמינהו מאימתי

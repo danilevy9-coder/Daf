@@ -1,6 +1,7 @@
 question  | אלא במים
 answer    | אלא ש"מ
 tannaic   | ספינות קשורות
+question  | פשיטא אמר
 answer    | אמר רבא
 question  | א"ל רב
 answer    | אלא אמר

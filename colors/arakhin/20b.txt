@@ -11,6 +11,5 @@ question  | והא אין
 answer    | א"ר יהודה
 question  | איכא דאמרי
 answer    | אמר ליה ואלא
-statement | ואיכא דמתני
 verse     | הרי שלך
 statement | נתצו חייב

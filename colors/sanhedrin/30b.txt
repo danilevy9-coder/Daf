@@ -2,7 +2,6 @@ statement | ודכולי עלמא
 story     | רבי שמעון
 statement | אמר ר' זירא
 question  | א"ל אביי
-proof     | והאמר ר'
 tannaic   | ותני רב
 answer    | גברא אגברא
 question  | מאי וכן
@@ -25,20 +24,19 @@ question  | כמאן כר'
 answer    | כר' יהושע
 statement | אמר רב
 verse     | בארנקי שחורה
-back      | ואחד אומר
+statement | ואחד אומר
 verse     | בארנקי לבנה
 statement | אבל אחד
 verse     | מנה שחור
 statement | ואחד אומר
 verse     | מנה לבן
-back      | אין מצטרפין
+statement | אין מצטרפין
 question  | וארנקי שחורה
-proof     | והאמר רב
 verse     | בסייף הרגו
-back      | ואחד אומר
+proof     | ואחד אומר
 verse     | בארירן הרגו
-back      | אין זה
+proof     | אין זה
 verse     | כליו שחורים
 proof     | ואחד אומר
 verse     | כליו לבנים
-back      | הרי זה
+proof     | הרי זה

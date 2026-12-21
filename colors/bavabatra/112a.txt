@@ -2,12 +2,10 @@ tannaic   | וכי מנין
 question  | מאי ואומר
 answer    | וכי תימא
 question  | אמר ליה
-statement | דלמא לעולם
 answer    | א"ל פנחס
 question  | אלא אימא
 answer    | אמר אביי
 question  | וממאי ודלמא
-statement | ודלמא שאני
 answer    | א"ל שכבר
 question  | א"ל רב
 statement | הא מתעקרא

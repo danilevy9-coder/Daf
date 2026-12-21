@@ -25,7 +25,6 @@ tannaic   | מילדין את
 question  | מילדין את
 answer    | לאתויי הא
 tannaic   | אם היתה
-statement | אמר מר
 question  | פשיטא לא
 answer    | לא צריכא
 tannaic   | אם היתה

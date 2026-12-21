@@ -8,8 +8,7 @@ question  | ורבנן לא
 tannaic   | והתניא הכוסס
 question  | מני אילימא
 answer    | אלא לאו
-statement | אמר מר
-tannaic   | הכוסס את
+tannaic   | אמר מר
 question  | והתניא בורא
 answer    | לא קשיא
 tannaic   | דתנן ועל

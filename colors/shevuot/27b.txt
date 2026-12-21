@@ -11,6 +11,7 @@ question  | גמ' למה
 answer    | הא קמ"ל
 statement | טעמא דאמר
 tannaic   | שבועה שלא אוכלנה
+question  | הא תו
 answer    | הא קמ"ל
 statement | חיובא הוא
 question  | למאי הלכתא

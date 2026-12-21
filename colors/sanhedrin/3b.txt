@@ -8,7 +8,6 @@ question  | מאי אל
 answer    | ש"מ למניינא
 statement | ורבי יונתן
 question  | ור' יאשיה
-proof     | והתניא רבי
 tannaic   | רבי אליעזר
 answer    | סבר לה
 tannaic   | דתנן סנהדרי
@@ -29,10 +28,8 @@ answer    | הכי קאמר
 statement | אלמא קסבר
 question  | מגדף בה
 verse     | אלא אספה
-verse     | ושפטו העדה
-verse     | הכי נמי
 answer    | אלא היינו
 verse     | אלהים למטה
-back      | למטה ונאמר
+answer    | למטה ונאמר
 verse     | אלהים למעלה
-back      | למעלה מה
+answer    | למעלה מה

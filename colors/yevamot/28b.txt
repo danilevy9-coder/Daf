@@ -3,6 +3,7 @@ answer    | התם איסור
 question  | היתה אחת
 answer    | צריכא דאי
 tannaic   | זו היא
+question  | זו היא
 answer    | למעוטי איסור
 question  | הא תו
 answer    | מהו דתימא

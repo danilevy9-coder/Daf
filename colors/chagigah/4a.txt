@@ -5,13 +5,12 @@ tannaic   | אי זהו
 inquiry   | איבעיא להו
 statement | תיקו וטומטום
 tannaic   | וטומטום ואנדרוגינוס
-statement | אמר מר
 question  | הא למה
 answer    | אצטריך סלקא
-statement | אמר מר
+tannaic   | אמר מר
 question  | בשלמא אנדרוגינוס
 answer    | אמר אביי
-statement | אמר מר
+tannaic   | אמר מר
 question  | והתנן חוץ
 answer    | אמר אביי
 question  | קטן שהגיע
@@ -21,8 +20,8 @@ answer    | לכדאחרים (דתנן)
 tannaic   | (דתנן) אחרים
 verse     | כל זכורך
 tannaic   | מי שיכול
+question  | בשלמא נשים
 verse     | אמר רב
-verse     | אל פני
 question  | הא למה
 answer    | אמר רבינא
 question  | מאי שאינן

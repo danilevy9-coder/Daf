@@ -2,10 +2,11 @@ tannaic   | מתני' נזיר
 question  | גמ' מנא
 answer    | אמר ר"א
 verse     | וכי ימות
-back      | במחוורת לו
+answer    | במחוורת לו
 verse     | כי יהיה
 question  | ואלא הדתנן
 answer    | אלא טומאת
 tannaic   | אם עד
+question  | מאן תנא
 statement | א"ר יוחנן
 inquiry   | בעי רמי

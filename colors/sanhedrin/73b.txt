@@ -5,7 +5,6 @@ question  | ואלא נער
 answer    | חד למעוטי
 question  | ולר"ש בן
 answer    | חד למעוטי
-statement | סד"א תיתי
 question  | ולרבי אלעזר
 answer    | חד מיעוט
 tannaic   | רבי יהודה

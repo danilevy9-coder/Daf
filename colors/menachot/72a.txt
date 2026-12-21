@@ -6,9 +6,7 @@ tannaic   | א] ולא
 question  | מאי טעמא
 answer    | דכמה דאפשר
 tannaic   | מצות העומר
-question  | תנו רבנן
-tannaic   | לפי שמצות
-verse     | תלמוד לומר
+verse     | תלמוד לומר תקריב
 tannaic   | דבר אחר
 verse     | תלמוד לומר
 tannaic   | דבר אחר

@@ -4,7 +4,7 @@ answer    | אמר רבא
 tannaic   | אמר לחנוני
 statement | אי אשמעינן
 tannaic   | כשם שאמרו
-question  | אילימא מלוה
+question  | ממאן אילימא
 answer    | הכי קאמר
 statement | רב ושמואל
 story     | שלחוה קמיה
@@ -14,7 +14,6 @@ question  | מתקיף לה
 statement | מעידנא דשכיב
 answer    | אלא אמר
 question  | אלמא מספקא
-proof     | והאמר רב
 answer    | לדבריו דרבי
 question  | מתיב רב
 tannaic   | מתה יורשיה

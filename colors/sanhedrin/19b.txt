@@ -1,6 +1,6 @@
 story     | נפנה לימינו
 tannaic   | לא חולץ
-question  | והאמר רב
+question  | איני והאמר
 verse     | שום תשים
 question  | שתהא אימתו
 answer    | מצוה שאני

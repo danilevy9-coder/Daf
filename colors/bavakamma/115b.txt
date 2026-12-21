@@ -10,7 +10,7 @@ answer    | בשיכול להציל על
 question  | וכל היכא
 tannaic   | והתניא הרי
 verse     | הרי היא
-back      | ובשמן לא
+tannaic   | ובשמן לא
 answer    | א"ר ירמיה
 question  | בשלמא שנשברה
 tannaic   | מים שנתגלו
@@ -21,7 +21,7 @@ answer    | התם נמי
 question  | ורבי נחמיה
 tannaic   | והתניא תורמין
 answer    | הכא נמי
-statement | אמר מר
+tannaic   | אמר מר
 question  | מאי שנא
 answer    | הכא במאי
 question  | והא ראוי

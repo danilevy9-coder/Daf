@@ -8,6 +8,7 @@ answer    | שאני אורחין
 question  | ולהאיך לישנא
 answer    | שאני התם
 tannaic   | בא להם
+question  | ואמאי הואיל
 answer    | הואיל והוא
 proof     | מסייע ליה
 story     | רב ורבי

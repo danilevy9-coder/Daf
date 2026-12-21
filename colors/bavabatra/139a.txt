@@ -20,4 +20,4 @@ tannaic   | מי שמת
 statement | מתה הבת
 question  | אלא אי
 answer    | אמר אביי
-proof     | והא תנן
+question  | והא תנן

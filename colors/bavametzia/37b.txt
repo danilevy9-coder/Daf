@@ -1,7 +1,6 @@
 answer    | צווח מ"ד
 statement | מ"ד הלה
 question  | ושקלי לה
-proof     | והאמר רבי
 answer    | אמר רב ספרא
 question  | א"ל אביי
 tannaic   | נפל הבית
@@ -12,11 +11,10 @@ question  | וממאי דשמא
 answer    | חדא דלא
 proof     | ועוד הא
 verse     | איני יודע
-back      | וזה אומר
+proof     | וזה אומר
 verse     | איני יודע
 answer    | הא אוקימנא
 question  | אמר ליה
-proof     | והאמר רבא
 answer    | א"ל התם
 tannaic   | וכן שני
 statement | דאי אשמועינן

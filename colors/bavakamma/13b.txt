@@ -11,13 +11,13 @@ tannaic   | נכסים המיוחדין
 question  | למעוטי מאי
 answer    | אמר רב
 verse     | שורך הזיק
-back      | וזה אומר
+answer    | וזה אומר
 verse     | שורך הזיק
 question  | הא תני
 verse     | שורך הזיק
-back      | וזה אומר
+question  | וזה אומר
 verse     | שורך הזיק
-back      | שניהם פטורין
+question  | שניהם פטורין
 answer    | תני והדר
 tannaic   | במתניתא תנא
 question  | ה"ד אילימא
@@ -35,7 +35,6 @@ statement | אמר רב
 question  | הניחא לשמואל
 answer    | לאתויי הא
 tannaic   | כשהזיק חב
-statement | אמר מר
 question  | היכי דמי
 answer    | אילימא דאזקיה
 question  | אילו איתזק

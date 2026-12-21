@@ -1,5 +1,6 @@
 statement | השתא דמרחקי
 tannaic   | האיש תולין
+question  | מ"ט דרבנן
 verse     | אמר קרא
 tannaic   | בלא כסותו
 question  | ורבנן אין
@@ -8,7 +9,7 @@ verse     | וכי יהיה
 answer    | איש ולא
 question  | ור' אליעזר
 answer    | אמר ריש
-proof     | והתניא בן
+question  | והתניא בן
 tannaic   | בן סורר
 answer    | אלא אמר
 question  | מאי טעמא

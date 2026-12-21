@@ -6,6 +6,7 @@ inquiry   | היו יושבין
 story     | יתיב רב
 statement | תיקו הכלה
 tannaic   | הכלה הופכת
+question  | מ"ט א"ר
 answer    | א"ר חייא
 story     | רב הונא
 statement | אמר רב

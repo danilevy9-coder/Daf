@@ -6,11 +6,9 @@ question  | ואלא והוא
 answer    | לכדתניא ראה
 question  | ראה סיאה
 verse     | ת"ל והוא
-verse     | והוא עד
 answer    | והרי לא
 question  | יכול אפילו
 verse     | ת"ל והוא
-verse     | והוא עד
 answer    | והרי ייחד
 tannaic   | אבל בקרבנות
 answer    | אמר ר'
@@ -23,15 +21,10 @@ answer    | שכירות אינה
 question  | ותיפוק ליה
 answer    | ר"א היא
 tannaic   | רבי אליעזר
-tannaic   | מתני' השנים
-tannaic   | גמ' ת"ר
-question  | יכול נקיש
 verse     | ת"ל כערכך
-verse     | כערכך (כן)
-back      | אינו נותן
+question  | אינו נותן
 tannaic   | מתני' יום
-tannaic   | גמ' מופנה
-answer    | שנה שנה
+answer    | שנה שנה יתירי
 question  | לימא מתני'
 tannaic   | דתניא מיום
 verse     | מיום הראשון

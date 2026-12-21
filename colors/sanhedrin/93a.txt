@@ -20,7 +20,6 @@ answer    | הוי אומר
 question  | ודניאל להיכן
 answer    | אמר רב
 question  | למיכרא נהרא
-proof     | והתניא תודוס
 answer    | זוטרי אייתי
 tannaic   | ת"ר שלשה
 story     | ודניאל אמר

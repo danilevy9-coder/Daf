@@ -4,6 +4,7 @@ answer    | משום סיפא
 question  | פשיטא מהו
 answer    | מהו דתימא
 tannaic   | ואם אמר
+question  | פשיטא מהו
 answer    | מהו דתימא
 tannaic   | הפילה אשתו
 question  | מאן קתני

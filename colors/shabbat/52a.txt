@@ -19,7 +19,7 @@ tannaic   | קשרה בעליה
 question  | ואי ס"ד
 answer    | אמר אביי
 tannaic   | הסוס בשיר
-question  | ומאי נמשכין
+question  | מאי יוצאין
 answer    | אמר רב
 tannaic   | במתניתא תנא
 story     | אמר רב

@@ -2,7 +2,7 @@ question  | טעו לא
 answer    | כל שכן
 statement | כדריש לקיש
 verse     | בצדק תשפוט
-back      | וכתיב צדק
+statement | וכתיב צדק
 verse     | צדק צדק
 question  | הא כיצד
 answer    | כאן בדין
@@ -17,7 +17,6 @@ rejection | מי דמי
 statement | התם ממילא
 answer    | אלא אמר
 question  | א"ל רבה
-proof     | והתנן אין
 answer    | הכי אמינא
 proof     | תניא כוותיה
 tannaic   | רבי אומר

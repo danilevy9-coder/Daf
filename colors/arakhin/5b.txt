@@ -6,7 +6,6 @@ question  | הא אמרה
 answer    | מהו דתימא
 statement | אמר ה]
 tannaic   | מתני' עובד
-question  | יכול לא
 verse     | תלמוד לומר
 tannaic   | דברי ר'
 question  | וכי מאחר

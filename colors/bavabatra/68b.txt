@@ -12,7 +12,6 @@ question  | מאי שייריה
 answer    | ביזלי מאי
 question  | מאי ביזלי
 answer    | א"ר אבא
-statement | פיסקי בגי הוא
 rejection | איפוך ר'
 question  | ומי מצית
 statement | והא רבי

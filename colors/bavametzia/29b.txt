@@ -8,7 +8,6 @@ statement | גמ' אמר
 question  | מתיב רבינא
 statement | גוללן אין
 tannaic   | ת"ר השואל
-statement | אמר מר
 question  | מאי אריא
 answer    | ס"ת איצטריכא
 tannaic   | פותחו וקורא

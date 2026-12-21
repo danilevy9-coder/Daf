@@ -22,6 +22,6 @@ question  | ומי אמר
 answer    | מתני' בע"ש
 question  | ממאי מדקתני
 answer    | מדקתני או
-statement | אמר מר
+tannaic   | אמר מר
 question  | בע"ש מאי
 answer    | כדר' חנינא

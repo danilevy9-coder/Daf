@@ -27,15 +27,13 @@ answer    | לא קשיא
 statement | א"ר חמא
 verse     | קוה אל
 tannaic   | ת"ר ארבעה
-question  | תורה ומעשים טובים מנין
 verse     | שנא' רק
-question  | תפלה מנין
+tannaic   | תפלה מנין
 verse     | שנא' קוה
-question  | דרך ארץ
+tannaic   | דרך ארץ
 verse     | שנא' חזק
 question  | היינו עזובה
 answer    | אמר ר"ל
-statement | אמרה כנסת
 question  | אמר לה
 verse     | התשכח אשה
 question  | כלום אשכח
@@ -45,7 +43,7 @@ answer    | אמר לה
 question  | רבש"ע הואיל
 answer    | אמר לה
 verse     | מאי דכתיב
-statement | זה מעשה
+answer    | זה מעשה
 tannaic   | חסידים הראשונים
 question  | מנא הני
 answer    | א"ר יהושע

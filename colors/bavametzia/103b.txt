@@ -2,6 +2,7 @@ tannaic   | בזמורות ובקנים
 question  | ושניהם מעכבין זה על זה למה
 answer    | מה טעם
 tannaic   | לחרוש אחריו
+question  | פשיטא לא
 answer    | לא צריכא
 tannaic   | הכל כמנהג
 question  | הכל לאתויי

@@ -6,9 +6,8 @@ statement | ואמר רבי
 verse     | יקר בעיני
 statement | רעב קשה
 verse     | טובים היו
-back      | שבי [קשה
+statement | שבי [קשה
 tannaic   | תנו רבנן
-statement | אמר מר
 question  | מנא הני
 answer    | אמר רב
 verse     | והם יקחו
@@ -17,7 +16,6 @@ question  | מאי שררותא
 answer    | דאמר רב
 question  | איני והא
 verse     | והא כתיב
-verse     | ופקדתי על
 answer    | לא קשיא
 story     | כי הא
 verse     | והמשכילים יזהירו

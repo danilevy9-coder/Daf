@@ -8,12 +8,11 @@ verse     | לא תהיה
 answer    | לא תהיה
 question  | ובית שמאי
 verse     | לחוץ חוצה
-verse     | חוצה כתיב
-back      | כתיב ובית
+question  | כתיב ובית
 verse     | חוצה כמאן
-back      | כמאן דכתיב
+question  | כמאן דכתיב
 verse     | לחוץ דמי
-back      | דמי דתניא
+question  | דמי דתניא
 tannaic   | דתניא ר'
 question  | ובית שמאי
 answer    | מלאיש זר
@@ -23,8 +22,10 @@ statement | רבא אמר
 question  | תינח היכא
 answer    | כיון דלא
 tannaic   | חלצו בית
+question  | פשיטא לאפוקי
 answer    | לאפוקי דרבי
 tannaic   | נתייבמו בית
+question  | הא תו
 answer    | איידי דתנא
 tannaic   | תנן התם
 question  | אמר ליה

@@ -10,7 +10,6 @@ answer    | הא קמשמע
 statement | בין לשבועה
 question  | להקדש ליפרע
 answer    | איצטריך סלקא
-statement | סלקא דעתך
 question  | והאמר רב
 answer    | אמרי ה"מ
 statement | אבל גבי

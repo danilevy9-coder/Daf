@@ -9,7 +9,7 @@ tannaic   | רקק בפניה
 question  | מנה"מ אמר
 answer    | אמר חזקיה
 verse     | והיה כי
-statement | וכתיב בתריה
+answer    | וכתיב בתריה
 verse     | ואל ארץ
 tannaic   | מכרה או
 statement | ביטל [וכו']

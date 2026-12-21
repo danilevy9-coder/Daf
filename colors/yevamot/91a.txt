@@ -6,6 +6,7 @@ answer    | אמר רב
 tannaic   | בת כהן
 statement | אפי' בתרומה
 tannaic   | ואין יורשיו
+question  | כתובה מאי
 statement | אמר רב
 question  | פשיטא מהו
 answer    | מהו דתימא

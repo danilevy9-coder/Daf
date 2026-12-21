@@ -9,7 +9,7 @@ proof     | ת"ש אתרוג
 tannaic   | אף התיום
 question  | קתני מיהת
 answer    | לא אידי
-statement | אמר מר
+tannaic   | אמר מר
 question  | והתניא כושי
 tannaic   | כושי כשר
 answer    | אמר אביי

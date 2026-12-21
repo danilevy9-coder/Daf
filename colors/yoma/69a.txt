@@ -14,3 +14,4 @@ tannaic   | חזן הכנסת
 proof     | ש"מ חולקין
 answer    | אמר אביי
 tannaic   | וכהן גדול
+question  | מכלל שהוא

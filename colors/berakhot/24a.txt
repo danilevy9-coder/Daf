@@ -11,7 +11,7 @@ question  | בשלמא לרב
 answer    | אמר לך
 question  | והתניא היה
 answer    | אלא מאי
-statement | אמר מר
+tannaic   | אמר מר
 question  | והא איכא
 answer    | תרגמה רב
 tannaic   | אמר מר

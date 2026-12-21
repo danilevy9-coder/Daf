@@ -6,7 +6,7 @@ answer    | התם על
 question  | ורבי אליעזר
 tannaic   | והתניא אמרו
 answer    | רבי אליעזר תרתי
-statement | אמר מר
+tannaic   | אמר מר
 question  | וניחוש דלמא
 statement | דאמר רבא
 answer    | אימא ישראל
@@ -16,7 +16,7 @@ question  | הניחא לרבא
 answer    | אימא ישראל
 question  | וניחוש דילמא
 answer    | כולי האי
-statement | אמר מר
+tannaic   | אמר מר
 question  | מנא ידעינן
 answer    | אמר רב
 question  | א"ה אמאי

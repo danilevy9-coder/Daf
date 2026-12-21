@@ -12,7 +12,7 @@ question  | ואמאי לימא
 answer    | התם כדרב
 proof     | ת"ש נשאלין
 tannaic   | נשאלין לנדרים
-question  | לימא מי
+question  | ואמאי לימא
 answer    | התם אי
 question  | רמי ליה
 answer    | דילמא בהדי

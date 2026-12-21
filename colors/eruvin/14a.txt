@@ -9,6 +9,7 @@ story     | א"ל אתנייה
 question  | והאמר ר'
 answer    | רחבה ארבעה שאני
 tannaic   | היתה של
+question  | מאי קמ"ל
 answer    | מהו דתימא
 tannaic   | עקומה רואין
 question  | פשיטא קמ"ל

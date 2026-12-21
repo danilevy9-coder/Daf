@@ -4,4 +4,3 @@ ruling    | והלכתא כוותיה
 tannaic   | ת"ר אחד
 statement | אמר רבא
 question  | וביותר מכדי
-proof     | והא תנן

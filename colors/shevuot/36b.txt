@@ -1,6 +1,5 @@
 answer    | אלא איפוך
 question  | מתקיף ליה
-proof     | והתנן אלו
 answer    | אלא לעולם
 statement | כי לית
 none      | הדרן עלך

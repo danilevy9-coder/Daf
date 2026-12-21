@@ -3,7 +3,6 @@ question  | מה שתי
 answer    | אלא שתי
 question  | מנא הני
 tannaic   | דת"ר בעינו
-question  | חורוור והמים
 verse     | ת"ל איש
 question  | אמר רבא
 answer    | צריכי דאי

@@ -23,4 +23,5 @@ verse     | מזה בעי
 question  | בעי כבוס
 answer    | אפילו למ"ד
 tannaic   | איזו היא
+question  | היכי דמי
 statement | אמר רב

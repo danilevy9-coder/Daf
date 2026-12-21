@@ -7,6 +7,7 @@ question  | אלא מאי
 rejection | בונין את
 answer    | אי תנא
 tannaic   | בונין את
+question  | פשיטא לא
 answer    | לא צריכא
 question  | והיזק ראיה
 none      | (סימן גינה

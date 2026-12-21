@@ -4,7 +4,7 @@ tannaic   | ולא ענש
 question  | מנהני מילי
 answer    | אמר ר'
 verse     | דאמר קרא
-statement | ויצו אלו
+answer    | ויצו אלו
 verse     | כי ידעתיו
 statement | ה' זו
 verse     | לא יהיה
@@ -23,7 +23,6 @@ question  | ומי איכא
 tannaic   | והתניא בעכו"ם
 question  | אין בית
 answer    | אמר רב
-statement | לא למעוטי
 question  | גיפוף ונישוק דמאי
 answer    | אלא למעוטי
 question  | דינין בני
@@ -35,7 +34,6 @@ statement | ואמר רב
 answer    | אמר רב
 question  | אי הכי
 answer    | אלא אמר
-statement | לא נצרכה
 question  | אכתי והוסיפו
 answer    | אלא אמר
 statement | לא נצרכה

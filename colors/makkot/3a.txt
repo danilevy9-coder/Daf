@@ -3,16 +3,14 @@ answer    | היינו דרבה
 statement | אימא וכן
 question  | מאי משלם
 answer    | אלא כגון
-proof     | והא תניא
+question  | והא תניא
 answer    | אמר רבא
 question  | כל כמיניה
 statement | כיון שהגיד
 answer    | אלא באומר
 statement | כמאן דלא
 answer    | אלא באומר
-statement | ס"ד אמינא
 tannaic   | מתני' מעידין
-tannaic   | גמ' כיצד
 answer    | אמר רב
 tannaic   | מתני' מעידין
 statement | גמ' אמר

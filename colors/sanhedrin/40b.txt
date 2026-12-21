@@ -12,7 +12,7 @@ statement | ואתו נחנקין
 question  | הניחא לרבנן
 answer    | אלא אמר
 verse     | והנה אמת
-statement | שבע לשבע
+answer    | שבע לשבע
 question  | מגדף בה
 answer    | והאיכא לאתויי
 proof     | ותניא נמי
@@ -32,6 +32,5 @@ answer    | אמש הרגו
 tannaic   | מכירים אתם
 statement | אמר עולא
 verse     | שנאמר ואיש
-verse     | ואיש אשר
 question  | אטו בראייה
 answer    | אלא עד

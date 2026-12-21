@@ -4,7 +4,6 @@ answer    | תרגמה רב
 question  | אבל חנוני
 statement | במה דברים
 question  | ועוד חנוני
-proof     | והאמר רבא
 answer    | אלא אמר
 question  | אלא הכא
 statement | הא לא

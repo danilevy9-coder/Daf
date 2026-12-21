@@ -10,7 +10,7 @@ tannaic   | ת"ר הגת
 question  | והתנן גת
 tannaic   | גת של
 answer    | מתניתין דלא
-statement | אמר מר
+tannaic   | אמר מר
 question  | והאנן תנן
 tannaic   | של חרס
 answer    | אמר רבא

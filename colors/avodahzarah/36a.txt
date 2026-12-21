@@ -11,10 +11,8 @@ question  | א"ל אשלח
 story     | איכסיף אמר
 statement | אמר רב
 verse     | והכתיב וישם
-verse     | וישם דניאל
 statement | בשתי משתאות
 question  | ושמן דניאל
-proof     | והאמר באלי
 statement | וכי תימא
 answer    | אלא דניאל
 question  | ור' יהודה

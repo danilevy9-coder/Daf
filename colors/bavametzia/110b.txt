@@ -5,8 +5,6 @@ proof     | אמר אביי
 tannaic   | ספק זה
 statement | אלמא כיון
 question  | א"ל רבינא
-proof     | והאמר שמואל
-question  | וכי תימא
 answer    | לא קשיא הא
 question  | וכי לא
 statement | אי אית

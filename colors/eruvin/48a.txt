@@ -22,5 +22,5 @@ answer    | דלא פסיקא
 question  | היו שנים
 answer    | ורבנן התם
 tannaic   | ושתים החיצונות
-question  | כיון דערבי
+question  | ואמאי כיון
 answer    | אמר רב

@@ -2,7 +2,7 @@ story     | לאבידרנא ביום
 question  | א"ל רב
 tannaic   | והתניא איזהו
 answer    | כי תניא
-proof     | והאמר רבה
+question  | והאמר רבה
 answer    | כוכבים התם
 story     | רבא אמטי
 statement | אמר רב
@@ -13,7 +13,7 @@ statement | ואע"ג דלא
 question  | ורמינהי השוכר
 statement | טעמא דא"ל
 answer    | אמר אביי
-proof     | והתניא השוכר
+question  | והתניא השוכר
 tannaic   | השוכר את החמור
 question  | הא תו
 answer    | סיפא איצטריכא

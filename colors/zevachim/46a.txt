@@ -1,4 +1,5 @@
 tannaic   | בשני חילולין
+question  | מנא הני
 answer    | אמר עולא
 verse     | ואני נתתיו
 answer    | א] שלכם

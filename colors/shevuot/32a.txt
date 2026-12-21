@@ -37,4 +37,4 @@ answer    | אלא דכ"ע
 statement | גופא אמר
 answer    | דרחמנא הימניה
 verse     | ועד אין
-statement | והכל מודים
+answer    | והכל מודים

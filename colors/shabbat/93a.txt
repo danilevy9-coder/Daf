@@ -7,8 +7,7 @@ question  | ור"מ מי
 verse     | נפש תחטא
 question  | בעשותה תחטא
 answer    | תרי מעוטי
-statement | אמר מר
-tannaic   | זה יכול
+tannaic   | אמר מר
 question  | הי מנייהו
 answer    | אמר רב
 question  | אמר ליה

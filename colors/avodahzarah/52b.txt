@@ -2,8 +2,6 @@ answer    | כיון דאיסורה
 inquiry   | כי קא
 statement | תיקו בעא
 inquiry   | בעא מיניה
-statement | וקא מיבעיא
-inquiry   | כהנים הוא
 story     | א"ל אסורים
 question  | איתיביה כל
 answer    | א"ל ברוך

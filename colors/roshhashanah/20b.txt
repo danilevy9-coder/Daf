@@ -6,7 +6,7 @@ answer    | אמר רב
 statement | אמר רבי
 question  | למאי נפקא
 answer    | אמר רב
-statement | אמר מר
+tannaic   | אמר מר
 question  | מנלן ר'
 answer    | ר' יוחנן
 question  | מאי בינייהו

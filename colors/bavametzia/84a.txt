@@ -4,7 +4,6 @@ verse     | אל תען
 answer    | שלא להוציא
 statement | א"ר יוחנן
 question  | איני והאמר
-proof     | והאמר מר
 answer    | שאני ר'
 story     | ר' יוחנן הוה
 verse     | בן פורת

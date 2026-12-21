@@ -10,7 +10,6 @@ question  | ה"ד אילימא
 statement | אפילו ישראל
 answer    | אלא משום
 question  | כי האי
-proof     | והאמר רב
 statement | אלמא לעבורי
 answer    | לעולם דלא
 statement | גופא אמר

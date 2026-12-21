@@ -3,6 +3,7 @@ answer    | אמר לך
 question  | לימא רב
 answer    | אמר לך
 tannaic   | הרגתיו כו'
+question  | מאי שנא
 answer    | אמר רב
 question  | והתניא אמרו
 answer    | באומר אני

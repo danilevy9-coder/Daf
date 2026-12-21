@@ -3,5 +3,4 @@ question  | אמר ליה
 answer    | א"ל גמרא
 statement | אמר רב
 question  | ולא והאמר
-proof     | והאמר רבה
 statement | ורב חייא

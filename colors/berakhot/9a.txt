@@ -15,16 +15,13 @@ statement | אמר רב
 answer    | לא קשיא
 tannaic   | דתניא ואכלו
 verse     | בלילה הזה ונאמר
-verse     | ונאמר להלן
-verse     | ועברתי בארץ
 tannaic   | מה להלן
 verse     | בחפזון עד
 tannaic   | עד שעת
-question  | א"כ מה
 verse     | בלילה יכול
 tannaic   | יכול יהא
 verse     | בלילה בלילה
-back      | בלילה הוא
+tannaic   | בלילה הוא
 question  | בשלמא לר'
 answer    | למעוטי לילה
 question  | ור' אלעזר
@@ -34,12 +31,12 @@ answer    | ורבי אלעזר
 statement | והני תנאי
 tannaic   | דתניא שם
 verse     | בערב אתה
-back      | אתה זובח
+tannaic   | אתה זובח
 verse     | בערב אתה
-back      | אתה זובח
+tannaic   | אתה זובח
 statement | א"ר אבא
 verse     | הוציאך ה'
-back      | וכשיצאו לא
+statement | וכשיצאו לא
 verse     | ממחרת הפסח
 statement | על מה
 proof     | תנ"ה הוציאך

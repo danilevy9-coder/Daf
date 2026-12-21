@@ -19,6 +19,4 @@ question  | פשיטא א"ר
 answer    | א"ר הונא
 statement | אמר רב
 question  | ומי אמר
-proof     | והאמר רב
-question  | וכי תימא
 tannaic   | והתניא השוכר

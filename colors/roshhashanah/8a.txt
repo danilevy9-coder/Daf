@@ -5,7 +5,7 @@ answer    | ה"ק שלשה
 tannaic   | ר' אלעזר
 answer    | א"ר יוחנן
 verse     | לבשו כרים
-back      | ר"מ סבר
+answer    | ר"מ סבר
 verse     | ואימתי עמקים
 tannaic   | ר' אלעזר
 question  | ואידך נמי
@@ -15,11 +15,12 @@ question  | ואידך נמי
 answer    | ההוא בחרפייתא
 question  | בשלמא לר"מ
 verse     | לבשו כרים
-back      | בזמן שעמקים
+question  | בזמן שעמקים
 answer    | אלא לרבי
 verse     | עשר תעשר
 answer    | בשני מעשרות
 tannaic   | באחד בתשרי
+question  | למאי הלכתא
 answer    | אמר רב
 tannaic   | דתנן שטרי
 question  | והתנן באחד
@@ -28,8 +29,7 @@ answer    | לא קשיא
 question  | אלא הא
 answer    | לא רב
 verse     | מראשית השנה
-back      | מראשית השנה
+answer    | מראשית השנה
 question  | ממאי דתשרי
 verse     | דכתיב תקעו
-verse     | תקעו בחדש
-back      | איזהו חג
+question  | איזהו חג

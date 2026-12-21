@@ -24,7 +24,7 @@ story     | רבין ואביי
 tannaic   | ולא בפתילת
 answer    | שברא ולא
 tannaic   | ולא בירוקה
-question  | אילימא אוכמתא
+question  | מאי היא
 answer    | אלא אמר
 tannaic   | תנא הוסיפו
 answer    | ותנא דידן

@@ -9,6 +9,6 @@ answer    | אמר רבא
 question  | אי הכי
 answer    | מהו דתימא
 tannaic   | כנדרי כשרים
-question  | לימא לא
+question  | מאן תנא
 tannaic   | דתניא טוב
 answer    | אפילו תימא

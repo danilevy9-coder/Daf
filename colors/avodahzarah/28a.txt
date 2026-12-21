@@ -19,7 +19,6 @@ question  | מאי עבדא
 answer    | א"ר אחא
 statement | מי שאור
 question  | ורבי יוחנן
-proof     | והאמר רבה
 answer    | אדם חשוב
 question  | והא רבי
 answer    | דרבי יוחנן

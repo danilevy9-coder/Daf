@@ -4,16 +4,14 @@ question  | ומי אית
 tannaic   | רבי יהודה
 statement | אמר רב
 verse     | דתניא והודעתם
-verse     | יום אשר
-back      | מה להלן
+statement | מה להלן
 tannaic   | מכאן אמרו
 story     | מעשה ברבי
 tannaic   | תניא ר'
 story     | מעשה בתלמיד
 verse     | הלא כה
-back      | מה אש
-statement | אמר מר
-tannaic   | מציע את
+story     | מה אש
+tannaic   | אמר מר
 proof     | מסייע ליה
 statement | כתנאי מציע
 tannaic   | מציע את
@@ -21,7 +19,6 @@ statement | מ"ד זה
 ruling    | אמר רב
 tannaic   | כרבי אלעאי בראשית הגז דתניא
 verse     | כרבי יאשיה
-verse     | לא תזרע
 tannaic   | רבי יאשיה
 statement | כרבי יהודה
 tannaic   | תנו רבנן

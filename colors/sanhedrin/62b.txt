@@ -1,5 +1,4 @@
 tannaic   | הכי תנא
-statement | אמר מר
 question  | היכי דמי
 statement | דאכל חלב וחלב
 question  | מאי קושיא

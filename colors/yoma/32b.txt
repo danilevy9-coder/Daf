@@ -3,15 +3,13 @@ question  | איכא למפרך
 answer    | אלא נפקא
 tannaic   | אמר רבי
 verse     | כתנת בד
-back      | הא למדת
+tannaic   | הא למדת
 question  | אשכחן מבגדי
 answer    | היינו דקתני
 verse     | בגדי קודש
 answer    | וחמש עבודות
 tannaic   | ומנין שכל
 verse     | תלמוד לומר
-verse     | ופשט ורחץ
-verse     | ורחץ ולבש
 question  | האי בטבילה
 answer    | אם אינו
 question  | וליכתביה רחמנא
@@ -24,6 +22,7 @@ verse     | או בגשתם
 answer    | מי שאינו
 rejection | א"ל רב
 tannaic   | הביאו לו
+question  | מאי קרצו
 answer    | אמר עולא
 verse     | עגלה יפהפיה
 question  | מאי משמע

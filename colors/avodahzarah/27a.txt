@@ -4,7 +4,6 @@ tannaic   | והתניא ישראל
 answer    | אלא לעולם
 tannaic   | דתניא רבי
 verse     | ת"ל ואתה
-verse     | ואתה את
 statement | אמר רב
 question  | מאי טעמא
 verse     | דכתיב לה'
@@ -21,14 +20,11 @@ question  | מאי בינייהו
 answer    | ערבי מהול
 statement | מאן דאמר
 question  | ולמאן דאמר
-proof     | והתנן קונם
 answer    | אלא איכא
 question  | ולמ"ד המול
-proof     | והתנן קונם
 answer    | אלא איכא
 question  | ומי איכא
 verse     | והכתיב ותקח
-verse     | ותקח צפורה
 answer    | קרי ביה
 question  | והכתיב ותכרות
 answer    | ואיבעית אימא

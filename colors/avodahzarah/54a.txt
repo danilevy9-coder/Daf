@@ -1,7 +1,6 @@
 statement | אמר חזקיה
 question  | מאי קרא
 verse     | בשומו כל
-verse     | אי איכא
 tannaic   | תנא נעבד
 question  | ורמינהי איזהו
 tannaic   | כל שעובדים
@@ -16,8 +15,6 @@ answer    | הא בצנעא
 story     | אמרו ליה
 proof     | תניא דמסייעא
 answer    | אמר להו
-statement | אי משום
-answer    | רב אשי
 statement | לא תימא
 answer    | חזקיה אמר
 question  | מתקיף לה

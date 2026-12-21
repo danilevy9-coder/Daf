@@ -1,5 +1,5 @@
 tannaic   | הנודר מן
-tannaic   | גמ' הנודר
+question  | והא מן
 statement | אמר עולא
 question  | במאי קא
 answer    | רבנן סברי

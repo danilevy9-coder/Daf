@@ -6,6 +6,7 @@ question  | ומי אמר
 answer    | איפוך ואי
 proof     | אמר רב
 tannaic   | כנסה הרי
+question  | למאי הלכתא
 answer    | א"ר יוסי
 question  | מגרשה בגט
 answer    | סד"א הואיל
@@ -17,9 +18,8 @@ answer    | סד"א מצוה
 question  | ואימא הכי
 answer    | אמר קרא
 verse     | ולקחה לו
-back      | כיון שלקחה
+answer    | כיון שלקחה
 tannaic   | ובלבד שתהא
-tannaic   | מתני' מצוה
 statement | גמ' איתמר
 proof     | תנן לא
 rejection | לא לא

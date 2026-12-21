@@ -5,7 +5,7 @@ question  | ומתקיף לה
 answer    | דילמא כאבא
 question  | והא רב
 answer    | מר בריה
-statement | אמר מר
+tannaic   | אמר מר
 question  | מנא הני
 answer    | אמר רב
 verse     | תתן לו

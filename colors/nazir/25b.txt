@@ -12,6 +12,6 @@ answer    | הכי נמי
 statement | דאמר רב
 answer    | טעמא דניתק
 verse     | הוא בהוייתו
-back      | בהוייתו יהא
-statement | אמר מר
+answer    | בהוייתו יהא
+tannaic   | אמר מר
 question  | ותו ליכא

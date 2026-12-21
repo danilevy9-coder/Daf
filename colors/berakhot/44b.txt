@@ -9,7 +9,6 @@ statement | א"ר ינאי
 tannaic   | רע"א אפילו
 answer    | א"ר אשי
 tannaic   | ת"ר טחול
-statement | אמר מר
 question  | מאי תקנתיה
 answer    | נלעסיה ונשדייה
 question  | מאי תקנתיה

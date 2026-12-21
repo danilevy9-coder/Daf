@@ -13,5 +13,6 @@ answer    | והכי קאמר
 question  | למה לי
 answer    | צריכא דאי
 tannaic   | ומוכרו לנכרי
+question  | פשיטא לאפוקי
 answer    | לאפוקי מהאי
 tannaic   | לא ימכור

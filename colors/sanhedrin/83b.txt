@@ -11,7 +11,6 @@ tannaic   | וזר ששימש
 verse     | והזר הקרב
 tannaic   | וטמא ששימש
 verse     | דכתיב דבר
-verse     | דבר אל
 statement | ויליף חילול
 question  | ונילף חילול
 answer    | מסתברא מתרומה
@@ -22,7 +21,6 @@ question  | מנלן דתניא
 answer    | דתניא ר'
 tannaic   | ר' סימאי
 verse     | ת"ל קדושים
-verse     | קדושים יהיו
 statement | אם אינו
 tannaic   | ומחוסר בגדים
 answer    | אמר רבי
@@ -31,17 +29,15 @@ statement | והוו להו
 tannaic   | ומחוסר כפרה
 answer    | אמר רב
 verse     | דאמר קרא
-verse     | וכפר עליה
-statement | טהרה מכלל
+answer    | טהרה מכלל
 tannaic   | ושלא רחוץ
 verse     | דכתיב בבאם
-verse     | בבאם אל
 tannaic   | ושתויי יין
 verse     | יין ושכר
 tannaic   | ופרועי ראש
 verse     | ראשם לא
-back      | וכתיב בתריה
+tannaic   | וכתיב בתריה
 verse     | ויין לא
-back      | איתקש פרוע
+tannaic   | איתקש פרוע
 question  | ערל מנלן
 answer    | אמר רב

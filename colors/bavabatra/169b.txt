@@ -3,7 +3,7 @@ question  | סוף סוף
 answer    | אדהכי והכי
 question  | אי הכי
 answer    | התם דזוזי
-statement | אמר מר
+tannaic   | אמר מר
 question  | היכי כתבינן
 answer    | אמר רב
 statement | אמר רפרם

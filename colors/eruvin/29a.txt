@@ -30,7 +30,7 @@ tannaic   | והתניא רבי
 answer    | התם בחמרא
 statement | אמר מר
 answer    | אמר רב
-statement | אמר מר
+tannaic   | אמר מר
 question  | ובבצלים מי
 tannaic   | והתניא אמר
 answer    | לא קשיא

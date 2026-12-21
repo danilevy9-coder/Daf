@@ -52,7 +52,7 @@ answer    | אמר ליה
 question  | מאי כי
 answer    | אמר ר'
 verse     | מאי דכתיב
-statement | מי כהקדוש
+answer    | מי כהקדוש
 story     | חזקיהו אמר
 verse     | שנאמר בימים
 question  | מאי כי

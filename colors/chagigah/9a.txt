@@ -5,10 +5,9 @@ tannaic   | מתני' מי
 question  | גמ' מנהני
 answer    | אמר רבי
 verse     | עצרת בשביעי
-statement | בשביעי של
+answer    | בשביעי של
 verse     | עצרת בשמיני
-statement | בשמיני של
-answer    | דאי לאו
+answer    | בשמיני של
 question  | לא תעשה
 answer    | אלא שמע
 tannaic   | ותנא מייתי

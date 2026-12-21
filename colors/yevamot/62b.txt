@@ -13,7 +13,7 @@ verse     | הבנות בנותי
 rejection | אלא מעתה
 answer    | אלא מהכא
 verse     | מני מכיר
-back      | וכתיב יהודה
+answer    | וכתיב יהודה
 verse     | יהודה מחוקקי
 statement | מתניתין דלאו
 verse     | בבקר זרע
@@ -45,7 +45,6 @@ answer    | מהתם נפקא
 statement | א"ר יוסף
 question  | וכמה אמר
 answer    | אמר רבא
-statement | והני מילי
 tannaic   | ת"ר האוהב
 verse     | וידעת כי
 tannaic   | האוהב את

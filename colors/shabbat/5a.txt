@@ -19,7 +19,6 @@ answer    | בשוחה ואיבעית
 statement | אמר רבא
 question  | איכפל תנא
 answer    | אלא אמר
-statement | ידו של
 question  | מאי קמ"ל
 answer    | מהו דתימא
 statement | א"ר אבין

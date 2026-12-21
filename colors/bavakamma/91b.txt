@@ -3,7 +3,7 @@ answer    | הכי קאמר
 question  | ואין אדם
 tannaic   | והתניא יכול
 verse     | להרע או
-back      | מה הטבה
+tannaic   | מה הטבה
 answer    | אמר שמואל
 question  | דכוותה גבי
 answer    | אין דמהדק
@@ -30,6 +30,5 @@ tannaic   | כמה יהא
 answer    | שאני זיתים
 statement | א"ר חנינא
 tannaic   | תניא נמי
-question  | וכי מאחר
-verse     | כי לא
+verse     | כי לא עץ מאכל להקדים
 answer    | להקדים סרק

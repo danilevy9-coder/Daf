@@ -16,7 +16,6 @@ question  | היכי מצית
 proof     | דתניא עלה
 answer    | אמר ליה
 tannaic   | היה משמש
-statement | אמר מר
 question  | היכי עביד
 answer    | אמר רב
 statement | אמר רבא

@@ -10,7 +10,6 @@ answer    | כי האי
 tannaic   | רבי אליעזר
 statement | אמר רב
 question  | למימרא דכמה
-proof     | והתניא שלשה
 answer    | כח אוסופי
 question  | של בחור
 answer    | דתניא חבית
@@ -22,8 +21,7 @@ statement | א"ר זהו
 tannaic   | ת"ר מים
 question  | אחרים היינו
 answer    | איכא בינייהו
-statement | אמר מר
-tannaic   | לא ישקה
+tannaic   | אמר מר
 question  | והתניא אבל
 tannaic   | אבל משקהו
 answer    | כי תניא

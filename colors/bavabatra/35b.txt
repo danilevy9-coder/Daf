@@ -6,6 +6,5 @@ tannaic   | חזקתן שלש
 statement | אי דלי
 question  | א"ל רב
 answer    | א"ל איבעי
-statement | דאי לא
 question  | אי כביש
 answer    | מתקני רבנן

@@ -6,7 +6,6 @@ statement | אמר ר'
 question  | מאי טעמא
 verse     | אמר קרא
 question  | קסלקא דעתך
-proof     | והאמר ר'
 answer    | הא לא
 question  | תינח כל
 answer    | אלא אמר

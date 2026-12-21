@@ -33,4 +33,5 @@ tannaic   | ר' אליעזר
 question  | א"ל רב
 statement | קשיא הערכין
 tannaic   | הערכין כו'
+question  | מאי ערכין
 answer    | א"ר גידל

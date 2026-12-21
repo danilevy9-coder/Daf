@@ -1,7 +1,5 @@
 statement | אי רשות
 inquiry   | בעי ר'
-statement | לקנות מי
-inquiry   | מי מהניא
 statement | אמר רבא
 ruling    | והלכתא בכפותה
 question  | אמרו ליה
@@ -9,7 +7,6 @@ answer    | אמר ליה
 question  | א"ל רבינא
 answer    | א"ל קלתה
 tannaic   | מתני' היה
-tannaic   | גמ' תנן
 statement | אמר עולא
 question  | אמר ליה
 tannaic   | היה רוכב

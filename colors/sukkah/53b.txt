@@ -6,11 +6,11 @@ inquiry   | ועמדו כהנים
 statement | תיקו תנו
 tannaic   | תנו רבנן
 verse     | ופניהם קדמה
-back      | איני יודע
+tannaic   | איני יודע
 answer    | אלא מה
 verse     | אחוריהם אל
 tannaic   | אנו ליה
-question  | והאמר רבי
+question  | איני והאמר
 tannaic   | כל האומר
 answer    | אלא הכי
 tannaic   | מתני' אין
@@ -20,12 +20,10 @@ question  | במאי קא
 answer    | ר"י סבר
 question  | מ"ט דרבי
 verse     | אמר קרא
-verse     | ותקעתם תרועה
-back      | (וכתיב תרועה
+question  | (וכתיב תרועה
 answer    | תקיעה ותרועה
 question  | ורבנן מאי
 verse     | דכתיב ובהקהיל
-verse     | ובהקהיל את
 question  | ואי ס"ד
 answer    | ור' יהודה
 question  | כמאן אזלא

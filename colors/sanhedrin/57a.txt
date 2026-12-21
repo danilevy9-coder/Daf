@@ -37,7 +37,6 @@ answer    | אמר רב
 statement | לא נצרכה
 question  | פועל בכרם
 answer    | אלא אמר
-statement | לא נצרכה
 question  | אי הכי
 statement | הא בר
 answer    | נהי דבתר
@@ -48,5 +47,4 @@ question  | כיוצא ביפת
 answer    | כי אתא
 statement | כיוצא בו
 answer    | אמר אביי
-statement | אי משכחת
 tannaic   | דתניא רבי יונתן בן שאול אומר

@@ -8,7 +8,6 @@ proof     | ת"ש נתכוון
 tannaic   | נתכוון שומע
 answer    | קתני משמיע
 tannaic   | שומע שומע לעצמו ומשמיע
-statement | אמר מר
 question  | פשיטא אי
 answer    | כהנים אצטריכא
 verse     | יום תרועה

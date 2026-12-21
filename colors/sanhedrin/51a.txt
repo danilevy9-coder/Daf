@@ -1,10 +1,8 @@
 tannaic   | אין לי
 verse     | ת"ל ובת
 tannaic   | אע"פ שאינה
-statement | אמר מר
 question  | חיללה שבת בת
 answer    | אמר רבא
-statement | ר"ש היא
 question  | מאי שנא
 answer    | סלקא דעתך
 statement | יכול אפילו

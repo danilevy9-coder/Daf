@@ -4,7 +4,7 @@ answer    | בקטרא דציידא
 inquiry   | בעו מיניה
 answer    | אמר להו
 tannaic   | וחתיכות של
-question  | להוי משקלא
+question  | אמאי להוי
 answer    | במשקלא דשוין
 question  | ותהוי חתיכה
 proof     | מי לא
@@ -23,6 +23,7 @@ story     | ההוא גברא
 question  | לימא קא
 answer    | א"ר אבא
 tannaic   | ר"ש בן
+question  | מאי אנפוריא
 statement | א"ר יהודה
 question  | היכי דמי
 answer    | לעולם דלית

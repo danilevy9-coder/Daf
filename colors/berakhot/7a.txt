@@ -38,10 +38,8 @@ statement | בקש שלא
 verse     | ונפלינו אני
 statement | בקש להודיעו
 verse     | הודיעני נא
-question  | אמר לפניו
-answer    | אמר לו
-statement | אמר מר
-tannaic   | צדיק וטוב
+story     | אמר לפניו
+tannaic   | אמר מר
 verse     | והא כתיב
 tannaic   | וכתיב ובנים
 verse     | ובנים לא

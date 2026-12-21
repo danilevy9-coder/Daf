@@ -6,7 +6,6 @@ statement | ואין רפאים
 verse     | ולא ידע
 tannaic   | מכר אשפה
 question  | האי מאי
-proof     | והתניא אמר
 answer    | הכי קאמר
 tannaic   | תנו רבנן
 statement | אמר רבה

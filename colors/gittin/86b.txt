@@ -34,4 +34,5 @@ tannaic   | מתני' שנים
 question  | גמ' מאן
 answer    | אמר ר'
 tannaic   | חמשה שכתבו
+question  | היכי דמי
 statement | אמר רבי

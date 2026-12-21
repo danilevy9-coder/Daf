@@ -38,5 +38,5 @@ answer    | אלא מלמד
 question  | ודילמא תרי
 answer    | אמר רבא
 verse     | אמר קרא
-statement | הוא ענה דמעיקרא
+answer    | הוא ענה דמעיקרא
 tannaic   | תנו רבנן

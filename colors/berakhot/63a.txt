@@ -1,14 +1,12 @@
 question  | ואימא הר
 answer    | אלא אמר
 tannaic   | כל חותמי
-question  | ומנין שאין
 verse     | שנאמר קומו
-verse     | קומו ברכו
-back      | ואומר ויברכו
+question  | ואומר ויברכו
 verse     | ויברכו (את)
 tannaic   | יכול כל
 verse     | ומרומם על
-back      | על כל ברכה וברכה
+tannaic   | על כל ברכה וברכה
 verse     | עת לעשות
 statement | אמר רבא
 question  | מרישיה לסיפיה מדריש עת
@@ -17,7 +15,7 @@ question  | מסיפיה לרישיה
 answer    | משום עת
 tannaic   | תניא הלל
 verse     | יש מפזר
-back      | ואם ראית
+tannaic   | ואם ראית
 verse     | עת לעשות
 statement | דרש בר
 proof     | ש"מ באתר
@@ -31,11 +29,11 @@ statement | אמר חזקיה
 verse     | ואיש את
 statement | וסמיך ליה
 verse     | והביא האיש
-back      | וגו' ולא
+statement | וגו' ולא
 verse     | ואיש את
 statement | אמר רב
 verse     | איש אשר
-back      | לו יהיה ממון
+statement | לו יהיה ממון
 verse     | והיה שדי
 statement | ר' שמואל
 verse     | וכסף תועפות
@@ -43,5 +41,5 @@ statement | א"ר טבי
 verse     | התרפית ביום
 statement | א"ר אמי
 verse     | התרפית מכל
-back      | מכל מקום
+statement | מכל מקום
 story     | ר' אבהו

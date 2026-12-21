@@ -10,10 +10,11 @@ answer    | אנא אמריתה
 statement | ואף שמואל
 proof     | תניא נמי
 tannaic   | ומודה ר"ש
+question  | מנהני מילי
 verse     | וכפר על
 statement | פשעים אלו
 verse     | מלך מואב
-back      | ואומר אז
+statement | ואומר אז
 verse     | אז תפשע
 statement | חטאות אלו
 verse     | נפש כי

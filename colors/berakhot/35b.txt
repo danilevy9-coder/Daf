@@ -23,7 +23,7 @@ verse     | בערתי הקדש
 statement | ור' יוחנן
 verse     | ואכלו בשעריך
 tannaic   | חוץ מן
-question  | אילימא משום
+question  | מאי שנא
 answer    | אמרי התם
 question  | היכי נבריך
 answer    | אלא אמר

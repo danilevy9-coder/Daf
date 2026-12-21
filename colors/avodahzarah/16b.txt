@@ -7,8 +7,6 @@ question  | ורמינהי כשם
 answer    | ומשני בארי
 statement | רב אשי
 question  | מתקיף לה
-statement | דלמא חיה
-question  | וחיה גסה
 answer    | אמר אביי
 statement | א"ר זירא
 story     | כי הוינן

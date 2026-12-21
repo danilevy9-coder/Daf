@@ -2,9 +2,9 @@ tannaic   | יכול אפי'
 verse     | באהל מועד
 tannaic   | אין לי
 verse     | ת"ל בקודש
-question  | אין לי
+tannaic   | אין לי
 verse     | ת"ל בבואו
-question  | אין לי
+tannaic   | אין לי
 verse     | ת"ל עד
 tannaic   | כפרתו קודמת
 question  | מאי משמע

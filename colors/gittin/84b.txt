@@ -8,6 +8,7 @@ answer    | אמר רב
 question  | מתקיף לה
 answer    | אלא אמר
 tannaic   | כיצד יעשה
+question  | מאן תנא
 statement | אמר חזקיה
 tannaic   | דתניא ר"ש
 statement | ר' יוחנן

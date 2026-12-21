@@ -13,7 +13,7 @@ tannaic   | ומטמא ללמוד
 story     | א"ר יוסי
 statement | ואמר רבי
 answer    | אמר לך
-statement | אמר מר
+tannaic   | אמר מר
 question  | והא איכא
 answer    | אמר אביי
 verse     | אמר רחמנא

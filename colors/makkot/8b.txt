@@ -15,11 +15,12 @@ answer    | דגמיר והאמרת
 question  | והאמרת אע"ג
 answer    | דגמיר אומנותא
 tannaic   | והבן גולה
+question  | ורמינהי מכה
 answer    | אמר רב
 statement | לר"ש דאמר
 answer    | רבא אמר
-statement | ס"ד אמינא
 tannaic   | הכל גולין
+question  | הכל גולין
 answer    | לאיתויי עבד
 statement | בשלמא עבד
 question  | אלא ישראל

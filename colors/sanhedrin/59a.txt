@@ -2,16 +2,15 @@ question  | והא דינין
 answer    | קום עשה ושב
 statement | ואמר ר'
 verse     | תורה צוה
-back      | לנו מורשה
+statement | לנו מורשה
 question  | וליחשבה גבי
 answer    | מ"ד מורשה
 question  | מיתיבי היה
 tannaic   | מניין שאפילו
 verse     | שנאמר אשר
-verse     | אשר יעשה
 statement | כהנים לוים
 verse     | האדם הא
-back      | הא למדת
+statement | הא למדת
 answer    | התם בשבע
 tannaic   | ר' חנינא
 question  | מ"ט דרבי
@@ -20,11 +19,10 @@ question  | ורבנן ההוא
 answer    | ההוא למישרי
 tannaic   | כיוצא בדבר
 verse     | רק חזק
-verse     | (רק חזק
 answer    | ורבנן ההוא
 question  | למה לי
 answer    | כדר' יוסי
-statement | אמר מר
+tannaic   | אמר מר
 question  | אדרבה מדנשנית
 answer    | מדאיתני עבודת
 statement | לבני נח

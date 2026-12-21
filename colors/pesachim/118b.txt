@@ -1,15 +1,14 @@
 statement | ואקדיח מבחוץ
 verse     | ואמת ה' לעולם דגים
-back      | דגים שבים
+statement | דגים שבים
 verse     | מאי דכתיב
-verse     | וימרו על
-back      | מלמד שהמרו
+statement | מלמד שהמרו
 story     | אמר לו
 verse     | וירא ישראל
 question  | מאי אחד
 answer    | דאילו בפרעה
 verse     | שש מאות
-back      | ואילו בסיסרא
+answer    | ואילו בסיסרא
 verse     | תשע מאות
 story     | כי אתא
 verse     | נחל קישון גרפם
@@ -19,23 +18,13 @@ statement | אמר רבי
 verse     | מושיבי עקרת
 statement | אמרה כנסת
 verse     | אהבתי כי
-back      | אמרה כנסת ישראל לפני
+statement | אמרה כנסת ישראל לפני
 story     | אמר רב
 verse     | הללו את
 question  | אומות העולם
 answer    | ה"ק הללו
 verse     | הללו את
-verse     | (אמר לו)
-verse     | כסבור אינו
-verse     | אמר לו
-verse     | מיד יאתיו
-verse     | יאתיו חשמנים
-verse     | נשאה כוש
-verse     | ומה הללו
-verse     | אמר לו
-verse     | נשאה מלכות
-verse     | אמר לו
-statement | דבר אחר
+answer    | דבר אחר
 verse     | יכרסמנה חזיר
 statement | אמר רבי
 question  | מתרפס ברצי

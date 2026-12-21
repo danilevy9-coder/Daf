@@ -12,7 +12,7 @@ tannaic   | ולא ימשכננו
 question  | כלפי לייא
 statement | עיקר סידור
 answer    | אלא אימא
-statement | אמר מר
+tannaic   | אמר מר
 question  | למאן אילימא
 answer    | אלא אידי
 question  | תרתי למה
@@ -23,7 +23,6 @@ tannaic   | והתנן מחזיר
 answer    | תנא כרשב"ג
 tannaic   | דתנן רשב"ג
 question  | וממאי דכי
-statement | דלמא הכי
 answer    | אי סלקא
 statement | דאמר אביי
 tannaic   | רשב"ג דתנן

@@ -5,7 +5,6 @@ statement | אמר רב
 tannaic   | דתניא האומר
 statement | והא אשה
 question  | אמר רבא
-proof     | והא אמרי
 answer    | אלא אמר
 question  | גבי שטר
 answer    | אם איתא

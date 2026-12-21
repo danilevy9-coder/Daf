@@ -7,8 +7,8 @@ question  | אלא לאו
 answer    | ומדסיפא בהזאה
 question  | מידי איריא
 answer    | הא כדאיתא
-tannaic   | עולת
-question  | אילימא דשני
+tannaic   | עולת העוף
+question  | דשני במאי
 tannaic   | כולן אין
 answer    | דאי כר'
 question  | ואלא במיצוי

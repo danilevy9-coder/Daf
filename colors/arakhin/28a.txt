@@ -3,7 +3,6 @@ answer    | דאמור בעשרים
 tannaic   | מתני' א]
 question  | גמ' מנא
 tannaic   | דתנו רבנן
-question  | יכול לא
 verse     | ת"ל אך
 question  | דברי רבי
 tannaic   | אמר ר"א

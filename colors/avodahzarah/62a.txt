@@ -9,7 +9,6 @@ tannaic   | דתניא החמרין
 question  | מאי שכרן
 answer    | ואלא דקדוש
 question  | ומי קדוש
-proof     | והתניא האומר
 statement | אמר אביי
 answer    | לעולם יהבינן
 tannaic   | לא יאמר

@@ -12,14 +12,13 @@ answer    | נאמרה שיתה
 question  | ור' ישמעאל
 answer    | ורבנן אין
 verse     | פדיון נפשו
-back      | כתיב מיהו
+answer    | כתיב מיהו
 story     | משבח ליה
 inquiry   | שור של
 story     | אדיתיב וקא
 inquiry   | חייבי כופרין
 answer    | א"ל שבקן
 tannaic   | ת"ר שאלו
-statement | אמר מר
 question  | ואמאי לימא
 answer    | אמר רב
 question  | ונימא ליה

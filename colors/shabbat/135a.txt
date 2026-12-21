@@ -1,6 +1,4 @@
 tannaic   | ולא ספק
-statement | אמר מר
-tannaic   | ולא ספק
 question  | לאתויי מאי
 answer    | לאתויי הא
 tannaic   | ספק בן

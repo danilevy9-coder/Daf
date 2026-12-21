@@ -1,5 +1,6 @@
 answer    | משום דקא
 tannaic   | ולא יבור
+question  | מאן חכמים
 answer    | רבי אחא
 tannaic   | אין מפרכסין
 question  | מאי אין

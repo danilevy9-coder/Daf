@@ -10,6 +10,7 @@ answer    | משום דבני
 question  | והאמר מר
 answer    | התם מינתח
 tannaic   | ומאחיזין את
+question  | מנהני מילי
 verse     | לא תבערו
 statement | בכל מושבותיכם אי
 question  | מתקיף לה

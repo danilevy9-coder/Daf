@@ -33,6 +33,7 @@ verse     | בהר ה'
 statement | פליגי בה
 verse     | אשר יאמר
 tannaic   | לא יכנס
+question  | מאי קפנדריא
 statement | אמר רבא
 verse     | ובבא עם
 tannaic   | ורקיקה מקל

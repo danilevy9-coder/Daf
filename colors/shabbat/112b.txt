@@ -20,4 +20,5 @@ tannaic   | קדירה של
 question  | פשיטא לא
 answer    | לא צריכא
 tannaic   | רבי אליעזר
+question  | פשיטא לא
 answer    | לא צריכא

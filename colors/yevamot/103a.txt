@@ -12,7 +12,7 @@ question  | אמר ליה
 answer    | לא דיהיב
 statement | אמר רב
 tannaic   | מן הארכובה
-question  | רגלים פרט
+question  | ורמינהי רגלים
 answer    | שאני הכא
 verse     | מעל רגלו
 question  | אי הכי

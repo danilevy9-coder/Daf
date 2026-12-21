@@ -8,7 +8,6 @@ answer    | אמר אביי
 tannaic   | ושאר כל
 statement | דמא דכרושתינא
 tannaic   | בד"א במוציא
-statement | אמר מר
 question  | אטו מצניע
 answer    | אמר אביי
 question  | אמר מר

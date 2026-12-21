@@ -1,5 +1,4 @@
 tannaic   | רבי יהודה
-question  | אין לי
 verse     | ת"ל וידבר
 answer    | לימד על
 story     | אמר לו

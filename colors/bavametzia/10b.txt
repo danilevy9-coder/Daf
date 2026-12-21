@@ -12,9 +12,8 @@ statement | ואמר ריש
 question  | במאי קמיפלגי
 answer    | מר סבר
 question  | מי איכא
-proof     | והתניא בידו
 verse     | המצא תמצא
-back      | מכל מקום
+proof     | מכל מקום
 statement | ואי סלקא
 question  | אלא מעתה
 answer    | אמרת אשה
@@ -24,7 +23,6 @@ question  | מאי בינייהו
 answer    | איכא בינייהו
 statement | להך לישנא
 question  | ומי איכא
-proof     | והתניא ידה
 verse     | ונתן מכל
-back      | מכל מקום
+proof     | מכל מקום
 answer    | לענין גט

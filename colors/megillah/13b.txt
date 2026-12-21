@@ -24,7 +24,7 @@ story     | שלא נמצאו
 question  | אחר הדברים
 answer    | אמר רבא
 verse     | כרפאי לישראל
-statement | אבל אומות
+answer    | אבל אומות
 verse     | ונגף ה'
 statement | ויבז בעיניו
 story     | אמר ליה

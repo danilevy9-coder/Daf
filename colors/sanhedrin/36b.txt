@@ -3,14 +3,14 @@ statement | א"ר אבהו
 question  | מנא הני
 answer    | אמר רב
 verse     | דאמר קרא
-verse     | לא תטה
-statement | משפט אביונך אי
+answer    | משפט אביונך אי
 question  | עשרה הא
 answer    | משום דאין
 tannaic   | אין מושיבין
 statement | אף אכזרי
 verse     | לא תחמול
 tannaic   | הכל כשרין
+question  | הכל לאתויי
 answer    | אמר רב
 question  | הא תנינא
 answer    | ואמר רב
@@ -24,11 +24,9 @@ verse     | כולך יפה
 question  | ודילמא מום
 answer    | אמר רב
 verse     | אמר קרא
-verse     | והתיצבו שם
-statement | עמך בדומין
+answer    | עמך בדומין
 rejection | ודילמא התם
 answer    | אלא אמר
 verse     | אמר קרא
-verse     | ונשאו אתך
-statement | אתך בדומין
+answer    | אתך בדומין
 tannaic   | מתני' סנהדרין

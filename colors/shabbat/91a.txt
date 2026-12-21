@@ -18,4 +18,4 @@ answer    | לעולם לענין
 question  | מאי מדמצטרף
 answer    | א"ל תניתוה
 tannaic   | תניתוה אבא
-question  | לימא מדלענין
+question  | ואמאי לימא

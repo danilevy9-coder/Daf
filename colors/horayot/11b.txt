@@ -44,7 +44,7 @@ answer    | לעולם יהויקים
 question  | ומי מלכי
 verse     | והא כתיב
 answer    | יהורם ממלא
-statement | אמר מר
+tannaic   | אמר מר
 question  | והא חד
 verse     | השלישי הרביעי
 answer    | מאי שלישי

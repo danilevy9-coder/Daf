@@ -16,6 +16,7 @@ question  | מאי בתה
 answer    | אלא עמוני
 statement | פוק תני
 tannaic   | מצרי ואדומי
+question  | מאי תשובה
 statement | אמר רבה
 question  | מה לעריות
 answer    | ממזר יוכיח
@@ -27,5 +28,5 @@ question  | ומאי לא
 answer    | הכי קאמר
 tannaic   | תניא אמר
 verse     | בנים אשר
-back      | הכתוב תלאן
+tannaic   | הכתוב תלאן
 statement | א"ר יוחנן

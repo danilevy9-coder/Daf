@@ -1,7 +1,5 @@
 answer    | דמיכלמו ליה
 tannaic   | מתני' המבייש
-tannaic   | גמ' ת"ר
-statement | אמר מר
 question  | ערום בר
 answer    | אמר רב
 statement | ביישו בבית

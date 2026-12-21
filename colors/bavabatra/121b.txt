@@ -1,6 +1,6 @@
 statement | לא היה
 verse     | ויהי כאשר
-back      | וסמיך ליה
+statement | וסמיך ליה
 tannaic   | תניא רבי
 statement | אמר רב
 question  | מאי יסיף
@@ -8,15 +8,12 @@ answer    | תני רב
 tannaic   | תנו רבנן
 question  | ואחיה השילוני
 verse     | והא כתיב
-verse     | ולא נותר
 answer    | אמר רב
-statement | לא נגזרה
 verse     | במדבר הזה
-verse     | מי שפקודיו
 question  | ומשאר שבטים
 tannaic   | והתניא יאיר
 verse     | ויכו מהם
-back      | ותניא שלשים
+tannaic   | ותניא שלשים
 verse     | שלשים וששה והלא
 tannaic   | והלא לא
 verse     | כשלשים וששה

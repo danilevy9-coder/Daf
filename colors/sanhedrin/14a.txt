@@ -1,7 +1,6 @@
 story     | בטלו דיני
 answer    | רבי יהודה
 question  | ור"מ ר'
-proof     | והא אמר
 answer    | סמכיה ר'
 statement | אמר רבי
 question  | מאי אין

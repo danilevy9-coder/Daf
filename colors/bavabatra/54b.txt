@@ -4,7 +4,6 @@ statement | אמר רב
 question  | מ"ט עובד
 answer    | עובד כוכבים
 question  | א"ל אביי
-proof     | והאמר שמואל
 answer    | אמר ליה
 story     | עובדא הוה
 question  | א"ל דורא

@@ -15,11 +15,9 @@ tannaic   | ולא לך
 verse     | לגר ולא
 tannaic   | ולא לגר
 verse     | לגר תושב משפחת
-verse     | משפחת גר
 tannaic   | זה הנכרי
 verse     | או לעקר
 tannaic   | זה הנמכר
-statement | אמר מר
 verse     | לגר למימרא
 question  | למימרא דגר
 tannaic   | אין הגר
@@ -41,6 +39,4 @@ question  | ורמינהי לוין
 tannaic   | לוין מהן
 answer    | אמר רב
 verse     | מי כתיב
-verse     | אל תקח
-verse     | מאתו כתיב
 tannaic   | תנו רבנן

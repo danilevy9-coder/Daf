@@ -45,7 +45,6 @@ answer    | אין כי
 story     | אמר הכפירים
 inquiry   | בעי מיניה
 answer    | א"ל יארוד
-statement | הא אמרי
 tannaic   | ר"ש אומר
 question  | מ"ט דר"ש
 verse     | דכתיב

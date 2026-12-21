@@ -2,8 +2,9 @@ statement | לכל מגלגלין
 question  | מאי בינייהו
 answer    | איכא בינייהו
 tannaic   | והשביעית משמטת
+question  | מנה"מ אמר
 statement | אמר רב
 verse     | וזה דבר
-back      | ואפילו דיבור
+statement | ואפילו דיבור
 none      | הדרן עלך
 tannaic   | ארבעה שומרין

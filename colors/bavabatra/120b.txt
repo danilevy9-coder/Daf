@@ -5,10 +5,9 @@ answer    | האי מאי
 question  | מאי ג"ש
 tannaic   | דתניא נאמר
 verse     | זה הדבר
-back      | ונאמר להלן
+tannaic   | ונאמר להלן
 verse     | זה הדבר
-back      | מה להלן
-statement | אמר מר
+tannaic   | מה להלן
 question  | למאי הלכתא
 answer    | אמר רב
 question  | והא ראשי

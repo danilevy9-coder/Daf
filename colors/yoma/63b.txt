@@ -19,7 +19,6 @@ tannaic   | דתניא מת
 answer    | רבינא אמר
 question  | ומנא תימרא
 tannaic   | דתניא ואשה
-question  | אין לי
 verse     | ת"ל מהם
 question  | זו זריקת
 tannaic   | לה' לרבות

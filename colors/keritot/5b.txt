@@ -5,7 +5,7 @@ question  | נימא קרא
 verse     | והכהן שתחתיו
 question  | מאי המשיח
 answer    | הא קמ"ל
-statement | אמר מר
+tannaic   | אמר מר
 question  | מנלן אמר
 answer    | אמר רב
 verse     | למען יאריך
@@ -16,11 +16,11 @@ answer    | בזמן ששלום
 tannaic   | תנא אף
 question  | אמאי תיפוק
 answer    | מפני מחלוקת
-statement | אמר מר
+tannaic   | אמר מר
 question  | מנלן דכתיב
 verse     | קום משחהו
 answer    | זה טעון
-statement | אמר מר
+tannaic   | אמר מר
 question  | ומשום מחלוקת
 answer    | כדאמר רב
 tannaic   | ואת יהואחז

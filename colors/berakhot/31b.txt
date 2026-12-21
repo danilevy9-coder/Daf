@@ -36,5 +36,5 @@ statement | אמר רבי
 question  | מאי תקנתיה
 answer    | אמר רב
 verse     | ותתפלל על
-statement | מלמד שהטיחה
+answer    | מלמד שהטיחה
 verse     | ואתה הסבות

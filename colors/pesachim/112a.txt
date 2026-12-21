@@ -13,6 +13,7 @@ question  | ואי צחי
 answer    | אי איכא
 question  | ואי לא
 tannaic   | ואפילו מן
+question  | פשיטא לא
 answer    | לא נצרכא
 tannaic   | תנא דבי
 question  | מאי נינהו

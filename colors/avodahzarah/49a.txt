@@ -7,7 +7,6 @@ question  | הי ר"א
 tannaic   | דתנן שאור
 statement | ואמר אביי
 question  | וממאי דטעמא
-statement | דלמא טעמא
 answer    | אלא ר"א
 tannaic   | דתנן נטל
 question  | רבנן דפליגי

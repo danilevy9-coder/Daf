@@ -5,10 +5,10 @@ statement | אמר רב
 question  | איתיביה ר'
 answer    | א"ל שאני
 verse     | ולביתך ואיכא
-statement | ואיכא דאמרי
+answer    | ואיכא דאמרי
 question  | איתיביה ר"ש
 verse     | ולביתך אבל
-back      | אבל בעלמא
+question  | אבל בעלמא
 answer    | אמר ליה
 question  | איתיביה היה
 answer    | ה"ה דאע"ג

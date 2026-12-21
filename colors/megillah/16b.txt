@@ -22,6 +22,6 @@ statement | ותניא רבי
 question  | מאמר אסתר
 answer    | אמר רבי
 verse     | אשר באו
-statement | ולבסוף כתיב
+answer    | ולבסוף כתיב
 verse     | הבאים עם
 statement | אמר רב

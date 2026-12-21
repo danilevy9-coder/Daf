@@ -13,7 +13,6 @@ tannaic   | לא אמרו
 statement | ואי ס"ד
 answer    | התם עצה
 question  | מדקא מותיב
-proof     | והאמר רבא
 answer    | בתר דשמעה
 story     | אשכחינהו ר'
 question  | מי אמר

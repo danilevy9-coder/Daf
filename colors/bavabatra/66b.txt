@@ -3,6 +3,4 @@ answer    | לעולם רבנן
 question  | אי הכי
 answer    | שאני התם
 inquiry   | בעי רב
-statement | אליבא דרבי
-inquiry   | מאי תיקו
 story     | שלח ליה

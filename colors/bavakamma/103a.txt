@@ -1,5 +1,5 @@
 answer    | אין כופין
-statement | אמר מר
+tannaic   | אמר מר
 question  | פשיטא מהו
 answer    | מהו דתימא
 statement | ואם אמר

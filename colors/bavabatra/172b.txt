@@ -4,9 +4,8 @@ proof     | נפק דק
 statement | אלמא היום
 answer    | הכא נמי
 question  | אמר ליה
-statement | ודלמא אבא
 answer    | אמר ליה
 tannaic   | דתנן שנים
-question  | ליחוש לנפילה
+question  | ואמאי ליחוש
 statement | אלא לאו
 question  | ואביי לנפילה

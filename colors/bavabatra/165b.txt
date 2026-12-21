@@ -8,11 +8,8 @@ answer    | שלח להו
 statement | רבינא אמר
 story     | ועל דא
 tannaic   | מתני' כתוב
-tannaic   | גמ' תנו
-statement | אמר מר
 question  | ואימא נסכא
 answer    | אמר רבי
 tannaic   | תנו רבנן
-statement | אמר מר
 question  | אימא נסכא
 answer    | אמר רבי

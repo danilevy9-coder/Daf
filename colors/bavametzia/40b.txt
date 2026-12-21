@@ -4,6 +4,7 @@ answer    | איכא גולפי
 question  | אי הכי
 answer    | איכא טרחיה
 tannaic   | אם היה
+question  | והא אי
 statement | אמר רב
 tannaic   | ר"י אומר
 statement | אמר אביי

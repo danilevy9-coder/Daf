@@ -15,11 +15,9 @@ proof     | ה"נ מסתברא
 question  | אלא אי
 answer    | אלא ש"מ
 proof     | ש"מ אמר
-statement | אמר מר
-tannaic   | ולא בזוג
+tannaic   | אמר מר
 question  | זוג שבצוארו
 answer    | הכא במאי
-statement | אמר מר
-tannaic   | לא תצא
+tannaic   | אמר מר
 question  | וזוג דבהמה
 tannaic   | זוג של

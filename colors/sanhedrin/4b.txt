@@ -3,9 +3,7 @@ answer    | אלא דכ"ע
 statement | ב"ה דתניא
 tannaic   | וכפר וכפר
 verse     | וכפר וכפר וכפר
-verse     | וכפר וכפר
-verse     | וכפר מפני
-back      | מפני הדין
+tannaic   | מפני הדין
 statement | ור"ש ורבנן
 question  | ודכולי עלמא
 tannaic   | והתניא לטטפת
@@ -13,10 +11,8 @@ answer    | אלא לעולם
 question  | והרי יראה
 tannaic   | דתניא יוחנן
 verse     | יראה יראה
-verse     | יראה כדרך
 tannaic   | כדרך שבא
 answer    | אלא אמר
 verse     | אמר קרא
-verse     | לא תבשל
-statement | דרך בישול
+answer    | דרך בישול
 tannaic   | תנו רבנן

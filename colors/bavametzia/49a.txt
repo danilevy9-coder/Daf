@@ -7,7 +7,7 @@ story     | רב כהנא
 statement | דאיתמר דברים
 question  | מיתיבי רבי
 verse     | הין צדק
-back      | והלא הין
+question  | והלא הין
 answer    | אמר אביי
 question  | מיתיבי ר'
 answer    | תנאי היא
@@ -18,8 +18,6 @@ answer    | שאני התם
 question  | אי הכי
 answer    | התחילו במלאכה ודאי
 question  | ומי אמר
-proof     | והאמר רבה
-question  | יכול פשיטא
 answer    | אלא מותר
 proof     | הכי נמי
 statement | אי אמרת

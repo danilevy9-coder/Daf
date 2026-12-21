@@ -9,7 +9,7 @@ answer    | ל"ק הא
 tannaic   | ת"ר מערב
 question  | אשה מאי
 answer    | אמר רבה
-statement | אמר מר
+tannaic   | אמר מר
 question  | טעמא דמחי
 answer    | לא מאי
 question  | הא וכולן

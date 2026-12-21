@@ -3,7 +3,6 @@ question  | מתיב רבא
 answer    | א"ל מודינא
 question  | א"ל אביי
 answer    | א"ל שימשא
-statement | ואף אביי
 tannaic   | דתניא יום
 verse     | ובמלאת ימי
 tannaic   | ביום מלאת

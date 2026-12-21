@@ -3,7 +3,7 @@ statement | לא שנו
 answer    | אבן אי
 proof     | תניא כוותיה
 tannaic   | המוציא אדם
-question  | ואמאי תיהוי
+question  | כלכלה והאבן
 answer    | אמר רבה
 question  | ולישדינהו לפירי
 answer    | כדרבי אלעי

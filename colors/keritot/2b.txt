@@ -18,7 +18,7 @@ question  | תו הא
 answer    | משום דקתני
 question  | תו הא
 answer    | לאפוקי מדרבי
-statement | אמר מר
+tannaic   | אמר מר
 question  | בשלמא פטור
 verse     | כי כל
 question  | אלא אימא

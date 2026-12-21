@@ -14,5 +14,5 @@ question  | פשיטא היינו
 answer    | מהו דתימא
 statement | ודוקא מיחלץ
 tannaic   | לזה שנים
-question  | היינו הך
+question  | הא תו
 answer    | הכי השתא

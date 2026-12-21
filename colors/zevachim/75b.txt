@@ -13,11 +13,10 @@ question  | מתקיף לה
 verse     | רחמנא אמר
 answer    | לא תפדה
 tannaic   | הכל יכולין
-question  | חטאת ועולה
+question  | מ"ש חטאת
 answer    | האי שיער
 question  | פסח ואשם
 answer    | ד] איכא
 tannaic   | מתני' אשם
-tannaic   | גמ' תני
 story     | אמרוה רבנן
 question  | איתיביה אביי

@@ -1,5 +1,4 @@
 tannaic   | מצא שלשה
-statement | אמר מר
 question  | מני אי
 answer    | לעולם ר'
 tannaic   | רבי שמעון

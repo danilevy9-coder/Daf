@@ -8,7 +8,7 @@ answer    | דאמר רב
 inquiry   | איבעיא להו
 answer    | ר' אילא
 tannaic   | כלים הנגמרים
-question  | אילימא דגמרינהו
+question  | דגמרינהו מאן
 answer    | אמר רבה
 question  | דנפל אימת
 answer    | אלא בתר

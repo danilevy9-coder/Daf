@@ -12,7 +12,6 @@ question  | אימא סיפא
 statement | ת"ק נמי
 answer    | אלא לאו
 question  | ממאי דלמא
-statement | דלמא איפכא
 answer    | הא לא
 question  | ודלמא כולה
 tannaic   | המוכר פירות

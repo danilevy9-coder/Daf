@@ -29,6 +29,5 @@ tannaic   | מה לפקדון
 rejection | ומאי חוכא
 answer    | דלמא כי
 question  | ולא והאמר
-proof     | והאמר להו
 answer    | דלמא מזיד
 question  | ותהדר עדות

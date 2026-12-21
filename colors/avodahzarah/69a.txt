@@ -2,7 +2,6 @@ inquiry   | נפל לגו
 story     | א"ל רב
 tannaic   | לא גרע
 question  | א"ל רב
-statement | דלמא כתבלין
 story     | רב אחאי
 ruling    | והלכתא אידי
 tannaic   | מתני' עובד

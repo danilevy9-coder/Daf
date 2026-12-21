@@ -2,9 +2,6 @@ verse     | בן איש
 question  | אטו כולי
 answer    | אלא בן
 verse     | רב פעלים
-verse     | והוא ירד
-verse     | והמתים אינם
-verse     | ואתה חלל
 answer    | ואי בעית
 story     | בני ר'
 verse     | יכבדו בניו
@@ -13,7 +10,6 @@ verse     | אך בשרו
 statement | ואמר רבי
 answer    | אמרי בצערא
 question  | ולא והתניא
-proof     | והתניא מעשה
 rejection | דילמא איניש
 proof     | ת"ש דזעירי
 story     | דזעירי הוה

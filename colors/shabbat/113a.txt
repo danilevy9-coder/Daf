@@ -4,7 +4,6 @@ question  | א"ל אביי
 answer    | אמר ליה
 question  | מאי נפקא
 answer    | אמר ליה
-statement | גמרא גמור
 tannaic   | מתני' קושרין
 question  | גמ' חבל
 answer    | קשר של

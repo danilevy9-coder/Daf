@@ -15,6 +15,7 @@ story     | ואמר רב
 statement | אמר רב
 story     | ועוד אמר
 tannaic   | כל שלא
+question  | הדיח מאי
 statement | אמר רב
 proof     | שמע מינה
 story     | יתיב רבי

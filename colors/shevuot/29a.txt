@@ -11,7 +11,7 @@ tannaic   | כשמשביעין אותו
 answer    | לא התם
 proof     | ת"ש וכן
 tannaic   | וכן מצינו
-question  | לימא להו
+question  | ואמאי לימא
 rejection | לא משום
 verse     | אלהי כסף
 question  | ולימא להו

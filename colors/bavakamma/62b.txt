@@ -11,6 +11,7 @@ statement | גמ' ואילו
 proof     | מסייע ליה
 rejection | מי קתני
 tannaic   | שמדת תשלומי
+question  | מנה"מ דת"ר
 statement | על כל
 question  | אי מה
 answer    | אמרי אנן

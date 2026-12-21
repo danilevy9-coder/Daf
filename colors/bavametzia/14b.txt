@@ -10,7 +10,6 @@ question  | איתיביה רבא
 statement | ממשעבדי הוא
 answer    | לא בבעל
 question  | אי בבעל
-proof     | והאמר שמואל
 answer    | אלא פשיטא
 rejection | מידי אריא
 question  | והא לא

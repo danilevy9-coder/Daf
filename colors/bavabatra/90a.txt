@@ -11,7 +11,6 @@ question  | במקדש נמי
 answer    | כהנים זריזין
 statement | אמר שמואל
 question  | אין מוסיפין על המדות יותר משתות מ"ט
-proof     | והאמר רבא
 tannaic   | כל דבר
 answer    | אלא דלא
 question  | פסידא הוא

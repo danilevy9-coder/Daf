@@ -5,10 +5,6 @@ question  | אי הכי
 answer    | לדבריהן דרבנן
 statement | ורבנן שבועות
 inquiry   | בעי רבא
-statement | כיון דאמר
-inquiry   | בעי רבא
-statement | כיון דמתאכיל
-inquiry   | בעי רב
 statement | דכיון דכזית
 proof     | תא שמע
 tannaic   | שבועה שלא
@@ -22,4 +18,3 @@ statement | גמ' אמר
 verse     | ואיבעית אימא קרא שתיה
 statement | דאמר ריש
 verse     | שנאמר ואכלת
-verse     | ואכלת לפני

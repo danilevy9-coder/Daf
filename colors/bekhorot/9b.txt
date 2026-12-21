@@ -1,6 +1,7 @@
 question  | רבנן לימא
 answer    | דאי כוליה
 tannaic   | זכר ונקבה
+question  | וכיון דלעצמו
 answer    | לאפקועי לאיסוריה
 question  | מתני' מני
 answer    | ר' יהודה
