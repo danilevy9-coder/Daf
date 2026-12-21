@@ -7,11 +7,8 @@ answer    | וכתיב והיו
 verse     | והיו לכם
 answer    | לכם ולא
 question  | ורמינהי לפיכך
-statement | קתני גר
 answer    | אמר רב
-statement | דרך ירידה דישראל
 question  | א"ל רבא
-statement | ומה דרך
 answer    | אלא אמר
 question  | א"ל אביי
 answer    | א"ל שאני

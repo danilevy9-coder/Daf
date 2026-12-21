@@ -1,4 +1,4 @@
-statement | משום הבערה
+question  | משום הבערה
 answer    | אפיק הבערה
 question  | והתני ר'
 tannaic   | לוקה שתים

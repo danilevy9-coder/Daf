@@ -4,13 +4,11 @@ answer    | אמר שמואל
 verse     | ויפל עליו
 tannaic   | תנו רבנן
 question  | מזיד פשיטא
-statement | פשיטא בר
 answer    | (אלא) אמר
 question  | א"ל אביי
 answer    | אמר ליה
 tannaic   | בבלי דעת
 question  | מתכוין פשיטא
-statement | פשיטא בר
 answer    | אמר רבה
 tannaic   | ת"ר אם
 inquiry   | בעא מיניה

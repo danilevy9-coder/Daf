@@ -1,7 +1,5 @@
 tannaic   | חסר קורטוב
 inquiry   | הא מיבעיא
-statement | רב תני
-inquiry   | או דלמא
 question  | ורב דאמר
 answer    | לרב פפא
 statement | אמר רב

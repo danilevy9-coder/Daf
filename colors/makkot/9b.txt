@@ -1,15 +1,13 @@
 question  | אשת נביא
 answer    | אלא כדאמר
-statement | דאמר ר'
 verse     | הכי קאמר
-statement | מכאן שבן
+answer    | מכאן שבן
 tannaic   | מתני' הסומא
 verse     | בלא ראות לרבות
 tannaic   | לרבות את
 question  | מאי טעמא
 verse     | ואשר יבא
-question  | אפילו סומא
-statement | אתא בלא
+answer    | אפילו סומא
 question  | ורבי יהודה
 answer    | בבלי דעת
 tannaic   | ר' יוסי

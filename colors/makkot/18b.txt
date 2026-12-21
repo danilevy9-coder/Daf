@@ -1,4 +1,4 @@
-statement | כל שבקדש
+question  | כל שבקדש
 answer    | הני מילי
 question  | ולילקי נמי
 tannaic   | דתניא רבי
@@ -6,18 +6,16 @@ answer    | אין הכי
 statement | אמר רב
 question  | מאי טעמא
 verse     | דאמר קרא
-question  | לאחר כפרה
-statement | לאו הבא
+answer    | לאחר כפרה
 question  | מתיב רבא
 answer    | אלא אי
 verse     | ואכלו אותם
-statement | כל היכא
+answer    | כל היכא
+statement | אמר ר'
 question  | ומי אמר
 answer    | כדרבי זירא
 statement | ר' אחא
 question  | ומי אמר
-proof     | והא בעא
-question  | קשיא קרייה
 answer    | קרייה אקרייה לא
 question  | מאי רבי
 tannaic   | דתניא ר'

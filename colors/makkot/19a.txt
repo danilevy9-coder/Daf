@@ -5,8 +5,7 @@ statement | אמר רב
 proof     | כמאן כי
 tannaic   | רבי יוסי
 verse     | ואכלת [שם]
-statement | א"ר אשי
-question  | ולימא מצוה
+question  | א"ר אשי
 answer    | אלא אמר
 question  | וליהדר דינא
 answer    | משום דאיכא

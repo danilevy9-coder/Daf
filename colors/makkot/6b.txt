@@ -11,10 +11,9 @@ statement | אמר רבא
 verse     | לא יומת
 statement | בדיני נפשות
 question  | מתקיף לה
-proof     | אלמה תנן
 statement | קשיא רבי
 tannaic   | רבי יוסי
-question  | ומי אית
+question  | א"ל רב
 answer    | א"ל ההוא
 tannaic   | דתניא רבי
 story     | הנהו לעוזי

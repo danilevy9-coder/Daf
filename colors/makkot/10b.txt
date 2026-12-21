@@ -2,15 +2,14 @@ tannaic   | מקלט היה
 statement | אמר רב
 question  | מאי קרא
 verse     | תכין לך
-question  | עשה [לך]
+answer    | עשה [לך]
 statement | רב חמא
 verse     | מן התורה דכתיב
 statement | אמר רב
 verse     | ולו אין
 question  | מיתיבי ולו
 verse     | ולו אין
-question  | ברוצח הכתוב
-tannaic   | אתה אומר
+tannaic   | ברוצח הכתוב
 verse     | כשהוא אומר
 tannaic   | הוי אומר
 answer    | הוא דאמר

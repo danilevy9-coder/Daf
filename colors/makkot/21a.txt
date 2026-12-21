@@ -11,17 +11,14 @@ tannaic   | וחייב על
 statement | מחוי רב
 tannaic   | רבי אליעזר
 verse     | ת"ל לא
-verse     | לא תשחית
 tannaic   | אי לא
 verse     | תלמוד לומר
-verse     | לא יגלחו
 tannaic   | הא כיצד
 question  | מה נפשך
-statement | אי גמיר
 answer    | לעולם גמיר
 tannaic   | מתני' הכותב
-statement | גמ' אמר
-answer    | עד דיכתוב
+question  | גמ' אמר
+answer    | אמר ליה לא
 statement | אמר רב
 question  | מאי בינייהו
 answer    | איכא בינייהו

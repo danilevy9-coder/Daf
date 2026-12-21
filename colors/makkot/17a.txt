@@ -4,7 +4,7 @@ answer    | אלא דכולי
 tannaic   | כמה יאכל
 proof     | תנן אמר
 tannaic   | אמרו לו
-statement | חטה אין
+question  | חטה אין
 answer    | לדבריהם קאמר
 proof     | תניא כותיה
 tannaic   | מתני' האוכל

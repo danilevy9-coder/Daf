@@ -14,7 +14,7 @@ rejection | ודלמא האי
 answer    | מידי גלות
 tannaic   | אם עד
 question  | מנא הני
-statement | אמר רב
+answer    | אמר רב
 verse     | דאמר קרא
 question  | וכי הוא
 answer    | אלא זה
@@ -28,4 +28,4 @@ verse     | ישוב הרוצח
 statement | נגמר דינו
 question  | לימא בפלוגתא
 tannaic   | דתנן היה
-statement | מאן דאמר
+question  | מאן דאמר

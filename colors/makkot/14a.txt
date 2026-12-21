@@ -1,4 +1,4 @@
-statement | כדאמרינן מעיקרא
+answer    | כדאמרינן מעיקרא
 question  | מאי אמרת
 answer    | לא פסיקא
 tannaic   | רבי יצחק
@@ -13,7 +13,7 @@ answer    | אלא לחייבו
 question  | ור' יצחק
 answer    | נפקא ליה
 tannaic   | אמר ר"ע
-statement | ואידך ק"ו
+answer    | ואידך ק"ו
 question  | ולאידך נמי
 answer    | אלא נפקא
 question  | ואידך אחותו

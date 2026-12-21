@@ -12,7 +12,6 @@ question  | מה למוציא
 answer    | אלא אמר
 question  | מה לעדים
 answer    | מוציא שם
-statement | וחזר הדין
 question  | מה להצד
 answer    | הא לא
 question  | אלא מה

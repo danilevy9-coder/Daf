@@ -1,11 +1,9 @@
 tannaic   | אשר יעשה
 statement | גמ' א"ר
 tannaic   | דתניא רבי
-statement | רב אשי
-answer    | אפילו תימא
+answer    | רב אשי
 statement | אמר רב
 question  | אמר ליה
-proof     | אלא הא
 answer    | אלא קראי
 statement | גופא א"ר
 verse     | מקרא מגילה דכתיב
@@ -23,10 +21,8 @@ question  | ויאמר ויאמרו
 statement | ויאמרו מיבעי
 verse     | בבית דינו
 question  | מנא ידע
-statement | אמר רבא
-question  | ממאי דלמא
 verse     | ישראל נושע
 statement | שלמה נמי
 question  | מאי קרא
 verse     | תורה צוה
-question  | תורה בגימטריא
+answer    | תורה בגימטריא

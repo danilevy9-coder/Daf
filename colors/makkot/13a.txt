@@ -6,11 +6,11 @@ tannaic   | חוזר לשררה
 verse     | ושב אל
 tannaic   | וכן בגולה
 verse     | ישוב לרבות
-back      | לרבות את
+tannaic   | לרבות את
 question  | מאי וכן
 answer    | כדתניא ישוב
 verse     | ישוב הרוצח
 none      | הדרן עלך
 tannaic   | ואלו הן
 question  | גמ' חייבי
-statement | מתניתין מני
+answer    | מתניתין מני

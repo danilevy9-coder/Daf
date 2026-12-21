@@ -14,10 +14,10 @@ verse     | והנפש אשר
 question  | אלא אזהרה
 statement | ריש לקיש
 verse     | בכל קדש
-tannaic   | רבי יוחנן
+statement | רבי יוחנן
 verse     | טמא יהיה
 statement | מה להלן
-question  | אלא ר'
+question  | בשלמא ריש
 answer    | אמר לך
 question  | וריש לקיש
 answer    | נפקא ליה
@@ -27,7 +27,7 @@ question  | וריש לקיש
 answer    | ההוא מיבעי
 statement | ריש לקיש אומר לוקה בכל
 verse     | בכל קדש
-tannaic   | רבי יוחנן
+statement | רבי יוחנן
 question  | ואכתי להכי
 answer    | ההוא מיבעי
 statement | ריש לקיש אומר לוקה בכל

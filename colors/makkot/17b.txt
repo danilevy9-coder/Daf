@@ -14,8 +14,5 @@ statement | וכולהו חמירי
 question  | אלא מאי
 answer    | דלמאי דסבירא
 question  | וכי מזהירין
-statement | הא אפילו
 answer    | איסורא בעלמא
 question  | והאמר רבא
-statement | זר שאכל
-question  | והא אנן

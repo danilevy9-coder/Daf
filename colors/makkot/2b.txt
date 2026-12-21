@@ -1,13 +1,13 @@
-statement | ומה הסוקל
+question  | ומה הסוקל
 answer    | אלא מחוורתא
 tannaic   | מעידין אנו
 question  | מנא הני
 answer    | אמר ר"ל
 verse     | דאמר קרא
 answer    | הוא ולא
-tannaic   | ר' יוחנן
+statement | ר' יוחנן
 rejection | והיא נותנת
-statement | הוא שעשה
+statement | אמר עולא
 question  | רמז לעדים זוממין והא
 verse     | והא כתיב
 statement | אלא רמז
@@ -22,7 +22,6 @@ question  | מאן תנא
 answer    | אמר רב
 tannaic   | ר' ישמעאל
 question  | מאי לאו
-statement | דמר סבר
 answer    | אמר רב
 question  | מאי טעמייהו
 answer    | נאמר השתה

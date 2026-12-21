@@ -12,7 +12,6 @@ tannaic   | כשם שהעיר
 question  | ורמינהו וישב
 answer    | אמר אביי
 question  | לדור תיפוק
-statement | תיפוק ליה
 answer    | אמר רב
 tannaic   | רוצח שיצא
 question  | מאי טעמא
@@ -21,7 +20,6 @@ question  | ורבי עקיבא
 verse     | מי כתיב
 statement | אמר מר
 question  | כמאן לא
-statement | לא כר'
 answer    | הוא דאמר
 tannaic   | ר' אליעזר
 verse     | עד עמדו
@@ -38,8 +36,6 @@ answer    | לא קשיא
 statement | אמר אביי
 tannaic   | תני חדא
 question  | לימא הא
-statement | בין למ"ד
-question  | והאמר רבה
 answer    | אלא לא
 tannaic   | מתני' אילן
 question  | גמ' ורמינהי

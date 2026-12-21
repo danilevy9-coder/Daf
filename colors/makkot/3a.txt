@@ -6,9 +6,8 @@ answer    | אלא כגון
 question  | והא תניא
 answer    | אמר רבא
 question  | כל כמיניה
-statement | כיון שהגיד
 answer    | אלא באומר
-statement | כמאן דלא
+question  | כמאן דלא
 answer    | אלא באומר
 tannaic   | מתני' מעידין
 answer    | אמר רב
