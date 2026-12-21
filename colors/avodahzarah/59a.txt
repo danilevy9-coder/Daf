@@ -7,7 +7,7 @@ story     | ר' חייא
 statement | צא והכרז
 question  | טעמא דאינן
 answer    | ר' יוחנן
-statement | טעמא דאינן
+question  | טעמא דאינן
 inquiry   | בעו מיניה
 answer    | אמר להו
 question  | איתיביה רב

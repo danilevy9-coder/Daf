@@ -3,12 +3,11 @@ answer    | דאינו בתורת
 question  | אי הכי
 answer    | אלא ש"מ
 story     | ההוא גברא
-statement | א"ל אביי
-question  | והא לא
+question  | א"ל אביי
 tannaic   | דתנן המוכר
 question  | מאי הוי
 answer    | כדקאמרינן דלמא
-statement | דלמא חומרא
+rejection | דלמא חומרא
 proof     | ת"ש דאמר
 story     | עובדא הוה
 tannaic   | פרקן והכניסן

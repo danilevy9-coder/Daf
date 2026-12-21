@@ -21,6 +21,6 @@ proof     | תניא נמי
 tannaic   | אימתי בזמן
 question  | (והתניא) עובד
 tannaic   | עובד כוכבים
-statement | אותו היום ואותו האיש מיהא
+question  | אותו היום ואותו האיש מיהא
 tannaic   | תנן ושאר
 question  | מאי סתמן

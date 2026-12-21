@@ -1,12 +1,8 @@
 question  | אלא בפרה
-proof     | ועוד תניא
-question  | מאי אותיבו
 verse     | כל צאן
 question  | ע"כ לא
 answer    | שאני פרה
 question  | אלא מעתה
-proof     | וכי תימא
-question  | וכי תימא
 answer    | אלא שאני
 verse     | כי משחתם
 tannaic   | ותנא דבי
@@ -17,9 +13,8 @@ question  | והא פרה
 statement | גופא תני
 question  | מ"ט דרבי
 verse     | דכתיב דבר
-statement | בני ישראל יקחו
+answer    | בני ישראל יקחו
 question  | אלא מעתה
 verse     | דבר אל
 question  | וכי תימא
-proof     | ה"נ והאמר
 story     | אמר להם

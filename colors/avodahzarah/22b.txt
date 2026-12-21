@@ -21,4 +21,3 @@ question  | אי הכי
 answer    | ישראל שעמדו
 inquiry   | איבעיא להו
 proof     | תא שמע
-statement | וא"ר ירמיה

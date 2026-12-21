@@ -2,10 +2,9 @@ question  | והא שיפויין
 answer    | רב הונא
 question  | איתיביה ר'
 answer    | הב"ע כגון
-statement | דיקא נמי
+proof     | דיקא נמי
 tannaic   | לא נהנין
-statement | אי אמרת
-question  | אלא אי
+proof     | אי אמרת
 rejection | מידי איריא
 answer    | הכא בגידולין
 question  | מאי יתיז
@@ -21,7 +20,7 @@ question  | לא תעשון כדמות
 answer    | אלא פשיטא
 question  | אי במוצא
 tannaic   | והתנן המוצא
-statement | צורת דרקון אין
+question  | צורת דרקון אין
 answer    | אלא פשיטא
 question  | אי בעושה
 verse     | והכתיב לא

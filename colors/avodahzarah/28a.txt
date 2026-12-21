@@ -1,16 +1,14 @@
 statement | מכה של
 question  | מאי בינייהו
 answer    | איכא בינייהו
-statement | גב היד וגב הרגל הרי
 question  | מהיכן מכה
 answer    | פירש רבי
 inquiry   | בעי רבי
 proof     | אמר אביי
-statement | חושש הוא
 rejection | דלמא תנא
 proof     | ת"ש רבי
 story     | רבי יוחנן
-statement | אלמא כמכה
+proof     | אלמא כמכה
 question  | מאי סימניה
 answer    | רמי מידי
 question  | ממאי הוי

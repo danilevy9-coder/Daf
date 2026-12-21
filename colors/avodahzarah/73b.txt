@@ -5,7 +5,7 @@ question  | ותסברא והאמר
 answer    | אלא הכא
 question  | ומי אית
 proof     | והא בעי
-statement | ולא פשט
+question  | ולא פשט
 answer    | מעיקרא לא
 statement | א"ר אמי
 tannaic   | זה הכלל

@@ -9,6 +9,6 @@ question  | מאי לאו
 answer    | לא בשתייה
 question  | אי הכי
 tannaic   | חרם עובד
-statement | תיובתא דרבא
+rejection | תיובתא דרבא
 story     | רבי יוחנן
 statement | אמר רבי

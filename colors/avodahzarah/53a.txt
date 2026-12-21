@@ -19,7 +19,7 @@ question  | מאי לחבלה
 answer    | צורף ישראל
 question  | לעובדה למי
 answer    | צורף עובד
-statement | וש"מ בין
+proof     | וש"מ בין
 rejection | לא ה"ק
 answer    | א"ר נראין
 question  | מיתיבי הלוקח

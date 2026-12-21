@@ -17,6 +17,6 @@ answer    | אמר רבא
 statement | דרש רבא
 story     | רבא כי
 question  | במה מנגבן
-statement | רב אמר
+answer    | רב אמר
 question  | רב אמר
 answer    | אלא

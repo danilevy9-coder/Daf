@@ -9,13 +9,12 @@ statement | דרש רב
 verse     | לריח שמניך
 question  | למה ת"ח
 answer    | לצלוחית של
-statement | ולא עוד
 verse     | עלמות אהבוך
-statement | קרי ביה
+answer    | קרי ביה
 verse     | עלמות אהבוך
-statement | קרי ביה
+answer    | קרי ביה
 verse     | עלמות קרי
-statement | קרי ביה
+answer    | קרי ביה
 tannaic   | מתני' ואלו
 question  | גמ' חלב
 answer    | אי דקא

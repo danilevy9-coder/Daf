@@ -1,5 +1,5 @@
 tannaic   | של מציק
-statement | והא הכא
+question  | והא הכא
 answer    | לא תימא
 question  | והא לידע
 answer    | ה"ק לידע

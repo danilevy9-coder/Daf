@@ -15,7 +15,6 @@ answer    | שאני ר"ג
 question  | והא רב
 answer    | התם בחותמו
 question  | ומי חיישינן
-proof     | והא בי
 answer    | רבים שאני
 question  | והא רבן
 answer    | כיון דנשיא

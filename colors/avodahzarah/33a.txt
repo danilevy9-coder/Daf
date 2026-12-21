@@ -3,7 +3,6 @@ question  | והתניא ישראל
 tannaic   | ישראל ההולך
 answer    | אמר רב
 tannaic   | ת"ר עובד
-statement | ישראל ההולך
 question  | מאי שנא
 answer    | דאמרי עבודת
 question  | עובד כוכבים

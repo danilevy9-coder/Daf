@@ -14,10 +14,7 @@ verse     | ויאמר יהודה
 answer    | אלא דאורייתא
 question  | כוכבים ישראל
 answer    | (א"ל) דאורייתא
-statement | [דכי אתא
-answer    | כי גזרו
 question  | ייחוד נמי
-proof     | דאמר רב
 answer    | אמרי התם
 question  | כוכבים ייחוד
 verse     | שנאמר כי

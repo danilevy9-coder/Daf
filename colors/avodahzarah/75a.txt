@@ -1,5 +1,5 @@
 answer    | רב אמר
-statement | לאפר והוא
+statement | איתמר בי
 inquiry   | בעו מיניה
 tannaic   | א"ל רבי
 question  | היינו תנא

@@ -1,4 +1,4 @@
-statement | מימר אמר
+answer    | מימר אמר
 question  | והא קא
 answer    | לא צריכא
 inquiry   | בעא מיניה

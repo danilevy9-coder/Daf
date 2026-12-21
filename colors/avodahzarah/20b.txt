@@ -4,11 +4,9 @@ tannaic   | ולא בבגדי
 statement | א"ר יהודה
 question  | הא קא
 rejection | ולטעמיך הא
-statement | מין במינו
 answer    | אלא בעבידתיה
 tannaic   | אמר מר
 question  | נימא פליגא
-statement | אמר לי
 answer    | דלמא ההיא
 tannaic   | ממנה מסריח
 statement | מסייע ליה
@@ -23,6 +21,6 @@ tannaic   | אין מוכרין
 statement | וצריכא דאי
 inquiry   | איבעיא להו
 question  | התם טעמא
-statement | דלאו ברשותיה
+inquiry   | דלאו ברשותיה
 proof     | ת"ש דתניא
 tannaic   | בהמה ע"מ

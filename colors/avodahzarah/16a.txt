@@ -1,5 +1,4 @@
-statement | אי אפשר
-answer    | משום דחלשי
+answer    | אי אפשר
 question  | אי הכי
 answer    | אמר רב
 tannaic   | עגלים וסייחים
@@ -21,5 +20,5 @@ tannaic   | מתני' אין
 statement | גמ' אמר
 proof     | תנן אין
 tannaic   | אין מוכרין
-statement | טעמא דאית
+question  | טעמא דאית
 answer    | אמר רבה

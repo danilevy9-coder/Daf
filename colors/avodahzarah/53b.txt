@@ -18,7 +18,6 @@ question  | וכי מפני
 answer    | אמר רבה
 story     | כי אתא
 question  | א"ל רב
-proof     | והא רב
 story     | א"ל מאן
 answer    | הא רבי
 proof     | תניא כוותיה

@@ -5,11 +5,10 @@ statement | גמ' אמר
 verse     | צא והפס
 question  | מיתיבי אל
 tannaic   | אל יאמר
-statement | אמר ליה
-answer    | הא לא
+answer    | אמר ליה
 verse     | מלטני מן
 tannaic   | מתני' המוכר
 statement | גמ' אמר
 question  | מנא אמינא
 story     | מדאמר להו
-statement | ואי ס"ד
+proof     | ואי ס"ד

@@ -1,4 +1,4 @@
-statement | מדמשכה עובד
+proof     | מדמשכה עובד
 rejection | אי דקא
 answer    | לא צריכא
 question  | כוכבים סוף
@@ -14,8 +14,7 @@ question  | מיתיבי הלוקח
 tannaic   | הלוקח גרוטאות
 question  | אי ס"ד
 answer    | אמר אביי
-statement | אמר רבא
-question  | רישא מקח
+question  | אמר רבא
 answer    | אלא אמר
 proof     | א"ל מר
 question  | ואי אמרת
@@ -24,7 +23,7 @@ question  | א"ה אימא
 tannaic   | מדד עד
 answer    | א"ל ולדידך
 question  | ולדידך דאמרת
-statement | פסק סמכא
+answer    | פסק סמכא
 proof     | א"ל רבינא
 tannaic   | בן נח
 answer    | משום דצעריה

@@ -2,7 +2,7 @@ verse     | וידום השמש
 statement | א"ר חייא
 question  | והיכא רמיזא
 verse     | וזרעו יהיה
-statement | בשעה שעמדה
+answer    | בשעה שעמדה
 question  | וכמה א"ר
 answer    | א"ר יהושע
 verse     | ולא אץ
@@ -28,13 +28,11 @@ question  | והיכא רמיזא
 verse     | יהודה אתה
 tannaic   | ר"א אומר
 verse     | דכתיב ועשית
-statement | והיכא רמיזא
-question  | ידיו רב
+question  | והיכא רמיזא
 answer    | הוי אומר
 statement | ר' שמואל
 verse     | דכתיב בימים
-statement | והיכא רמיזא
-question  | למען דעת
+question  | והיכא רמיזא
 answer    | הוי אומר
 question  | ומנלן דביהודה
 verse     | דכתיב מי

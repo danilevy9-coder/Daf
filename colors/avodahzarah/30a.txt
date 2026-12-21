@@ -10,7 +10,7 @@ proof     | ת"ש העיד
 tannaic   | העיד רבי
 story     | רבי ינאי
 statement | אמר רב
-proof     | והא רבה
+question  | והא רבה
 story     | א"ל לשמעיה
 answer    | אחייא מסר
 question  | ואמזיגא לא

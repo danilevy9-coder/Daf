@@ -2,7 +2,7 @@ story     | בפיקעא אורי
 statement | וה"מ פיקעא
 story     | רבי אבהו
 question  | מאי אורי
-statement | כי הא
+answer    | כי הא
 tannaic   | תני רב
 question  | מ"ט מזריף
 answer    | מזריף זריף

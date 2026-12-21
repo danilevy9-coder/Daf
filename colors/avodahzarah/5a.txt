@@ -26,7 +26,6 @@ statement | וא"ר יוסי
 verse     | [כי לא
 answer    | לא תימא
 question  | למימרא דאי
-proof     | והכתיב פרשת
 answer    | על תנאי
 question  | ומי כתיבי
 answer    | אין דהכי

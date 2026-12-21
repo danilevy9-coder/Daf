@@ -5,7 +5,7 @@ question  | מ"ט משום
 verse     | דכתי' ותאכל
 question  | ומנא לן
 verse     | לעשות משפט
-statement | וטעמא מאי
+question  | וטעמא מאי
 answer    | איבעית אימא
 statement | אמר להם
 verse     | אמר להם
@@ -38,6 +38,5 @@ verse     | וראשונות ישמיענו
 statement | שבע מצות
 question  | ומנלן דלא
 tannaic   | דתני רב
-statement | ראה ז'
 question  | איתגורי איתגור
 answer    | אמר מר

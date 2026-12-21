@@ -5,15 +5,12 @@ inquiry   | בעא מיניה
 story     | א"ל אסורים
 question  | איתיביה כל
 answer    | א"ל ברוך
-statement | הכנו שגנזנום
 proof     | לימא מסייע
 tannaic   | מזרחית צפונית
 answer    | אמר רב
 verse     | התם קרא
-statement | אמרי היכי
+answer    | אמרי היכי
 question  | ואמאי ליתברינהו
-statement | ליתברינהו ולישקלינהו
-proof     | מי לא
 answer    | אלא אמר
 tannaic   | מתני' עובד
 story     | גמ' מתני

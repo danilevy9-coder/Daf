@@ -5,17 +5,17 @@ answer    | ספק מגע
 story     | ההיא מסוביתא
 statement | לא מסרה
 question  | למימרא דטהרות
-proof     | אין דאיתמר
+answer    | אין דאיתמר
 question  | מיתיבי הפנימית
 tannaic   | הפנימית של
-statement | קשיא לרב
+question  | קשיא לרב
 answer    | אמר לך
 proof     | ת"ש רשב"ג
 tannaic   | רשב"ג אומר
-statement | קשיא לרבי
+question  | קשיא לרבי
 answer    | אמר לך
 proof     | ת"ש גגו
-statement | קשיא לרב
+question  | קשיא לרב
 answer    | אמר לך
 tannaic   | מתני' בולשת
 answer    | גמ'

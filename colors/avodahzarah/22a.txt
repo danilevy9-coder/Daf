@@ -2,7 +2,6 @@ answer    | אריסותא לר"ש
 question  | כותי נמי
 answer    | כותי לא
 question  | א"ה מאי
-statement | תיפוק ליה
 story     | הנהו מוריקאי
 question  | איתיביה רבינא
 story     | רב גביהה
@@ -14,7 +13,6 @@ inquiry   | איבעיא להו
 proof     | ת"ש אם
 tannaic   | אם התנו
 rejection | אימא סיפא
-statement | אלא מהא
 none      | הדרן עלך
 tannaic   | אין מעמידין
 none      | גמ'

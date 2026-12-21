@@ -7,7 +7,7 @@ statement | ר' יוחנן
 question  | איתיביה רבי
 answer    | לא אידיהן
 proof     | א"ד איתיביה
-statement | אידיהן אין
+question  | אידיהן אין
 answer    | תנא אידי
 proof     | תניא כוותיה
 tannaic   | כשאמרו אסור
@@ -25,7 +25,6 @@ tannaic   | רבי יהודה
 question  | ולית ליה
 tannaic   | והתניא רבי
 answer    | אר"נ בר
-statement | עובד כוכבים
 story     | יתיב רב
 ruling    | הלכתא כרבי
 tannaic   | הנותן צמר

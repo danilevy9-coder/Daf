@@ -14,5 +14,4 @@ question  | לעובד כוכבים מ"ט
 answer    | דלמא אתי
 story     | הדר שרא
 proof     | תנן יין
-statement | מבוקעות אין
 answer    | אמר רב

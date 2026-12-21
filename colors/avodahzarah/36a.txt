@@ -2,8 +2,6 @@ statement | זליפתן של
 question  | אטו כולי
 answer    | אלא זליפתן
 question  | א"ל שמואל
-statement | בשלמא לדידי
-question  | אלא לדידך
 tannaic   | והתנן אין
 answer    | א"ל שמלאי
 question  | א"ל אשלח
@@ -15,7 +13,6 @@ question  | ושמן דניאל
 answer    | אלא דניאל
 question  | ור' יהודה
 tannaic   | והתנן אין
-statement | ועוד הא
-question  | אמר רב
+question  | ועוד הא
 answer    | הואיל ופשט
 question  | מאי קרא

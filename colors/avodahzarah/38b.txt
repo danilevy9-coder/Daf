@@ -6,7 +6,6 @@ story     | ר' חייא
 tannaic   | ת"ר הקפריסין
 question  | מאי שיעתא
 answer    | ארבב"ח אמר
-statement | הא שתין
 tannaic   | ת"ר הכוספן
 answer    | א"ר ינאי
 question  | ודלמא אדמויי

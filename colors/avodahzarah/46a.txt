@@ -27,7 +27,6 @@ rejection | לא לעולם
 answer    | כגון שזקף
 question  | ולמאן אי
 answer    | לא צריכא
-statement | כי הא
 inquiry   | או דלמא
 statement | תיקו בעי
 inquiry   | בעי רמי

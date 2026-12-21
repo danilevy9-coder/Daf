@@ -11,7 +11,7 @@ question  | ורבי יוחנן
 answer    | הכי השתא
 question  | ואין ספק מוציא מידי ודאי והתניא
 tannaic   | והתניא חבר
-statement | והא הכא
+question  | והא הכא
 answer    | התם ודאי
 question  | ואין ספק
 tannaic   | והתניא אמר

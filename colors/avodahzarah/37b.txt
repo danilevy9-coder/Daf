@@ -1,7 +1,7 @@
-statement | סוסביל בראשו
+answer    | סוסביל בראשו
 tannaic   | ועל משקה
 question  | מאי דכן
-statement | רב אמר
+answer    | רב אמר
 tannaic   | ועל דיקרב
 question  | יוסף אסרא
 verse     | וכל אשר
@@ -26,6 +26,5 @@ verse     | אמר קרא
 question  | אלא מעתה
 answer    | אלא כמים
 question  | אלא מעתה
-proof     | וכי תימא
 answer    | אלא כמים
 question  | מידי אור

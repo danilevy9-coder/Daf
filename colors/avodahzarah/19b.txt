@@ -21,7 +21,6 @@ question  | פשיטא משמשי
 answer    | אמר רבי
 question  | עבודת כוכבים
 answer    | אלא אמר
-statement | עבודת כוכבים
 tannaic   | מתני' ואין
 question  | גמ' מנהני
 answer    | אמר רבי

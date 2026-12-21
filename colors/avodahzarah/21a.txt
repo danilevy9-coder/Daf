@@ -8,10 +8,9 @@ question  | אי הכי
 answer    | היא גופה
 question  | והא שכירות
 answer    | התם לאו
-statement | כיבוש יחיד
 tannaic   | בחוץ לארץ
 question  | מ"ט שדות
-statement | שדות דאית
+answer    | שדות דאית
 tannaic   | ובסוריא מוכרין
 question  | מ"ט קסבר
 answer    | כיבוש יחיד

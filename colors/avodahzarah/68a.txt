@@ -8,9 +8,9 @@ inquiry   | איבעיא להו
 statement | תיקו אמר
 story     | נפק דק
 tannaic   | שאור של
-statement | והא הכא
+proof     | והא הכא
 answer    | א"ר זירא
 proof     | ת"ש שאור
 tannaic   | שאור של
-statement | והא הכא
+proof     | והא הכא
 question  | וכי תימא

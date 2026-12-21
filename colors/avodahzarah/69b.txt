@@ -5,7 +5,6 @@ tannaic   | המניח עובד
 statement | דלמא אתי
 question  | מיתיבי ארשב"ג
 answer    | רבן שמעון
-statement | אי בשל
 ruling    | אמר רבא
 tannaic   | דתנן היה
 question  | פשיטא מהו

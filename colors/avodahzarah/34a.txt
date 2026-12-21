@@ -1,4 +1,4 @@
-statement | להו אנא
+answer    | להו אנא
 question  | מ"ט התורה
 answer    | התורה העידה
 question  | מ"ש מיין

@@ -3,7 +3,7 @@ statement | גמ' וצריכא
 story     | ההוא גברא
 tannaic   | מתני' כיצד
 question  | גמ' אותן
-statement | פליגי בה
+answer    | פליגי בה
 proof     | תניא כמ"ד
 statement | איתמר עבודת
 question  | אדרבה דרך

@@ -4,11 +4,9 @@ answer    | אלא הואיל
 question  | והרי שביעית
 tannaic   | האומר לפועל
 answer    | א"ר אבהו
-statement | יין נסך
 tannaic   | דתניא החמרין
 question  | מאי שכרן
 answer    | ואלא דקדוש
 question  | ומי קדוש
-statement | אמר אביי
-answer    | לעולם יהבינן
+answer    | אמר אביי
 tannaic   | לא יאמר

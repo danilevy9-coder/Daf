@@ -1,4 +1,4 @@
-statement | כל תלתין
+answer    | כל תלתין
 question  | וכי א"ל
 answer    | אמר רב
 question  | ומעיקרא מאימת
@@ -8,8 +8,7 @@ story     | והא רב
 answer    | שאני רב
 tannaic   | וקרטסים וכו'
 question  | מאי קרטסים
-statement | אמר רב
-answer    | יום שתפסה
+answer    | אמר רב
 question  | והתניא קרטסים
 answer    | אמר רב
 story     | דכי אתא

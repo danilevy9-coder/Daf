@@ -13,10 +13,8 @@ statement | אמר רב
 tannaic   | ת"ר לא
 question  | מאי סכנה
 answer    | סכנת שברירי
-statement | אי איכא
 tannaic   | מתני' עיר
 statement | גמ' אמר
 question  | מאי טעמא
 verse     | דאמר קרא
-verse     | לא ידבק
-statement | נהנה הוא
+answer    | נהנה הוא

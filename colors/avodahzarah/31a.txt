@@ -10,7 +10,6 @@ tannaic   | דתניא אחד
 statement | א"ר חייא
 question  | היכי דמי
 answer    | אמר רבא
-statement | נוד בדיסקיא
 tannaic   | ת"ר בראשונה
 question  | מעיקרא מאי
 answer    | מעיקרא סבור

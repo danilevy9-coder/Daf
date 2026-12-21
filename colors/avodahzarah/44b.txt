@@ -5,12 +5,12 @@ statement | א"ר חמא
 question  | מה גנובתיה
 answer    | דקאמר לו
 question  | וכי משתין
-statement | פעור יוכיח
+answer    | ואני אומר
 question  | וכי בא
 tannaic   | עבודת כוכבים
-statement | ואני אומר
+answer    | ואני אומר
 question  | וכי משתינין
 tannaic   | רק בפניה
-statement | ואני אומר
+answer    | ואני אומר
 question  | וכי אמר
-statement | ואני אומר
+answer    | ואני אומר

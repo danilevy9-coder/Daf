@@ -15,11 +15,8 @@ answer    | הא בצנעא
 story     | אמרו ליה
 proof     | תניא דמסייעא
 answer    | אמר להו
-statement | לא תימא
-answer    | חזקיה אמר
 question  | מתקיף לה
 answer    | אלא אמר
-statement | כגון שניסך
 story     | אמר להו
 statement | היתה בהמת
 question  | מנא לן

@@ -1,10 +1,10 @@
 verse     | ואלא מכלים
-statement | ואמר מר
+question  | ואמר מר
 answer    | אלא כיון
 statement | כי אתא
 question  | מ"ט דמ"ד
 verse     | אמר קרא
-statement | הוא ולא
+answer    | הוא ולא
 question  | ואידך ההוא
 statement | עבודת כוכבים הא
 verse     | כי יובל

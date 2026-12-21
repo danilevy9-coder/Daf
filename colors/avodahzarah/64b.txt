@@ -1,7 +1,7 @@
 proof     | תניא נמי
 tannaic   | שירשו אבל
 inquiry   | הדור יתבו
-statement | אמר להו
+answer    | אמר להו
 question  | מיתיבי ישראל
 tannaic   | ישראל שמצא
 question  | מאי עובדה
@@ -11,11 +11,9 @@ tannaic   | איזהו גר
 question  | שמנו כיינו ס"ד
 answer    | אלא יינו
 tannaic   | ולשאר כל
-statement | קתני מיהא
-question  | לאו דמבטל
+question  | קתני מיהא
 answer    | אר"נ בר
-proof     | וכדתניא ישראל
 tannaic   | ובעובד כוכבים
 verse     | רשותי קנויה
-back      | רשותי מבוטלת
+tannaic   | רשותי מבוטלת
 story     | רב יהודה

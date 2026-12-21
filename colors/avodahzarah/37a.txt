@@ -6,7 +6,6 @@ question  | מאי היא
 tannaic   | דתנן זה
 question  | מאן רבותינו
 answer    | אמר רב
-statement | סברי לה
 story     | א"ל רבי
 question  | ותיבעי לך
 tannaic   | הרי זה
@@ -16,4 +15,3 @@ statement | אמר אביי
 tannaic   | העיד יוסי
 question  | מאי אייל
 answer    | רב פפא
-statement | רב פפא

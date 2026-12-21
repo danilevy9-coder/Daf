@@ -6,7 +6,7 @@ story     | ההוא עובדא
 statement | גופא אמר
 question  | איתיביה רב
 tannaic   | יינן גדולים
-statement | קתני מיהת
+question  | קתני מיהת
 answer    | תרגמה אבני
 question  | הא וכן
 answer    | הא קמ"ל

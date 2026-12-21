@@ -9,8 +9,7 @@ statement | אמר רב
 verse     | בנות מלכים
 statement | אמר ר"נ
 tannaic   | שכרו לעשות
-statement | ואע"ג דלא
-question  | ורמינהי השוכר
+question  | ואע"ג דלא
 answer    | אמר אביי
 question  | והתניא השוכר
 tannaic   | השוכר את החמור

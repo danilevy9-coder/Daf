@@ -7,7 +7,7 @@ question  | אלא איזהו
 answer    | זה העובד
 question  | מיתיבי אכל
 tannaic   | אכל פרעוש
-statement | והא הכא
+question  | והא הכא
 answer    | התם בעי
 tannaic   | אמר מר
 question  | השתא אחותי

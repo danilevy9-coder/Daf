@@ -1,4 +1,4 @@
-statement | והכא באילן
+answer    | והכא באילן
 question  | ממאי מדקתני
 answer    | מדקתני סיפא
 tannaic   | מפני מה

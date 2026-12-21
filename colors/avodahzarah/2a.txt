@@ -8,10 +8,9 @@ answer    | אמר לך
 question  | ומאן דתני
 answer    | אמר לך
 question  | והאי יתנו
-statement | הא בישראל
+answer    | הא בישראל
 verse     | יתנו עידיהם
-back      | אלו ישראל
-answer    | אלא אמר
+answer    | אלו ישראל
 statement | דרש ר'
 verse     | כל הגוים
 statement | אמר להם

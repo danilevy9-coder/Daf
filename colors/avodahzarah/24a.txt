@@ -1,6 +1,6 @@
 story     | בששים רבוא
 answer    | אבני שהם
-proof     | ועוד קתני
+question  | ועוד קתני
 tannaic   | לשנה אחרת
 answer    | התם על
 question  | ורבי אליעזר

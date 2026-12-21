@@ -14,4 +14,3 @@ ruling    | הלכה כר"ש ואין
 tannaic   | נטל חבית
 statement | אמר רב
 question  | איתיביה רב
-statement | בחמתו אין

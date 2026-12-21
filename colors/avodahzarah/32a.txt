@@ -4,9 +4,8 @@ question  | מאי הדרייני
 answer    | אמר רב
 statement | כי אתא
 inquiry   | איבעיא להו
-statement | רוצה בקיומו
 proof     | ת"ש דר"א
-statement | חד אסר
+answer    | חד אסר
 question  | מיתיבי הדרדורין
 tannaic   | הדרדורין והרוקבאות
 question  | אסור לעשות

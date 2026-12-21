@@ -2,7 +2,7 @@ verse     | תנהו ענין
 tannaic   | עבודת כוכבים
 question  | והא בכלים
 verse     | אמר קרא
-statement | מקיש אלהיהם
+answer    | מקיש אלהיהם
 question  | ורבי ישמעאל
 answer    | סברא הוא
 question  | אימא דישראל
@@ -45,10 +45,9 @@ statement | אמר רב
 verse     | אצל מזבח בעי
 inquiry   | בעי רב
 question  | עבודת כוכבים
-statement | ממשמשין גמרינן
+inquiry   | ממשמשין גמרינן
 question  | מאי איריא
 answer    | רב המנונא
-statement | והכי קמיבעיא
 inquiry   | כי הדרא
 question  | ותיבעי ליה
 answer    | חדא מגו

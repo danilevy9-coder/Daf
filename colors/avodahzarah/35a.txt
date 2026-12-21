@@ -1,12 +1,11 @@
-statement | מכלל דאיסורי
-question  | ולהדר ליה
+question  | מכלל דאיסורי
 answer    | אמרי הכא
 tannaic   | השיאו לדבר
 question  | מאי כי
-statement | כי אתא
+answer    | כי אתא
 verse     | רבש"ע עריבים
 question  | מ"ש האי
-statement | אר"ש בן
+answer    | אר"ש בן
 story     | אמר ליה
 question  | מ"ט אמר
 answer    | אמר עולא
@@ -17,5 +16,4 @@ answer    | כדעולא דאמר
 question  | מגדף בה
 tannaic   | והתנן קיבת
 question  | והוינן בה
-statement | ואמר שמואל
 answer    | ל"ק

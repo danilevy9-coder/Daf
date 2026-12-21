@@ -5,7 +5,6 @@ answer    | אתו בהו
 question  | ולישויה גיסטרא
 answer    | אמר אביי
 verse     | אמר קרא
-verse     | ונתצתם את
 answer    | רבא אמר
 question  | נראה מום
 answer    | ה"מ בזמן
@@ -13,8 +12,6 @@ question  | וליהוי כמטיל
 answer    | בעל מום
 story     | אשכחיה רבי
 question  | קתני בהמה
-statement | עבד ישראל
-question  | כי קא
 answer    | א"ל מאי
 tannaic   | תניא העובדי
 inquiry   | א"ל ר'

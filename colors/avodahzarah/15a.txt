@@ -11,7 +11,7 @@ question  | שאלה קנייה
 answer    | אלא אמר
 question  | מתקיף לה
 tannaic   | והתנן אף
-statement | ואי ס"ד
+question  | ואי ס"ד
 answer    | שאני עבודת
 verse     | ולא תביא
 question  | מתקיף לה

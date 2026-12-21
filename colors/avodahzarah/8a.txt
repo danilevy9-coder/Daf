@@ -1,4 +1,4 @@
-statement | רבי יהושע
+answer    | רבי יהושע
 tannaic   | לא כדברי
 statement | (אמר רב
 tannaic   | מתני' ואלו
@@ -10,7 +10,7 @@ tannaic   | ת"ר יום
 verse     | ותיטב לה'
 statement | ואמר רב
 verse     | ותיטב לה'
-back      | מקרין תרתי
+statement | מקרין תרתי
 tannaic   | תנא כוותיה
 statement | אמר רב
 question  | בשלמא אותו

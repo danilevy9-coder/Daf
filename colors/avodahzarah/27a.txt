@@ -7,15 +7,13 @@ verse     | ת"ל ואתה
 statement | אמר רב
 question  | מאי טעמא
 verse     | דכתיב לה'
-statement | לה' המול
+answer    | לה' המול
 question  | ואידך הכתיב
 verse     | לה' המול
 answer    | ההוא בפסח
 question  | ואידך נמי
 answer    | דברה תורה
 statement | איתמר מנין
-question  | מנין למילה
-statement | דרו בר
 question  | מאי בינייהו
 answer    | ערבי מהול
 question  | ולמאן דאמר

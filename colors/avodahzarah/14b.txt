@@ -1,6 +1,5 @@
-statement | לא סתמן
+question  | לא סתמן
 answer    | אמרי לעולם
-statement | ופירושן אצטריכא
 inquiry   | בעי רב
 statement | תיקו ר"מ
 tannaic   | ר"מ אומר

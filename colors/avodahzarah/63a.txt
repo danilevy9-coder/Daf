@@ -5,15 +5,13 @@ verse     | ואיש כי
 answer    | אלא דאמר
 inquiry   | בעי רב
 proof     | ותפשוט מדרבי
-statement | שקדמה והקריבתו
 rejection | דרבי אליעזר
 inquiry   | מיפשט פשיטא
 statement | תיקו בא
 tannaic   | בא עליה
 question  | ורמינהי בא
 tannaic   | בא עליה
-statement | אר"נ בר
-answer    | לא קשיא
+answer    | אר"נ בר
 question  | וכי אמר
 answer    | בזונה עובדת
 question  | אי דקאי

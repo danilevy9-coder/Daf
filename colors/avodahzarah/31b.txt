@@ -1,6 +1,5 @@
 tannaic   | השולח חבית
-statement | אמר רבי
-answer    | לא קשיא
+answer    | אמר רבי
 question  | מתקיף לה
 answer    | אלא אמר
 statement | אתמר מפני

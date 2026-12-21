@@ -6,16 +6,12 @@ tannaic   | אמר רב
 statement | אמר רבינא
 question  | מאי קא
 rejection | מי דמי
-statement | שביעית מלאכה
 question  | ואלא זיהום
 rejection | מי דמי
-statement | זיהום אוקומי
 question  | ואלא זיהום
 rejection | ודלמא כדרב
-statement | תרי קשקושי
 question  | ואלא סיכה
 rejection | מי דמי
-statement | הכא אוקומי
 answer    | היינו דקא"ל
 statement | אמר רב
 question  | א"ל אביי

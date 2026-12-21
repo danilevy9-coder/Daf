@@ -18,9 +18,8 @@ answer    | התם דלאכילה
 question  | ולהקרבה סגי
 tannaic   | (והתנן) שואלין
 answer    | אנן דשכיחי
-statement | אינהו דמחוסר
 verse     | דכתיב ומכל
-statement | אמרה תורה
+answer    | אמרה תורה
 question  | האי מיבעי
 answer    | טריפה מלחיות
 question  | הניחא למאן

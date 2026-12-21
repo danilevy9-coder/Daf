@@ -1,4 +1,4 @@
-statement | דמשכא להו
+answer    | דמשכא להו
 question  | והאמר רבא
 answer    | נהי דפטור
 statement | מיד הקב"ה
@@ -16,7 +16,6 @@ statement | והקב"ה יושב
 verse     | יושב בשמים
 statement | א"ר יצחק
 question  | איני והא
-statement | שלישיות יושב
 verse     | לויתן זה
 statement | אמר רב
 question  | א"ל רב
@@ -33,9 +32,8 @@ question  | ומעיקרא מאן
 answer    | איבעית אימא
 question  | ובליליא מאי
 answer    | איבעית אימא
-statement | רוכב על
 verse     | רכב אלהים
-statement | אל תקרי
+answer    | אל תקרי
 verse     | יומם יצוה
 statement | אמר רבי
 verse     | יומם יצוה
