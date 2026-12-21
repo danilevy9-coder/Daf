@@ -461,12 +461,13 @@
   // The passage the panel is showing (null when it shows something that is not a passage), and the
   // two arrows beside the close button that step to the passage before or after it.
   var curSeg = null, pendingPass = null;
-  var UP = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-  var DOWN = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  // As in the bar at the top, and as in a Hebrew book: left goes on, right goes back.
+  var LEFT = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var RIGHT = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   var sheetnav = document.createElement('span');
   sheetnav.id = 'sheetnav'; sheetnav.hidden = true;
-  sheetnav.innerHTML = '<button type="button" data-pstep="-1" aria-label="Previous passage" title="Previous passage">' + UP + '</button>' +
-    '<button type="button" data-pstep="1" aria-label="Next passage" title="Next passage">' + DOWN + '</button>';
+  sheetnav.innerHTML = '<button type="button" data-pstep="1" aria-label="Next passage" title="Next passage">' + LEFT + '</button>' +
+    '<button type="button" data-pstep="-1" aria-label="Previous passage" title="Previous passage">' + RIGHT + '</button>';
   sheet.insertBefore(sheetnav, sheetb);
   function passOrder() {                    // the passages of this amud, in the order they stand on the daf
     var o = [];
@@ -510,7 +511,7 @@
     var s = study.segs[seg];
     if (!s) return '';
     return '<h4>The passage</h4><div class="he">' + esc(s.he) + '</div><div class="en">' + s.en + '</div>' +
-      '<div class="pnav"><button type="button" data-pstep="-1">' + UP + ' Previous</button><button type="button" data-pstep="1">Next ' + DOWN + '</button></div>';
+      '<div class="pnav"><button type="button" data-pstep="1">' + LEFT + ' Next</button><button type="button" data-pstep="-1">Previous ' + RIGHT + '</button></div>';
   }
   function comsHtml(coms, on) {
     if (!coms.length) return '';
