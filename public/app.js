@@ -64,11 +64,39 @@
       return '<span class="' + cls.trim() + '"' + (r[2] ? ' data-k="' + r[2] + '"' : '') + '>' + inner + '</span>';
     }).join('');
   }
+  var CHEV = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  key.addEventListener('click', function (e) {
+    if (!e.target.closest('#kshow')) return;
+    var open = key.classList.contains('shut');
+    key.classList.toggle('shut', !open);
+    lset('daf-key', open ? '1' : '0');
+    $('kshow').setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  // Below the daf, the long lists (the masechtos, the credits) stay folded until asked for.
+  // Done here and not in the page itself, so the page a search engine reads is as it was.
+  (function () {
+    function fold(box, label, keep) {
+      if (!box || box.querySelector('details.fold')) return;
+      var d = document.createElement('details'), sm = document.createElement('summary');
+      d.className = 'fold'; sm.textContent = label; d.appendChild(sm);
+      Array.prototype.slice.call(box.childNodes).forEach(function (n) { if (n !== keep) d.appendChild(n); });
+      box.insertBefore(d, box.firstChild);
+    }
+    var sh = $('shas'), h2 = sh && sh.querySelector('h2');
+    if (sh) { var lab = h2 ? h2.textContent : 'מסכתות הש״ס'; if (h2) h2.parentNode.removeChild(h2); fold(sh, lab, null); }
+    fold($('foot'), 'About this site and credits', $('offline'));
+  })();
   function drawKey() {
     key.innerHTML = '';
     var cats = doc.cats || [];
     key.hidden = !cats.length;
     if (!cats.length) return;
+    var open = ls('daf-key') === '1';          // folded away until the reader asks for it
+    key.classList.toggle('shut', !open);
+    var t = document.createElement('button');
+    t.type = 'button'; t.id = 'kshow'; t.setAttribute('aria-expanded', open ? 'true' : 'false');
+    t.innerHTML = '<b>מקרא הצבעים</b> <i>Colour key</i> ' + CHEV;
+    key.appendChild(t);
     cats.forEach(function (c) {
       var b = document.createElement('span');
       b.className = 'chip k-' + c;
@@ -647,13 +675,13 @@
 
   function drawBack() {
     if (!study || !study.back || !study.back.length) { back.hidden = true; back.innerHTML = ''; return; }
-    var h = '<h2>מאחורי הגמרא</h2>';
+    var h = '<details class="fold" id="backall"><summary>מאחורי הגמרא <small>' + study.back.length + '</small></summary>';
     study.back.forEach(function (b, i) {
       h += '<details id="back' + i + '"><summary>' + esc(b.s) + '<small>' + esc(b.r) + '</small></summary>' +
         '<p><button data-goto="' + b.w + '">על: ' + esc(rawWords(b.w, 5)) + ' ←</button></p>' +
         '<div class="txt">' + b.h + '</div><a href="' + b.u + '" target="_blank" rel="noopener">Open on Sefaria</a></details>';
     });
-    back.innerHTML = h; back.hidden = false;
+    back.innerHTML = h + '</details>'; back.hidden = false;
   }
   function rawWords(i, n) { var o = []; for (var j = i; j < i + n; j++) { var w = rawWord(j); if (w) o.push(w); } return o.join(' '); }
   function gotoWord(i) {
@@ -709,7 +737,7 @@
     else if (b.hasAttribute('data-note')) selectNote(+b.getAttribute('data-note'));
     else if (b.hasAttribute('data-back')) {
       var d = $('back' + b.getAttribute('data-back'));
-      if (d) { d.open = true; closeSheet(); d.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+      if (d) { if ($('backall')) $('backall').open = true; d.open = true; closeSheet(); d.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
     }
   }
   sheet.addEventListener('click', sheetClick);

@@ -60,6 +60,14 @@ body{font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;}
 body.nocolor #page .k{background:none;}
 #key{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;padding:8px 10px;background:#f7f4ed;border-bottom:1px solid #d9d4c8;}
 #key[hidden]{display:none;}
+/* the colour key is folded until its button is pressed */
+#kshow{order:-1;flex:0 0 100%;display:flex;align-items:center;justify-content:center;gap:7px;margin:0;padding:2px 0;border:0;background:none;color:#55524c;font:inherit;font-size:13px;cursor:pointer;direction:rtl;}
+#kshow b{font-family:"Mekorot Vilna Bold","Mekorot Vilna",serif;font-weight:normal;font-size:16px;}
+#kshow i{font-style:normal;direction:ltr;}
+#kshow svg{transition:transform .15s;}
+#key:not(.shut) #kshow svg{transform:rotate(180deg);}
+#key.shut{padding:4px 10px;}
+#key.shut .chip{display:none;}
 .chip{display:inline-flex;align-items:baseline;gap:6px;padding:3px 9px;border-radius:6px;font-size:14px;color:#141414;border:2px solid transparent;}
 .chip b{font-family:"Mekorot Vilna Bold","Mekorot Vilna",serif;font-weight:normal;font-size:16px;}
 .chip i{font-style:normal;font-size:12px;direction:ltr;}
@@ -173,6 +181,7 @@ body.night .chip{color:var(--ink);}
 body.night .chip.on{border-color:var(--ink);}
 body.night #ktoggle,body.night.nocolor .chip{background:#2a2825;color:var(--ink);border-color:#514c43;}
 body.night #foot{color:#a39d90;}
+body.night #kshow{color:#a39d90;}
 body.night .tbox{border-color:#ddd;border-image:repeating-linear-gradient(45deg,#ddd 0 1.6px,var(--paper) 1.6px 4.2px) 12;}
 body.night .tbox:before,body.night .tbox:after{border-color:#ddd;}
 body.night .w.tg{background:#9a3412 !important;outline-color:#fdba74;}
@@ -185,7 +194,8 @@ body.night #sheetb .chipk{color:var(--ink);}
   :root,body.night{--paper:#fff;--ink:#000;--desk:#fff;
     --k-tannaic:#bcd4ff;--k-verse:#dcc9f6;--k-statement:#fff0a3;--k-question:#ffbfbf;--k-answer:#c6ecb0;--k-inquiry:#ffc4ec;--k-proof:#a6e6e0;--k-rejection:#ffbe8c;--k-story:#eadbb8;--k-ruling:#c5ccd6;}
   html,body{background:#fff !important;}
-  #bar,#menu,#search,#sheet,#foot,#back,#key #ktoggle{display:none !important;}
+  #bar,#menu,#search,#sheet,#foot,#back,#key #ktoggle,#key #kshow{display:none !important;}
+  #key.shut .chip{display:inline-flex !important;}
   #key{background:none;border:0;padding:0 0 4px;}
   .chip{font-size:10px;padding:1px 6px;}
   body.sheet-open{padding-bottom:0;}
@@ -243,3 +253,13 @@ body.plain #ptop a{color:#f3efe6;text-decoration:none;font-family:"Mekorot Vilna
 /* the close button and the passage arrows stay put while the panel scrolls: solid, so the text does not show through */
 #sheetx{background:linear-gradient(var(--hover),var(--hover)),var(--panel);box-shadow:0 0 0 5px var(--panel);}
 #sheetnav{background:var(--panel);border-radius:20px;box-shadow:0 0 0 5px var(--panel);}
+
+/* Lists below the daf that open on request: the back of the volume, the masechtos, the credits. */
+details.fold{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:10px 16px;}
+details.fold>summary{cursor:pointer;}
+#shas details.fold>summary{font-family:"Mekorot Vilna Bold",serif;font-size:20px;line-height:1.3;}
+#foot details.fold{margin-bottom:8px;}
+#foot details.fold>summary{font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:15px;font-weight:600;}
+#back details.fold{padding:10px 16px;}
+#back details.fold>summary small{font-family:system-ui,sans-serif;font-size:13px;}
+#back details.fold details{background:none;}
