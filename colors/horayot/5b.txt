@@ -1,7 +1,5 @@
 question  | ורבי שמעון
 verse     | אמר אביי
-verse     | והיה אם
-verse     | רבא אמר
 statement | וצריכא דאי
 verse     | לכל העם
 statement | ואי כתב
@@ -28,8 +26,6 @@ inquiry   | איבעיא להו
 proof     | תא שמע
 tannaic   | מה הן
 question  | שני פרים
-statement | שמנה פרים
-question  | אלא דחטא
 answer    | אלא בהוראת
 rejection | ותסברא תנא
 question  | תנא קמא
@@ -45,7 +41,6 @@ verse     | ויעמד יהושפט
 question  | מאי חדשה
 answer    | א"ר יוחנן
 question  | מתקיף לה
-statement | דלמא שאני
 answer    | אלא אמר
 verse     | ויאמר אלי
 question  | א"ל רב
@@ -56,5 +51,4 @@ tannaic   | אם ללמד
 verse     | ועשה את
 tannaic   | [אלא] יכול
 verse     | ת"ל ופר
-verse     | ופר שני
-back      | שני לעולה
+tannaic   | שני לעולה

@@ -3,23 +3,17 @@ question  | הכל עולה סלקא
 answer    | אלא הכל
 tannaic   | דתניא רבי
 question  | בשלמא לרבי
-statement | אי נמי
-question  | אלא לרבי
-answer    | כגון דחטאו
+answer    | כגון דחטאו והדר
 question  | והא מייתי
 answer    | אמר רב
-statement | כי גמירי
 question  | מנא ליה
 answer    | אלא דוקיא
 statement | והא מייתי
 answer    | אלא שמע
 question  | מי דמי
-statement | שעיר ר"ח
 answer    | אלא טעמא
 verse     | כפר לעמך
 question  | מי דמי
-statement | התם כולהו
-question  | אלא הכא
 answer    | אין הכי
 verse     | ורבים מהכהנים
 question  | ודלמא מועטין

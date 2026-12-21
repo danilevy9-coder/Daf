@@ -16,7 +16,6 @@ answer    | קסבר שכן
 question  | והכתיב ויצוק
 verse     | וימשח הכי
 answer    | הכי קאמר
-statement | משום דוימשח
 tannaic   | ת"ר כשמן
 verse     | ויאמר המלך
 statement | אמר רבי
@@ -24,23 +23,19 @@ verse     | והיו עיניך
 statement | וכי גרסיתו
 tannaic   | המשוח בשמן
 verse     | ת"ל כהן
-verse     | כהן אי
 tannaic   | אי כהן
 verse     | ת"ל משיח
-verse     | משיח אי
 tannaic   | אי משיח
 verse     | תלמוד לומר
-verse     | והכהן המשיח
-back      | שאינו משיח
+tannaic   | שאינו משיח
 question  | מאי משמע
 answer    | כדאמר רבא
-statement | אמר מר
+tannaic   | אמר מר
 question  | מלך פר
-answer    | שעיר הוא
+answer    | איצטריך ס"ד
 tannaic   | אין בין
 question  | מ"ט דר"מ
 tannaic   | דתניא משיח
 verse     | תלמוד לומר
-verse     | הכהן המשיח
 question  | במאי אוקימתיה
 answer    | כרבנן

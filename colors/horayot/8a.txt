@@ -1,10 +1,9 @@
 tannaic   | ושוין שאין
 question  | מנלן דכתיב
 verse     | דכתיב וכפר
-statement | רבי סבר
+answer    | רבי סבר
 question  | מידי כל
 answer    | אין דאם
-statement | ורבנן מי
 tannaic   | מתני' אין
 question  | גמ' מנלן
 tannaic   | דתניא רבי
@@ -22,7 +21,7 @@ verse     | ועשו אחת
 answer    | מה צבור
 question  | יחיד אמר
 verse     | אמר קרא
-statement | וילמד תחתון
+answer    | וילמד תחתון
 tannaic   | ולא בעבודת
 question  | בעבודת כוכבים מנלן
 tannaic   | דת"ר לפי
@@ -41,12 +40,9 @@ answer    | מפיק ליה
 tannaic   | לפי שמצינו
 verse     | ת"ל תורה
 question  | מתקיף לה
-statement | נייתי פר
-question  | (אלמה לא)
-statement | ס"ד אמינא
+answer    | (אלמה לא)
 verse     | אמר קרא
-statement | איזו היא
-answer    | הוי אומר
+answer    | איזו היא
 tannaic   | דבי רבי
 verse     | אשר דבר
 tannaic   | וכתיב אשר

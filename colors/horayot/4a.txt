@@ -3,12 +3,9 @@ tannaic   | אמר לו
 answer    | אמר רבא
 tannaic   | הורו לו
 verse     | ת"ל ונעלם
-verse     | ונעלם דבר
 tannaic   | ולא שתתעלם
 verse     | תלמוד לומר
-verse     | ונעלם דבר
 tannaic   | ולא כל
-statement | אמר מר
 question  | ואי בקיום
 answer    | תנא הכי
 verse     | ונעלם דבר
@@ -16,7 +13,7 @@ question  | מאי משמע
 answer    | אמר עולא
 statement | חזקיה אמר
 verse     | ועשו אחת
-back      | מכל מצות ולא
+statement | מכל מצות ולא
 question  | מצות תרתי
 answer    | אמר ר"נ
 statement | רב אשי
@@ -40,12 +37,10 @@ verse     | כל ימי
 proof     | תנן יש
 tannaic   | יש שבת
 question  | ואמאי הוצאה
-statement | הוצאה הא
 verse     | לא תוציאו
 answer    | [דאמרי הוצאה
 proof     | תנן יש
 tannaic   | יש עבודת
 question  | ואמאי המשתחוה
 verse     | המשתחוה הא
-verse     | לא תשתחוה
 answer    | דאמרי כי

@@ -6,18 +6,17 @@ tannaic   | מתני' אין
 question  | גמ' מנא
 answer    | אמר רב
 verse     | ואשם בחטאת
-statement | בחטאת ובאשם
+answer    | בחטאת ובאשם
 verse     | ואשמו בצבור
-statement | בצבור מה
+answer    | בצבור מה
 question  | אי הכי
 verse     | והיה כי
 answer    | דנין (אשם
 question  | ומאי נ"מ
-tannaic   | והא תני
 verse     | ושב הכהן
-statement | ועוד נילף
+question  | ועוד נילף
 verse     | והוא טמא
-statement | אמר רב
+answer    | אמר רב
 question  | א"ל רב
 answer    | אלא אמר
 verse     | ואשם ומצות ה' אשר לא תעשינה מתני'

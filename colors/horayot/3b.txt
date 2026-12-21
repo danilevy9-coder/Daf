@@ -10,8 +10,6 @@ tannaic   | הורו ב"ד
 question  | טעמא דאמר
 answer    | אמרי ה"נ
 question  | מתיב רב
-statement | ואמר רב
-question  | מאי קרא
 verse     | במארה אתם
 question  | ואלא מאי
 answer    | ה"ק אי
@@ -23,7 +21,7 @@ tannaic   | מתני' הורו
 statement | גמ' אמר
 question  | מ"ט דר"ש
 answer    | הואיל וברשות
-statement | אמר רב
+statement | איכא דאמרי
 question  | א] מיתיבי
 tannaic   | פר העלם
 question  | אמאי כיון
