@@ -401,7 +401,11 @@
       drawEnglish();
       syncMenu();
       page.classList.remove('loading');
+      var pp = pendingPass && pendingPass.page === p && pendingPass.m === M ? pendingPass : null;
+      pendingPass = null;
+      var po = pp && study ? passOrder() : [];
       if (pendingFind && pendingFind.page === p && pendingFind.m === M) { var pf = pendingFind; pendingFind = null; setTimeout(function () { showFound(pf); }, 60); }
+      else if (po.length) { if (!pp.last) window.scrollTo(0, 0); setTimeout(function () { if (cur === p && M === m0) selectPassage(po[pp.last ? po.length - 1 : 0]); }, 60); }
       else window.scrollTo(0, 0);
       // warm the neighbours
       if (meta.pages[i + 1]) getPage(meta.pages[i + 1].page).catch(function () {});
@@ -454,8 +458,35 @@
     var r = e.getBoundingClientRect(), free = window.innerHeight * (sheet.hidden ? 1 : 0.5);
     if (r.top < 70 || r.bottom > free - 10) window.scrollBy({ top: r.top - Math.max(80, free * 0.4), behavior: 'smooth' });
   }
-  function openSheet(html) { sheetb.innerHTML = html; sheet.hidden = false; sheet.scrollTop = 0; document.body.classList.add('sheet-open'); }
-  function closeSheet() { sheet.hidden = true; document.body.classList.remove('sheet-open'); }
+  // The passage the panel is showing (null when it shows something that is not a passage), and the
+  // two arrows beside the close button that step to the passage before or after it.
+  var curSeg = null, pendingPass = null;
+  var UP = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var DOWN = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var sheetnav = document.createElement('span');
+  sheetnav.id = 'sheetnav'; sheetnav.hidden = true;
+  sheetnav.innerHTML = '<button type="button" data-pstep="-1" aria-label="Previous passage" title="Previous passage">' + UP + '</button>' +
+    '<button type="button" data-pstep="1" aria-label="Next passage" title="Next passage">' + DOWN + '</button>';
+  sheet.insertBefore(sheetnav, sheetb);
+  function passOrder() {                    // the passages of this amud, in the order they stand on the daf
+    var o = [];
+    if (study) study.gw.forEach(function (x, j) { if (x[0] != null && wordEl.g[j] && o.indexOf(x[0]) < 0) o.push(x[0]); });
+    return o;
+  }
+  function canStep(d) {
+    if (!study || curSeg == null) return false;
+    var o = passOrder(), k = o.indexOf(curSeg) + d;
+    if (k >= 0 && k < o.length) return true;
+    var i = index(cur) + d;
+    return i >= 0 && i < meta.pages.length;
+  }
+  function openSheet(html, seg) {
+    curSeg = seg == null ? null : seg;
+    sheetb.innerHTML = html; sheet.hidden = false; sheet.scrollTop = 0; document.body.classList.add('sheet-open');
+    sheetnav.hidden = curSeg == null;
+    Array.prototype.forEach.call(sheet.querySelectorAll('[data-pstep]'), function (b) { b.disabled = !canStep(+b.getAttribute('data-pstep')); });
+  }
+  function closeSheet() { sheet.hidden = true; curSeg = null; document.body.classList.remove('sheet-open'); }
   $('sheetx').addEventListener('click', function () { closeSheet(); clearMarks(); });
   var KIND = { r: 'רש"י', t: 'תוספות', g: 'גמרא' };
   var lastTap = null;                       // what the reader last touched, for a mistake report
@@ -478,7 +509,42 @@
   function passageHtml(seg) {
     var s = study.segs[seg];
     if (!s) return '';
-    return '<h4>The passage</h4><div class="he">' + esc(s.he) + '</div><div class="en">' + s.en + '</div>';
+    return '<h4>The passage</h4><div class="he">' + esc(s.he) + '</div><div class="en">' + s.en + '</div>' +
+      '<div class="pnav"><button type="button" data-pstep="-1">' + UP + ' Previous</button><button type="button" data-pstep="1">Next ' + DOWN + '</button></div>';
+  }
+  function comsHtml(coms, on) {
+    if (!coms.length) return '';
+    var h = '<h4>Rashi and Tosafos here</h4><div class="row">';
+    coms.forEach(function (x) {
+      var hot = on.some(function (o) { return o[0] === x[0] && o[1] === x[1]; });
+      h += '<button class="pill" data-com="' + x[0] + ':' + x[1] + '"' + (hot ? ' style="border-color:#c2410c"' : '') + '><small>' + KIND[x[0]] + '</small>' + esc(dhText(x[0], x[1])) + '</button>';
+    });
+    return h + '</div>';
+  }
+  // A whole passage, reached with the arrows: lit on the daf, with its English, its Rashi and Tosafos and its notes.
+  function selectPassage(seg) {
+    clearMarks();
+    var first = -1;
+    study.gw.forEach(function (x, j) { if (x[0] === seg && wordEl.g[j]) { wordEl.g[j].classList.add('sg'); if (first < 0) first = j; } });
+    if (first < 0) return;
+    var coms = segComments(seg);
+    coms.forEach(function (x) { markDh(x[0], x[1], 'warm'); });
+    lastTap = { kind: 'g', text: words('g', first, first + 7) };
+    var h = '<h3>' + esc(words('g', first, first + 4).replace(/[.:]$/, '')) + ' …</h3>';
+    var kEl = wordEl.g[first].closest('[data-k]');
+    if (kEl) { var k = kEl.getAttribute('data-k'); h += '<p><span class="chipk k-' + k + '">' + esc(meta.cats[k].he) + ' · ' + esc(meta.cats[k].en) + '</span></p>'; flashChip(k); }
+    h += comsHtml(coms, []) + passageHtml(seg) + notesHtml(seg);
+    openSheet(h, seg);
+    bring(wordEl.g[first]);
+  }
+  function stepPassage(d) {
+    if (!study || curSeg == null) return;
+    var o = passOrder(), k = o.indexOf(curSeg) + d;
+    if (k >= 0 && k < o.length) { selectPassage(o[k]); return; }
+    var i = index(cur) + d;                  // past the end of the amud: on to the one beside it
+    if (i < 0 || i >= meta.pages.length) return;
+    pendingPass = { m: M, page: meta.pages[i].page, last: d < 0 };
+    go(M, meta.pages[i].page);
   }
   function notesHtml(seg) {
     var h = '';
@@ -519,22 +585,14 @@
     if (lx && lx.length) h += '<div class="lex"><b>' + esc(lx[0][0]) + '</b> ' + esc(lx[0][1]) + ' <small>(Jastrow)</small></div>';
     var kEl = e.closest('[data-k]');
     if (kEl) { var k = kEl.getAttribute('data-k'); h += '<p><span class="chipk k-' + k + '">' + esc(meta.cats[k].he) + ' · ' + esc(meta.cats[k].en) + '</span></p>'; flashChip(k); }
-    if (coms.length) {
-      h += '<h4>Rashi and Tosafos here</h4><div class="row">';
-      coms.forEach(function (x) {
-        var hot = on.some(function (o) { return o[0] === x[0] && o[1] === x[1]; });
-        h += '<button class="pill" data-com="' + x[0] + ':' + x[1] + '"' + (hot ? ' style="border-color:#c2410c"' : '') + '><small>' + KIND[x[0]] + '</small>' + esc(dhText(x[0], x[1])) + '</button>';
-      });
-      h += '</div>';
-    }
-    h += passageHtml(seg) + notesHtml(seg);
-    openSheet(h);
+    h += comsHtml(coms, on) + passageHtml(seg) + notesHtml(seg);
+    openSheet(h, seg);
     bring(e);
   }
 
   function selectComment(kind, c, tapped) {
     clearMarks();
-    var cm = study.com[kind][c];
+    var cm = study.com[kind][c], pseg = null;
     mark(kind, cm.a, cm.b, 'cm'); markDh(kind, c, 'dh');
     lastTap = { kind: kind, text: dhText(kind, c) || words(kind, cm.a, Math.min(cm.b, cm.a + 6)) };
     var h = '<h3><small style="font-size:15px;opacity:.6">' + KIND[kind] + ' · </small>' + esc(dhText(kind, c) || '…') + '</h3>';
@@ -545,6 +603,7 @@
     if (cm.g) {
       mark('g', cm.g[0], cm.g[1], 'tg');
       var seg = study.gw[cm.g[0]][0];
+      if (study.segs[seg]) pseg = seg;
       h += '<h4>Explains these words of the Gemara</h4><div class="row"><button class="pill" data-goto="' + cm.g[0] + '">' + esc(words('g', cm.g[0], cm.g[1])) + ' ←</button></div>';
       h += passageHtml(seg);
     } else if (cm.p) {
@@ -555,7 +614,7 @@
     var abs = {}, list = '';
     for (var i = cm.a; i < cm.b; i++) if (wordEl[kind][i]) { var a2 = abbrOf(wordEl[kind][i].textContent, kind, i); if (a2 && !abs[a2[0] + a2[1]]) { abs[a2[0] + a2[1]] = 1; list += '<b>' + esc(a2[0]) + '</b> ' + esc(a2[1]) + ' · '; } }
     if (list) h += '<h4>Abbreviations in this comment</h4><p class="hs">' + list.replace(/ · $/, '') + '</p>';
-    openSheet(h);
+    openSheet(h, pseg);
   }
 
   function noteHtml(n) {
@@ -637,9 +696,10 @@
     else { var c = comOf(kind, i); if (c >= 0) selectComment(kind, c, i); }
   });
   function sheetClick(e) {
-    var b = e.target.closest('[data-com],[data-goto],[data-note],[data-back]');
+    var b = e.target.closest('[data-com],[data-goto],[data-note],[data-back],[data-pstep]');
     if (!b) return;
-    if (b.hasAttribute('data-com')) {
+    if (b.hasAttribute('data-pstep')) stepPassage(+b.getAttribute('data-pstep'));
+    else if (b.hasAttribute('data-com')) {
       var p = b.getAttribute('data-com').split(':');
       selectComment(p[0], +p[1]);
       var cm = study.com[p[0]][+p[1]];

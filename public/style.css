@@ -103,7 +103,13 @@ body.nocolor .chip{background:#fff;border-color:#d9d4c8;}
 #sheet{position:fixed;left:0;right:0;bottom:0;z-index:15;max-height:48vh;overflow:auto;background:var(--panel);color:var(--ptext);
   border-top:1px solid var(--line);border-radius:14px 14px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.28);padding:12px 16px calc(16px + env(safe-area-inset-bottom));direction:ltr;-webkit-overflow-scrolling:touch;}
 #sheetx{position:sticky;top:0;float:left;margin-right:10px;width:34px;height:34px;border:0;border-radius:17px;background:var(--hover);color:inherit;font-size:16px;cursor:pointer;}
+#sheetnav{position:sticky;top:0;float:left;display:flex;gap:8px;margin-right:10px;}
+#sheetnav[hidden]{display:none;}
+#sheetnav button{width:34px;height:34px;padding:0;border:0;border-radius:17px;background:linear-gradient(var(--hover),var(--hover)),var(--panel);color:inherit;cursor:pointer;display:flex;align-items:center;justify-content:center;}
+#sheetnav button:disabled,#sheetb .pnav button:disabled{opacity:.3;cursor:default;}
 #sheetb{max-width:760px;margin:0 auto;font-size:15px;line-height:1.5;}
+#sheetb .pnav{display:flex;justify-content:space-between;gap:10px;margin-top:14px;}
+#sheetb .pnav button{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:15px;padding:8px 14px;border-radius:18px;border:1px solid var(--line);background:var(--hover);color:inherit;cursor:pointer;}
 #sheetb h3{margin:0 0 4px;font-family:"Mekorot Vilna Bold","Mekorot Vilna",serif;font-weight:normal;font-size:26px;direction:rtl;text-align:right;}
 #sheetb h4{margin:14px 0 4px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;opacity:.6;font-weight:600;}
 #sheetb .he{direction:rtl;text-align:right;font-family:"Times New Roman","Arial Hebrew","SBL Hebrew",serif;font-size:21px;line-height:1.75;}
@@ -233,3 +239,7 @@ body.plain #ptop a{color:#f3efe6;text-decoration:none;font-family:"Mekorot Vilna
 #list .dapim a{min-width:44px;text-align:center;text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:3px 6px;background:var(--paper);}
 #list .sides{display:flex;justify-content:space-between;margin:22px 0 0;}
 @media print{#pager,#intro,#shas,#english{display:none !important;}}
+
+/* the close button and the passage arrows stay put while the panel scrolls: solid, so the text does not show through */
+#sheetx{background:linear-gradient(var(--hover),var(--hover)),var(--panel);box-shadow:0 0 0 5px var(--panel);}
+#sheetnav{background:var(--panel);border-radius:20px;box-shadow:0 0 0 5px var(--panel);}
