@@ -5,7 +5,6 @@ question  | גמ' מאי
 answer    | אמר עולא
 question  | ותיפוק ליה
 answer    | לא צריכא
-statement | ולרבנן נמי
 question  | ומנא תימרא
 tannaic   | דתניא קרפף
 statement | אמר רב

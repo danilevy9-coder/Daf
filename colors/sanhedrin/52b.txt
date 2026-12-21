@@ -17,7 +17,6 @@ answer    | אלא כיון
 verse     | ובמשרפות אבותיך
 answer    | לאו מינייהו
 question  | והא דתנן
-statement | בשלמא עיר
 verse     | לפי חרב
 question  | אלא רוצח
 tannaic   | דתניא נקם
@@ -31,7 +30,6 @@ verse     | אמר קרא
 answer    | ברור לו
 question  | אשכחן דקטל
 answer    | ולאו קל
-statement | קטל עבדא
 question  | הניחא למאן
 answer    | נפקא ליה
 tannaic   | ואתה תבער

@@ -1,7 +1,6 @@
 answer    | [א] נשעייה
 question  | עביד חבריה
 answer    | קילופא מידע
-statement | הוצא אמר
 question  | עביד נמי
 answer    | אי הכי
 statement | אביי אמר

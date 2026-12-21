@@ -6,12 +6,10 @@ question  | אימא סיפא
 answer    | לא כולה
 question  | אי כשפיטמו
 answer    | אמר רב
-statement | כחש כשעת
 question  | כחש מחמת
 answer    | אמר רב
 tannaic   | מתני' שור
-tannaic   | גמ' ת"ר
-verse     | ומכרו את
+verse     | ומכרו את השור החי וחצו את כספו אלא
 tannaic   | אלא מה
 question  | מכדי בין
 answer    | אמר רבא

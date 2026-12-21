@@ -42,7 +42,6 @@ answer    | אמר רבא
 statement | ואמר רבא
 question  | למאי נפקא
 answer    | למבעי רחמי
-statement | והני מילי
 verse     | וחסדכם כענן
 question  | א"ל רב
 answer    | לא קשיא

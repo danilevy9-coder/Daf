@@ -4,8 +4,7 @@ rejection | אמר רב
 statement | ושמואל אמר
 question  | ולשמואל כותבין
 answer    | אמר רב
-statement | ואף רב
 question  | תנן כתובה
 verse     | אבד שוברי
-back      | וכן בע"ח
+question  | וכן בע"ח
 answer    | אמר רב

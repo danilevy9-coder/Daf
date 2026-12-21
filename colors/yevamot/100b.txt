@@ -23,4 +23,3 @@ question  | ממאנת מי
 tannaic   | והתני רב
 verse     | שומר פתאים
 answer    | משכחת לה
-statement | דאמר רב

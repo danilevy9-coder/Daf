@@ -1,4 +1,4 @@
-statement | ואם איתא
+question  | ואם איתא
 answer    | אמרי אין
 tannaic   | רבי נתן
 question  | ומנלן דבהרת

@@ -4,7 +4,6 @@ question  | אחותו בוגרת
 answer    | בשוטה והא
 question  | והא איכא
 answer    | השתא דאתית
-statement | אלמא קסבר
 question  | מנא ליה
 answer    | גמר מחובל
 question  | מה לחובל

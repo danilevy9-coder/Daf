@@ -3,7 +3,6 @@ answer    | אמר רב
 question  | ובמומחה מחזירין
 tannaic   | והקתני אם
 answer    | א"ר נחמן
-statement | דאמר רב
 question  | א"ל רבינא
 answer    | א"ל אין
 question  | היכי דמי
@@ -14,7 +13,6 @@ question  | ואי איתא
 answer    | חדא ועוד
 statement | אמר רב
 question  | מאי קא
-statement | פרה הרי
 answer    | הכי קאמר
 question  | בשלמא חייב
 answer    | דאמר ליה

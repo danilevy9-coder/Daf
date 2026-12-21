@@ -1,6 +1,5 @@
 answer    | בבא בהרשאה
 question  | והאמרי נהרדעי
-statement | לא כתבינן
 answer    | ה"מ היכא
 tannaic   | זכר ונקבה
 question  | ותנא דידן

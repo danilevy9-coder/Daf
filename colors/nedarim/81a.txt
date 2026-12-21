@@ -2,10 +2,9 @@ question  | גוף כולו
 answer    | אמרי אין
 statement | שלחו מתם
 verse     | יזל מים
-back      | שמהן תצא
+statement | שמהן תצא
 question  | ומפני מה
 answer    | אמר רב
-statement | דאמר רב
 verse     | מי האיש
 statement | דבר זה
 verse     | ויאמר ה'

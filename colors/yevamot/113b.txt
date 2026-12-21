@@ -16,7 +16,7 @@ proof     | ת"ש מדקאמרו
 rejection | אדרבה מדקא"ל
 answer    | אלא ר'
 tannaic   | אמרו ליה
-statement | העיד רבי
+statement | אמר רבא
 question  | פשיטא מהו
 answer    | מהו דתימא
 story     | רב יצחק

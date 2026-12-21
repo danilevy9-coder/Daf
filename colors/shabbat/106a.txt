@@ -4,6 +4,4 @@ question  | והאנן תנן
 answer    | מתניתין רבי
 question  | ורבי יהודה
 answer    | התם מתקן
-statement | דאמר רב
 tannaic   | שיעור המלבן
-tannaic   | מתני' ר'

@@ -14,7 +14,7 @@ question  | מאי לאו
 answer    | ה"נ דלא
 proof     | ת"ש לא
 tannaic   | לא אם
-statement | מדקאמר לוקה
+proof     | מדקאמר לוקה
 tannaic   | וקאמר תאמר
 answer    | מאי אינו
 question  | מכלל דנזיר
@@ -29,7 +29,6 @@ question  | ממאי מדקתני
 tannaic   | מדקתני וכחש
 question  | אילימא דאודי
 answer    | אלא לאו
-statement | ואמר להו
 none      | (סימן חובה
 proof     | חומר נזירא)
 tannaic   | נזירא) ת"ש
@@ -37,5 +36,4 @@ question  | מאי לאו
 answer    | לא זדון
 proof     | ת"ש היו
 tannaic   | היו שתי
-statement | בשלמא שניה
-question  | אלא ראשונה
+question  | בשלמא שניה

@@ -26,7 +26,6 @@ tannaic   | רבי יהודה
 answer    | ובישראל צריך
 verse     | ברוך אשר
 question  | מידי הוא
-statement | דרו בר
 answer    | סוכה מסייע
 tannaic   | סוכת עובדי
 answer    | ובישראל אין

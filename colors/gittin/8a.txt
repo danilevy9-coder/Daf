@@ -6,6 +6,6 @@ tannaic   | והנסין שבצדדין
 question  | ורבנן האי
 answer    | מיבעי ליה
 tannaic   | ר"מ אומר
-inquiry   | עכו כא"י
+inquiry   | בעו מיניה
 answer    | אמר להו
 tannaic   | ת"ר בשלשה

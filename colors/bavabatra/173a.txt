@@ -1,7 +1,6 @@
 question  | ואלא הא
 tannaic   | כשם שאין
 answer    | באותיות נקנות
-statement | דאיתמר אותיות
 question  | מנא אמינא
 tannaic   | דתניא אחד
 statement | מאי לאו
@@ -18,7 +17,6 @@ answer    | אמר רבי
 question  | ונחזי תברא
 answer    | אמר רב
 tannaic   | כיצד יעשו
-tannaic   | מתני' האומר
 statement | גמ' אמר
 question  | אמר ליה
 answer    | התם יד

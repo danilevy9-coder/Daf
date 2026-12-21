@@ -4,7 +4,7 @@ question  | והאנן תנן
 tannaic   | בזמן שכנפיה
 answer    | אמר רב
 tannaic   | אין שם
-answer    | אימא איפכא
+answer    | א"ל ההוא
 verse     | קן קן
 answer    | קן מכל
 verse     | והאם רובצת
@@ -14,8 +14,7 @@ tannaic   | מתני' שלחה
 story     | גמ' א"ל
 question  | שלח אפילו
 verse     | ת"ל תשלח
-verse     | תשלח מכל
-back      | מכל מקום
+question  | מכל מקום
 answer    | אלא טעמא
 question  | לדבר מצוה
 answer    | עשה ולא
@@ -24,7 +23,7 @@ answer    | אלא אמר
 question  | מאי אולמיה
 answer    | סלקא דעתך
 verse     | וישב מחוץ
-back      | אהלו זו
+answer    | אהלו זו
 tannaic   | מתני' הנוטל
 inquiry   | גמ' בעי
 proof     | תא שמע

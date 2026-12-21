@@ -2,7 +2,6 @@ statement | אמר רבה
 rejection | רב אשי
 question  | וניחוש שמא
 answer    | אמר רב
-statement | ואיכא דמתני
 question  | בתולה מן
 answer    | כגון שנכנסה
 statement | אמר רבה
@@ -18,6 +17,5 @@ answer    | אמר אביי
 question  | אמר ליה
 answer    | אלא אמר
 tannaic   | מתני' אחת
-tannaic   | גמ' תנא
 question  | והאנן תנן
 answer    | אמר רב

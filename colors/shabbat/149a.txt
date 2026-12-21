@@ -18,7 +18,6 @@ statement | והני תנאי
 tannaic   | דתניא אין
 question  | מ"ש הקבוע
 answer    | הכא במראה
-statement | דא"ר נחמן
 tannaic   | תנו רבנן
 verse     | אל תפנו
 question  | מאי תלמודא
@@ -26,4 +25,3 @@ answer    | אמר רבי
 tannaic   | מפיס אדם
 question  | מאי טעמא
 answer    | כדרב יהודה
-statement | דאמר רב

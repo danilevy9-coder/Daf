@@ -29,7 +29,6 @@ verse     | וישאם לא
 answer    | לא קשיא
 verse     | דכתיב ויקח
 question  | ומי שרי
-statement | איסורי הנאה
 answer    | אמר רב
 question  | משקלה ככר
 answer    | אמר רב

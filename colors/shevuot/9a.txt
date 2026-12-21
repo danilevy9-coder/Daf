@@ -9,10 +9,9 @@ tannaic   | על שאין
 statement | א"ר יהודה
 question  | מ"ט דר'
 verse     | אמר קרא
-verse     | ושעיר עזים
 question  | והאי מיבעי
 verse     | לה' אמר
-statement | אמר הקב"ה
+question  | אמר הקב"ה
 answer    | א"כ לימא
 verse     | על ה'
 question  | מאי לה'
@@ -21,10 +20,8 @@ question  | ואימא כוליה
 answer    | א"כ נימא
 verse     | חטאת ה'
 question  | מאי לה'
-statement | שמעת מינה
+answer    | שמעת מינה
 question  | ונכפר נמי
 tannaic   | תנא דבי
 question  | אשכחן שעירי
-statement | וכי תימא
 rejection | אי מדראש
-statement | וכי תימא

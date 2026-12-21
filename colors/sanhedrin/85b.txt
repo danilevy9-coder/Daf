@@ -24,7 +24,6 @@ statement | הני תנאי
 tannaic   | דתני חדא
 statement | סברוה דכולי
 question  | מאי לאו
-statement | דמר סבר
 rejection | לא דכ"ע
 statement | מר סבר
 question  | אי הכי

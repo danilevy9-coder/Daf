@@ -2,7 +2,7 @@ answer    | מחגה ומ"ד
 ruling    | אמר רבא
 answer    | ותרוייהו לקולא
 tannaic   | ערב תשעה
-statement | לא שנו
+statement | אמר רב
 answer    | ותרוייהו לקולא
 tannaic   | תניא כלישנא
 question  | כיצד משנה

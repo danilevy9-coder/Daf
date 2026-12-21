@@ -1,15 +1,13 @@
-answer    | ורבי ישמעאל סבר
-question  | ומי סבר לה ר' ישמעאל
-statement | והאמר רבי יוחנן
-verse     | ובת
-back      | מי שיש לו אלמנות
-question  | ואי ס"ד סבר
-answer    | אלא ר' אלעזר
-question  | ומי סבר לה רבי אלעזר
-statement | והאמר ר' אלעזר
+answer    | ורבי ישמעאל
+question  | ומי סבר
+statement | והאמר רבי
+verse     | ובת כהן
+statement | מי שיש
+question  | ואי ס"ד
+answer    | אלא ר'
+question  | ומי סבר
 answer    | אלא כי
-verse     | ויעשו להם מקצותם כהני במות ואמר רבה בר בר חנה אמר רבי יוחנן מן הקוצים
-statement | ואמר רבה בר בר חנה אמר רבי יוחנן מן הקוצים
-statement | ורבי עקיבא
+verse     | ויעשו להם
+statement | ואמר רבה
 question  | ואלא מפני
 answer    | מפני שהיו

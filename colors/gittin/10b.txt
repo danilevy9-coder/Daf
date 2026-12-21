@@ -12,7 +12,7 @@ tannaic   | מתני' כל
 question  | גמ' קא
 answer    | אמר שמואל
 tannaic   | רבי שמעון
-question  | אף אלו
+question  | והא לאו
 answer    | אמר רבי
 question  | והאמר ר'
 answer    | הכא במאי

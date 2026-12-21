@@ -25,7 +25,6 @@ tannaic   | אמר מר
 question  | היכן מצינו
 verse     | דכתיב לא
 answer    | בשעריך הוא
-statement | במערבא מתנו
 question  | מאי בינייהו
 answer    | איכא בינייהו
 inquiry   | איבעיא להו

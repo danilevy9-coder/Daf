@@ -1,7 +1,6 @@
 statement | והא דאמר
 question  | מאי טעמא
 answer    | פנימית גופה
-statement | מה שאין
 question  | מאי טעמא
 answer    | דהא לא
 question  | וכי נח

@@ -3,7 +3,6 @@ statement | אמר רב
 tannaic   | תנא בית
 question  | פשיטא לא
 answer    | לא צריכא
-statement | וכדר' אבהו
 verse     | והרמותם ממנו
 statement | מעשר מן המעשר אמרתי
 question  | א"ל רב

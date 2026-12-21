@@ -5,7 +5,6 @@ question  | ומי אמר
 statement | והא"ר יוחנן
 tannaic   | ותנן כרם
 question  | וכי תימא
-statement | והאמר רבה
 answer    | אמרי לא
 question  | ומי א"ר
 statement | והא"ר יוחנן

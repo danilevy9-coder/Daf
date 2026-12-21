@@ -1,6 +1,5 @@
 answer    | בעדים פסולין
 question  | מתקיף לה
-statement | והא עדים
 answer    | לא צריכא
 question  | הא ליכא
 answer    | היינו דרב

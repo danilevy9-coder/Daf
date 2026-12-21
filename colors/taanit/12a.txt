@@ -22,7 +22,6 @@ tannaic   | דתניא במגילת
 statement | אמר אביי
 question  | איתיביה רבא
 answer    | התם כשלא
-statement | לא שנו
 question  | איתיביה אביי
 answer    | התם במתנמנם
 question  | היכי דמי

@@ -3,7 +3,7 @@ answer    | אם כן
 verse     | פצע בפצע
 answer    | מאי פצע
 verse     | ורפא ירפא
-back      | ליתן רפואה
+answer    | ליתן רפואה
 question  | האי מבעי
 answer    | א"כ נכתוב
 verse     | ורופא ירפא
@@ -11,8 +11,7 @@ answer    | ש"מ ליתן
 question  | ואכתי מבעי
 answer    | א"כ לימא
 verse     | רפא רפא
-back      | או ירפא
-statement | מכלל דמשכחת
+answer    | או ירפא
 question  | שלא במקום נזק היכי
 answer    | צער כדקתני
 tannaic   | שבת רואין

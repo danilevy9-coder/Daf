@@ -9,7 +9,7 @@ verse     | ונעלם מכלל
 tannaic   | מכלל שידע
 verse     | ונעלם לחייב
 tannaic   | לחייב על
-question  | מאי משמע
+question  | אמר מר
 answer    | אמר רבא
 verse     | והיא עלומה
 question  | א"ל אביי
@@ -25,11 +25,9 @@ tannaic   | יציאות שבת
 question  | מאי שנא
 answer    | התם דעיקר
 question  | אבות מאי
-statement | והא דומיא
 answer    | אלא אמר
 question  | חיובי מאי
-statement | שתים דהוצאה
+answer    | שתים דהוצאה
 question  | והא יציאות
 answer    | אמר רב
-statement | תנא הכנסה
 question  | ממאי

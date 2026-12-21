@@ -1,6 +1,5 @@
 question  | דתנאי ומעשה
 answer    | אלא אמר
-statement | אתקין שמואל
 question  | ולימא אם
 answer    | לא מקדים
 question  | ולימא לא

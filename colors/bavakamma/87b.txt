@@ -21,6 +21,5 @@ question  | והא התם
 answer    | אמרי התם
 question  | מאי סגולה
 answer    | רב חסדא
-statement | וכן אמר
 question  | פציעה ס"ד
 answer    | אפילו רבי

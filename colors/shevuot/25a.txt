@@ -3,7 +3,6 @@ statement | רבינא אמר
 question  | והרי הקדש
 answer    | אלא כי
 tannaic   | מתני' אחד
-tannaic   | גמ' ת"ר
 question  | מאי אתן
 verse     | נתון תתן
 answer    | אלא מתנה
@@ -17,7 +16,6 @@ question  | לימא בפלוגתא
 tannaic   | דתנן ר'
 verse     | להרע או
 tannaic   | אמר לו
-statement | רב דאמר
+question  | רב דאמר
 rejection | אליבא דר'
-statement | השתא מילתא
 question  | לימא בפלוגתא

@@ -13,11 +13,9 @@ answer    | שלשה הוו
 statement | אמר רב
 tannaic   | אמר לשומר
 question  | במאי קמפלגי
-statement | שמואל סבר
+answer    | שמואל סבר
 question  | והא איפליגו
-statement | רב אמר חייב דאיתא
 answer    | צריכא דאי
-statement | דאמר רבי
 verse     | או נפש
 statement | מעצמו כדר"ל
 tannaic   | ר"א אומר

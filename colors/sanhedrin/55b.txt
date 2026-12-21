@@ -1,5 +1,4 @@
 question  | מדסיפא תקלה
-statement | עובד כוכבים
 rejection | לא סיפא
 statement | רישא הא
 question  | והיכי דמי

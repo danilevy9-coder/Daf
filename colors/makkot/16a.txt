@@ -18,7 +18,6 @@ question  | אמר רב אי
 answer    | ולא כלום
 question  | הניחא למ"ד
 answer    | דמדירה לה
-statement | דאמר אמימר
 ruling    | הלכתא נדר
 question  | ותו ליכא
 verse     | משכון דרחמנא

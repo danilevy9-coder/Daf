@@ -2,7 +2,7 @@ answer    | בשעמד בדין
 question  | אי בשעמד
 answer    | אמר רב
 tannaic   | חוץ מפחות
-statement | לא שנו
+statement | אמר רב
 proof     | ותנא תונא
 verse     | הרי שלך
 proof     | טעמא דאיתיה

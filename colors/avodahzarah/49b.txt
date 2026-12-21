@@ -9,7 +9,6 @@ statement | איתמר עבודת
 question  | אדרבה דרך
 answer    | אלא ה"ק
 question  | לימא בהא
-statement | אין עובדין
 rejection | לא דכ"ע
 answer    | ואיבע"א דכ"ע
 none      | הדרן עלך

@@ -26,9 +26,9 @@ answer    | דכתיב ויהי
 verse     | ויהי רעב
 answer    | שנה ראשונה
 verse     | ועבדתם אלהים
-back      | בדקו ולא
+answer    | בדקו ולא
 verse     | וימנעו רביבים
-back      | בדקו ולא
+answer    | בדקו ולא
 verse     | נשיאים ורוח
 answer    | בדקו ולא
 question  | מאי היא
@@ -36,12 +36,12 @@ answer    | אמר ריש
 question  | מאי משמע
 answer    | א"ר אלעזר
 verse     | ויבקש דוד
-back      | וכתיב התם
+answer    | וכתיב התם
 verse     | ושאל לו
-statement | ויאמר ה'
+answer    | ויאמר ה'
 question  | וכי היכן
 answer    | אלא מתוך
 question  | קא תבע
 answer    | אין דאמר
 verse     | בקשו את
-back      | באשר משפטו
+answer    | באשר משפטו

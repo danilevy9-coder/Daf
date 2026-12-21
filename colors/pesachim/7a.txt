@@ -1,6 +1,5 @@
 question  | וניבטליה בשית
 answer    | כיון דאיסורא
-statement | דאמר רב
 question  | ולבתר איסורא
 answer    | בשלמא שבת
 proof     | דיקא נמי

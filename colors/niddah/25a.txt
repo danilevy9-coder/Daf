@@ -9,7 +9,6 @@ question  | מיתיבי את
 tannaic   | את זו
 question  | אי אמרת
 answer    | אלא שמע
-statement | וכן אמר
 question  | איתיביה רבא
 answer    | מי סברת
 question  | ומי מספקא

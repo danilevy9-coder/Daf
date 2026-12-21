@@ -12,5 +12,5 @@ answer    | אמר רב
 question  | פשיטא מהו
 answer    | מהו דתימא
 tannaic   | רבי יהודה
-question  | אין מעלין
+question  | רשב"ג היינו
 answer    | אלא הכא

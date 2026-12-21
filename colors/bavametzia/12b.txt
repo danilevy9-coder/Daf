@@ -5,8 +5,6 @@ question  | אמאי לא
 tannaic   | ותניא מציאת
 answer    | אמר רבי
 question  | האי שפחה
-statement | דאמר ריש
-question  | ולאו איתותב
 answer    | לא לעולם
 tannaic   | מציאת אשתו
 question  | גירשה פשיטא

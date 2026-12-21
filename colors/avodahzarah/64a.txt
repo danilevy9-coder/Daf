@@ -6,11 +6,10 @@ question  | מ"ט דר"ע
 verse     | אמר קרא
 question  | אין לי
 verse     | ת"ל לא
-statement | ואילו למעוטי
+question  | ואילו למעוטי
 answer    | לא הא
 statement | רבנן היא
 question  | אי רבנן
-statement | אפי' קיומי
 answer    | הכא במאי
 statement | מדרבי יהודה
 answer    | לר"ע נמי

@@ -12,7 +12,6 @@ answer    | דאמר ליה
 question  | איתיביה רועה
 answer    | לא דעל
 question  | אי הכי
-statement | תחילתו בפשיעה
 answer    | דשמע קל
 question  | אי הכי
 answer    | היה לו
@@ -27,7 +26,6 @@ answer    | נפקא מינה
 statement | רב חסדא
 story     | בר אדא
 question  | לימא פליגא
-statement | דשלח רב
 answer    | אמר רבא
 tannaic   | מתני' זאב
 question  | גמ' והתניא

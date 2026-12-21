@@ -1,6 +1,4 @@
 tannaic   | מתני' ארבעה
-tannaic   | גמ' תניא
-tannaic   | מתני' ההולך
 question  | גמ' ורמינהו
 tannaic   | ההולך לאכול
 answer    | א"ר יוחנן
@@ -9,7 +7,6 @@ statement | והשתא דאמר
 tannaic   | תניא אמר
 question  | כגון מאי
 answer    | א"ר יוחנן
-statement | דא"ר יוחנן
 question  | מאי היא
 answer    | אמר רב
 question  | איני והא

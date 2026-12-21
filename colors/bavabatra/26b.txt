@@ -1,7 +1,6 @@
 story     | עד דאמרי
 tannaic   | היה חופר
 answer    | אמר ליה
-statement | אי אמרת
 question  | אלא מאי
 tannaic   | של הקדש
 statement | ואי בתר

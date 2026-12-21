@@ -1,10 +1,10 @@
 tannaic   | נטמא בעזרה
 question  | טומאה בעזרה
-statement | א"ר אלעזר
+answer    | א"ר אלעזר
 verse     | את משכן
-statement | וכתוב אחד
+answer    | וכתוב אחד
 verse     | כי את
-statement | (אם אינו
+answer    | (אם אינו
 question  | וקראי מיתרי
 answer    | הא מיצרך
 tannaic   | דתניא ר'
@@ -28,7 +28,6 @@ verse     | משכן לכך
 tannaic   | לכך נאמר
 verse     | מקדש רבי
 answer    | רבי אלעזר
-statement | שמע מינה
 question  | בשלמא מקדש
 verse     | ונתתי משכני
 question  | אלא משכן
@@ -49,4 +48,3 @@ verse     | ותקד בת
 tannaic   | כריעה על
 verse     | הבוא נבוא
 inquiry   | בעי רבא
-statement | לקרבן גמירי

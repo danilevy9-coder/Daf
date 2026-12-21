@@ -6,7 +6,6 @@ rejection | שאני הכא
 proof     | ת"ש בחזקת
 tannaic   | בחזקת שלא
 question  | היכי דמי
-statement | אלמא לא
 rejection | שאני הכא
 statement | רב פפא
 ruling    | והלכתא כר"ל

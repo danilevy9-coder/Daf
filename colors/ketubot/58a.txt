@@ -2,7 +2,7 @@ answer    | קוביוסטוס הגיעו
 question  | מכדי בין
 answer    | איכא בינייהו
 tannaic   | רבי טרפון
-statement | נותנין לה
+statement | אמר אביי
 tannaic   | תניא נמי
 question  | מאי בינייהו
 answer    | איכא בינייהו

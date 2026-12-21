@@ -1,7 +1,6 @@
 answer    | שהיה חולה
 question  | ואידך כל
 answer    | כל היכא
-statement | (אמר) רבא
 question  | מיתיבי אחד
 tannaic   | אחד בכור
 question  | והאי מאי

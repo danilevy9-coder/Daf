@@ -1,5 +1,5 @@
 tannaic   | תשפך הכל
-question  | אציל את
+question  | אמאי ונימא
 tannaic   | מי לא
 answer    | הא לא
 question  | מאי שנא

@@ -13,7 +13,7 @@ tannaic   | דתנן חלצה
 statement | ואמר רב
 answer    | ואב"א כולהו
 tannaic   | דתניא א"ר
-question  | בשמאל חליצתה
+question  | מ"ט דרבנן
 answer    | אמר עולא
 question  | ורבי אלעזר
 tannaic   | והתניא ר"א

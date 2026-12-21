@@ -1,6 +1,6 @@
 answer    | אי נמי
 tannaic   | וכן הכתם
-inquiry   | עד שעת
+inquiry   | איבעיא להו
 proof     | תא שמע
 statement | ומטמא בין
 question  | שרץ נמי

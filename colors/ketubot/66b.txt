@@ -1,6 +1,5 @@
 tannaic   | שחתן פוסק
-tannaic   | גמ' תנו
-question  | פסקה להכניס
+question  | היינו רישא
 answer    | תנא שומא
 tannaic   | מתני' פסקה
 question  | גמ' היינו

@@ -5,7 +5,5 @@ question  | מאי קושיא
 answer    | דילמא לעולם
 question  | שוגג בלא
 answer    | אלא באומר
-statement | עד כאן
 question  | מאי קושיא
 answer    | דלמא לעולם
-statement | וכדרב נחמן

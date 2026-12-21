@@ -2,7 +2,6 @@ story     | שקילא טיבותך
 statement | בנן נוקבן
 question  | עד דתבגרן
 answer    | אלא בגר
-statement | וכן תני
 question  | תרתי אלא
 answer    | אלא או
 tannaic   | כתנאי עד

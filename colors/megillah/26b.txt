@@ -2,7 +2,6 @@ statement | למישתא ביה
 story     | רבינא הוה
 statement | אמר רבא
 answer    | מאי טעמא
-statement | ליבני נמי
 question  | מתנה פליגי
 answer    | ומאן דשרי
 tannaic   | ת"ר תשמישי

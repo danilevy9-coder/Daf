@@ -3,7 +3,7 @@ verse     | כל חרם
 tannaic   | נתנן לכהן
 verse     | כל חרם
 tannaic   | ר' יהודה
-question  | סתם חרמים
+question  | בשלמא רבנן
 answer    | מיבעיא ליה
 tannaic   | כשדה החרם
 question  | בשל אחרים

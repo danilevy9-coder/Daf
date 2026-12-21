@@ -5,7 +5,7 @@ tannaic   | שתי פעמים
 statement | אמר רב
 proof     | תניא נמי
 tannaic   | הדר בפונדקי
-statement | לא שנו
+statement | אמר רב
 story     | אמרו לו
 question  | ומעיקרא מאי
 answer    | גזירה שמא

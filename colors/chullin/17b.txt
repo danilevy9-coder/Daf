@@ -13,7 +13,6 @@ answer    | אמר ליה
 question  | אמר רב
 verse     | שנאמר ושחטתם
 question  | פשיטא כיון
-statement | לא אמרו
 answer    | מדרבנן וקרא
 story     | במערבא בדקי
 statement | אמר רב

@@ -1,7 +1,6 @@
 statement | שנפל משנים
 question  | מאי טעמא
 answer    | ההוא דנפל
-statement | בשלשה אינו
 question  | מאי טעמא
 answer    | ההוא דנפל
 statement | אמר רבא
@@ -14,8 +13,7 @@ statement | גמ' אמר
 question  | תנן לפני
 tannaic   | לפני שולחני
 answer    | אימא סיפא
-statement | אלא מהא
 question  | ורבי אלעזר
 answer    | אמר רבא
 tannaic   | הלוקח פירות
-statement | לא שנו
+statement | אמר ריש

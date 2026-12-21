@@ -1,7 +1,6 @@
 verse     | עבדך וירגל
 statement | אמר לו
 verse     | היינו דכתיב
-verse     | ובן יהונתן
 question  | וכי מריב
 answer    | אלא מתוך
 statement | יצתה בת
@@ -11,9 +10,7 @@ verse     | ולא היה
 question  | כלבב דוד אביו הוא
 answer    | אלא מה
 verse     | ויהי לעת זקנת שלמה נשיו הטו את לבבו והכתיב
-verse     | והכתיב כלבב
-verse     | כלבב דוד
-question  | כלבב דוד
+question  | כלבב דוד אביו הוא
 answer    | הכי קאמר
 verse     | ויהי לעת
 question  | והכתיב אז
@@ -38,7 +35,6 @@ verse     | בכל מאודו
 statement | ופליגא דרב
 question  | ומנו אבא
 answer    | אבא אבוה
-statement | דאמר מר
 question  | ועוד אחד
 answer    | עוקבן בר
 statement | אמר רב

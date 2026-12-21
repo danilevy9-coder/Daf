@@ -17,7 +17,6 @@ question  | ממאי הוי
 answer    | מקרירי קרירי
 question  | מאי עבדא
 answer    | א"ר אחא
-statement | מי שאור
 question  | ורבי יוחנן
 answer    | אדם חשוב
 question  | והא רבי

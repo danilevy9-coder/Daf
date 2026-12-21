@@ -5,7 +5,6 @@ question  | ד] ואמאי
 answer    | התם בבת
 statement | אמר רבא
 answer    | כולהו בני
-statement | וכן לענין
 question  | מ"ט כולהו
 answer    | כולהו נמי
 question  | מתקיף לה

@@ -37,7 +37,6 @@ answer    | תורה בעיא
 question  | והא תורה
 answer    | אף על
 question  | והרי מנחה
-statement | כל מקום
 answer    | שאני התם
 question  | והרי לחם
 tannaic   | שני סדרים

@@ -4,7 +4,6 @@ answer    | א"ר זירא
 question  | א"ל רב
 answer    | א"ל לא
 question  | ממאי מדקתני
-statement | מדקתני הגדילו
 answer    | א"ל אימור
 proof     | תניא כוותיה
 question  | א"ל אביי

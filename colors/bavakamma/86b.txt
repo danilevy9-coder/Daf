@@ -2,7 +2,6 @@ answer    | דמיכלמו ליה
 tannaic   | מתני' המבייש
 question  | ערום בר
 answer    | אמר רב
-statement | ביישו בבית
 question  | בית המרחץ
 answer    | א] אמר
 inquiry   | בעי ר'

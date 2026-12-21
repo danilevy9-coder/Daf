@@ -15,7 +15,6 @@ question  | ואלא במאי
 answer    | בשינוי קונה
 question  | והא אביי
 answer    | דאמר אביי
-statement | הדין דמסיק
 question  | מ"ט כולה
 answer    | כולה בתורת
 tannaic   | ת"ר ה]

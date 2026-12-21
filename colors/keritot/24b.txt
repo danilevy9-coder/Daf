@@ -7,7 +7,7 @@ verse     | אי אפשי בהן כבר
 question  | כבר זכו
 answer    | אלא לת"ק
 tannaic   | ר' אליעזר
-question  | יקרב כו'
+question  | לר"א ל"ל
 answer    | אמר רב
 tannaic   | אם משנשחט
 question  | ורמינהי אשם
@@ -17,7 +17,7 @@ answer    | אמר רבא
 verse     | והוא לא
 answer    | והא לא
 tannaic   | רבי יוסי
-question  | אפילו הדם
+question  | לר' יוסי
 answer    | אמר רבא
 question  | אימר דאמר
 answer    | אמרי במערבא

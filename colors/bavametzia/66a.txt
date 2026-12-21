@@ -6,7 +6,6 @@ answer    | א"ל נעשה
 story     | ההוא שכיב
 statement | אמר רב
 question  | א"ל רב
-statement | בדידה קיימא
 answer    | מהו דתימא
 tannaic   | הלוהו על
 statement | אמר רב

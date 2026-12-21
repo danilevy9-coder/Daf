@@ -3,7 +3,7 @@ question  | גמ' למה
 answer    | מלתא אגב
 verse     | כדכתיב בספר
 tannaic   | ר' ישמעאל
-question  | הרוצה לעשות
+question  | רפת בקר מאן
 answer    | איכא דאמר
 tannaic   | טרקלין י'
 question  | מאי טרקלין

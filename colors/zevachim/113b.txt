@@ -21,7 +21,6 @@ answer    | א"ר יוחנן
 question  | והאמר מר
 answer    | מרבעתא דרישא
 question  | והא א"ר
-statement | לא ירד
 answer    | לדברי ר"ל
 question  | והא קסגיא
 answer    | אמר ר"ל

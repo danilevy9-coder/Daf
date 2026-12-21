@@ -1,6 +1,5 @@
 question  | ואלא קשיא
 answer    | אלא רבי
-statement | לא שנא
 question  | במאי אוקימתא
 tannaic   | ולא עוד
 statement | ואי ר'

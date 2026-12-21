@@ -23,6 +23,5 @@ statement | ואמר רב
 tannaic   | תנא ב"ש
 question  | פשיטא לא
 answer    | לא צריכא
-statement | דאמר ר'
 question  | אמר ליה
 answer    | אמר ליה

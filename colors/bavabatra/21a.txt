@@ -1,5 +1,4 @@
 answer    | סיפא אתאן
-statement | דאמר רב
 question  | מאי דרוש
 verse     | ולמדתם אותם
 statement | התקינו שיהו
@@ -17,5 +16,3 @@ tannaic   | מי שיש
 answer    | הכא במאי
 statement | אמר רבא
 verse     | דכתיב כי
-verse     | כי ששת
-verse     | כי אתא

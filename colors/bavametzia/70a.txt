@@ -13,6 +13,5 @@ question  | אמר ליה
 answer    | אמר ליה
 question  | א"ל והא
 answer    | אמר ליה
-statement | אבל דבר
 question  | אמר רב
 answer    | אלא אמר

@@ -31,7 +31,6 @@ tannaic   | לא יברך
 question  | מני לא
 answer    | אלא מאי
 question  | אלא הא
-statement | אי ר'
 answer    | אלא לעולם
 tannaic   | דתנן רבי
 verse     | שמע ישראל

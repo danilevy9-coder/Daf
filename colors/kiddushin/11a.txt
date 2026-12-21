@@ -1,12 +1,10 @@
-rejection | עד שתכנס לחופה
-question  | מכדי בין למר
-answer    | איכא בינייהו קיבל
-tannaic   | בכסף ב"ש אומרים
-question  | מאי טעמייהו דב"ש
-answer    | אמר רבי זירא שכן
-question  | אמר ליה אביי אלא מעתה
-answer    | א"ל פשטה ידה
-answer    | רב יוסף אמר טעמייהו
-statement | דאמר רב יהודה אמר רב אסי
-statement | גופא אמר רב יהודה
+rejection | עד שתכנס
+question  | מכדי בין
+answer    | איכא בינייהו
+tannaic   | בכסף ב"ש
+question  | מאי טעמייהו
+answer    | אמר רבי
+question  | אמר ליה
+answer    | א"ל פשטה
+statement | גופא אמר
 question  | וכללא הוא

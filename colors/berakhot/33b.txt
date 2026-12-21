@@ -12,7 +12,6 @@ answer    | לאו הלכה
 statement | ר' יוחנן
 verse     | ותודיענו ה'
 tannaic   | מתני' האומר
-tannaic   | גמ' בשלמא
 question  | אלא על
 answer    | פליגי בה
 story     | ההוא דנחית
@@ -20,11 +19,9 @@ answer    | ורבה נמי
 story     | ההוא דנחית
 statement | ואמר רבי
 verse     | שנאמר ועתה
-verse     | ועתה ישראל
 question  | אטו יראת
 verse     | יראת ה'
 answer    | אין לגבי
-statement | דאמר ר'
 tannaic   | מודים מודים
 statement | אמר ר'
 question  | מיתיבי הקורא

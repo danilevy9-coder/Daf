@@ -5,7 +5,7 @@ tannaic   | אמר לעדים
 answer    | אמר לאו
 question  | דאי לא
 tannaic   | אמר לו
-statement | הא וכחש
+question  | הא וכחש
 answer    | אלא אמר
 question  | האי מאי
 answer    | דלמא אורחא
@@ -15,7 +15,6 @@ question  | מנלן דאכפירה
 answer    | אמר אביי
 verse     | אם לא
 question  | א"ל רב
-statement | אי הכי
 answer    | לא ס"ד
 verse     | לאחת לחייב
 question  | ואי ס"ד
@@ -26,13 +25,11 @@ tannaic   | כפרו שניהן
 question  | הא אי
 answer    | אמר רב
 question  | א"ל רב
-statement | עד דאמרי
 answer    | א"ל כל
 tannaic   | בזה אחר
 statement | מתני' דלא
 question  | לימא בהא
 rejection | ותיסברא האמר
-statement | האמר אביי
 answer    | אלא דכ"ע
 statement | גופא אמר
 answer    | דרחמנא הימניה

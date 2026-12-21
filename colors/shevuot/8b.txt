@@ -2,8 +2,6 @@ answer    | ניתלי ליה
 tannaic   | אמר מר
 question  | מנין מאי
 answer    | הכי קא
-statement | וכי תימא
-answer    | ס"ד אמינא
 verse     | לכל חטאתם
 answer    | מכלל דבני
 question  | ונתכפר כפרה

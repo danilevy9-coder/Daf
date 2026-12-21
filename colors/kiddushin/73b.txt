@@ -1,21 +1,16 @@
 statement | אין בו
-statement | אמר אמימר
-statement | אמר רבא ובשני
 question  | הא דרבא
-answer    | אלא כי אתמר
-statement | דאמר רב יהודה
-question  | מאי טעמא אמר רבא
-answer    | אמר רבא הואיל
-statement | ואמר רבא ובשני
-statement | אמר רב חסדא שלשה
+answer    | אלא כי
+question  | מאי טעמא
+answer    | אמר רבא
+statement | ואמר רבא
 tannaic   | דתניא חיה
 question  | מאי בינייהו
 answer    | איכא בינייהו
-question  | פוטרת
+question  | פוטרת חברותיה
 tannaic   | דתנן שלש
-answer    | אמר רב חסדא שבדקה
+answer    | אמר רב
 tannaic   | תנו רבנן
 question  | ערער דמאי
 answer    | אלא ערער
-answer    | ואיבעית
 statement | נאמן בעל

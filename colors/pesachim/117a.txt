@@ -7,7 +7,7 @@ inquiry   | איבעיא להו
 proof     | ת"ש דאמר
 answer    | חזינא תילי
 verse     | הללו בחד
-back      | בחד גיסא
+answer    | בחד גיסא
 statement | ופליגא דריב"ל
 question  | מאי הללויה
 answer    | הללוהו בהלולים
@@ -16,7 +16,7 @@ question  | והלל זה
 answer    | נביאים שביניהן
 tannaic   | תניא היה
 verse     | כלו תפלות
-back      | אל תיקרי
+tannaic   | אל תיקרי
 question  | הלל זה
 tannaic   | רבי יוסי
 question  | אפשר ישראל
@@ -25,11 +25,11 @@ verse     | ועתה קחו
 statement | אמר רב
 question  | איני והאמר
 verse     | שפתותיו שושנים
-statement | אל תקרי
+question  | אל תקרי
 answer    | לא קשיא
 tannaic   | ת"ר הלל
 statement | אמר רב
 verse     | הללויה באמצע
-back      | באמצע פירקא
+statement | באמצע פירקא
 question  | נימא כתנאי
 tannaic   | עד היכן

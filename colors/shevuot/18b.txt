@@ -1,7 +1,6 @@
 question  | ואנן במקדש
 answer    | אלא משום
 question  | מתקיף לה
-proof     | והא אביי
 answer    | כי איתמר
 story     | בעא מיניה
 verse     | אזהרה לבועל נדה ואל
@@ -31,13 +30,11 @@ tannaic   | רבי אליעזר
 verse     | השרץ ונעלם
 question  | כו' מאי
 answer    | אמר חזקיה
-statement | וכן אמר
 question  | ורמינהי אמר
 tannaic   | חלב אכל
 verse     | או הודע
 tannaic   | עד שיודע
-statement | ומשני התם
+answer    | ומשני התם
 verse     | התם אשר
-statement | או בנבלת
-answer    | שמע מינה
+answer    | או בנבלת
 question  | ורבי עקיבא

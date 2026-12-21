@@ -16,8 +16,7 @@ tannaic   | או שנעשית
 statement | אמר רב
 question  | מיתיבי השוכר
 tannaic   | השוכר את
-statement | בשלמא לרב
-question  | אלא לשמואל
+question  | בשלמא לרב
 statement | וכ"ת לשמואל
 question  | הא מדקתני
 answer    | אמר לך

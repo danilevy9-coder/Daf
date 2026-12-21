@@ -4,10 +4,11 @@ question  | מאי רישא
 answer    | סיפא דרישא
 tannaic   | סלע הלויתיך
 verse     | לא כי
-back      | חייב דשבועה
-statement | והשתא דאמר
+tannaic   | חייב דשבועה
+answer    | והשתא דאמר
 tannaic   | מי נשבע
-statement | שמא ישבע
+answer    | שמא ישבע
+statement | אמר שמואל
 question  | תנן סלע
 tannaic   | סלע הלויתיך
 verse     | לא כי

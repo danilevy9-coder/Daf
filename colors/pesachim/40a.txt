@@ -1,7 +1,6 @@
 statement | תרי חיטי
 question  | אמר לי'
 answer    | אלא אמר
-statement | דאמר אביי
 tannaic   | ת"ר אין
 ruling    | אמר שמואל
 statement | א"ר חסדא
@@ -15,7 +14,6 @@ statement | הדר אמר
 proof     | דתניא יוצאין
 question  | איתיביה רב
 answer    | תרגומא אקמחא
-statement | הדר אמר
 verse     | ושמרתם את
 question  | אי לא
 proof     | דאמר רב

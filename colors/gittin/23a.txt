@@ -1,7 +1,6 @@
 answer    | והוא שהיה
 question  | א"ל רב
 answer    | עובד כוכבים לדעתיה
-statement | הדר אמר
 question  | והתניא עובד
 answer    | ההיא ר"א
 statement | אמר רב

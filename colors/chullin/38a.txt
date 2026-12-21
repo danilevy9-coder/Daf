@@ -17,7 +17,6 @@ question  | מנא אמינא
 tannaic   | דתנן בהמה
 question  | אילימא בסוף
 answer    | א"ל רבא
-statement | ר"נ בר
 question  | מנא אמינא
 tannaic   | דתנן אמר
 statement | ואמר שמואל

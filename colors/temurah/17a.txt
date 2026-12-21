@@ -10,7 +10,7 @@ answer    | ואמר לבן
 verse     | לבן ז]
 answer    | גבי תמורה
 tannaic   | ר"א אומר
-statement | לא קדושין
+statement | אמר שמואל
 tannaic   | תניא אמר
 answer    | אמר רב
 question  | מ"ט דר'

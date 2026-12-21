@@ -7,7 +7,7 @@ answer    | אמר ר'
 question  | מתקיף לה
 answer    | אלא אמר
 tannaic   | חטאת העוף
-question  | אי הכי
+question  | אמר רב
 answer    | לפי שאינה
 question  | אימת לא
 answer    | אלא מתניתין

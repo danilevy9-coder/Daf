@@ -17,4 +17,3 @@ question  | ואי אמרת
 answer    | אמר רב
 tannaic   | רבי אליעזר
 answer    | אלא אימא
-statement | דאמר רב

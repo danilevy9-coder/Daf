@@ -14,7 +14,6 @@ statement | וכתיב ויאמר
 verse     | ויאמר אליו
 question  | ומי שקיל
 answer    | אמר ר'
-statement | וצרעת נעמן
 question  | למה הלך
 answer    | אמר ר'
 question  | מאי עבד
@@ -23,4 +22,3 @@ verse     | ויאמרו בני
 answer    | מכלל דעד
 story     | יהושע בן
 tannaic   | תניא רבי
-tannaic   | מתני' נמצא

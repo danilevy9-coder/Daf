@@ -5,7 +5,7 @@ answer    | משכחת לה
 statement | גופא אמר
 question  | ה"ד אי
 answer    | לא צריכא
-statement | והא קמ"ל
+statement | א"ר אושעיא
 verse     | והבא אל
 statement | דרך ביאה
 verse     | ולא יטמא

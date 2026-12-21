@@ -10,7 +10,6 @@ answer    | תנא כל
 question  | וניתנייה בהדיא
 answer    | משום דלא
 question  | והאיכא דרבה
-statement | דאמ' רבה
 answer    | תנא כל
 question  | והאיכא דכי
 answer    | תנא איזו

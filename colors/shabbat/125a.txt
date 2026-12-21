@@ -16,7 +16,6 @@ question  | ורבנן נמי
 answer    | ההוא לאידך
 question  | ואידך נמי
 answer    | ההיא כדרב
-statement | דאמר רב
 question  | מתקיף לה
 answer    | אלא אמר
 tannaic   | העיד ר'

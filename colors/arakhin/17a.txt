@@ -2,7 +2,6 @@ tannaic   | פורענות מזדמנת
 verse     | ועתה התיצבו
 question  | למאי הלכתא
 answer    | אילימא למעליותא
-statement | דאמר רבי
 verse     | מאי דכתיב
 statement | ביקש הקב"ה
 answer    | אלא לענין

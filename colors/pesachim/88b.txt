@@ -10,7 +10,7 @@ story     | באו ושאלו את ר"ג
 tannaic   | שכח מה
 answer    | אמר אביי
 tannaic   | שכח רבו
-statement | לא שנו
+statement | אמר אביי
 question  | אמר מר
 answer    | משום דלא
 question  | היכי ליעביד

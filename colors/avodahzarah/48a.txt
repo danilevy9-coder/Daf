@@ -4,7 +4,6 @@ question  | והאנן גידעו
 answer    | אלא כי
 statement | אמר שמואל
 question  | מתיב רבי
-statement | גידעו ופיסלו אין
 answer    | אמר לך
 statement | רבנן היא
 question  | מתקיף לה
@@ -15,7 +14,6 @@ statement | איזהו אילן
 verse     | הוי אומר
 statement | וכי תימא
 question  | אם כן
-statement | לא רבנן
 answer    | אי בעית
 tannaic   | מתני' איזו
 question  | גמ' איזהו

@@ -1,7 +1,6 @@
 answer    | לתפלתו של
 statement | ורבא אמר
 question  | ומי אמר
-statement | אי אמרת
 answer    | אינה של
 statement | אמר רבא
 question  | למימרא דסבר

@@ -1,7 +1,6 @@
 question  | גמ' ראוי
 answer    | אמר רב
 question  | מתקיף לה
-statement | דאמר עולא
 answer    | הנך לא
 tannaic   | ר' יהושע
 answer    | ד] ההוא
@@ -11,7 +10,7 @@ question  | ואידך ההוא
 answer    | ה] לעכולי
 question  | ואידך לאו
 tannaic   | רבן גמליאל
-question  | כל הראוי
+question  | ורבי יהושע
 answer    | ההוא מיבעיא
 question  | מאי ז]
 answer    | מקדש מזבח

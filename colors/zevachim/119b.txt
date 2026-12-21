@@ -12,7 +12,7 @@ verse     | ויקח מנוח
 question  | אלא למ"ד
 answer    | הוראת שעה
 tannaic   | תנא דבי
-statement | לא שנו
+statement | אמר רב
 question  | מאי טעמא
 verse     | דאמר קרא
 answer    | ואליהם תאמר

@@ -6,9 +6,8 @@ statement | לירקונא תרין
 question  | ומי שרי
 tannaic   | והתניא מניין
 verse     | ובארצכם לא
-back      | בכם לא
+tannaic   | בכם לא
 answer    | הני מילי
-statement | דאמר ר'
 question  | והאמר רב
 answer    | רמות רוחא
 question  | והאמר ר'

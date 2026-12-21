@@ -3,11 +3,8 @@ rejection | ודלמא שאני
 answer    | אלא סברא
 question  | מותיב רב
 answer    | הא איתמר
-statement | כדי שלא
 question  | מותיב רב
-statement | התם נמי
 answer    | הא אתמר
-statement | לא שנו
 question  | ולשמואל דאמר
 answer    | מודה שמואל
 question  | ולרב ביבי

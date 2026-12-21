@@ -20,9 +20,7 @@ statement | טעמא משום
 answer    | הכא במאי
 tannaic   | מתני' מרחיקין
 question  | גמ' לימא
-statement | דאי ר"י
 answer    | אפילו תימא
-statement | ה"נ זמנין
 question  | והא גרמא
 answer    | א"ר טובי
 story     | רב יוסף

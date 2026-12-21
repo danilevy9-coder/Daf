@@ -1,44 +1,42 @@
-inquiry   | יציאה בעינן לשמה
-answer    | בתר דבעיא הדר פשטה
-verse     | ויצאה והיתה: איתמר
-statement | איתמר כתבו לשמה
-statement | אמר רב פפא אימא
-verse     | ויצאה והיתה מקיש
-statement | מקיש הוייה ליציאה מה יציאה לשמה
-verse     | ויצאה והיתה מקיש
-statement | מקיש הוייה ליציאה מה יציאה בעינן
-question  | מיתיבי אין כותבין
-tannaic   | אין כותבין שטרי
-question  | מאי לאו שטרי
-answer    | לא שטרי פסיקתא
-statement | דאמר רב גידל
-tannaic   | ובביאה: מנא
-question  | מנא לן אמר
-answer    | אמר ר' אבהו
-verse     | בעולת בעל מלמד
-answer    | מלמד שנעשה לה בעל
-question  | א"ל ר' זירא לר' אבהו
-tannaic   | ובעלה מלמד שנקנית
-answer    | אי מהתם הוה
-question  | מתקיף לה ר' אבא
-answer    | אמרוה רבנן קמיה
-rejection | א"ל אביי עד כאן
-question  | מאי היא דתניא
-tannaic   | דתניא באו עליה
-answer    | אמר רב נחמן בר יצחק
-question  | ור' יוחנן האי ובעלה
-answer    | ההוא מיבעי ליה
+inquiry   | יציאה בעינן
+answer    | בתר דבעיא
+verse     | ויצאה והיתה
+statement | איתמר כתבו
+verse     | ויצאה והיתה
+statement | מקיש הוייה
+verse     | ויצאה והיתה
+statement | מקיש הוייה
+question  | מיתיבי אין
+tannaic   | אין כותבין
+question  | מאי לאו
+answer    | לא שטרי
+tannaic   | ובביאה מנא
+question  | מנא לן
+answer    | אמר ר'
+verse     | בעולת בעל
+answer    | מלמד שנעשה
+question  | א"ל ר'
+tannaic   | ובעלה מלמד
+answer    | אי מהתם
+question  | מתקיף לה
+answer    | אמרוה רבנן
+rejection | א"ל אביי
+question  | מאי היא
+tannaic   | דתניא באו
+answer    | אמר רב
+question  | ור' יוחנן
+answer    | ההוא מיבעי
 question  | מה ליבמה
-answer    | ס"ד אמינא הואיל
-verse     | אם אחרת יקח לו
+answer    | ס"ד אמינא
+verse     | אם אחרת
 answer    | הקישה הכתוב
-question  | ורבי האי סברא
-answer    | א"כ לכתוב רחמנא
-question  | ולרבא דאמר בר אהינא
-verse     | כי יקח איש אשה ובעלה
-question  | קידושין המסורין לביאה
-answer    | אם כן נכתוב קרא או בעלה
-question  | ורבי האי בעולת בעל
-answer    | האי מיבעי ליה בעל
-question  | ומי אית ליה לרבי
-tannaic   | והתניא באו עליה
+question  | ורבי האי
+answer    | א"כ לכתוב
+question  | ולרבא דאמר
+verse     | כי יקח
+question  | קידושין המסורין
+answer    | אם כן
+question  | ורבי האי
+answer    | האי מיבעי
+question  | ומי אית
+tannaic   | והתניא באו

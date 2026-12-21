@@ -1,11 +1,9 @@
 tannaic   | אחד דיני
 question  | גמ' דיני
-statement | ואי סלקא דעתך בעינן דרישה וחקירה מאוחרין
 answer    | הא לא
 statement | מ"מ קשיא
 none      | סימן חרפ"ש
 answer    | א"ר חנינא
 verse     | דבר תורה
 answer    | ומה טעם
-statement | כדי שלא
 question  | אלא מעתה

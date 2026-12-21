@@ -1,7 +1,6 @@
 answer    | המרת דת
 question  | כל ערל
 answer    | בו אינו
-statement | ואיצטריך למכתב
 question  | ממנו ממנו
 answer    | לכדרבה א"ר
 tannaic   | אמר מר
@@ -10,7 +9,7 @@ tannaic   | לרבות את
 question  | ואימא לרבות
 answer    | א"ר יוסי
 verse     | וכל זר
-back      | זרות אמרתי
+answer    | זרות אמרתי
 question  | אימא ולא
 answer    | הא כתיב
 verse     | איש איש
@@ -19,7 +18,7 @@ answer    | מסתברא ערלות
 question  | אדרבה אנינות
 answer    | הנך נפישן
 verse     | איש איש
-back      | איזהו דבר
+answer    | איזהו דבר
 question  | ורבי עקיבא
 answer    | אמר רב
 question  | והני מולין
@@ -30,8 +29,7 @@ answer    | דברה תורה
 inquiry   | בעי רב
 proof     | א"ר זירא
 verse     | אז אז
-verse     | אז לגזירה
-back      | לגזירה שוה
+proof     | לגזירה שוה
 rejection | אמר רבא
 answer    | אלא הכא
 question  | וניתוב ליה

@@ -1,5 +1,5 @@
 tannaic   | אינן מטמאין
-question  | גמ' מתו
+question  | אלא הנך
 answer    | א"ר פפא
 tannaic   | לבני הכלה
 question  | חלק אחד

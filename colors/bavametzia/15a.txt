@@ -10,7 +10,6 @@ answer    | סתמא דמילתא
 question  | וסבר שמואל
 proof     | והא א"ל
 question  | במאי אי
-statement | אלא לאו
 answer    | אמר רב
 question  | א"ל אביי
 answer    | א"ל התם

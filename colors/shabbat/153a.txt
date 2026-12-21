@@ -22,7 +22,6 @@ statement | תיקו אין
 tannaic   | אין עמו
 question  | מאי טעמא
 answer    | חמור אתה
-statement | חמור וחרש
 question  | מ"ט הני
 answer    | הני אדם
 statement | חרש ושוטה

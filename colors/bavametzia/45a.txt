@@ -1,6 +1,5 @@
 tannaic   | אסור ללוות
 question  | דינר דמאי
-statement | אלא לאו
 rejection | לא לעולם
 proof     | ה"נ מסתברא
 rejection | שאני פריטי

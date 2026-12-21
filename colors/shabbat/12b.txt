@@ -7,7 +7,6 @@ verse     | שלום וביציאתו
 tannaic   | וביציאתו אומר
 verse     | שבת היא
 question  | כמאן אזלא
-statement | מי שיש
 answer    | כמאן כר'
 statement | ואמר רבי
 story     | אמר רבה
@@ -15,7 +14,6 @@ question  | היכי עביד
 tannaic   | לעולם אל
 statement | ואמר רבי
 answer    | שאני חולה
-statement | דאמר רב
 verse     | שנאמר ה'
 proof     | תניא נמי
 tannaic   | הנכנס לבקר

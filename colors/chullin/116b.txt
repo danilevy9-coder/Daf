@@ -10,7 +10,6 @@ answer    | טרפה לא
 question  | אי שכיחא
 answer    | אנן דבדלינן
 question  | ומי אמר
-statement | מפני מה
 answer    | הא קבה
 tannaic   | כשרה שינקה
 question  | והא קתני

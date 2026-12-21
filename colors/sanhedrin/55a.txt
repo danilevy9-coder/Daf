@@ -6,7 +6,6 @@ tannaic   | תניא (דלא
 inquiry   | א"ל רבינא
 answer    | א"ל אם
 question  | מכדי בהמה
-statement | לכתביה גבי
 answer    | הואיל וכוליה
 inquiry   | בעא מיניה
 answer    | אמר ליה

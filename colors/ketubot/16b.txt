@@ -3,14 +3,12 @@ question  | אי כל
 answer    | אלא אמר
 question  | אם יש
 answer    | א"ר אבהו
-statement | ואיכא דמתני
 question  | וליחוש דלמא
 answer    | א"ר אבהו
 question  | והא איבדה
 answer    | מאי איבדה
 question  | א"ה היינו
 answer    | אלא כל
-statement | מאן דמתני
 question  | אם יש
 answer    | במקום דלא
 tannaic   | העבירו לפניה

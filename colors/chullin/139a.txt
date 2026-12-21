@@ -10,7 +10,6 @@ question  | בשלמא שמואל
 answer    | אמר לך
 story     | אמר ליה
 question  | ורמי דר'
-statement | דאיתמר מנה
 answer    | כל היכא
 question  | קשיא דריש
 answer    | דריש לקיש אדריש לקיש לא

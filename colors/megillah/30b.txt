@@ -1,5 +1,5 @@
 tannaic   | ואיזו היא
-question  | בחמישית חוזרין
+question  | לסדר מאי
 answer    | ר' אמי
 proof     | אמר אביי
 tannaic   | לכל מפסיקין
@@ -15,6 +15,6 @@ verse     | ויקראו בספר
 question  | ואיפוך אנא
 answer    | לא ס"ד
 verse     | ואלי יאספו
-back      | וכתיב ובמנחת
+answer    | וכתיב ובמנחת
 verse     | ובמנחת הערב
 tannaic   | מתני' בפסח

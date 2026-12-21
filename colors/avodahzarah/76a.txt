@@ -9,7 +9,6 @@ statement | אמר רבא
 question  | מאי הגעלה
 answer    | נמי שטיפה
 question  | א"ל אביי
-statement | מריקה ושטיפה
 answer    | אלא אמר
 tannaic   | תנא התם
 question  | א"ל רבא

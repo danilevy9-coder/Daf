@@ -1,5 +1,4 @@
 answer    | מ"ש איהו
-statement | ומתני' כאן
 question  | מנא אמינא
 verse     | דכתיב לא
 question  | הא אבה

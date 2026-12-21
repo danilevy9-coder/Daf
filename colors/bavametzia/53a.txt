@@ -1,6 +1,5 @@
 tannaic   | ואסורים לזרים
 question  | מאי מה
-statement | ואם איתא
 rejection | וממאי דמה
 answer    | לא מצית
 question  | והא קא

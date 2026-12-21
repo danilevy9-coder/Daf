@@ -15,7 +15,7 @@ statement | אחיו של
 tannaic   | ר' יוסי
 statement | ר' שמעון
 tannaic   | נשאת שלא
-statement | הכי הלכתא
+statement | אמר רב
 question  | א"ל רב
 statement | א"ר ששת
 question  | הלכה מכלל

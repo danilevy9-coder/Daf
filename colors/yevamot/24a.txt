@@ -5,15 +5,13 @@ question  | וחלוצה דרבנן
 verse     | ואשה מדרבנן
 answer    | מדרבנן הוא
 tannaic   | מתני' מצוה
-tannaic   | גמ' ת"ר
 verse     | יקום על שם אחיו ונאמר
-back      | ונאמר להלן
+tannaic   | ונאמר להלן
 verse     | על שם
-back      | מה שם
+tannaic   | מה שם
 statement | אמר רבא
 question  | למאן קמזהר
 answer    | ליבם יקום
-statement | השתא דאמרת
 question  | פריך רב
 answer    | ההוא לא
 question  | ואימא כי
@@ -25,7 +23,7 @@ answer    | הא מיעט
 question  | ואימא כי
 answer    | אמר קרא
 verse     | כי ישבו
-back      | הוקשה ישיבת
+answer    | הוקשה ישיבת
 question  | ואימא כי
 answer    | כבכור מה
 question  | ואימא כי

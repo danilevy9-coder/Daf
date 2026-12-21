@@ -3,7 +3,6 @@ question  | מנא אמינא
 tannaic   | דתניא חומר
 question  | היכי דמי
 answer    | אלא שאר
-statement | דא"ר אמי
 question  | במאי אוקימתא
 tannaic   | חומר בשאר
 question  | אילימא כסבור

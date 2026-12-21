@@ -8,7 +8,7 @@ question  | ולטעמיך בין
 answer    | אלא איידי
 none      | הדרן עלך
 tannaic   | המקדיש את
-question  | גמ' המקדיש
+question  | אומרין והתניא
 answer    | כופין ואיבעית
 question  | שהבעלים נותנין
 answer    | תיפוק ליה

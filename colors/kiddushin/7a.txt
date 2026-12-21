@@ -1,19 +1,16 @@
-statement | ואקדש לך מקודשת
-question  | מי דמי ערב
-answer    | עבד כנעני יוכיח
-question  | מי דמי התם
+statement | ואקדש לך
+question  | מי דמי
+answer    | עבד כנעני
+question  | מי דמי
 answer    | ערב יוכיח
-inquiry   | בעי רבא הילך
-answer    | אמר מר זוטרא
-question  | אמר ליה רב אשי למר
+inquiry   | בעי רבא
+answer    | אמר מר
+question  | אמר ליה
 tannaic   | נכסים שאין להם אחריות נקנין
-answer    | אמר ליה מי סברת
-statement | איתמר נמי משמיה
-statement | וצריכא דאי
-statement | אמר רבא התקדשי לי לחציי
-question  | אמר ליה אביי לרבא
-answer    | א"ל הכי השתא
-question  | אמר ליה מר זוטרא
+answer    | אמר ליה
+statement | איתמר נמי
+question  | אמר ליה
+answer    | א"ל הכי
+question  | אמר ליה
 tannaic   | האומר רגלה
-answer    | מי דמי התם
-statement | דאמר רבי יוחנן
+answer    | מי דמי

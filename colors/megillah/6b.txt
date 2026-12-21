@@ -15,7 +15,6 @@ verse     | אל תתחר
 answer    | להיות כמרעים
 verse     | אל יקנא
 answer    | לא קשיא
-statement | דאמר רב
 verse     | למה תביט
 statement | צדיק ממנו בולע
 answer    | ואי בעית

@@ -31,7 +31,7 @@ answer    | על תנאי
 question  | ומי כתיבי
 answer    | אין דהכי
 verse     | מאי דכתיב
-statement | מלמד שהתנה
+answer    | מלמד שהתנה
 question  | מיתיבי מי
 verse     | מי יתן
 tannaic   | הא לא
@@ -45,7 +45,6 @@ question  | ות"ק נמי
 answer    | עניות דאמר
 verse     | עני דכתיב
 answer    | ומאן נינהו
-statement | דתן ואבירם
 question  | ומי מתו
 answer    | מיהוי הוו
 verse     | סומא דכתיב

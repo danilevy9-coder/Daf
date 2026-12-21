@@ -15,6 +15,6 @@ answer    | כגון דהדר
 tannaic   | מתני' שלשה
 verse     | ואשה אל
 tannaic   | בשעה שנעשו
-question  | היתה אחת
+question  | הא תו
 answer    | לר"ש איצטריך
 tannaic   | איסור מצוה

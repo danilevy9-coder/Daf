@@ -1,20 +1,17 @@
 answer    | ורבי יהודה
 verse     | כי כתיב
-verse     | הישר (בעיניו)
-back      | הוא דכתיב
+answer    | הוא דכתיב
 verse     | איש לאו
-back      | לאו למימרא
+answer    | לאו למימרא
 verse     | כי כתיב
-verse     | איש להכשיר
-back      | להכשיר את
+answer    | להכשיר את
 question  | זר מוזרק
 answer    | מהו דתימא
 question  | חכמים היינו
 answer    | אמר רב
 tannaic   | אמר מר
-question  | רבי שמעון
+question  | מ"ט דרבי
 verse     | דכתיב ויעשו
-verse     | ויעשו בני
 question  | פשיטא אלא
 answer    | אלא א]
 tannaic   | תני תנא
@@ -26,7 +23,7 @@ answer    | קא סבר
 question  | באו לשילה
 answer    | א"ר חייא
 verse     | ויטש (את)
-back      | וכתיב וימאס
+answer    | וכתיב וימאס
 verse     | וימאס באהל
 question  | הא כיצד
 answer    | לא היתה
@@ -34,7 +31,7 @@ tannaic   | קדשי קדשים
 question  | מנא הני
 answer    | ז] א"ר
 verse     | השמר לך
-back      | בכל מקום ח]
+answer    | בכל מקום ח]
 question  | אימא בכל
 answer    | א"ר ינאי
 verse     | שם תעלה

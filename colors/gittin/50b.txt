@@ -16,7 +16,6 @@ question  | מאי טעמא
 answer    | אמר עולא
 question  | אמר ליה
 answer    | א"ל התם
-statement | וכן אמר
 question  | אמר ליה
 answer    | א"ל מעיקרא
 statement | ר' חנינא

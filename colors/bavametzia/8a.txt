@@ -2,7 +2,6 @@ answer    | דחזיא לקטנים
 question  | והא דאמר
 answer    | הא לא
 question  | והא דתנן
-statement | בשלמא טהורה
 answer    | אלא לדמי
 statement | אמר רמי
 question  | מאי טעמא
@@ -12,15 +11,11 @@ question  | בשלמא חרש
 answer    | אלא אימא
 question  | האי מאי
 answer    | אלא אימא
-statement | וכי תימא
 question  | אמר ליה
 statement | אלא מסיפא
 question  | וממאי דבמציאה
-statement | איצטריך סלקא
 answer    | קמשמע לן
-statement | אלא מהא
 question  | ודלמא הא
-statement | אלא מסיפא
 answer    | ורבא אמר
 tannaic   | היו שנים
 statement | אמר רב

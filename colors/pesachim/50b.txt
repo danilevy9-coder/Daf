@@ -6,12 +6,10 @@ tannaic   | גופא העושה
 statement | אמר רבא
 question  | רבא רמי
 verse     | כתיב כי
+question  | וכתיב כי
 verse     | כי גדול
-back      | וכתיב כי
-verse     | כי גדול
-back      | הא כיצד
+question  | הא כיצד
 answer    | כאן בעושין
-statement | דאמר רב
 tannaic   | תנו רבנן
 verse     | סדין עשתה
 tannaic   | ת"ר המשתכר

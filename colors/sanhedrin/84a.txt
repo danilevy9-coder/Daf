@@ -3,7 +3,6 @@ question  | אונן מנלן
 verse     | דכתיב ומן
 question  | הא אחר
 answer    | מי כתיב
-statement | מכללא קאתי
 question  | יושב מנלן
 answer    | אמר רבא
 verse     | אמר קרא
@@ -15,7 +14,6 @@ question  | ויליף חילול
 answer    | מסתברא מתרומה
 question  | אדרבה מנותר
 answer    | אלא מטמא
-statement | פסול הגוף
 question  | ורבנן אמר
 verse     | בו ולא
 tannaic   | הזיד במעילה

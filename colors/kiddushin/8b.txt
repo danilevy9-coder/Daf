@@ -1,24 +1,23 @@
-statement | מנה אין כאן
+statement | מנה אין
 question  | איתיביה רבא
 tannaic   | קידשה במשכון
 answer    | התם במשכון
-statement | דאמר רבי יצחק
-verse     | ולך תהיה צדקה
-statement | אם אינו קונה
-story     | בני רב הונא
-tannaic   | ת"ר התקדשי לי במנה נטלתו
+verse     | ולך תהיה
+statement | אם אינו
+story     | בני רב
+tannaic   | ת"ר התקדשי
 question  | הא שדיתינהו
-answer    | לא מיבעיא קא
-tannaic   | תנו רבנן התקדשי
+answer    | לא מיבעיא
+tannaic   | תנו רבנן
 answer    | תנא אבא
-tannaic   | התקדשי לי במנה תנם לפלוני
+tannaic   | התקדשי לי
 statement | וצריכא דאי
-tannaic   | ת"ר התקדשי לי במנה תנם על
-inquiry   | בעי רב ביבי
-answer    | תיקו
-tannaic   | התקדשי לי בככר תנהו לכלב
-inquiry   | בעי רב מרי
-answer    | תיקו
-tannaic   | התקדשי לי בככר תנהו לעני
-answer    | מאי טעמא אמרה
-story     | ההוא גברא דהוה
+tannaic   | ת"ר התקדשי
+inquiry   | בעי רב
+answer    | תיקו התקדשי
+tannaic   | התקדשי לי
+inquiry   | בעי רב
+answer    | תיקו התקדשי
+tannaic   | התקדשי לי
+answer    | מאי טעמא
+story     | ההוא גברא

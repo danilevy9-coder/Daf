@@ -9,5 +9,4 @@ tannaic   | ג] הלן
 question  | ואלא דאם
 answer    | לא צריכא
 question  | הא נמי
-statement | לא שנו
 answer    | מהו דתימא

@@ -7,7 +7,6 @@ question  | ור"מ אמאי
 answer    | נדמייה לבעולה
 question  | ורבנן אדמדמו
 answer    | בוגרת לא
-statement | אבל לא
 question  | מתיב רב
 answer    | אלא אמר
 statement | והדר ביה

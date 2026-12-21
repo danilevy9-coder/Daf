@@ -1,7 +1,6 @@
 answer    | מלתא אחריתי
 proof     | א"ל רבינא
 question  | והא אנן
-statement | מכלל דמתני'
 rejection | אדרבה אימא
 tannaic   | אבל לא
 statement | אמר רב
@@ -9,7 +8,7 @@ answer    | אלא תנא
 none      | [סימן זגם
 statement | זגם נסן]
 tannaic   | רבי יהודה
-question  | פעמים מכורין
+question  | מאי שנא
 answer    | אמר רבא
 tannaic   | מתני' המוכר
 question  | גמ' היכי

@@ -27,7 +27,6 @@ verse     | לא תחמוד
 answer    | וכתיב ולקחת
 verse     | ולקחת לך
 answer    | הא כיצד
-statement | פסלו לאלוה
 question  | ור"ע אשכחן
 answer    | אמר רב
 verse     | ושם בסתר
@@ -58,6 +57,5 @@ statement | תיקו בעי
 inquiry   | בעי מיניה
 question  | ותיבעי ליה
 answer    | כלים לא
-statement | כי קמיבעיא
 question  | ותיבעי ליה
 answer    | עבודת כוכבים

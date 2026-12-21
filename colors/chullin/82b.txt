@@ -3,7 +3,7 @@ answer    | כתב רחמנא לא תשחטו
 question  | מאי לא
 proof     | שמע מינה
 tannaic   | שחטה ואת
-question  | מאי טעמא
+question  | א"ל אביי
 answer    | קא סבר
 question  | או דלמא
 answer    | א"ל אין
@@ -14,7 +14,6 @@ question  | מאי לוקה
 answer    | אלא פשיטא
 question  | במאי עסקינן
 verse     | אל תשתה
-verse     | והוא שותה
 answer    | אלא פשיטא
 question  | מני אילימא
 answer    | לא לעולם

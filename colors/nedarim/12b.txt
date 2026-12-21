@@ -2,7 +2,6 @@ proof     | והא תרומת
 rejection | אימא כתרומת
 question  | אבל תרומת
 answer    | הא קמ"ל
-statement | וכי הא
 question  | והכתיב ארבעים
 answer    | למצוה והא
 question  | והא בעי

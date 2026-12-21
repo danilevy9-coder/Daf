@@ -17,7 +17,6 @@ answer    | אמרי דבי
 tannaic   | והחומץ של
 question  | פשיטא משום
 answer    | אמר רב
-statement | אי משום
 question  | פשיטא משום
 answer    | אמר רב
 statement | אי משום

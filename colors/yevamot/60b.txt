@@ -7,7 +7,6 @@ answer    | הא אתעביד
 statement | ורבי יוסי
 question  | והא אפיקתיה
 answer    | חד מלא
-statement | אליו לרבות
 question  | והא אמר
 answer    | טעמא דידיה
 tannaic   | תניא ר'
@@ -18,10 +17,10 @@ answer    | לעבדים ולשפחות
 question  | אי הכי
 answer    | כדרב הונא
 verse     | כל אשה
-back      | הא ידעי
+answer    | הא ידעי
 tannaic   | תניא נמי
 verse     | וכל הטף
-back      | הוי אומר
+tannaic   | הוי אומר
 question  | מנא ידעי
 answer    | אמר רב
 statement | אמר רב

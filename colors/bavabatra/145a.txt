@@ -4,7 +4,6 @@ answer    | אמר רב
 question  | לימא תנו
 tannaic   | דתניא המארס
 question  | רבי יהודה הנשיא היינו
-statement | אלא לאו
 answer    | וחסורי מחסרא
 question  | מאי טעמא
 answer    | יכולה היא

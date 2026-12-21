@@ -5,7 +5,6 @@ statement | א"ר נחמן
 proof     | תנן כל
 statement | בשלמא כל
 question  | אלא כל
-statement | לאו לאתויי
 answer    | אלא ר'
 tannaic   | כל החוזר
 verse     | תן לי
@@ -25,7 +24,6 @@ answer    | רבי יוסי לטעמיה
 tannaic   | רבי יהודה
 question  | אבל מכר
 answer    | לא קשיא
-statement | דאמר רבא
 story     | ההוא גברא
 inquiry   | כי האי
 statement | אמר ליה

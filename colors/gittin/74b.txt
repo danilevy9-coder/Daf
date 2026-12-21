@@ -6,7 +6,7 @@ answer    | כח דהיתירא
 question  | על מנת
 answer    | מהו דתימא
 tannaic   | אמר רבן
-question  | מעשה בצידן
+question  | מאי תנא
 answer    | חסורי מיחסרא
 inquiry   | בעא מיניה
 answer    | אמר ליה

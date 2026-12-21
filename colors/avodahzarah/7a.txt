@@ -3,7 +3,6 @@ story     | אהדרינהו רב
 statement | בשלמא הלכה
 question  | אלא הלכה
 answer    | פשיטא דמחלוקת
-statement | מחלוקת בבבא
 question  | ורב הונא
 answer    | משום דאין
 question  | אי הכי

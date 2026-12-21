@@ -12,7 +12,6 @@ answer    | תנא כל
 statement | א"ר חנינא
 question  | היכי דמי
 answer    | אלא אי
-statement | אתרמויי אתרמי
 question  | מאי מכריז
 answer    | אמר רבינא
 inquiry   | בעי ר'

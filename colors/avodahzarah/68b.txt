@@ -9,7 +9,6 @@ question  | הני תלתא
 answer    | בשלמא בבא
 question  | אלא רישא
 answer    | אמר אביי
-statement | איסור ור'
 question  | ור' שמעון
 answer    | כשהשביחו שניהם
 question  | לר"ש ליצטרף
@@ -21,10 +20,8 @@ statement | אמר להו
 question  | אמרו ליה
 answer    | ולטעמיך שכבת
 question  | אלא מאי
-statement | שכבת זרע
 answer    | ה"נ במותם
 question  | מתקיף לה
-statement | והלא עולה
 answer    | אמר רב
 statement | אמר רבא
 ruling    | הלכתא נותן

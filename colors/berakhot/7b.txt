@@ -45,7 +45,6 @@ verse     | מרום משפטיך
 tannaic   | ולא עוד
 verse     | כל צורריו
 answer    | לא קשיא
-statement | דאמר רב
 verse     | מאי דכתיב
 question  | וכי רשע
 verse     | לא יאונה

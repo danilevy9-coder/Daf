@@ -1,6 +1,6 @@
 answer    | שם לווי
 tannaic   | אפילו הוא
-statement | לא שנו
+statement | אמר רבא
 tannaic   | תניא נמי
 question  | ובמטה שלה
 answer    | לא צריכא

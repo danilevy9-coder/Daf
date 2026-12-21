@@ -2,8 +2,7 @@ tannaic   | יכול אפילו
 verse     | רק שמואל
 story     | שמואל אייתי
 tannaic   | מתני' אע"פ
-tannaic   | גמ' ת"ר
-verse     | השב אשת
+verse     | השב אשת האיש
 question  | דאשת נביא
 answer    | אמר רבי
 statement | כי עצר
@@ -21,7 +20,6 @@ question  | מאן נינהו
 answer    | א"ל הכי
 question  | יהודה נמי
 answer    | אמר ליה
-statement | דאמר ר'
 verse     | יחי ראובן
 statement | כל אותן
 question  | אמר ליה

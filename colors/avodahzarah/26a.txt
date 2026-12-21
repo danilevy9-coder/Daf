@@ -1,6 +1,5 @@
 story     | לבי תורתא
 tannaic   | מתני' בת
-tannaic   | גמ' ת"ר
 story     | כי ההיא
 statement | ורבנן א"ל
 tannaic   | בת ישראל
@@ -8,7 +7,6 @@ statement | וצריכא דאי
 question  | ורמינהו יהודית
 tannaic   | יהודית מילדת
 answer    | אמר רב
-statement | סבר רב
 question  | א"ל אביי
 statement | סבר רב
 question  | אמר ליה

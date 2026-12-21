@@ -15,7 +15,7 @@ proof     | ת"ש עשרים
 tannaic   | עשרים וארבע
 proof     | וקא קרי
 tannaic   | נתן את
-statement | ש"מ כסף
+statement | אמר אביי
 question  | מ"ט אדעתא
 answer    | אדעתא דהכי
 question  | אלא מעתה

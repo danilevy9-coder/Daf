@@ -9,10 +9,8 @@ answer    | משום דאיכא
 statement | סימנין וסימנין
 question  | במאי אילימא
 answer    | אלא נקב
-statement | הוא אומר
 question  | במאי אילימא
 answer    | אלא במדת
-statement | הוא אומר
 question  | מ"ט מידע
 answer    | מידע ידעה
 tannaic   | מתני' ועד

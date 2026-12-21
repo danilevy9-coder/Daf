@@ -7,7 +7,7 @@ verse     | ספרה נא
 statement | ואלישע דעבד
 proof     | ש"מ אבל
 tannaic   | אבל מכרו
-inquiry   | מהו למכור
+inquiry   | איבעיא להו
 proof     | תא שמע
 tannaic   | ספרים הוא
 answer    | מתני' דיעבד

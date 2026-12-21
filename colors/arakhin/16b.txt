@@ -19,7 +19,6 @@ inquiry   | בעא מיניה
 answer    | אמר ליה
 question  | ענוה גדולה
 answer    | שלא לשמה
-statement | לעולם יעסוק
 question  | היכי דמי
 story     | כי הא
 question  | עד היכן

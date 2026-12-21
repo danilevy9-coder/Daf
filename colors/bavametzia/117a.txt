@@ -1,6 +1,6 @@
 inquiry   | כשהוא דר
 tannaic   | רבי יוסי
-question  | התחתון נותן
+question  | מאי תקרה
 answer    | רבי יוסי
 statement | וסטיני אמר
 story     | הנהו בי

@@ -22,7 +22,6 @@ question  | ונגמר מיניה
 answer    | התם זביני
 story     | רב פפא
 question  | כמאן כאביי
-statement | כאביי דאמר
 answer    | אפילו תימא
 story     | א"ל מאי
 statement | דאמר רב

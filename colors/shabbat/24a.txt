@@ -9,7 +9,5 @@ answer    | אלא שני
 inquiry   | איבעיא להו
 statement | רב הונא
 question  | אמר אביי
-statement | דאמר רב
 rejection | מי דמי
 answer    | התם נביא
-statement | דאמר רב

@@ -3,7 +3,6 @@ question  | פשיטא טרפה
 answer    | לא צריכא
 question  | ותסברא והאמר
 answer    | לא צריכא
-statement | ולא לכל
 question  | פשיטא דאמר
 answer    | דאמר רב
 verse     | וכי ימות

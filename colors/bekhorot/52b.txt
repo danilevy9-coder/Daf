@@ -16,7 +16,7 @@ question  | מתקיף לה
 story     | קרי ד]
 answer    | מאי חוזרין
 tannaic   | ר"י בן
-question  | (אף) היורש
+question  | מאי קסבר
 answer    | לעולם קסבר
 tannaic   | וכדתניא המוכר
 question  | ומאי ינכה

@@ -13,7 +13,6 @@ question  | מאי תקנתיה
 answer    | נלעסיה ונשדייה
 question  | מאי תקנתיה
 answer    | לשלקינהו ונבלעינהו
-statement | כל ירק
 question  | מאי טעמא
 answer    | משום ריחא
 statement | וא"ר יצחק
@@ -25,7 +24,6 @@ question  | כרוב למזון
 tannaic   | והא תניא
 answer    | אלא אימא
 question  | אוי לו
-statement | כי חזית
 answer    | אמר אביי
 story     | א"ל רבא
 tannaic   | תנו רבנן

@@ -18,7 +18,6 @@ question  | ולב"ש דאמרי
 tannaic   | אין שאלה
 question  | האי זה
 answer    | זה הדבר
-statement | בעל מפר
 question  | ולבית שמאי
 answer    | נפקא להו
 tannaic   | וידבר משה

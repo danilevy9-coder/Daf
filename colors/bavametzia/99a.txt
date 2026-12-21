@@ -2,8 +2,7 @@ tannaic   | ביד עבדו
 statement | אמר שמואל
 question  | מיתיבי השואל
 tannaic   | השואל הפרה
-statement | בשלמא לשמואל
-question  | אלא לרב
+question  | בשלמא לשמואל
 answer    | אמר לך
 statement | דאיתמר השאילני
 proof     | נימא מסייע

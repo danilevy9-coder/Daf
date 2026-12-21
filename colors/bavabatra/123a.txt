@@ -28,7 +28,6 @@ verse     | דכתיב ועיני
 question  | מאי רכות
 verse     | מן הבהמה
 answer    | רב אמר
-statement | והיתה יושבת
 verse     | והיינו דכתיב
 question  | מאי שנואה
 answer    | אלא ראה

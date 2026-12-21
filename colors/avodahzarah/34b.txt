@@ -6,7 +6,6 @@ story     | ההוא ארבא
 tannaic   | וגבינת בית
 answer    | מפני שרוב
 question  | מאי איריא
-statement | אפילו מיעוט
 answer    | אי אמרת
 story     | א"ל ר"ש
 statement | דאתמר השוחט
@@ -14,8 +13,7 @@ story     | א"ל תרמינך
 tannaic   | א"ר יהודה
 statement | אמר רב
 verse     | איבעית אימא קרא
-verse     | לא ידבק
-back      | וכתיב התם
+statement | וכתיב התם
 verse     | סקול יסקל
 statement | בשרו אסור
 tannaic   | והלא קיבת

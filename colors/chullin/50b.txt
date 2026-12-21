@@ -5,7 +5,6 @@ question  | אי זו
 answer    | סניא דיבי
 question  | מפרעתה מאי
 answer    | אמר רב
-statement | בנהרדעא עבדי
 question  | א"ל רב
 answer    | א"ל כולהו
 question  | ודרב אסי
@@ -13,7 +12,7 @@ answer    | כבר פירשה
 question  | ודרבי אבינא
 answer    | הני ודאי
 tannaic   | רבי יהודה
-statement | לא גדולה
+statement | אמר רבי
 question  | רובא ולא הוי טפח פשיטא
 answer    | לא צריכא
 statement | אמר גניבא

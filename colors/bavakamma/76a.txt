@@ -1,6 +1,6 @@
 answer    | תשלום דכפל
 tannaic   | גנב והקדיש
-question  | בשלמא אטביחה
+question  | אמרי בשלמא
 answer    | הא מני
 question  | הא מדסיפא
 answer    | אלא הכא

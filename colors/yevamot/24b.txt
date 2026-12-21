@@ -10,7 +10,7 @@ statement | א"ר אליעזר
 verse     | הן גור
 statement | אבל אידך
 tannaic   | הנטען על
-statement | אמר רב ששת
+statement | אמר רב
 proof     | דתניא הנטען
 answer    | אמר לך
 question  | מיתיבי בד"א

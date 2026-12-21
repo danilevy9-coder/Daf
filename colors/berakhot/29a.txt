@@ -13,7 +13,6 @@ question  | הניחא לאביי
 answer    | אמר לך
 question  | אי הכי
 answer    | שאני שמואל
-statement | דאמר רב
 question  | הני שבע
 answer    | א"ר חלפתא
 question  | הני תשע

@@ -1,6 +1,5 @@
 tannaic   | וקובר את
 question  | אמר ליה
-statement | בשלמא תורה
 verse     | בחסד ואמת
 statement | חסד זו
 verse     | רודף צדקה

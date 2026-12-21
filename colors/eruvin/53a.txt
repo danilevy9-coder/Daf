@@ -1,14 +1,13 @@
 tannaic   | וגשרים ונפשות
 statement | גמ' רב
 answer    | מאן דתני
-statement | מערת המכפלה
 question  | בשלמא למאן
 answer    | שכפולה בזוגות
 statement | ממרא קרית
 verse     | ויקם מלך
 statement | מ"ד חדש
 verse     | חדש ומאן
-back      | ומאן דאמר
+statement | ומאן דאמר
 verse     | וימת וימלוך
 question  | ולמאן דאמר
 verse     | אשר לא
@@ -21,5 +20,5 @@ question  | מידי בקפידא
 answer    | אלא בני
 statement | בני יהודה גמרו
 verse     | יראיך יראוני
-back      | שאול דלא
+statement | שאול דלא
 verse     | (אל כל)

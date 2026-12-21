@@ -20,7 +20,6 @@ answer    | שאני התם
 question  | הכא נמי
 verse     | ולא יראה
 answer    | ההוא מיבעי
-statement | דאמר רב
 question  | מאי איריא
 answer    | לא מיבעיא
 verse     | אשר בשר

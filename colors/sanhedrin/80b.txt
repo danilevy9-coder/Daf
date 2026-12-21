@@ -12,6 +12,5 @@ statement | תיפוק ליה
 question  | אלא היכי
 answer    | הנסקלין בנשרפין
 question  | אי הכי
-statement | תיפוק ליה
 answer    | התם רבנן
 statement | סקילה חמורה

@@ -6,7 +6,6 @@ answer    | חמרא מעילאי
 statement | ורבי יהושע
 question  | מאי טעמא
 answer    | חמרא מתתאי
-statement | דרומאי מתנו
 question  | הא גופא
 answer    | כגון דאשתכח
 question  | כמאן פשט

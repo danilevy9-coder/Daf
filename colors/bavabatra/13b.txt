@@ -21,7 +21,6 @@ question  | ולא והא
 proof     | והא רב'
 tannaic   | ואתו לקמיה
 answer    | שאני התם
-statement | כי קאמר
 question  | (וכי לא
 proof     | והא כתבי
 answer    | הא תרגמא

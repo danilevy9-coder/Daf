@@ -2,11 +2,10 @@ question  | הא קיימא
 answer    | אמר רבינא
 tannaic   | מתני' משביע
 inquiry   | גמ' איבעיא
-statement | אליבא דר'
 question  | ורבנן דהתם
 proof     | תא שמע
 tannaic   | משביע אני
-statement | והא חצי
+proof     | והא חצי
 question  | הניחא למ"ד
 answer    | בחצי נזק
 proof     | ת"ש תשלומי
@@ -15,7 +14,6 @@ proof     | ותשלומי ד'
 tannaic   | שאנס איש
 answer    | משום בושת
 question  | מאי קמ"ל
-statement | כולה ממונא
 answer    | רישא חדא
 proof     | ת"ש משביע
 tannaic   | משביע אני

@@ -5,25 +5,21 @@ verse     | דכתיב ויטבול
 answer    | אלא לומר
 question  | מיתיבי דבש
 tannaic   | דבש הזב
-statement | בשלמא לאביי
-question  | אלא לרבא
+question  | בשלמא לאביי
 answer    | אמר רב
 question  | מיתיבי דבש
 tannaic   | דבש בכוורתו
-statement | בשלמא לאביי
-question  | אלא לרבא
+question  | בשלמא לאביי
 answer    | אמר לך
 proof     | תניא כוותיה
 tannaic   | זיתים לקוץ
 question  | ובתולת השקמה
-statement | מעם הארץ הוא
 answer    | אמר אביי
 tannaic   | בדקלים ובארזים
 question  | וארז אין
 proof     | והא דריש
 verse     | צדיק כתמר
 answer    | אלא הב"ע
-statement | דאמר רבה
 verse     | אתן במדבר
 statement | ארז ארזא
 question  | הני ז'

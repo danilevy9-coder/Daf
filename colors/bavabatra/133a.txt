@@ -8,6 +8,5 @@ question  | למאי הלכתא
 statement | סבר רב
 question  | אמר ליה
 answer    | אלא אמר
-statement | שאין לשון
 question  | אמר ליה
 answer    | הוא סבר

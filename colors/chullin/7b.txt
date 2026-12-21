@@ -21,7 +21,6 @@ answer    | דחיוורן ריש
 statement | אין עוד
 story     | ההיא איתתא
 question  | והאמר ר'
-statement | למה נקרא
 answer    | שאני ר'
 statement | ואמר ר'
 story     | אמרו עליו

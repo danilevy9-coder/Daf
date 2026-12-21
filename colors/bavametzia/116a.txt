@@ -2,13 +2,12 @@ statement | יתירא הוא
 proof     | תניא כוותיה
 tannaic   | חבל זוג
 verse     | לא יחבול
-back      | מה ריחים
+tannaic   | מה ריחים
 story     | ההוא גברא
 statement | רבא אמר
 question  | ואביי לית
 proof     | מאי שנא
 answer    | התם לאו
-statement | דשלח רב
 question  | ורבא לית
 story     | והא רבא
 answer    | אמר לך

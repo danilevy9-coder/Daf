@@ -5,9 +5,7 @@ question  | ואלא הא
 tannaic   | גזוזטרא שיש
 answer    | דעבידא כי
 tannaic   | מתני' אמת
-tannaic   | גמ' תנו
 question  | במאי עסקינן
 answer    | אלא באגפיה
 question  | והא כי
-statement | מקום שאין
 answer    | התם רשויות

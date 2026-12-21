@@ -4,7 +4,6 @@ question  | אמר רבא
 answer    | אלא אמר
 question  | פומבדיתאי ידעי
 answer    | רב יוסף
-statement | דאמר רב
 question  | מאי אינה
 answer    | דלא תימא
 question  | מאי טעמא

@@ -7,7 +7,6 @@ statement | אתמר מפני
 question  | אגילוי דמאי
 answer    | לא צריכא
 question  | אלא מעתה
-statement | דא"ר ישן
 answer    | גזירה ישן
 statement | רב פפא
 story     | רב שמואל

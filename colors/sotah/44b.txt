@@ -7,18 +7,18 @@ question  | מאן תנא
 answer    | בהא אפי'
 verse     | ולא ימס
 tannaic   | והיה ככלות
-statement | בד"א במלחמות
+statement | א"ר יוחנן
 none      | הדרן עלך
 tannaic   | עגלה ערופה
 question  | גמ' מאי
 answer    | אמר ר'
 verse     | וענו ואמרו
-back      | ולהלן הוא
+answer    | ולהלן הוא
 verse     | וענו הלוים
-back      | מה ענייה
+answer    | מה ענייה
 tannaic   | וסדר עגלה
 verse     | זקניך שנים ואין
-back      | שנים ואין
+tannaic   | שנים ואין
 question  | ור' שמעון
 answer    | ההוא מיבעי
 question  | ורבי יהודה

@@ -5,7 +5,6 @@ question  | מ"ט הואיל
 answer    | הואיל ואויר
 question  | מתקיף לה
 answer    | לרבי שמעון
-statement | דאמר רב
 question  | חצר מאי
 answer    | אלא משום
 story     | ההוא בוסתנא

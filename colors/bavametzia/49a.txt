@@ -1,5 +1,4 @@
 question  | אלא משכון
-statement | מאי אינו
 rejection | לא מאי
 question  | אלא משכון
 answer    | לזכרון דברים

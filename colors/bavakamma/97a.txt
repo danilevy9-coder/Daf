@@ -6,7 +6,7 @@ answer    | אמרי ה"נ
 story     | בי רב
 statement | איתמר התוקף
 tannaic   | גזל מטבע
-statement | נסדק נסדק
+statement | אמר רב
 question  | אלא ה"ד
 answer    | שפסלתו מדינה
 question  | א"ל רב

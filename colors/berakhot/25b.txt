@@ -1,7 +1,6 @@
 answer    | והכא בטופח
 question  | ירד לטבול
 answer    | אפי' תימא
-statement | דא"ר יוחנן
 tannaic   | ואם לאו
 question  | והרי לבו
 answer    | א"ר אלעזר

@@ -16,5 +16,4 @@ statement | א"ר יוחנן
 question  | והתניא כשם
 tannaic   | כשם שאין
 answer    | כי תני
-statement | דאמר רב
 tannaic   | מתני' לא

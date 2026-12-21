@@ -14,7 +14,6 @@ answer    | אימא ומחיים
 question  | והא מדסיפא
 tannaic   | לא ימיתנו
 answer    | רישא וסיפא
-statement | וכן אמר
 question  | מנא אמינא
 tannaic   | דתניא וערפתו
 question  | מני אילימא

@@ -1,7 +1,6 @@
 answer    | רבינא אמר
 story     | כי אתא
 answer    | דאיתמר טמא
-statement | טמא שנגע
 question  | וריש לקיש
 answer    | ריש לקיש
 statement | רבי יוחנן

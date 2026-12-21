@@ -15,8 +15,6 @@ answer    | אר"ש בן
 question  | ולימא ליה
 answer    | כדעולא דאמר
 question  | מגדף בה
-statement | דא"ר חנינא
-question  | הא קיבה
 tannaic   | והתנן קיבת
 question  | והוינן בה
 statement | ואמר שמואל

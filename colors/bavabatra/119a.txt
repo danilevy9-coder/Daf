@@ -5,7 +5,6 @@ tannaic   | בזכות עצמן
 answer    | לא קשיא
 tannaic   | ושהיה בכור
 question  | ואמאי ראוי
-statement | ראוי הוא
 answer    | אמר רב
 question  | מתיב רבה
 verse     | ויפלו חבלי

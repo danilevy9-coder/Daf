@@ -7,7 +7,6 @@ question  | א"ל רב
 answer    | אלא אמר
 tannaic   | נפסקו נאסרו
 question  | איני והאמר
-statement | לא שנו
 answer    | כי איתמר
 statement | אמר שמואל
 question  | היכי דמי

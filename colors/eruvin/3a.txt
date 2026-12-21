@@ -2,7 +2,6 @@ question  | לא תיהני
 answer    | דילמא כי
 question  | והאי מאי
 answer    | דילמא תבנית
-statement | אלמה אמר
 question  | אמר רב יוסף
 answer    | אמר אביי
 question  | והא חמא

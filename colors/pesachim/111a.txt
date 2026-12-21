@@ -2,10 +2,8 @@ statement | חוץ מן
 tannaic   | ת"ר שלשה
 question  | ואי ממצעין
 answer    | אמר רב
-statement | הני בי
 question  | מאי תקנתיה
 answer    | נפתח באל
-statement | הני תרי
 question  | מאי תקנתיה
 answer    | אי איכא
 question  | ואי ליכא
@@ -14,7 +12,7 @@ question  | מאי תקנתיה
 answer    | לימא הכי
 statement | א"ר יצחק
 verse     | גם כי
-back      | זה הישן
+statement | זה הישן
 question  | אלא הא
 tannaic   | הישן בצל
 question  | אי לימא

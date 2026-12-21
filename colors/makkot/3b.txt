@@ -22,7 +22,6 @@ verse     | קרבה שנת
 answer    | איני יודע
 verse     | שנת השמטה
 answer    | לומר לך
-statement | דאמר מר
 question  | מתקיף לה
 answer    | א"ל זה
 statement | ואמר רב

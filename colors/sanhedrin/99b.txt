@@ -45,10 +45,8 @@ tannaic   | אפיקורוס רב
 statement | רב ור'
 question  | בשלמא למ"ד
 answer    | כגון מנשה
-statement | ואיכא דמתני
 question  | בשלמא למ"ד
 answer    | אמר רב
-statement | לדידהו קרו
 question  | אמר ליה
 verse     | אם לא
 statement | אמר רב

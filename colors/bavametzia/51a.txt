@@ -16,7 +16,6 @@ statement | ואיצטריך למכתב
 tannaic   | רבי יהודה
 question  | משום שהוא
 answer    | אמר רב
-statement | מאי טעמא
 question  | והשתא מיהא
 answer    | רב אשי
 proof     | תניא כוותיה

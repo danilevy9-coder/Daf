@@ -5,10 +5,8 @@ answer    | אמר מר
 statement | מר בריה
 question  | מאי טעמא
 verse     | וילדו לו
-statement | דאמר מר
-question  | מאי טעמא
+question  | דאמר מר
 answer    | וילדו לו
-statement | בסורא מתנו
 question  | מאי טעמא
 answer    | יכיר אמר
 ruling    | והלכתא ככל

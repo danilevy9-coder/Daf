@@ -6,7 +6,6 @@ verse     | בני אם
 tannaic   | אם ממון
 verse     | משאת מאומה
 tannaic   | מתני' אלמנה
-tannaic   | גמ' ת"ר
 question  | למימרא דר'
 tannaic   | דתניא ולא
 verse     | ולא ירבה לו נשים אפילו
@@ -14,8 +13,7 @@ tannaic   | אפילו כאביגיל
 answer    | לעולם ר'
 verse     | ולא ירבה
 answer    | מאי טעמא
-statement | מאי טעמא
-question  | לא יסור
+question  | לא יסור דכתב
 answer    | אפילו אחת
 tannaic   | מתני' החובל
 statement | גמ' אמר

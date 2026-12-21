@@ -14,7 +14,7 @@ answer    | שאני עבד
 question  | בהמה מאי
 answer    | משום דקא
 tannaic   | וחכמים אומרים
-answer    | ושניהם מקרא
+answer    | אמר רבי
 question  | וכמה תהא
 answer    | אמר רב
 question  | מתקיף לה

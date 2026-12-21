@@ -4,7 +4,7 @@ statement | שלחו מתם
 ruling    | שמתוהו ומת
 question  | מיתיבי ערב
 tannaic   | ערב שהיה
-statement | בשלמא לרב
+question  | בשלמא לרב
 answer    | שאני התם
 story     | ההוא ערבא
 tannaic   | וכן היה

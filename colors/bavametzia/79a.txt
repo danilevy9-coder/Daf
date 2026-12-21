@@ -9,14 +9,12 @@ question  | היכי דמי
 answer    | לא צריכא
 question  | אם יש
 answer    | לא מכלינן
-statement | דאתמר השוכר
 question  | במאי קמיפלגי
 answer    | רב סבר
 question  | מיתיבי יבש
 tannaic   | ילקח בו
 statement | והא הכא
 answer    | הכא במאי
-statement | דאמר רב
 verse     | והארץ לא
 statement | מי שאין
 question  | סוף סוף

@@ -9,7 +9,6 @@ question  | הי רבן
 tannaic   | אילימא רשב"ג
 statement | (הא זרעוני
 question  | אימא סיפא
-statement | ת"ק נמי
 answer    | אלא לאו
 question  | ממאי דלמא
 answer    | הא לא

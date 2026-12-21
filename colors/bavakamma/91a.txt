@@ -25,7 +25,7 @@ tannaic   | מה אגרוף
 proof     | שמע מינה אמר
 statement | אמר מר
 tannaic   | רקק והגיע
-statement | לא שנו
+statement | אמר רב
 question  | וניהוי כי
 answer    | אמרי במערבא
 inquiry   | הכל לפי

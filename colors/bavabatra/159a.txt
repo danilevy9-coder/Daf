@@ -3,7 +3,6 @@ question  | ומאי קושיא
 answer    | דלמא מצי
 verse     | תחת אבותיך
 question  | אלא אי
-statement | וכי תימא
 rejection | ומאי קושיא
 question  | אלא אי
 statement | וזו היא
@@ -12,7 +11,6 @@ answer    | דלמא כגון
 question  | אלא אי
 answer    | דלמא הכא
 question  | אלא אי
-statement | וכי תימא
 rejection | ומאי קושיא
 answer    | דלמא גזירת
 proof     | דאי לא

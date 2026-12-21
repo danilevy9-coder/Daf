@@ -15,7 +15,6 @@ tannaic   | מתני' היה
 statement | גמ' א"ר
 question  | פשיטא מהו
 answer    | מהו דתימא
-statement | לא תימא
 question  | מאי טעמא
 answer    | צעריה [הוא]
 statement | א"ר יהודה

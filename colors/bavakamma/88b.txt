@@ -6,4 +6,3 @@ question  | מאי טעמא
 answer    | אמר רב
 question  | אמר ליה
 answer    | משום תקנת
-statement | דאמר רבי

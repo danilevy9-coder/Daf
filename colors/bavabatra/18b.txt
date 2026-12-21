@@ -4,7 +4,6 @@ question  | אי בלוקח
 answer    | אמר רבינא
 question  | מכלל דר'
 answer    | אלא לעולם
-statement | אי בבינתא
 question  | וסבר ר'
 tannaic   | והתנן רבי
 answer    | אלא לעולם

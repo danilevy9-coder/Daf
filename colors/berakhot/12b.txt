@@ -13,7 +13,6 @@ statement | ואמר רבה
 verse     | שנאמר למען
 rejection | דילמא צבור
 answer    | אלא מהכא
-statement | ואילו אורים
 question  | ומנין דאחילו
 verse     | (ויאמר שמואל
 answer    | וא"ר יוחנן

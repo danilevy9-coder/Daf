@@ -20,7 +20,7 @@ answer    | תרי תנאי
 tannaic   | ובטהורים עגל
 answer    | סתמא כרבנן
 tannaic   | רצה יביא
-statement | לא שנו
+statement | אמר רב
 question  | ודלמא עלי
 answer    | אלא אי
 statement | לא שנו

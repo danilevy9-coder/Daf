@@ -2,7 +2,6 @@ statement | אמרו הלכה
 verse     | והשיב את
 statement | מכל מקום
 question  | ומי אמר
-statement | והאמר רבי
 answer    | אמר להו
 tannaic   | תנו רבנן
 statement | אמר רבי

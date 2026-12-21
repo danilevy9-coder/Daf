@@ -21,7 +21,7 @@ verse     | ויוציאה והנה
 statement | ואילו במדה
 verse     | ויוציאה מחיקו
 tannaic   | מרה"י לרה"י
-inquiry   | כו' בעי
+inquiry   | בעי רבה
 statement | אמר רב
 question  | ובמאי אילימא
 answer    | אלא לאו

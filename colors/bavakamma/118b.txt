@@ -5,8 +5,7 @@ statement | והאמר רבא
 question  | מאי לאו
 answer    | לא דלא
 question  | ומי אמר
-statement | והאמר רב
-answer    | אמר רב
+answer    | אמר רב חנן
 question  | לימא כתנאי
 tannaic   | הגונב טלה
 statement | סברוה דכולי
@@ -19,7 +18,6 @@ statement | סברוה דכ"ע
 question  | מאי לאו
 answer    | אמרי אי
 tannaic   | מתני' אין
-tannaic   | גמ' ת"ר
 statement | אמר מר
 answer    | א"ר חסדא
 question  | הא גופא

@@ -1,7 +1,6 @@
 question  | ומאי לא
 answer    | דאינו בתורת
 question  | אי הכי
-statement | בשלמא רישא
 answer    | אלא ש"מ
 story     | ההוא גברא
 statement | א"ל אביי
@@ -23,7 +22,6 @@ ruling    | והלכתא כרב
 tannaic   | מתני' נטל
 statement | אמר רב
 question  | אמר ליה
-statement | האשבורן חיבור
 answer    | אלא מהא
 proof     | תנן נטל
 tannaic   | נטל את

@@ -19,6 +19,6 @@ answer    | שאני עיזי
 question  | והא איכא
 answer    | בנהרדעא טייעי
 tannaic   | ר' ישמעאל
-question  | שלשה חדשים
+question  | לימא ניר
 rejection | ותסברא לרבי
 question  | לרבי עקיבא

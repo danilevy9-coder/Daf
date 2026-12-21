@@ -6,12 +6,11 @@ statement | אמר רב
 question  | מאי טעמא
 answer    | אי נימא
 tannaic   | מתני' נטלו
-tannaic   | גמ' תנא
 statement | קסבר יאוש
 question  | מ"ט יאוש
 answer    | יאוש כדי
 tannaic   | הרי אלו
-statement | לא שנו
+statement | אמר רב
 question  | מתקיף לה
 answer    | אלא אי
 tannaic   | תנן התם

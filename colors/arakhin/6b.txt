@@ -23,7 +23,7 @@ verse     | תלמוד לומר
 question  | אין לי
 verse     | תלמוד לומר
 tannaic   | רבי יוסי
-question  | נודר ומעריך
+question  | ותנא קמא
 answer    | אלא בנודר
 question  | במאי קמיפלגי
 answer    | אמר רב

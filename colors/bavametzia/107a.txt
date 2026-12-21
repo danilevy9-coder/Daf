@@ -1,6 +1,5 @@
 tannaic   | מיקל אמר
 answer    | אמר אביי
-statement | דאמר מר
 tannaic   | תבואה לא
 story     | א"ל והא
 question  | והא אנן

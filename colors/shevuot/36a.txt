@@ -46,7 +46,7 @@ verse     | בנקבו שם
 tannaic   | מה ת"ל
 verse     | שם לימד
 tannaic   | לימד על
-statement | עצמו דכתיב
+statement | אמר רבי
 verse     | רק השמר
 statement | כדרבי אבין
 verse     | השמר פן
@@ -65,6 +65,5 @@ statement | כי אתא
 question  | אלא קשיא
 answer    | כי לית
 question  | הרי סוטה
-statement | ואמר ר'
 verse     | טעמא דכתיב
-statement | הא לאו
+question  | הא לאו

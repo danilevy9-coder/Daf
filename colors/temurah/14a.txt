@@ -1,5 +1,5 @@
 tannaic   | יש בקרבנות
-question  | גמ' קרבן
+question  | וכללא הוא
 answer    | כי קתני
 question  | והרי ולד
 answer    | רבי יהודה

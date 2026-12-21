@@ -1,7 +1,5 @@
 tannaic   | והדשות בתרומה
 question  | ורמינהי פרות
-statement | בשלמא תרומה
-question  | אלא מעשר
 statement | וכי תימא
 tannaic   | דתנן גידולי
 answer    | אלא לא
@@ -9,7 +7,6 @@ question  | היכי דמי
 answer    | כגון שהקדימו
 question  | ולר' יהודה
 answer    | כגון שדש
-statement | השתא דאתית
 question  | בשלמא מעשר
 tannaic   | והתניא אף
 answer    | אלא לא

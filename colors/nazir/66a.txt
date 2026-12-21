@@ -3,7 +3,6 @@ question  | שכבת זרעו
 answer    | אלא זרעו
 question  | מאן שמעת
 answer    | אלא אמר
-statement | סבר רב
 question  | א"ל רבא
 answer    | א"ל אין
 tannaic   | דתניא שכבת

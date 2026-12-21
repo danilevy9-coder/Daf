@@ -6,7 +6,7 @@ answer    | משום מורשא
 question  | מכדי כל
 answer    | רבי יוחנן
 tannaic   | פחות מד'
-statement | לא שנו
+statement | אמר רב
 question  | מ"ט ביתא
 answer    | ביתא כמאן
 question  | איתיביה רבא

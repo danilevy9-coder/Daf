@@ -10,7 +10,6 @@ question  | אם בעל
 answer    | אלא אימא
 question  | והתניא לוקה
 answer    | מכת מרדות
-statement | דרב מנגיד
 question  | דדאיר אין
 answer    | ההוא מידם
 statement | נהרדעי אמרי

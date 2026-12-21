@@ -2,7 +2,6 @@ question  | קשיין אהדדי
 answer    | אלא לאו
 question  | אמר מר
 answer    | הא בסרנא
-statement | וכי הא
 question  | מ"ט גירי
 answer    | גירי דידיה
 story     | יתיב רב

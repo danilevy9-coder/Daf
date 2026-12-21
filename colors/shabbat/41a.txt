@@ -6,7 +6,6 @@ answer    | ה"נ כיון
 question  | והכא מאי
 answer    | ביעתותא דנהרא
 question  | איני והאמר
-statement | כל המניח
 answer    | לא קשיא
 story     | כי הא
 statement | דאמר רב
@@ -15,7 +14,6 @@ statement | אמר איזיל
 answer    | בשלמא הביאו
 question  | אלא אשתו
 tannaic   | דתניא אכל
-tannaic   | מתני' מוליאר
 question  | גמ' היכי
 tannaic   | תנא מים
 statement | אנטיכי רבה

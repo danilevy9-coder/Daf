@@ -13,7 +13,6 @@ statement | אמר שמואל
 answer    | ביורה עקורה
 question  | וניחוש שמא
 answer    | בעקורה וטוחה
-statement | והשתא דאמר
 question  | מ"ט כיון
 answer    | כיון דלא
 question  | ואי שדא

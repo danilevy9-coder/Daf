@@ -4,10 +4,8 @@ question  | גניבה ואבידה
 statement | וכ"ת נילף
 tannaic   | אלא כי
 question  | מאי אין
-statement | וכ"ת איכא
 answer    | אפ"ה קרנא
 question  | אשכחן לחיוב
-statement | וכי תימא
 answer    | אלא גמר
 question  | ושומר שכר
 answer    | גמרי חיובא
@@ -26,7 +24,7 @@ statement | איתמר פשיעה
 verse     | אם בעליו עמו לא
 statement | אשואל ואשומר
 verse     | אם בעליו
-back      | אשומר חנם
+statement | אשומר חנם
 proof     | תנן השואל
 tannaic   | השואל הפרה
 statement | ואילו ש"ח

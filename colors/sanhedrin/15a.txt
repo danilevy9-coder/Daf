@@ -8,7 +8,7 @@ answer    | תני מטלטלין
 question  | אמר ליה
 answer    | א"ל סברא
 tannaic   | רבי יהודה
-question  | בשלמא לר'
+question  | א"ל רב
 verse     | כהן אלא
 question  | אלא לרבנן
 statement | קשיא הקרקעות
@@ -35,7 +35,7 @@ verse     | והרגת את
 question  | אלא רובע
 answer    | דכתיב כל
 verse     | כל שוכב
-back      | אם אינו
+answer    | אם אינו
 statement | ואפקיה רחמנא
 tannaic   | שור הנסקל
 verse     | השור יסקל

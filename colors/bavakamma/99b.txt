@@ -2,7 +2,7 @@ answer    | בא אמר
 statement | רבי מאיר
 tannaic   | בשכר שאעשה
 verse     | בשכר שאעשה
-back      | אינה מקודשת
+tannaic   | אינה מקודשת
 question  | (מאי איכא)
 answer    | איכא בינייהו
 question  | בין רבי
@@ -20,11 +20,8 @@ rejection | התם בקראי
 answer    | אלא הא
 rejection | התם בידים
 answer    | אלא הא
-statement | וקיימא לן
 question  | ומי אמר
-statement | והאמר רבה
 answer    | לא קשיא
-statement | כי הא
 question  | מיתיבי המוליך
 tannaic   | המוליך חטים
 answer    | אימא מפני

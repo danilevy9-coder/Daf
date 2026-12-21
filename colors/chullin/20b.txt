@@ -5,7 +5,6 @@ answer    | מבהמה כולה
 statement | אמר רבינא
 tannaic   | הא דתני
 question  | והא"ר ירמיה
-statement | כל הכשר
 answer    | ההוא פליגא
 statement | אמר זעירי
 proof     | אמר רב

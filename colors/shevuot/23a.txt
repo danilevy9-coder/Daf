@@ -1,6 +1,5 @@
 verse     | ותירוש חמרא
 question  | ודלמא על
-statement | דאמר רבה
 answer    | אלא אמר
 verse     | יין חמרא
 question  | ודלמא ה"נ
@@ -13,16 +12,13 @@ tannaic   | שבועה שלא
 statement | אי אמרת
 question  | אלא אי
 tannaic   | אימא סיפא
-statement | כיון דאמר
-question  | כי אמר
-statement | אילו אמר
+question  | כיון דאמר
 answer    | אמר ליה
 question  | אבל אמר
 answer    | אלא לעולם
 statement | אמר רב
 tannaic   | שבועה שלא
 question  | ואמאי הא
-statement | הא שבועה
 rejection | דלמא דאמר
 tannaic   | שבועה שלא אוכל ואכל
 answer    | הוה ליה

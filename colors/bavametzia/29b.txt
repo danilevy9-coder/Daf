@@ -1,5 +1,4 @@
 answer    | כדרבה דאמר
-statement | דאמר רבה
 story     | ביד רחבה
 question  | א"ל אביי
 answer    | א"ל זיל

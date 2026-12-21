@@ -2,12 +2,11 @@ tannaic   | ושלש שורות
 question  | גמ' מנא
 answer    | א"ר אחא
 verse     | דאמר קרא
-verse     | שררך אגן
 statement | שררך זו
 story     | והיינו דאמר
 statement | ריש לקיש
 story     | הנהו בריוני
 tannaic   | שלש שורות
-statement | ש"מ כי
+statement | אמר אביי
 answer    | אמר אביי
 tannaic   | מתני' כיצד

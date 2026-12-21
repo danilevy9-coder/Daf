@@ -1,4 +1,5 @@
-statement | אי נמי
+story     | אי נמי
+statement | אמר עולא
 verse     | ועמדו שני
 statement | אמר רב
 verse     | וישב משה
@@ -13,7 +14,7 @@ question  | היכי עביד
 answer    | אמר רב
 statement | ואמר רבה
 story     | רב יימר
-statement | א"ל האי
+answer    | א"ל האי
 none      | (סימן סניגרון
 tannaic   | ת"ר מנין
 verse     | תלמוד לומר

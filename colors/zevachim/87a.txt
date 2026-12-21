@@ -1,7 +1,6 @@
 statement | חצות שני
 question  | מאי טעמא
 answer    | ומה חצות
-statement | פירשו קודם
 question  | מתקיף לה
 answer    | דילמא כל
 ruling    | א] שלחו

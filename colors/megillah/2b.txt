@@ -37,7 +37,6 @@ verse     | מדינה ומדינה
 answer    | מדינה ומדינה
 question  | אלא לרבי
 answer    | אמר לך
-statement | דאמר רבי
 question  | עד כמה
 answer    | אמר רבי
 question  | ולימא מיל

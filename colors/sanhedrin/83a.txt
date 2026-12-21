@@ -23,7 +23,6 @@ question  | אדרבה מנותר
 answer    | הנך נפישן
 question  | וכהן טמא
 answer    | דאמר שמואל
-statement | מניין לכהן
 verse     | דכתיב ושמרו
 question  | טהורה אין
 answer    | דאמר שמואל

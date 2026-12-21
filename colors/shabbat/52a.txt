@@ -7,7 +7,6 @@ tannaic   | תנן התם
 statement | אמר (ליה)
 question  | א"ל אביי
 answer    | אדרבה תסתיים
-statement | דאמר רב
 tannaic   | אמר לפניו
 question  | לאו למעוטי
 answer    | סמי הא

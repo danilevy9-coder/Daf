@@ -12,6 +12,5 @@ story     | אמר ליה
 question  | מיתיבי לוה
 tannaic   | לוה מן
 question  | מאי טעמא
-statement | לאו משום
 answer    | שאני התם
 story     | שלח רב

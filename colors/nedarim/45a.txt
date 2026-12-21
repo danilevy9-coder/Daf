@@ -1,3 +1,2 @@
 answer    | איבעית אימא
-statement | דאמר ר'
 none      | הדרן עלך

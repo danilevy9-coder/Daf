@@ -22,8 +22,6 @@ question  | מאי תלמודא
 answer    | כדאמר רבא
 question  | והלחיים למאי
 answer    | להביא חלב
-statement | דאמר ר'
-answer    | טעמא דנהגו
 statement | דורשי חמורות
 verse     | ויקח רומח
 tannaic   | ותנא מייתי

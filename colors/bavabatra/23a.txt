@@ -9,7 +9,7 @@ answer    | רב יוסף
 question  | ותיפוק ליה
 answer    | איבעית אימא
 tannaic   | רבי יהודה
-statement | בית ארבעת
+statement | אמר רב
 question  | יורש תנינא
 tannaic   | הבא משום
 answer    | לוקח איצטריכא

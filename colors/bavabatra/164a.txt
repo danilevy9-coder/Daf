@@ -10,7 +10,6 @@ answer    | דכתבי בין
 question  | אי הכי
 statement | הכא נמי
 question  | [השתא נמי]
-statement | הא אמרת
 answer    | הני מילי
 question  | וליתי מגילתא
 answer    | לא דמי

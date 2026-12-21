@@ -21,13 +21,12 @@ verse     | לא עברתי
 rejection | לא עברתי
 statement | ור' יוחנן
 tannaic   | מתני' ועל
-tannaic   | גמ' תנו
-verse     | שהכל נהיה
+verse     | שהכל נהיה בדברו על החלב
 tannaic   | על החלב
 verse     | שהכל על
 tannaic   | על הפת
 verse     | שהכל על
-back      | על המלח
+tannaic   | על המלח
 verse     | שהכל למימרא
 question  | למימרא דכמהין
 tannaic   | והתניא הנודר
@@ -46,4 +45,3 @@ tannaic   | דתנן הקלין
 statement | שיתין אמר
 question  | בשלמא למ"ד
 answer    | הפקרא נינהו
-statement | דא"ר יצחק

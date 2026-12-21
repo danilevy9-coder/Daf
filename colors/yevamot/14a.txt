@@ -1,5 +1,4 @@
 answer    | מי סברת
-statement | ובפלוגתא [דרב
 question  | אימת אילימא
 answer    | אי בעית
 statement | אמר אביי

@@ -12,7 +12,7 @@ tannaic   | הועד בבית
 question  | סיפא רשות
 answer    | א"ר יוחנן
 tannaic   | שור האצטדין
-inquiry   | מהו לגבי
+inquiry   | איבעיא להו
 statement | רב אמר
 question  | מיתיבי מן
 tannaic   | מן הבהמה

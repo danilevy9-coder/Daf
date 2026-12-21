@@ -3,8 +3,7 @@ answer    | אמר רב
 question  | אי קיבל
 answer    | אמר רב
 tannaic   | מלוה ישראל
-statement | בשלמא סיפא
-question  | אלא רישא
+question  | בשלמא סיפא
 answer    | אמר רב
 question  | אי הכי
 answer    | אלא אמר
@@ -12,7 +11,7 @@ statement | מהו דתימא
 rejection | והא דרב
 question  | מאי שנא
 verse     | אתם גם
-statement | מה אתם
+question  | מה אתם
 rejection | אלא דרב
 statement | איכא דאמרי
 rejection | והא דרב

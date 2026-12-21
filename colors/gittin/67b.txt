@@ -3,7 +3,6 @@ tannaic   | אמר לעשרה
 inquiry   | איבעיא להו
 statement | רב הונא
 answer    | אמר רב
-statement | אתקין רב
 question  | אמר רבא
 answer    | אלא אמר
 none      | הדרן עלך

@@ -23,5 +23,5 @@ answer    | הרי תלתול
 question  | אלא אידי
 answer    | לא קשיא
 tannaic   | עינו אחת
-question  | אזנו אחת
+question  | ורבנן עד
 tannaic   | תניא אחרים

@@ -25,6 +25,5 @@ question  | מאי בינייהו
 answer    | א"ר זירא
 statement | ור' אושעיא
 question  | ומי א"ר
-statement | נטמא ביום
 answer    | א"ר ירמיה
 question  | מתקיף לה

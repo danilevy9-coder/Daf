@@ -11,6 +11,6 @@ tannaic   | דתניא ר'
 question  | אי הכי
 answer    | אלא להודיעך
 tannaic   | רבי יהודה
-question  | סתם תרומה
+question  | הא מכירין
 answer    | אמר אביי
 tannaic   | דתניא רבי

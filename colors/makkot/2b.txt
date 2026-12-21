@@ -29,7 +29,6 @@ question  | ורבי ישמעאל
 answer    | אין פדיון
 verse     | פדיון נפשו
 answer    | כתיב מיהו
-statement | ואין נמכרין
 question  | (א"ל רבא)
 statement | אלא סבר
 question  | א"ל רבא

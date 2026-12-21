@@ -2,7 +2,6 @@ answer    | דאמר מר
 question  | מיתיבי אשם
 tannaic   | אשם מצורע
 answer    | תיובתא דרב
-statement | א] [א]
 question  | אמר רב
 tannaic   | יש בעופות שהעופות
 question  | ואם איתא

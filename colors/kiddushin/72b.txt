@@ -1,25 +1,23 @@
 story     | היום יושב
-verse     | וזרח
-back      | עד שלא כבתה
+verse     | וזרח השמש
+story     | עד שלא
 verse     | ונר אלהים
-verse     | צוה ה'
-statement | רב יהודה אמר כגון
+statement | רב יהודה
 verse     | ויהי כהנבאי
 statement | רב ושמואל
 story     | כי הא
-statement | מאן דאמר לרעה
+statement | מאן דאמר
 verse     | ותבא אותי
-back      | ממשמע שנאמר
-question  | תסתיים
-statement | דאמר רבי חייא
+statement | ממשמע שנאמר
+question  | תסתיים דשמואל
 answer    | לעולם אימא
-statement | אמר רב יהודה אמר שמואל זו
-story     | אמימר
+statement | אמר רב
+story     | אמימר שרא
 tannaic   | ת"ר ממזירי
 question  | בשלמא לרבי
-answer    | כדמתרגם
-ruling    | אמר רב יהודה אמר שמואל הלכה
-statement | אמר רב יוסף
+answer    | כדמתרגם רב
+ruling    | אמר רב
+statement | אמר רב
 tannaic   | ת"ר גר
-question  | מ"ט דרבי יוסי
-answer    | חמשה
+question  | מ"ט דרבי
+answer    | חמשה קהלי

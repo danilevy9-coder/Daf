@@ -13,5 +13,5 @@ story     | מיסתמיך ואזיל
 inquiry   | בעא מיניה
 answer    | אמר ליה
 verse     | מטות מקיש
-statement | מקיש מטה
+answer    | מקיש מטה
 question  | א"ל אי

@@ -12,7 +12,7 @@ answer    | חופה נמי
 inquiry   | בעי רב
 answer    | תיקו רבי
 tannaic   | רבי יהודה
-question  | רצה כותב
+question  | וסבר רבי
 answer    | אמר רבי
 question  | הכא ודאי
 answer    | מילתא בעלמא

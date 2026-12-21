@@ -5,7 +5,6 @@ statement | במסרס אחר
 verse     | ומעוך וכתות
 statement | אם על
 answer    | אלא להביא
-statement | לא נחלקו
 question  | ור' מאיר
 answer    | ההוא למעוטי
 question  | בעל מום מעיקרא ב]

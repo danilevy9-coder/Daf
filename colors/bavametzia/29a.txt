@@ -1,6 +1,5 @@
 statement | אלא כשנשתמש
 question  | לימא תיהוי
-statement | דאתמר שומר
 answer    | אמר לך
 question  | א"ה לפיכך
 answer    | א"א בשלמא

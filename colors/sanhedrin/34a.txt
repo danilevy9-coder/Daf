@@ -10,7 +10,7 @@ verse     | עד אחד
 tannaic   | מניין לאחד
 verse     | אחד לא
 tannaic   | דיני נפשות
-statement | לא שנו
+statement | אמר רב
 question  | מיתיבי למחרת
 tannaic   | למחרת משכימין
 verse     | אני המזכה
@@ -25,15 +25,12 @@ statement | ואם איתא
 answer    | תנא אזכות
 proof     | ת"ש דאמר
 question  | ואמאי נימא
-statement | אילו הוה
 answer    | השתא מיהא
 question  | והא שלחו
-statement | לדברי ר'
 answer    | אין מוצא
 proof     | תא שמע
 tannaic   | שני סופרי
-statement | בשלמא דברי
-question  | אלא דברי
+question  | בשלמא דברי
 answer    | לא כדי
 inquiry   | כדבעא מיניה
 answer    | אמר ליה

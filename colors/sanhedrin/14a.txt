@@ -5,7 +5,6 @@ answer    | סמכיה ר'
 statement | אמר רבי
 question  | מאי אין
 answer    | אלא דלא
-statement | פשיטא סומכין
 question  | אלא סומכין
 proof     | ת"ש דרבי
 story     | דרבי יוחנן

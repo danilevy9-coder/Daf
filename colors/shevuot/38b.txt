@@ -7,7 +7,7 @@ question  | מאי טעמא
 answer    | הואיל ועיקר
 statement | אמר רבא
 question  | אמר ליה
-statement | התם בחטין
+answer    | אלא כי
 question  | במאי קא
 answer    | אמר רב
 none      | הדרן עלך
@@ -17,6 +17,5 @@ answer    | אמר רב
 verse     | ואשביעך בה'
 question  | אמר ליה
 answer    | אמר ליה
-statement | וכדרבא דאמר
 ruling    | והלכתא כוותיה
 tannaic   | ת"ר שבועת

@@ -29,11 +29,10 @@ tannaic   | והשואל משלם
 question  | בשלמא שבורה
 verse     | וכי ישאל
 question  | אלא שבויה
-statement | וכי תימא
 rejection | איכא למיפרך
 answer    | אלא כר'
 verse     | או לרבות
-back      | לרבות שבויה
+answer    | לרבות שבויה
 question  | האי או
 statement | הניחא לר'
 question  | אלא לר'

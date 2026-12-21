@@ -14,7 +14,6 @@ answer    | אמר רבא
 inquiry   | מילתא דפשיטא
 proof     | אמר רבא
 question  | שוגג על פיהם למה
-statement | לאו לאתויי
 rejection | דלמא שוגג
 proof     | איכא דאמרי
 question  | מאי לאו

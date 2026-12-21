@@ -3,7 +3,6 @@ answer    | בדר' טרפון
 rejection | מי סברת
 answer    | לא משתות
 question  | אי הכי
-statement | תפשוט דבטול
 answer    | שמחו בשתות
 inquiry   | איבעיא להו
 answer    | איכא דאילו
@@ -15,5 +14,5 @@ ruling    | אמר רבא
 proof     | תניא כותיה
 tannaic   | יתר על
 verse     | תן לי
-back      | או תן
-statement | לא שנו
+tannaic   | או תן
+statement | אמר רב

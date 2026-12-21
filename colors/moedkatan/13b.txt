@@ -5,7 +5,7 @@ tannaic   | מתני' מחפין
 statement | גמ' פליגי
 proof     | תניא נמי
 tannaic   | מעבין עושה
-question  | הן החמירו
+question  | איבעיא להו
 proof     | ת"ש מוכרי
 tannaic   | מוכרי פירות
 statement | אמר אביי

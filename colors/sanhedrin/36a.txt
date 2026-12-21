@@ -8,7 +8,6 @@ question  | והא אנן
 answer    | אמר רבה
 statement | ואמר רבה
 question  | ולא הא
-statement | הא הוה
 answer    | הוה אלעזר
 question  | והא הוה
 answer    | הוו זקנים
@@ -37,7 +36,6 @@ tannaic   | דיני נפשות
 question  | מנא הני
 answer    | אמר ר'
 verse     | אמר קרא
-verse     | לא תענה
 statement | רבה בר
 question  | מיתיבי הטהרות
 tannaic   | הטהרות והטמאות

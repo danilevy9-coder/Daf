@@ -9,7 +9,6 @@ answer    | רבי מאיר
 ruling    | אמר רב
 question  | והאידנא מ"ט
 answer    | כיון דבסמוך
-statement | דכולי עלמא
 question  | מנהני מילי
 answer    | אמר רבי
 question  | מתקיף לה

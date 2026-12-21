@@ -18,6 +18,5 @@ rejection | לא דנפלה
 question  | איתיביה ערים
 verse     | ערים תשע
 question  | מאי לאו
-statement | וש"מ חולקין
 rejection | לא ארבעה
 question  | אי הכי

@@ -6,7 +6,7 @@ question  | מתקיף לה
 tannaic   | והתניא ר'
 answer    | אלא כדר"נ
 tannaic   | וחכ"א עד
-question  | עד זמן
+question  | מאי קאמר
 answer    | אמר ר"נ
 question  | מנהני מילי
 answer    | א"ר יוחנן

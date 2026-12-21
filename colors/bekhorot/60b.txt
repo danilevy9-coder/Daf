@@ -15,7 +15,6 @@ answer    | סבר לה
 statement | אמר רבא
 question  | מ"ט ג]
 answer    | עשירי קא
-statement | יצאו שנים
 question  | הא תו
 answer    | היינו הך
 story     | יתיב רב

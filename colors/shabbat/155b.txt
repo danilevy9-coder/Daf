@@ -21,8 +21,7 @@ question  | וליטעמיך מאי
 answer    | אלא שאני
 story     | דרש רבי
 verse     | מאי דכתיב
-verse     | יודע) צדיק
-back      | יודע הקב"ה
+story     | יודע הקב"ה
 statement | אמר רב
 proof     | שמע מינה
 question  | וכמה אמר
@@ -30,7 +29,7 @@ answer    | אמר רב
 statement | אמר רב
 proof     | תניא כוותיה
 tannaic   | המראה מרביצה
-question  | מהלקטין לתרנגולין
+question  | אמר אביי
 statement | ואמר לי
 answer    | ר' יוסי
 tannaic   | דתניא אחד

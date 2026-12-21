@@ -2,7 +2,6 @@ answer    | אמר אביי
 statement | אמר אביי
 question  | מ"ט אי
 answer    | אי אפשר
-statement | כפאה על
 question  | מ"ט מחיצות
 answer    | מחיצות לתוכן
 statement | אמר עולא

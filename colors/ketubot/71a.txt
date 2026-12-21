@@ -1,6 +1,6 @@
 statement | מעשה דבית
 tannaic   | רבי יהודה
-question  | בישראל חדש
+question  | היינו ת"ק
 answer    | אמר אביי
 statement | אמר רב
 question  | והא איפלגו

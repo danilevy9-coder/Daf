@@ -1,4 +1,4 @@
-tannaic   | רבי יוחנן
+statement | רבי יוחנן
 answer    | הני עשרין
 question  | אכתי עשרין
 answer    | אלא דל

@@ -26,4 +26,4 @@ question  | ואע"ג דלא
 answer    | תרגמא רבי
 story     | א"ל ר'
 tannaic   | כלל אמר
-question  | כל שאני
+question  | (איבעיא להו)

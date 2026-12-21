@@ -1,16 +1,11 @@
 question  | הא דומיא
 answer    | לעולם ר'
-statement | וכי לא
 question  | בשלמא אכלתי
-statement | לאו שאין
 answer    | קסבר רבי
 question  | אי הכי
-statement | דאמר רבי
 answer    | רבי יוחנן סתמא
 question  | הי סתמא
-statement | בשלמא שובר
 verse     | ועצם לא
-verse     | בכשר ולא
 question  | לאו משום
 answer    | דלמא ר'
 tannaic   | דתניא לא

@@ -35,6 +35,6 @@ answer    | לא צריכא
 verse     | גורל גורל
 answer    | ריבה ריבה
 tannaic   | בן קטין
-question  | ואף הוא
+question  | מאי מוכני
 answer    | אמר אביי
 tannaic   | מונבז המלך

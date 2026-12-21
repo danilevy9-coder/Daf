@@ -12,7 +12,6 @@ tannaic   | תניא כוותיה
 statement | אמר רב
 inquiry   | איבעיא להו
 answer    | אמר אביי
-statement | לאביי כלל
 question  | מיתיבי הרי
 tannaic   | הרי זה
 question  | ואילו על

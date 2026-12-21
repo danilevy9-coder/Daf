@@ -9,11 +9,9 @@ tannaic   | המוצא שברי
 answer    | לא תימא
 question  | ורבי יוחנן
 answer    | הכי השתא
-statement | עבודת כוכבים
 question  | ואין ספק מוציא מידי ודאי והתניא
 tannaic   | והתניא חבר
 statement | והא הכא
 answer    | התם ודאי
-statement | מערים אדם
 question  | ואין ספק
 tannaic   | והתניא אמר

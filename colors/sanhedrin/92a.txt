@@ -44,7 +44,6 @@ verse     | ובשרידים אשר
 statement | ואמר רבי
 verse     | אין שריד
 question  | והאמר רבי
-statement | כל המשייר
 answer    | לא קשיא
 statement | ואמר רבי
 verse     | והייתי בעיניו

@@ -21,7 +21,7 @@ statement | ור' יוחנן
 question  | דאמר אבוה
 answer    | כמאן דלא
 tannaic   | ואינו חייב
-question  | מאי טעמא
+question  | אמר רב
 verse     | דכתיב ויבן
 answer    | א"ר יוחנן
 question  | מ"ט דר"ש

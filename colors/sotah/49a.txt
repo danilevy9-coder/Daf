@@ -8,7 +8,7 @@ statement | אמר ר'
 verse     | כי עם
 statement | וכתיב בתריה
 verse     | ונתן ה'
-tannaic   | ר' אבהו
+statement | ר' אבהו
 verse     | והיו עיניך
 statement | ר' אחא
 verse     | ולא יכנף

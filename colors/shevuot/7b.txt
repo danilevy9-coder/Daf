@@ -1,5 +1,5 @@
 verse     | וכתיב התם
-statement | מה להלן
+answer    | מה להלן
 question  | ואלא בה
 answer    | לרבות נבלת
 question  | הא אמרת
@@ -23,6 +23,5 @@ verse     | תלמוד לומר
 tannaic   | חטאים דומיא
 verse     | ת"ל לכל
 tannaic   | חייבי חטאות
-statement | אמר מר
 question  | האי ע"ז
 answer    | במזיד ולא

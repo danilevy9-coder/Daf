@@ -3,9 +3,9 @@ tannaic   | על הראשונה
 question  | יש מחליפין
 answer    | אלא גבי
 verse     | ענני ה'
-back      | לשון צעקה
+answer    | לשון צעקה
 tannaic   | על הששית
-question  | מי שענה את דוד
+question  | מכדי יונה
 answer    | משום דבעי
 tannaic   | תנא משום
 statement | אמר אביי
@@ -16,21 +16,20 @@ tannaic   | ת"ר מלך
 question  | מלך מסתפר בכל יום מ"ט
 answer    | אמר רבי
 verse     | מלך ביפיו
-back      | כהן גדול
+answer    | כהן גדול
 question  | כהן הדיוט
 answer    | אתיא פרע
 verse     | וראשם לא
-back      | וכתיב התם
+answer    | וכתיב התם
 question  | ונזיר גופיה
 answer    | אמר רב
 question  | מנלן אמר
 verse     | אמר קרא
-verse     | יהיה בגימטריא
 answer    | בגימטריא תלתין
 question  | א"ל רב
 answer    | לא לירבו
 verse     | ופרע לא
-back      | פרע ליהוי
+answer    | פרע ליהוי
 question  | אי הכי
 answer    | דומיא דשתויי
 question  | והתניא רבי

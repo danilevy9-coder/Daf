@@ -13,7 +13,5 @@ question  | מאי לאו
 answer    | לא בארמיאתא
 question  | א"ל ר'
 answer    | דעבד כדרב
-statement | דאמר רב
-answer    | הכא בפחות
 tannaic   | דתנן פחות
 statement | ואמר עולא

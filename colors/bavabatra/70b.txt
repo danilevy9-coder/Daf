@@ -5,7 +5,6 @@ tannaic   | שטר כיס
 statement | ודכולי עלמא
 rejection | לא דכולי
 answer    | דכולי עלמא
-statement | שלח רב
 question  | תרתי שאני
 answer    | שאני התם
 ruling    | רבא אמר

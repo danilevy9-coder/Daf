@@ -26,6 +26,5 @@ answer    | ויכניס כיון
 inquiry   | בעא מיניה
 answer    | א"ל אינו
 question  | איני והאמר
-statement | לדברי האומר
 answer    | א"ל אינו
 tannaic   | מתני' שבע

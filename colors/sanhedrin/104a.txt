@@ -13,13 +13,12 @@ answer    | מפני כבודו
 question  | מנשה נמי
 answer    | ברא מזכי
 verse     | ואין מידי
-back      | אין אברהם
-statement | השתא דאתית
+answer    | אין אברהם
 question  | ומפני מה
 answer    | משום דר'
 story     | זקינו דרבי
 verse     | זאת ועוד
-back      | קברה ולא
+story     | קברה ולא
 verse     | קבורת חמור
 story     | אמר מלכא
 verse     | זאת ועוד
@@ -37,6 +36,4 @@ answer    | מפני שעברו
 verse     | ישבה בדד
 statement | אמר רבא
 verse     | העיר רבתי
-verse     | היתה כאלמנה
-verse     | רבתי בגוים
 tannaic   | ת"ר מעשה

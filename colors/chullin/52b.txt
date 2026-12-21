@@ -26,7 +26,6 @@ tannaic   | דרוסת חתול
 question  | ותסברא נץ
 tannaic   | והתנן ודרוסת
 answer    | הא לא
-statement | לא אמרו
 question  | ובמקום שאין
 answer    | הצלת עצמה
 question  | איכא דאמרי

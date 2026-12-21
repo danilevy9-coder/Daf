@@ -16,9 +16,9 @@ tannaic   | ואין חייבין
 question  | לימא תנינא
 answer    | לא אע"ג
 verse     | ונעלם דבעינן
-statement | דבעינן שוגג
+answer    | דבעינן שוגג
 verse     | ונעלם אפילו
-statement | אפילו שגגתה
+answer    | אפילו שגגתה
 tannaic   | מתני' שבועת
 statement | גמ' אמר
 question  | מאי קא

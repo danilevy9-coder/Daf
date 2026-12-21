@@ -5,20 +5,18 @@ answer    | אלא מהכא
 verse     | ויקחו להם
 rejection | ודילמא התם
 answer    | א"כ תרי
-question  | האי מיבעי ליה
+question  | האי מיבעי
 answer    | ההוא מאיש
 question  | ואכתי מיבעי
 answer    | סבר לה
-question  | ואלא הא דאמר רב גידל
-answer    | ותיסברא
-statement | דאמר רבא בר רב הונא אמר רב גידל אמר רב מנין שזכין
+question  | ואלא הא
+answer    | ותיסברא דהא
 question  | ותיסברא זכות
 answer    | ואלא כדרבא
 question  | לחוב אמאי
-answer    | אלא לחוב ע"מ
-statement | א"ר נחמן אמר שמואל
-statement | ורב נחמן דידיה
-question  | ומי אית ליה
+answer    | אלא לחוב
+statement | א"ר נחמן
+question  | ומי אית
 tannaic   | והתנן שום
-statement | ואמר רב הונא בר חיננא
+statement | ואמר רב
 answer    | לא קשיא

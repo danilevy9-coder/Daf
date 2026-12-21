@@ -7,7 +7,6 @@ answer    | א"ל אי
 statement | אמר אביי
 question  | מאי מרגניתא
 answer    | דלמא במקום
-statement | הדר אמר
 question  | וכי תימא
 answer    | הכי נמי
 question  | א"ל מר

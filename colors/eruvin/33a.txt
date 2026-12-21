@@ -1,7 +1,6 @@
 answer    | ונתכוין לשבות
 question  | והא אי
 answer    | כשרבים מכתפין
-statement | דאמר עולא
 question  | מאי רבי
 tannaic   | דתניא נתנו
 question  | וחכ"א אהייא

@@ -16,7 +16,6 @@ question  | אלא למ"ד
 answer    | א"ר ירמיה
 question  | וכנעני מנלן
 verse     | דכתיב וירא
-verse     | וירא שם
 question  | מאי כנעני
 answer    | אלא אמר
 verse     | כנען בידו
@@ -25,16 +24,15 @@ verse     | והיה ה'
 question  | אטו האידנא
 answer    | אמר רבי
 verse     | ברוך הטוב
-back      | ועל בשורות
+answer    | ועל בשורות
 verse     | ברוך דיין
 answer    | לעולם הבא
 verse     | ושמו אחד
 question  | מאי אחד
 answer    | א"ר נחמן
-statement | סבר רבא
 question  | ר' אבינא
 verse     | זה שמי
-back      | וזה זכרי
+question  | וזה זכרי
 answer    | אמר הקב"ה
 none      | הדרן עלך
 tannaic   | מקום שנהגו

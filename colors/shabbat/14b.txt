@@ -16,8 +16,6 @@ tannaic   | דתניא יוסי
 question  | וכ"ת שמאי
 tannaic   | ואילו הלל
 question  | והאמר אילפא
-statement | ידים תחלת
 answer    | אלא אתו
 question  | ואכתי שלמה
-statement | דא"ר יהודה
 answer    | אתא

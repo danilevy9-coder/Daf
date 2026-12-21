@@ -22,7 +22,7 @@ tannaic   | לפורען ולפרוע
 answer    | אמר אביי
 statement | וצריכי דאי
 tannaic   | רבי יהודה
-question  | נפרעין מהן
+question  | ולית ליה
 tannaic   | והתניא רבי
 answer    | אר"נ בר
 statement | עובד כוכבים

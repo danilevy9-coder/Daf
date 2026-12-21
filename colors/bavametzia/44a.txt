@@ -10,11 +10,11 @@ verse     | על כל
 tannaic   | שיכול אין
 verse     | על כל
 tannaic   | הטה את
-statement | לא שנו
+statement | אמר רבה
 question  | מאי טעמא
 answer    | גירי דידיה
 tannaic   | הגביהה ונטל
-statement | לא נטל
+statement | אמר שמואל
 question  | לימא קא
 answer    | אמרי לא
 inquiry   | בעי רב

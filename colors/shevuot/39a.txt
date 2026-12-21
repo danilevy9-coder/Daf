@@ -42,11 +42,9 @@ verse     | לא ינקה
 tannaic   | שכבר נאמר
 verse     | ונקה הא
 tannaic   | הא כיצד
-statement | כל עבירות
 question  | וכל עבירות
 verse     | והכתיב ושמתי
 question  | ותניא אמר
-statement | לומר לך
 answer    | התם בדינא
 verse     | והכרתי אותו
 answer    | מה ת"ל
@@ -61,4 +59,4 @@ answer    | לא ס"ד
 verse     | מפני אלה
 question  | וכל עבירות
 verse     | והכתיב וכשלו
-statement | איש בעון
+question  | איש בעון

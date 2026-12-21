@@ -1,6 +1,5 @@
 question  | מאי ניהו
 answer    | היינו דרבה
-statement | אימא וכן
 question  | מאי משלם
 answer    | אלא כגון
 question  | והא תניא

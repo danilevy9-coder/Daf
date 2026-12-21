@@ -18,6 +18,5 @@ question  | וכי אמר
 answer    | בזונה עובדת
 question  | אי דקאי
 answer    | לא צריכא
-statement | אי מייתינא
 question  | מתיב רב
 tannaic   | אומר אדם

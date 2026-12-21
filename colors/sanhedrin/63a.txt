@@ -2,7 +2,6 @@ statement | אמר ר'
 question  | מ"ט דר'
 verse     | אמר קרא
 question  | הכתוב עשאן
-statement | אחת לכדרכה
 answer    | לדבריו דרבי
 statement | גופא אמר
 question  | לכדרכה מאיכה

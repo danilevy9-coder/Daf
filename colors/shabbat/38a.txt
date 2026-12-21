@@ -18,6 +18,5 @@ question  | מאי לאו
 answer    | לא לשבת
 question  | מכלל דביצים
 answer    | אין דאמר
-statement | דאמר רב
 tannaic   | ב"ה אומרים
 statement | אמר רב

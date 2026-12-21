@@ -5,7 +5,6 @@ question  | חיללה שבת בת
 answer    | אמר רבא
 question  | מאי שנא
 answer    | סלקא דעתך
-statement | יכול אפילו
 question  | הא לזנות
 answer    | כדר"א דאמר
 statement | או אינו
@@ -27,7 +26,6 @@ verse     | ובת כהן
 statement | אימא לא
 tannaic   | ודלא כר"מ
 question  | מאי את
-statement | אפילו בת
 answer    | אלא את
 question  | כמאן אי
 statement | שלח רבין

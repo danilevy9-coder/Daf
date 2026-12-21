@@ -8,7 +8,6 @@ answer    | דאי סלקא
 verse     | מדם ואפילו
 answer    | ואפילו מקצת
 question  | והאמר רב
-statement | ג] השוחט
 verse     | ואת כל
 answer    | אלא מדם
 statement | גופא אמר

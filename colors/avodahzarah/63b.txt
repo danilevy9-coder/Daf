@@ -6,7 +6,6 @@ statement | במה דברים
 question  | ועוד חנוני
 answer    | אלא אמר
 question  | אלא הכא
-statement | הא לא
 answer    | אמר רב
 statement | אמר רב
 question  | אי הכי

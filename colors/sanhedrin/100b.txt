@@ -5,7 +5,6 @@ answer    | אלא כשם
 tannaic   | רבי עקיבא
 statement | רב יוסף
 question  | א"ל אביי
-statement | לא תינטוש
 answer    | אי מפשטיה
 verse     | לא תשחית
 answer    | אי מדרשא

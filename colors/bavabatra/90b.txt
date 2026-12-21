@@ -1,5 +1,4 @@
 question  | מנה מאתן
-statement | מאתן וארבעין
 answer    | אלא שמע
 statement | ש"מ מנה
 story     | רב פפא
@@ -8,7 +7,7 @@ answer    | אמר להו
 none      | (סימן אוצרי
 tannaic   | תנו רבנן
 verse     | לאמר מתי
-back      | וכתיב נשבע
+tannaic   | וכתיב נשבע
 verse     | נשבע ה'
 question  | אוצרי פירות
 answer    | אמר ר'

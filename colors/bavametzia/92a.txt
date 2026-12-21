@@ -3,14 +3,12 @@ tannaic   | ובחמור כשהיא
 question  | אימא עד
 statement | תנינא להא
 tannaic   | חמור וגמל
-tannaic   | מתני' אוכל
 question  | גמ' חכמים
 answer    | איכא בינייהו
 statement | דאמר רב
 answer    | איבעית אימא
-statement | דאמר רב
 verse     | כי תבא
-back      | בביאת כל
+statement | בביאת כל
 question  | דלמא בעושין
 answer    | אמר לי
 inquiry   | איבעיא להו

@@ -7,7 +7,6 @@ answer    | אמר רבא
 question  | מעליית מאן
 statement | רבי יוחנן
 question  | ומי א"ר
-statement | והאמר רב
 answer    | איפוך רבי
 statement | אמר רבא
 question  | והא רבי

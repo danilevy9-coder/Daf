@@ -1,6 +1,5 @@
 question  | תינח היכא
 answer    | אלא כי
-statement | דאמר רבי
 verse     | כי כל
 statement | הוקשו כל
 question  | אמר ליה
@@ -12,8 +11,6 @@ question  | והא קתני
 answer    | משום צרותיהן
 question  | ת"ש רבי
 verse     | ולקח ולקחה
-verse     | ולקחה ויבם
-verse     | ויבם ויבמה
 question  | ויבמה לאסור
 answer    | אימא לאסור
 question  | והא תרי

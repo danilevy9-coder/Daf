@@ -23,7 +23,6 @@ question  | וליחייב נמי
 answer    | רבא כרבי
 question  | וליבטל כיס
 answer    | מטה לגבי
-statement | תינוק מת
 question  | וליחייב משום
 answer    | רבא כר"ש
 question  | תנן נוטל

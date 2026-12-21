@@ -13,7 +13,6 @@ answer    | בן בתירא אומר יחזיר ויביא
 question  | מאי שנא
 answer    | זר נמי
 question  | ולא והא"ר
-statement | והא"ר זירא
 answer    | ז] שאני
 question  | ולאו כל
 answer    | אמר רב

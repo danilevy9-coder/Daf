@@ -8,5 +8,4 @@ answer    | אמר אביי
 question  | וממאי ודלמא
 answer    | א"ל שכבר
 question  | א"ל רב
-statement | הא מתעקרא
 answer    | דמנסבינן לה

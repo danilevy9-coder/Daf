@@ -22,7 +22,7 @@ tannaic   | מתני' בקש
 question  | גמ' מאי
 answer    | אמר רב
 tannaic   | ואומרים לו
-question  | מאי היא
+question  | אמר רב
 answer    | אמרי ליה
 tannaic   | ומעסיקין אותו
 story     | אמר אביי

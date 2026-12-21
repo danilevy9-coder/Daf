@@ -1,5 +1,4 @@
 answer    | מימר אמר
-statement | רועי כהנים
 question  | בשלמא למ"ד
 answer    | היינו ת"ק
 tannaic   | רבי יהושע

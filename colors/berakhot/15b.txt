@@ -3,7 +3,6 @@ answer    | לא ס"ד
 question  | ודילמא הא
 answer    | ודילמא כולה
 question  | במאי אוקימתא
-statement | אי ר'
 answer    | אלא מאי
 question  | אלא הא
 tannaic   | לא יברך
@@ -13,7 +12,7 @@ tannaic   | דתניא א"ר
 verse     | שמע ישראל
 tannaic   | אמר לו
 verse     | אשר אנכי
-back      | אחר כונת
+tannaic   | אחר כונת
 answer    | השתא דאתית
 ruling    | א"ר חסדא
 statement | וצריכא דאי
@@ -23,7 +22,7 @@ tannaic   | לא יברך
 answer    | אלא אי
 statement | אמר רב
 verse     | שמע ישראל
-back      | אבל בשאר
+statement | אבל בשאר
 question  | והכתיב הסכת
 verse     | הסכת ושמע
 answer    | ההוא בדברי
@@ -39,14 +38,14 @@ tannaic   | תני ר'
 statement | א"ל דאמר
 question  | והתם הוא
 verse     | וכתב את
-back      | אבל הכא
+question  | אבל הכא
 verse     | וכתבתם אפי'
-back      | אפי' צואות
+question  | אפי' צואות
 verse     | וכתב טעמיה
 answer    | טעמיה דר'
 verse     | אלות אלות
-back      | אלות אין
+answer    | אלות אין
 tannaic   | תני רב
 statement | עני רבא
 verse     | בפרש שדי
-back      | אל תקרי
+statement | אל תקרי

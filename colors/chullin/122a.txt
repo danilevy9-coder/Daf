@@ -13,7 +13,6 @@ tannaic   | מתני' אלו
 statement | גמ' אמר
 question  | דבר תורה
 answer    | גזירה שמא
-statement | ואיכא דמתני
 question  | דבר תורה
 answer    | גזירה שמא
 question  | ועור חזיר

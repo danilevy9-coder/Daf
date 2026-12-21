@@ -3,7 +3,6 @@ question  | דכוותה גבי
 tannaic   | והתנן אבל
 statement | לא שנו
 answer    | לא צריכא
-statement | עובד כוכבים
 question  | ותיפוק ליה
 answer    | א"ר ירמיה
 question  | מאי בינייהו
@@ -11,5 +10,4 @@ answer    | איכא בינייהו
 proof     | תניא כוותיה
 tannaic   | האשה אע"פ
 verse     | וכתיב ויעקב
-verse     | ויעקב נסע
 story     | מעשה בתלמידי

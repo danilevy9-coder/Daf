@@ -1,4 +1,4 @@
-statement | תיפשוט דבעי
+question  | תיפשוט דבעי
 answer    | תפשוט עד
 rejection | כי קאמרינן
 question  | והרי קונמות
@@ -23,7 +23,7 @@ question  | מאי טעמא
 answer    | קונמות נמי
 question  | מיתיבי שני
 tannaic   | שני קונמות
-statement | ואי סלקא
+question  | ואי סלקא
 answer    | דאמר אכילה
 question  | אי הכי
 answer    | דאמר אכילה
@@ -31,6 +31,5 @@ question  | דכוותה גבי
 answer    | אמר רב
 question  | אי הכי
 answer    | איפוך רבי
-statement | ולית ליה
 question  | למימרא דסברי
 tannaic   | והתניא ככר

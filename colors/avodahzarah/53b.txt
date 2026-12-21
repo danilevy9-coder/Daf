@@ -7,11 +7,9 @@ question  | ולמה לי
 answer    | מלתא אגב
 question  | מנלן דאסרה
 answer    | א"ר אלעזר
-statement | ואי משום
 question  | ודלמא בעגל
 verse     | אמר קרא
-verse     | אלה אלהיך
-back      | מלמד שאיוו
+question  | מלמד שאיוו
 answer    | מאן מוכח
 tannaic   | מתני' עבודת
 statement | גמ' אמר

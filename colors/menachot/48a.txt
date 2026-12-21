@@ -7,7 +7,6 @@ question  | אמר ליה
 tannaic   | והתניא כשהוא
 answer    | הא ודאי
 question  | אמר ליה
-statement | קדשו ארבעים
 answer    | ולאו מי
 tannaic   | תני ר'
 question  | אמר לו

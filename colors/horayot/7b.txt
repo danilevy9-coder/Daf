@@ -1,5 +1,4 @@
 answer    | אמר רב
-statement | סבר אביי
 question  | אטו שני
 answer    | אלא אפילו
 statement | פשיטא הוא

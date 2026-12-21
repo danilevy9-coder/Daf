@@ -4,7 +4,6 @@ answer    | כיון דאמר
 tannaic   | המניח עובד
 statement | דלמא אתי
 question  | מיתיבי ארשב"ג
-statement | והלא סתומו
 answer    | רבן שמעון
 statement | אי בשל
 ruling    | אמר רבא

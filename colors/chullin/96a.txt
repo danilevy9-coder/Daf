@@ -8,7 +8,7 @@ answer    | אמר רב
 question  | מכלל דשייר
 answer    | אלא אמר
 tannaic   | האוכל מגיד
-statement | לא אסרה
+statement | אמר שמואל
 verse     | על כף
 answer    | אמר רב
 tannaic   | רבי יהודה

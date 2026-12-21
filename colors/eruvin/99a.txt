@@ -5,12 +5,12 @@ answer    | מי קתני
 statement | איכא דאמרי
 answer    | מי קתני
 tannaic   | לא יעמוד
-question  | והא בעינן
+question  | אמר רב
 answer    | מחשבתו משויא
 inquiry   | בעי רבא
 statement | תיקו וכן
 tannaic   | וכן לא
-question  | רבי יהודה
+question  | אף על
 tannaic   | והתנן היה
 answer    | אמר רבי
 question  | והתניא רבי

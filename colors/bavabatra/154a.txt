@@ -5,14 +5,12 @@ statement | רבי מאיר
 question  | והא איפליגו
 tannaic   | דתניא אין
 answer    | צריכא דאי
-statement | וכן אמר
 question  | א"ל אביי
 verse     | כד הוה
-statement | ובהא לא
+question  | ובהא לא
 rejection | אדרבה מדכולהו
 verse     | כד קציר
 rejection | והא לא
 answer    | איכא למימר
-statement | ובפלוגתא דרבי
 question  | איתיביה רבי
 tannaic   | מהו לבודקו

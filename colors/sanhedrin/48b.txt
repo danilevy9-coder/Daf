@@ -25,7 +25,6 @@ question  | בשלמא למאן
 verse     | ברך נבות
 question  | אלא למאן
 answer    | ולטעמיך אלהים
-statement | אלא לאפושי
 question  | בשלמא למאן
 verse     | וינס יואב
 question  | וכתיב ויאמר

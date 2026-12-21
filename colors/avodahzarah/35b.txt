@@ -18,7 +18,6 @@ verse     | עלמות קרי
 statement | קרי ביה
 tannaic   | מתני' ואלו
 question  | גמ' חלב
-statement | דאמר מר
 answer    | אי דקא
 question  | ונשקול מיניה
 answer    | כיון דבטהור

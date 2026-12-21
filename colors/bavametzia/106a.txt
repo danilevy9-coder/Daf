@@ -12,13 +12,12 @@ tannaic   | היתה שנת
 statement | קתני שדפון
 answer    | אמר רב
 verse     | במספר שני
-back      | שנים שיש
+answer    | שנים שיש
 question  | אמר ליה
 answer    | אמר ליה
 question  | אמר ליה
 answer    | אמר ליה
 statement | אמר שמואל
 question  | מתיב רב
-statement | נימא ליה
 answer    | משום דאמר
 question  | ונימא ליה

@@ -1,9 +1,7 @@
 tannaic   | ליקח לו
 answer    | אמר רבי
-statement | הא ר"מ דאמר
 question  | מתקיף לה
 answer    | אלא א"ר
-statement | מחכו עלה
 question  | מתקיף לה
 answer    | אמר רבי
 proof     | תדע דתנן

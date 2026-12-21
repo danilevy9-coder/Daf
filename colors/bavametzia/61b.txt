@@ -10,10 +10,9 @@ answer    | אמר הקב"ה
 verse     | תכלת הוא
 story     | רבינא איקלע
 tannaic   | ואיזהו תרבית
-statement | לקח הימנו
+statement | אטו כל
 question  | עד כאן ותו
 answer    | אלא אפי'
-statement | ע"כ רבית
 question  | מ"ט דרבי
 verse     | דאמר קרא
 question  | למיתה ניתן

@@ -12,7 +12,6 @@ answer    | אלא לאו
 tannaic   | אב שנשבה
 statement | ואם איתא
 answer    | אמר ליה
-statement | אלא לאו
 question  | וטעמא מאי
 answer    | אמר אביי
 story     | ההוא דאמר

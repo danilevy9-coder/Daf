@@ -1,6 +1,5 @@
 question  | ואיכא למימר
 answer    | אפילו תימא
-statement | דאמר ר'
 question  | לימא מתניתין
 answer    | האי מאי
 rejection | אפי' תימא
@@ -13,5 +12,4 @@ tannaic   | תני רבי
 statement | שלא תהא
 proof     | ותנא תונא
 question  | מאי שלא
-statement | דאמר רבה
 answer    | חזקה אין

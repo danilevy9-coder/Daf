@@ -31,7 +31,7 @@ tannaic   | דתניא אשה
 answer    | אפילו תימא
 question  | אלא הא
 tannaic   | ארמלתא לא
-statement | בשלמא בר
+question  | בשלמא בר
 answer    | אמרי כיון
 tannaic   | גר תושב
 verse     | וכי ימוך

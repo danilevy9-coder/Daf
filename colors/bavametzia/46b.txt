@@ -7,7 +7,6 @@ question  | הניחא לרב
 answer    | הכי קאמר
 question  | מאי טעמיה
 answer    | סבר לה
-statement | דאמר דבר
 question  | ולריש לקיש
 answer    | על כרחך
 tannaic   | תנן כל

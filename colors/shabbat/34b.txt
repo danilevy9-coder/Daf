@@ -11,6 +11,5 @@ answer    | הא הכסיף
 statement | אמר רבה
 question  | מאי ג'
 answer    | אלא תלתא
-statement | שני חלקי
 question  | מאי שני
 answer    | אלא

@@ -2,8 +2,6 @@ statement | קים לי
 question  | מיתיבי המשחק
 tannaic   | המשחק בקוביא
 question  | קתני מיהת
-statement | בשלמא למאן
-question  | אלא למ"ד
 answer    | אין בשור
 tannaic   | רבי יוסי
 question  | גזלן דאורייתא
@@ -17,7 +15,6 @@ question  | ה"נ מסתברא
 answer    | לא לדינא
 proof     | דיקא נמי
 question  | ואי לעדות
-statement | כל בי
 answer    | הכי קאמר
 statement | א"ר יהודה
 story     | אבוה דר'

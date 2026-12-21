@@ -11,7 +11,6 @@ answer    | אמר רב
 inquiry   | שלח ליה
 answer    | שלח ליה
 question  | אימא לי
-statement | שלח ליה
 answer    | א"ל מאה
 statement | לא עביד
 question  | מתיב רב

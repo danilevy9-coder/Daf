@@ -8,7 +8,6 @@ question  | גמ' מאי
 answer    | רב הונא
 question  | מאי בינייהו
 answer    | איכא בינייהו
-statement | ותנן נמי
 question  | מאי בינייהו
 answer    | איכא בינייהו
 statement | וצריכא דאי

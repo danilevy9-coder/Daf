@@ -12,7 +12,6 @@ answer    | אמר רב
 verse     | ככל אשר
 answer    | לדורות הבאין
 question  | מתיב רבא
-statement | נימא וכן
 answer    | שאני התם
 verse     | וימשחם ויקדש
 question  | ואימא אותם

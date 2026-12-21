@@ -3,5 +3,4 @@ question  | והתם טעמא
 answer    | הכא נמי
 statement | אמר רב
 question  | מאי קמ"ל
-statement | הא אמרה
 answer    | (אי איתמר

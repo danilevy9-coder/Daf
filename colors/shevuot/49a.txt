@@ -3,8 +3,8 @@ question  | מאי בינייהו
 answer    | איכא בינייהו
 tannaic   | והשביעית משמטת
 question  | מנה"מ אמר
-statement | אמר רב
+answer    | אמר רב
 verse     | וזה דבר
-statement | ואפילו דיבור
+answer    | ואפילו דיבור
 none      | הדרן עלך
 tannaic   | ארבעה שומרין

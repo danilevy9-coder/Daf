@@ -17,6 +17,5 @@ answer    | דכי אתי
 tannaic   | דייתיקי מתנה
 question  | אלמא אי
 answer    | אמר אביי
-statement | טעמא דלא
 question  | ורמינהו מצא
 answer    | אמר רבי

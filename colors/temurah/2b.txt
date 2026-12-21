@@ -5,7 +5,6 @@ verse     | לא יחליפנו
 answer    | לרבות את
 question  | ולר"מ אשה
 answer    | נפקא ליה
-statement | ובין ר"מ
 question  | והאמר רב
 answer    | ד] איצטריך
 inquiry   | בעי רמי

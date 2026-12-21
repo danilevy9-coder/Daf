@@ -6,7 +6,6 @@ tannaic   | אתה מכרתו
 question  | מאי שנא
 answer    | אמר רבה
 question  | היכי דמי
-statement | אלא לאו
 answer    | לא לעולם
 question  | והא את
 answer    | אמר ליה

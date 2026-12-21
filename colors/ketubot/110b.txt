@@ -21,7 +21,7 @@ answer    | לאתויי מנוה
 question  | ואין הכל
 answer    | לאתויי אפי'
 tannaic   | ת"ר הוא
-question  | נשא אשה
+question  | הא גופא
 answer    | אמר רבה
 tannaic   | רבן שמעון
 answer    | קסבר כתובה

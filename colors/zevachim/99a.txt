@@ -20,7 +20,6 @@ proof     | אמר רבינא
 tannaic   | אונן נוגע
 answer    | א"ר אמי
 question  | וכי טבל
-statement | דאמר רבה
 answer    | ד] ל"ק
 tannaic   | היסח הדעת
 statement | דא"ר יוסטאי

@@ -4,7 +4,6 @@ tannaic   | האומר הרי
 statement | ואמר שמואל
 question  | מאי טעמא
 verse     | אמר קרא
-verse     | איש כי
 tannaic   | כיום שמת
 question  | פשיטא כיום
 answer    | כיום שנהרג
@@ -16,13 +15,11 @@ statement | קונמות עובר
 question  | מיתיבי שוא
 tannaic   | שוא ושקר
 question  | מאי לאו
-statement | אלמא אכלתי
 answer    | מידי איריא
 tannaic   | דבדיבור אחד
 question  | בשלמא התם
 verse     | זכור ושמור
-statement | ושמור כל
-question  | אלא הכא
+question  | ושמור כל
 answer    | אלא כשם
 question  | כלפי לייא
 answer    | אלא אימא

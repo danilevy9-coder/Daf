@@ -1,7 +1,6 @@
 answer    | ורבי יהושע
 question  | מ"מ קשיא
 answer    | אמר ר"נ
-statement | דאמר רב
 question  | ולרב אדא
 answer    | אמר רב שיזבי
 tannaic   | דתנן השדרה

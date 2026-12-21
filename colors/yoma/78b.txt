@@ -12,7 +12,6 @@ question  | סנדל נמי
 answer    | סנדל לא
 question  | והא מותרין
 answer    | אלא הנך
-statement | דאמר אביי
 story     | כי הא
 tannaic   | המלך והכלה
 question  | מתני' מני

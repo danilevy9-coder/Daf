@@ -1,7 +1,6 @@
 inquiry   | או דלמא
 statement | תיקו בעי
 inquiry   | בעי רבא
-statement | בפנים גמירי שהייה בחוץ
 tannaic   | בא לו
 inquiry   | בעי רבא
 question  | ותיפשוט ליה

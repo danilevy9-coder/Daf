@@ -1,7 +1,7 @@
 inquiry   | בת אשתו
 answer    | אמר ליה
 tannaic   | אדמון אומר
-question  | וכו' מאי
+question  | מאי קאמר
 answer    | אמר אביי
 question  | אמר ליה
 answer    | אלא אמר
@@ -11,4 +11,4 @@ tannaic   | הא קתני
 statement | אמר אביי
 question  | מיתיבי טומטום
 tannaic   | טומטום יורש
-statement | בשלמא לרבא
+question  | בשלמא לרבא

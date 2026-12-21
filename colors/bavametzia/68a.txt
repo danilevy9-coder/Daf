@@ -4,9 +4,7 @@ answer    | לדינא דבר
 statement | אמר רבא
 question  | א"ל מר
 answer    | א"ל תינח
-statement | חכירי נרשאי
 question  | אימת קנאה
 statement | והאידנא דקא
 tannaic   | מתני' אין
-tannaic   | גמ' תנא
 question  | מאי כפועל

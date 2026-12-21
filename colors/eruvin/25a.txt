@@ -6,13 +6,10 @@ statement | אמר רב
 answer    | מאי טעמא
 inquiry   | בעי רבה
 question  | למאי אי
-statement | דאמר ירמיה
-question  | מ"ט בעידנא
 answer    | בעידנא דשדא
 question  | ואלא לענין
 tannaic   | ותניא כל
 question  | לאו איתמר
-statement | לא שנו
 answer    | כי איתמר
 story     | ההיא איתתא
 statement | קרפף בית

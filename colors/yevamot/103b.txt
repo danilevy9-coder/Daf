@@ -4,10 +4,9 @@ question  | בשלמא רע
 answer    | אלא ש"מ
 question  | בשלמא התם
 answer    | דקא שדי
-statement | דא"ר יוחנן
 tannaic   | חלצה במנעל
 verse     | נעל נעל
-back      | נעל מכל
+tannaic   | נעל מכל
 verse     | נעלו נעלו
 tannaic   | נעלו הראוי
 story     | אביי הוה
@@ -19,13 +18,13 @@ tannaic   | בית המוסגר
 question  | ואי ס"ד
 answer    | שאני התם
 verse     | ונתץ את
-back      | אפילו בשעת
+answer    | אפילו בשעת
 question  | ת"ש מטלית
 answer    | לא מוסגרת
 question  | אי הכי
 answer    | שאני התם
 verse     | ושרף את
-back      | אפילו בשעת
+answer    | אפילו בשעת
 question  | וליגמר מיניה
 answer    | איסור מטומאה
 ruling    | אמר רבא

@@ -1,6 +1,6 @@
 answer    | דאית ליה
 tannaic   | פרשה גדולה
-question  | היכי קאמר
+question  | איבעיא להו
 proof     | תא שמע
 tannaic   | בשחרית ובמוסף
 question  | וכי יחיד
@@ -21,10 +21,9 @@ answer    | אמרו פעם
 question  | מה עשו
 answer    | אמרו להם להביא
 verse     | ועליהם ועל
-verse     | זכר צדיק
-back      | ועל ירבעם
+answer    | ועל ירבעם
 verse     | ושם רשעים
 tannaic   | בעשרים בו
-question  | באחד בטבת
+question  | מני מתני'
 answer    | לא ר'
 tannaic   | באחד בטבת

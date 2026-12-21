@@ -10,7 +10,7 @@ story     | שלחו ליה
 question  | פשיטא כולהו
 answer    | אמר רב
 tannaic   | התוקע לתוך
-statement | לא שנו
+statement | אמר רב
 proof     | תניא נמי
 question  | והתנן לא
 tannaic   | לא יצא

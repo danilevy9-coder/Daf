@@ -4,7 +4,7 @@ answer    | אמר רבינא
 question  | והא או
 answer    | הכי קאמר
 tannaic   | שלש שלבשו
-question  | מ"ט דר'
+question  | אמר רב
 verse     | דכתיב ונקתה
 statement | אמר רב
 question  | פשיטא מהו

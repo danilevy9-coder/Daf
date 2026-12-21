@@ -32,14 +32,11 @@ answer    | איידי דתנא
 tannaic   | והנכרי אין
 question  | פשיטא הכא
 answer    | הכא במאי
-statement | דאמר רבי
-answer    | לעולם אינו
 tannaic   | נשים ועבדים
 statement | אמר רבי
 question  | והא תנן
 tannaic   | נשים ועבדים
 answer    | הוא דאמר
-statement | דאמר ריב"ל
 question  | מיתיבי מעשה
 tannaic   | מעשה ברבי
 question  | שחרר אין

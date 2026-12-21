@@ -35,7 +35,6 @@ verse     | דכתיב לא
 question  | וממאי דבאנוסת
 verse     | ונתן האיש
 answer    | אמרי אין
-statement | דאמר ריב"ל
 verse     | והודעתם לבניך
 statement | וכתיב בתריה
 verse     | יום אשר

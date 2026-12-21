@@ -10,7 +10,6 @@ tannaic   | המקיים קוצים
 statement | וא"ר חנינא
 question  | מידי איריא
 answer    | דערביא אתרא
-statement | דאמר רב
 question  | והא לאו
 answer    | רב פפא
 tannaic   | תנן התם

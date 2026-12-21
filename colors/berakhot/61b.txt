@@ -23,7 +23,7 @@ verse     | בכל נפשך
 tannaic   | אפילו נוטל
 story     | פעם אחת
 tannaic   | לא יקל
-statement | לא אמרו
+statement | אמר רב
 tannaic   | ת"ר הנפנה
 question  | חכמים היינו
 answer    | איכא בינייהו

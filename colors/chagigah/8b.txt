@@ -2,7 +2,6 @@ tannaic   | מי שחגיגה
 statement | רב אשי
 question  | ורב אשי
 answer    | ההוא לכדרב
-statement | דאמר רב
 verse     | ושמחת בחגך
 statement | ולא באשתך
 tannaic   | מתני' מי

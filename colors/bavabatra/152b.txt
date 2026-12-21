@@ -2,7 +2,6 @@ statement | בידוע שלא
 story     | ואחוי ליה
 question  | היכי דמי
 answer    | אמר רב
-statement | פשיטא כתב
 question  | והא אפליגו
 answer    | צריכא דאי
 statement | צריכא בסורא

@@ -2,7 +2,6 @@ answer    | המגיע לכתפים
 question  | והא מעשים
 answer    | לא קשיא
 question  | הניחא למ"ד
-statement | אלא למאן
 answer    | הכא במאי
 statement | הכיר בה
 question  | במאי קמיפלגי
@@ -18,7 +17,6 @@ answer    | סבר לא
 statement | ושמואל אמר
 question  | ונימא לה
 answer    | כסיפא לה
-statement | צריכא דאי
 question  | בין לרב
 answer    | סבר אנא
 ruling    | אמר רבא

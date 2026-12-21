@@ -2,7 +2,6 @@ statement | להו אנא
 question  | מ"ט התורה
 answer    | התורה העידה
 question  | מ"ש מיין
-statement | וכ"ת חמץ
 answer    | זה תשמישו
 story     | ר"ע איקלע
 ruling    | הלכתא מתענין

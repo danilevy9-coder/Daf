@@ -25,6 +25,5 @@ tannaic   | סופי תאנים
 answer    | אמר רבא
 question  | וכי משכחת
 answer    | דילמא משכחת
-statement | דא"ר אלעזר
 question  | וניבטליה בארבע
 answer    | כיון דלאו

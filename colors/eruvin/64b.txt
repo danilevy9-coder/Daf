@@ -5,11 +5,9 @@ question  | ודרך מיל
 tannaic   | והתניא מעשה
 answer    | שאני יין
 question  | והאמר רב
-statement | לא שנו
 answer    | רכוב שאני
 question  | איני והאמר
 answer    | תנאי היא
-statement | דאמר רבה
 verse     | יש בוטה
 statement | אמר מר
 tannaic   | תנא שלימין

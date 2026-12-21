@@ -12,5 +12,4 @@ tannaic   | והתנן בכור
 statement | ואמר ר"נ
 question  | ואיתיביה רבא
 answer    | ומשני רבינא
-statement | אם באו אין
 question  | ואם איתא

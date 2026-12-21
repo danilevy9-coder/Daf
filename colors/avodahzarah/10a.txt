@@ -7,7 +7,6 @@ tannaic   | ותנן באחד
 answer    | ואמר רב
 question  | קשיא שטרות
 answer    | ומשנינן כאן
-statement | למלכי עובדי כוכבים מתשרי
 question  | אלא לאו
 answer    | ש"מ ויום
 tannaic   | ויום גינוסיא

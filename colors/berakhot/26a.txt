@@ -21,7 +21,6 @@ tannaic   | תפלת השחר
 question  | גמ' ורמינהו
 tannaic   | מצותה עם
 answer    | כי תניא
-statement | דא"ר יוחנן
 question  | וכ"ע עד
 answer    | כולי יומא
 inquiry   | איבעיא להו

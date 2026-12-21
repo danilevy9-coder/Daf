@@ -5,7 +5,6 @@ verse     | פתח אהל
 question  | ומאי שנא
 verse     | לפני אהל
 answer    | קמ"ל כדרב
-statement | דאמר רב
 verse     | ושחטו פתח
 statement | בזמן שהוא
 verse     | ושחטו פתח

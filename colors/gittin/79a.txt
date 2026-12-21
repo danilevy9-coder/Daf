@@ -6,7 +6,6 @@ question  | והא לא
 answer    | א"ר יהודה
 question  | א"ל ר'
 answer    | א"ל אפילו
-statement | וכן אמר
 question  | א"ל רבי
 answer    | א"ל אפילו
 tannaic   | נמחק א"ר

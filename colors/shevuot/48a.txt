@@ -2,7 +2,7 @@ tannaic   | אחד אומר
 question  | מאי לאו
 answer    | אמר רבא
 tannaic   | אמר לחנוני
-statement | אי אשמעינן
+answer    | אי אשמעינן
 tannaic   | כשם שאמרו
 question  | ממאן אילימא
 answer    | הכי קאמר
@@ -11,7 +11,6 @@ story     | שלחוה קמיה
 statement | אי אשכחינן
 answer    | אלא אמר
 question  | מתקיף לה
-statement | מעידנא דשכיב
 answer    | אלא אמר
 question  | אלמא מספקא
 answer    | לדבריו דרבי

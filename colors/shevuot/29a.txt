@@ -4,8 +4,6 @@ statement | גמ' אמר
 tannaic   | נשבע על
 question  | שבועה שראיתי
 answer    | אביי אמר
-statement | תני שבועה
-answer    | רבא אמר
 question  | אמר ליה
 tannaic   | כשמשביעין אותו
 answer    | לא התם
@@ -18,7 +16,6 @@ question  | ולימא להו
 answer    | חדא תורה
 question  | ולימא קיימו
 answer    | תורת חטאת
-statement | עבודת כוכבים
 question  | ולימא להו
 answer    | חדא מצוה
 question  | קיימו מצות

@@ -15,7 +15,7 @@ proof     | ש"מ רבי
 question  | רבי חנינא
 answer    | איבעית אימא
 tannaic   | כשם שאם
-statement | לא שנו
+statement | אמר עולא
 tannaic   | העצמות והגידין
 statement | אמר עולא
 answer    | מאן דמתני

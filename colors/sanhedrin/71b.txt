@@ -33,6 +33,5 @@ answer    | קלה בחמורה
 question  | לימא מסייעא
 tannaic   | סרחה ואחר
 question  | לאו משום
-statement | וכ"ש הכא
 rejection | האמר ליה
 tannaic   | תני תידון

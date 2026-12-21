@@ -5,7 +5,6 @@ answer    | כולה רבי
 question  | אי הכי
 answer    | אלא מחוורתא
 question  | לימא בדלא
-statement | דאמר שמואל
 rejection | אי בדלא
 statement | דאמר ר'
 verse     | ולך תהיה

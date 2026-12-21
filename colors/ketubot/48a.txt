@@ -3,7 +3,7 @@ verse     | שארה כסותה
 tannaic   | לפום שארה
 statement | מסייע ליה
 tannaic   | רבי יהודה
-statement | אפילו עני
+statement | מכלל דת"ק
 question  | היכי דמי
 answer    | לא צריכא
 ruling    | אמר רב

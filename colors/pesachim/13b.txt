@@ -5,7 +5,7 @@ tannaic   | תני על
 statement | אמר רחבא
 proof     | תניא נמי
 tannaic   | הר הבית
-question  | פסולות וכו'
+question  | אמאי פסולות
 answer    | אמר רבי
 tannaic   | דתניא אין
 question  | פשיט' אמר
@@ -15,7 +15,6 @@ question  | ונשחוט שאבד
 answer    | שאבד הזבח
 question  | ונייתי זבח
 answer    | דאמר זו
-statement | דאמר רבה
 question  | וניפרקינהו ונפקינהו
 answer    | אלא לעולם
 statement | שני דברים

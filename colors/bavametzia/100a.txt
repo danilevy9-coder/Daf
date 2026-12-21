@@ -7,13 +7,11 @@ question  | אימור דאמר
 answer    | אמר רבה
 question  | תנן זה
 tannaic   | זה אומר
-statement | בשלמא לרבא
-question  | אלא לרבה
+question  | בשלמא לרבא
 answer    | אי משום
 question  | תנן זה
 tannaic   | זה אומר
-statement | בשלמא לרבא
-question  | אלא לרבה
+question  | בשלמא לרבא
 answer    | מודה סומכוס
 tannaic   | היו לו
 question  | אמאי ישבע

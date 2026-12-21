@@ -11,7 +11,6 @@ verse     | ומוראכם וחתכם
 tannaic   | כל זמן
 question  | אמר רב
 answer    | ההוא כדרמי
-statement | דאמר רמי
 verse     | אדם ביקר
 statement | אמר רבי
 tannaic   | ותניא רשב"א

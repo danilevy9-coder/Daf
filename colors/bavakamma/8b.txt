@@ -1,6 +1,5 @@
 question  | בנזקין נמי
 answer    | אלא הכא
-statement | כדרבא דאמר
 question  | מאי כגון
 answer    | כדרב הונא
 question  | פשיטא מכר

@@ -3,7 +3,6 @@ answer    | אמר רב
 statement | אמר שמואל
 verse     | דאמר מר
 question  | מתקיף לה
-statement | נימא ליה
 answer    | אמר רב
 question  | למימרא דסבר
 tannaic   | והתנן נטל

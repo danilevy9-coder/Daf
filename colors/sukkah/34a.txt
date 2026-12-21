@@ -1,6 +1,6 @@
 tannaic   | אבא שאול
 verse     | ערבי שתים
-back      | שתים אחת
+tannaic   | שתים אחת
 question  | ורבנן למקדש
 answer    | הלכתא גמירי
 ruling    | עשר נטיעות
@@ -27,7 +27,6 @@ answer    | ערבי נחל
 statement | אמר רב
 question  | מאי נ"מ
 answer    | ללולב שיפורא
-statement | שיפורא חצוצרתא
 question  | מאי נפקא
 answer    | לשופר של
 question  | פתורתא פתורא

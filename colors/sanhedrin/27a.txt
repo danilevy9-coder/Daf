@@ -25,7 +25,6 @@ ruling    | והלכתא כוותיה
 question  | והא איתותב
 answer    | ההיא רבי
 question  | ותיהוי נמי
-statement | ר"מ ור'
 answer    | שאני התם
 question  | והיכא סתם
 story     | כי הא

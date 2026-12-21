@@ -18,7 +18,6 @@ question  | אלא ויצו
 statement | רב חסדא
 question  | מאי בינייהו
 answer    | איכא בינייהו
-statement | למאן דאמר
 question  | ומי איכא
 tannaic   | והתניא בעכו"ם
 question  | אין בית
@@ -36,7 +35,6 @@ question  | אי הכי
 answer    | אלא אמר
 question  | אכתי והוסיפו
 answer    | אלא אמר
-statement | לא נצרכה
 question  | והא בני
 tannaic   | והתניא כשם
 answer    | אלא אמר

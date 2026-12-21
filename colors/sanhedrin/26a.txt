@@ -2,7 +2,6 @@ story     | ומיגנזו כולי
 tannaic   | א"ר שמעון
 question  | מאי קאמר
 answer    | אמר רב
-statement | משרבו ממציאי
 question  | קשו בה
 answer    | אלא בתחילה
 statement | ארנונא כדמכריז
@@ -20,7 +19,6 @@ question  | והוינן בה
 statement | ימכרנו לכהן
 story     | אמרו טרודא
 question  | א"ל בני
-statement | הדר אמר
 answer    | לא קשיא
 story     | אמר רבי
 question  | מאי קשר

@@ -3,7 +3,7 @@ story     | נטפל לו
 verse     | טמא כלום
 story     | כלום משגיח
 verse     | טמא אומר
-back      | אומר לך
+story     | אומר לך
 verse     | שלי טהור
 story     | וזהו טעמן
 answer    | קתני מיהת
@@ -19,7 +19,7 @@ answer    | אלא אמר
 tannaic   | אחורים ותוך
 question  | מאי אחורים
 tannaic   | כדתנן כלי
-question  | ובית הצביטה
+question  | מאי בית
 answer    | א"ר יהודה
 verse     | ויצבט לה
 answer    | רבי אסי

@@ -4,7 +4,6 @@ tannaic   | קשרו בעליו
 verse     | ולא ישמרנו
 tannaic   | ושמור הוא
 answer    | אפילו תימא
-statement | דאמר ר'
 verse     | כי יפתח
 statement | הא כסהו
 verse     | שלם ישלם
@@ -21,5 +20,5 @@ question  | מאי שנא
 answer    | לאו משום דכאן
 statement | ש"מ תניא
 tannaic   | תניא אמר
-question  | ה"ד אילימא
+question  | אמר מר
 answer    | אילימא בכותל

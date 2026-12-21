@@ -22,8 +22,7 @@ answer    | ההוא מיבעי
 question  | ולמאן דנפקא
 answer    | מבעי ליה
 verse     | שנאמר כן
-verse     | כן תעשה
-statement | מי שאבודה
+answer    | מי שאבודה
 question  | ואידך הא
 answer    | נפקא ליה
 question  | ואידך הא

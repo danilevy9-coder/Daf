@@ -14,13 +14,11 @@ statement | מתני ליה
 inquiry   | בעי מיניה
 answer    | אמר לו
 tannaic   | מתני' אין
-tannaic   | גמ' תנא
 question  | והאמר שמואל
 answer    | אמר רב
 statement | איכא דמתני
 tannaic   | לא ילבש
-statement | בשלמא לענין
-question  | אלא להבריח
+question  | בשלמא לענין
 answer    | א"ר חנינא
 statement | ואיכא דמתני
 tannaic   | נודרין להרגין

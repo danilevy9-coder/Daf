@@ -6,7 +6,6 @@ answer    | כרבא נמי
 question  | כמאן אזלא
 answer    | כרבה דאמר
 question  | כמאן אזלא
-statement | מחלוקת בשאין
 answer    | כרבי זירא
 question  | כמאן אזלא
 answer    | כמאן דלא

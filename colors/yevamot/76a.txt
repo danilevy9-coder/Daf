@@ -5,7 +5,7 @@ question  | שלח ליה
 answer    | א"ל מייתינן
 question  | אמר אביי
 verse     | כחי וראשית
-back      | שלא ראה
+question  | שלא ראה
 answer    | אלא אמר
 question  | אמר רבא
 answer    | אלא מחוורתא
@@ -21,7 +21,6 @@ proof     | א"ל רב
 rejection | אמר רבא
 question  | אלא מעתה
 answer    | אלא כי
-statement | הדר אמר
 question  | מתיב רב
 answer    | גייורי גיירה
 question  | והא לא

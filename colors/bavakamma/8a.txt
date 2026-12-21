@@ -10,7 +10,6 @@ statement | מה דרכו
 tannaic   | ת"ר מכר
 question  | מכרן לאחד
 answer    | הכא במאי
-statement | וכן אמר
 question  | אי הכי
 answer    | משום דאמר
 question  | אי הכי

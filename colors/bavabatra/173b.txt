@@ -12,7 +12,6 @@ answer    | אלא אמר
 verse     | ואומר בני
 statement | אמר אמימר
 question  | אמר ליה
-statement | הא מעשים
 answer    | אלא אמר
 tannaic   | ואם אמר
 statement | לא שנו

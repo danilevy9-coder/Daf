@@ -1,6 +1,6 @@
 story     | דהוה שקיל
 tannaic   | ומפני מה
-statement | לא שנו
+statement | אמר רב
 question  | איני והא
 answer    | אלא אי
 statement | לא שנו

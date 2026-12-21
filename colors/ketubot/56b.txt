@@ -3,7 +3,7 @@ answer    | אמר אביי
 question  | הרי חמרים
 answer    | אמר אביי
 tannaic   | ר' מאיר
-question  | כל הפוחת
+question  | כל הפוחת אפי'
 answer    | קסבר ר'
 tannaic   | תניא רבי
 question  | וסבר רבי

@@ -1,9 +1,7 @@
 statement | רב אשי
 answer    | לעולם לכלי
-statement | שמעון בן
 question  | כלי מתכות דאורייתא
 verse     | דכתיב אך
-verse     | אך את
 answer    | לא נצרכה
 question  | מ"ט משום
 answer    | משום גדר

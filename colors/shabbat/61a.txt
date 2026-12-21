@@ -5,7 +5,6 @@ statement | ואף רבי
 story     | דאמר ליה
 question  | ודילמא כחייא
 answer    | ואזדא רבי
-statement | דאמר ר'
 question  | מיתיבי כשהוא
 tannaic   | כשהוא נועל
 statement | אמר רב

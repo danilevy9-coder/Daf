@@ -10,7 +10,7 @@ answer    | א"ר אבהו
 verse     | דאמר קרא
 answer    | משלי יש
 tannaic   | יש בקדשי
-question  | סתם הקדשות
+question  | אמר מר
 answer    | א"ר חייא
 tannaic   | דתניא המקדיש
 answer    | ופליגא דרב

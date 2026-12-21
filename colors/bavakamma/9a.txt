@@ -3,7 +3,6 @@ question  | מ"ט דאמר
 answer    | דאמר ליה
 question  | מאימת הואי
 answer    | מכי דייש
-statement | ודוקא שלא
 question  | איתיביה רב
 answer    | הכא במאי
 question  | אי דלית

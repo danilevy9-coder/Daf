@@ -1,5 +1,4 @@
 answer    | שאין בה
-statement | דא"ר אמי
 tannaic   | חוץ מעל
 answer    | אמר רב
 verse     | איכא דרמי

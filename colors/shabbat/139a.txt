@@ -31,5 +31,4 @@ question  | וליתן ליה
 answer    | אתי למיסרך
 question  | וליתן ליה
 answer    | אתי לאיחלופי
-statement | מת לא
 question  | איני והאמר

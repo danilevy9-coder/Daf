@@ -1,10 +1,9 @@
 answer    | מסרבין בו
-statement | תני שבועה
 question  | אי הכי
 answer    | מהו דתימא
 tannaic   | ת"ר מבטא
 verse     | איסר שבועה חייב
-back      | שבועה חייב
+tannaic   | שבועה חייב
 question  | אם אתה
 answer    | אמר אביי
 question  | וממאי דמבטא
@@ -13,13 +12,11 @@ question  | איסר נמי
 verse     | כל נדר
 question  | אלא ממאי
 verse     | דכתיב או
-verse     | או אסרה
 question  | מבטא נמי
 answer    | אלא אמר
-statement | לעולם אימא
 question  | היכן הטילו
 verse     | ואם בית
 statement | ואזדו לטעמייהו
 question  | מיתיבי איזה
 tannaic   | האומר הרי
-statement | ואמר שמואל
+question  | ואמר שמואל

@@ -13,6 +13,6 @@ answer    | שאני מיא
 question  | והאמר רבה
 answer    | אמר אביי
 tannaic   | והחיה אוכלת
-statement | לא שנו
+statement | אמר רב
 question  | איני והאמר
 answer    | הא איתמר

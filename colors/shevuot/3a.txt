@@ -1,6 +1,5 @@
 tannaic   | ועל הזקן
 answer    | חדא דמיחייב
-statement | תנא שבועות
 question  | מאי שנא
 answer    | אמרי שבועות
 question  | פתח בשבועות
@@ -14,7 +13,6 @@ statement | שתים הוצאה
 tannaic   | מראות נגעים
 statement | שהן ארבעה שאת
 question  | מני מתניתין
-statement | לא רבי
 tannaic   | אינו חייב
-statement | אי ר'
+question  | אי ר'
 answer    | איבעית אימא

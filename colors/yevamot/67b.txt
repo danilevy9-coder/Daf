@@ -1,5 +1,4 @@
 answer    | אין חוששין
-statement | דאמר רב
 question  | לימא דרב
 answer    | לא דכ"ע
 tannaic   | ר' ישמעאל
@@ -12,7 +11,6 @@ answer    | ואלא מאי
 question  | א"ה היינו
 answer    | כולה ר'
 tannaic   | מתני' העובר
-tannaic   | גמ' העובר
 statement | אי בת
 tannaic   | היבם אי
 statement | אי בת

@@ -13,7 +13,7 @@ answer    | גזרה שמא
 question  | ולאכול בתרומה
 answer    | גזירה שמא
 tannaic   | ועל המריש
-statement | ועל חטאת
+statement | אמר עולא
 question  | מ"ט יאוש
 answer    | יאוש כדי
 question  | ומה טעם

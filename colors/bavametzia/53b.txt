@@ -1,6 +1,6 @@
 statement | אפילו בירושלים
 verse     | כי לא
-back      | ואין שאת
+statement | ואין שאת
 verse     | וישא משאת
 answer    | אלא בלקוח
 question  | לקוח בכסף
@@ -8,7 +8,6 @@ answer    | כרבי יהודה
 question  | אי רבי
 answer    | לעולם בטהור
 question  | והאמר רבא
-statement | וכי גזרו
 answer    | לא פלוג
 statement | רב הונא
 question  | אמאי וניהדר
@@ -22,7 +21,7 @@ tannaic   | ת"ר אם
 statement | רב אמי
 question  | מיתיבי מעשר
 tannaic   | מעשר שני
-statement | בשלמא למאן
+question  | בשלמא למאן
 inquiry   | איבעיא להו
 proof     | אמר רבינא
 tannaic   | הבעלים אומרים

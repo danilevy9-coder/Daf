@@ -6,12 +6,10 @@ proof     | תא שמע
 verse     | לפלוני אני
 question  | מאי טעמא
 verse     | אמר קרא
-verse     | וארב לו
-back      | עד שיתכוון
+question  | עד שיתכוון
 answer    | ורבנן אמרי
 tannaic   | פרט לזורק
 question  | היכי דמי
-statement | אי נמי
 answer    | לא צריכא
 question  | בשלמא לרבנן
 statement | נתכוון להרוג
@@ -22,4 +20,4 @@ question  | אלא לר"ש
 answer    | ממון וכדרבי
 tannaic   | וכדרבי דתניא
 verse     | ונתתה נפש
-back      | ממון אתה
+tannaic   | ממון אתה

@@ -2,7 +2,6 @@ answer    | אין כופין
 tannaic   | אמר מר
 question  | פשיטא מהו
 answer    | מהו דתימא
-statement | ואם אמר
 question  | פשיטא לא
 answer    | לא צריכא
 story     | רב כהנא

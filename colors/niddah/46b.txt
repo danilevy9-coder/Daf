@@ -7,7 +7,6 @@ proof     | שמע מינה
 answer    | הכא במאי
 question  | הניחא למ"ד
 answer    | מדרבנן וקרא
-statement | הקדיש ואכלו
 question  | במאי קמיפלגי
 answer    | מר סבר
 question  | מתיב רב

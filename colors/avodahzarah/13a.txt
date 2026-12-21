@@ -7,7 +7,6 @@ statement | ור' יוחנן
 question  | ולא פליגי
 tannaic   | והא תניא
 question  | בבית הקברות סלקא
-statement | טומאה דאורייתא
 answer    | אלא בית
 tannaic   | ומטמא ללמוד
 story     | א"ר יוסי

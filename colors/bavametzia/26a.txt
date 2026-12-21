@@ -12,7 +12,6 @@ proof     | מי לא
 statement | ואמר ר'
 question  | מאי טעמא
 answer    | הואיל ושוקי
-statement | אלמא אמרינן
 question  | שמע מינה
 answer    | אלא אמר
 statement | רב נחמן

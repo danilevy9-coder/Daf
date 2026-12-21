@@ -21,6 +21,5 @@ question  | כי אתו
 answer    | אלא בהולכה
 statement | הוליכו זר
 answer    | מר סבר
-statement | הוליכו כהן
 question  | מאי טעמא
 answer    | דהא צריך

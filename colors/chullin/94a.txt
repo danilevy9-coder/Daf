@@ -1,5 +1,4 @@
 answer    | חתוכה נמי
-statement | אסור לגנוב
 question  | והא דשמואל
 story     | דשמואל הוה
 question  | מ"ט איקפד

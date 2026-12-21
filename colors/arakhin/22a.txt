@@ -32,7 +32,7 @@ tannaic   | ע"מ ליתן
 answer    | בשלמא בעל
 story     | מרימר יא]
 question  | והאמר רב
-tannaic   | רבי יוחנן
+statement | רבי יוחנן
 answer    | ואפי' רבי
 statement | אמר רב
 question  | מעיקרא מאי

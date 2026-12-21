@@ -7,7 +7,6 @@ statement | תניא כמאן
 tannaic   | דתני' וימת
 verse     | ויאמר להם
 question  | כמאן אזלא
-statement | לימא (ר"י
 answer    | אפילו תימא
 tannaic   | יהושע כתב
 question  | והכתיב וימת

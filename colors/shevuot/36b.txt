@@ -1,7 +1,6 @@
 answer    | אלא איפוך
 question  | מתקיף ליה
 answer    | אלא לעולם
-statement | כי לית
 none      | הדרן עלך
 tannaic   | שבועת הפקדון
 story     | גמ' רב

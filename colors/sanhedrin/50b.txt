@@ -3,7 +3,6 @@ statement | וקל וחומר
 answer    | כדאמרן אדרבה
 question  | אדרבה חנק
 answer    | שכן הוקש
-statement | סקילה חמורה מסייף
 question  | אדרבה סייף
 answer    | שכן ממונם
 question  | וכי איזה
@@ -14,7 +13,6 @@ question  | אדרבה סייף
 answer    | שכן ממונם
 question  | וכי איזה
 answer    | הוי אומר
-statement | מרגלא בפומיה
 question  | מאי קמ"ל
 answer    | לרבנן נשואה
 question  | מאי רבי
@@ -23,23 +21,18 @@ question  | בבת כהן ולא
 answer    | אימא אף
 tannaic   | והוציא הכתוב
 verse     | ת"ל לזנות
-verse     | לזנות בחילולין
-back      | בחילולין שבזנות
+tannaic   | בחילולין שבזנות
 verse     | נאמר כאן
-verse     | אביה ונאמר
-back      | ונאמר להלן
+tannaic   | ונאמר להלן
 verse     | אביה מה
-back      | מה להלן
+tannaic   | מה להלן
 verse     | אביה אלא
 tannaic   | אלא להוציא
 verse     | כשהוא אומר
-verse     | היא מחללת
-back      | הוי כל
+tannaic   | הוי כל
 verse     | נאמר כאן
-verse     | אביה ונאמר
-back      | ונאמר להלן
+tannaic   | ונאמר להלן
 verse     | אביה מה
-back      | מה להלן
+tannaic   | מה להלן
 verse     | תלמוד לומר
-verse     | ובת כהן
-back      | מכל מקום
+tannaic   | מכל מקום

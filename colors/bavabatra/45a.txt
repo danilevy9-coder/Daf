@@ -1,6 +1,5 @@
 statement | אי דאית
 answer    | לעולם דלית
-statement | לא ניחא
 question  | סוף סוף
 answer    | דאמר להכי
 statement | מכריז רבא
@@ -12,5 +11,5 @@ verse     | לא היו
 statement | כי אמר
 question  | אמר ליה אביי
 verse     | החזרתיו לך
-statement | כי אמר
+question  | כי אמר
 answer    | אמר ליה רבה

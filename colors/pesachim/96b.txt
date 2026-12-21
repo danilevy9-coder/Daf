@@ -11,7 +11,7 @@ statement | איתמר רבה
 question  | ולרבי זירא
 answer    | אימא קודם
 tannaic   | הפסח שנמצא
-statement | לא שנו
+statement | אמר רבא
 question  | איתיביה אביי
 verse     | אם כשב לרבות
 tannaic   | לרבות תמורת

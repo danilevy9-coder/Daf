@@ -1,25 +1,23 @@
 tannaic   | נאמן לנדרים
-tannaic   | מתני' קדשתי
-question  | גמ' מאי שנא
+question  | גמ' מאי
 answer    | רישא בידיה
 question  | ולא והרי
-answer    | הא לא קשיא
-question  | והרי בידו להשיאה לממזר
+answer    | הא לא
+question  | והרי בידו
 answer    | כרבי עקיבא
-question  | הרי בידו להשיאה אלמנה
+question  | הרי בידו
 answer    | וכר' סימאי
-tannaic   | דתניא ר' סימאי
+tannaic   | דתניא ר'
 answer    | כר' ישבב
-question  | הניחא לר' ישבב
-rejection | אמר רב אשי ותסברא
-answer    | אלא אמר רב אשי
-statement | דאמר רב הונא
+question  | הניחא לר'
+rejection | אמר רב
+answer    | אלא אמר
 verse     | את בתי
 statement | לאיש אסרה
 answer    | בנישואין הימניה
-tannaic   | מתני' מי שאמר
+tannaic   | מתני' מי
 question  | גמ' אלמא
 tannaic   | דתניא בשעת
-answer    | אמר רבא שאני
-rejection | אמר ליה אביי
-answer    | אלא אמר אביי
+answer    | אמר רבא
+rejection | אמר ליה
+answer    | אלא אמר

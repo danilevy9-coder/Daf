@@ -23,5 +23,4 @@ question  | וכי מזהירין
 answer    | גלוי מילתא
 question  | ואימא נבעלה
 answer    | הנך פסלי
-statement | דא"ר יוחנן
 verse     | ובת כהן

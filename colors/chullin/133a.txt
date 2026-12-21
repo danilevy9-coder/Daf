@@ -13,7 +13,6 @@ statement | אמר רב
 story     | רבא ורב
 question  | א"ל אביי
 answer    | א"ל בשונה
-statement | דאמר רב
 verse     | כל חושך
 statement | ואין שריד
 verse     | ובשרידים אשר

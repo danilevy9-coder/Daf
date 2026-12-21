@@ -11,7 +11,6 @@ question  | והאנן תנן
 answer    | מלוה הבאה
 story     | בר ביניתוס
 question  | והא רבא
-statement | לוה ברבית
 answer    | רבא לטעמיה
 statement | אדם קרוב
 story     | ההוא טבחא
@@ -21,7 +20,6 @@ statement | החשוד על
 tannaic   | ומפריחי יונים
 question  | מאי מפריחי
 answer    | הכא תרגומה
-statement | אי תקדמיה
 question  | מאן דאמר
 answer    | אמר לך
 question  | ומאן דאמר

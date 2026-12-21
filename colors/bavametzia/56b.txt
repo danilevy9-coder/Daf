@@ -11,7 +11,7 @@ question  | אחיו ולא
 verse     | ידו ידו
 question  | ידו ממש
 verse     | אלא מעתה
-statement | הכי נמי
+question  | הכי נמי
 answer    | אלא מרשותו
 question  | וכל היכא
 verse     | ידו לאו

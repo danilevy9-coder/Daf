@@ -4,8 +4,7 @@ answer    | אמר רב
 question  | מתיב רב
 answer    | אמר אביי
 verse     | תרי קראי
-verse     | פן תקדש
-back      | וכתיב הזרע
+answer    | וכתיב הזרע
 verse     | הזרע הא
 question  | הא כיצד
 answer    | זרוע מעיקרו
@@ -14,7 +13,7 @@ verse     | כי עם
 tannaic   | ונאמר להלן
 verse     | ואנשי קדש
 tannaic   | מה להלן
-question  | חיה ועוף
+question  | הני הא
 answer    | קסבר רבי
 tannaic   | רבי יוסי
 verse     | לא תאכלו

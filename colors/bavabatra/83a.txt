@@ -2,8 +2,7 @@ answer    | בדורא דרעותא
 question  | וכרב יוסף
 tannaic   | ר"מ ור"ש
 answer    | אפי' הכי
-statement | בשלמא לרב
-question  | אלא לרב
+question  | בשלמא לרב
 answer    | סברא הוא
 ruling    | אמר רבא
 proof     | תניא כוותיה

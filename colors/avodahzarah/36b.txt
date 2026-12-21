@@ -20,9 +20,7 @@ question  | ייחוד נמי
 proof     | דאמר רב
 answer    | אמרי התם
 question  | כוכבים ייחוד
-statement | דאמר ר'
 verse     | שנאמר כי
-verse     | כי יסיתך
 question  | וכי בן
 answer    | אלא בן
 question  | כוכבים מאי

@@ -27,7 +27,7 @@ question  | איני והאמר
 verse     | אל האשה
 question  | אלו שני
 verse     | ואל אישך
-statement | זו היא
+question  | זו היא
 answer    | כי קאמרינן
 question  | הני שבע
 statement | כי אתא
@@ -36,7 +36,6 @@ answer    | אלא דאסירא
 tannaic   | במתניתא תנא
 question  | ואידך הני
 answer    | הני שבח
-statement | דא"ר חייא
 verse     | מלפנו מבהמות
 statement | מלפנו מבהמות
 question  | ומאי מפייס

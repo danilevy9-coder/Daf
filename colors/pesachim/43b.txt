@@ -1,7 +1,6 @@
 answer    | סלקא דעתך
 verse     | לא תאכל
 answer    | כל שישנו
-statement | דאמר ר"א
 verse     | לא תאכל
 statement | כל שישנו
 question  | ומאי חזית

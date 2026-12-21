@@ -1,9 +1,7 @@
 question  | מאי טעמא
-statement | לאו משום
 rejection | לא כולהו
 proof     | ת"ש שור
 question  | ואמאי לימא
-statement | לימא הלך
 answer    | התם משום
 question  | לימא כתנאי
 tannaic   | שור שהיה
@@ -12,6 +10,5 @@ answer    | אמר לך
 proof     | ת"ש המוכר
 tannaic   | המוכר פירות
 question  | מאי אפי'
-statement | לאו אפילו
 answer    | תנאי היא
 tannaic   | המוכר פירות

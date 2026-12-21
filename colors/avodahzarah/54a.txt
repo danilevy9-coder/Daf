@@ -18,7 +18,6 @@ answer    | אמר להו
 statement | לא תימא
 answer    | חזקיה אמר
 question  | מתקיף לה
-statement | האי בימוס
 answer    | אלא אמר
 statement | כגון שניסך
 story     | אמר להו

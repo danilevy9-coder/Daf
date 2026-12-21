@@ -5,7 +5,7 @@ answer    | אמר רב
 statement | רב מרי
 inquiry   | תיקו מותרין
 tannaic   | מותרין ישתמש
-question  | ואפילו נאנסו
+question  | אמר רב
 answer    | כדרבה דאמר
 statement | ורב נחמן
 question  | אמר ליה

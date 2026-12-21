@@ -2,12 +2,9 @@ question  | ודלמא ע"י
 answer    | אימא וכן
 verse     | פת פת
 answer    | פת למה
-statement | שמע מיניה
 tannaic   | שבועה שלא
 question  | אלא הכא
 answer    | דלמא למיפטר
-statement | אמר רב
-answer    | הכא במונחין
 verse     | שבועה שלא
 question  | ודלמא אלו
 answer    | אלא דאמר
@@ -27,6 +24,6 @@ tannaic   | שבועה שלא
 question  | מאי שנא
 answer    | הא לא
 question  | מפרש נמי
-statement | רב ושמואל
+answer    | רב ושמואל
 question  | בשלמא רבי
 answer    | אמר לך

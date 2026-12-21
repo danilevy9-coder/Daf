@@ -4,13 +4,13 @@ tannaic   | דתניא רבי
 question  | לימא בדרבי
 tannaic   | ב] ועשית
 verse     | ודם זבחיך
-back      | א"כ מה
+tannaic   | א"כ מה
 verse     | ועשית ג]
 tannaic   | לומר לך
 question  | לימא מ"ד
 answer    | אליבא דר"א
 tannaic   | דתנן נטמא
-question  | א"ר חנינא
+question  | ולא הרי
 answer    | למצותן לא
 question  | ו] הרי
 answer    | חלוץ קאמרינן

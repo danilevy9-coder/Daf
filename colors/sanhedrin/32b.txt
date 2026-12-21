@@ -8,7 +8,6 @@ question  | הא כיצד
 answer    | כאן בדין
 tannaic   | כדתניא צדק
 answer    | אמר רב
-statement | מי יימר
 question  | א"ל עולא
 answer    | וליחסמו מי
 proof     | מי לא

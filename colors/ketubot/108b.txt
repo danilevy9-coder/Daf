@@ -10,7 +10,6 @@ question  | לימא תהוי
 answer    | אמר רב
 question  | אי הכי
 answer    | אלא אמר
-statement | אלא טעמא
 question  | לימא תיהוי
 answer    | אמר רב
 question  | מתקיף לה

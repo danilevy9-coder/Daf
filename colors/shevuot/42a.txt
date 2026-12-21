@@ -1,7 +1,6 @@
 story     | עפצי דקיימי
 statement | אמר רבא
 question  | א"ל רבא
-statement | קצותא דתרעא
 story     | ההוא דא"ל
 statement | אמר רב
 question  | ולרב פפא
@@ -22,7 +21,7 @@ question  | מתקיף לה
 tannaic   | אין נשבעין
 question  | מ"ט אמר
 verse     | אמר קרא
-statement | ואין נתינת
+answer    | ואין נתינת
 tannaic   | אבל נשבעין
 question  | והא אמרת
 tannaic   | אין נשבעין
@@ -33,6 +32,5 @@ answer    | אמר רב
 question  | קטן והאמרת
 tannaic   | והאמרת אין
 answer    | לעולם גדול
-statement | דלגבי מילי
 question  | אי הכי
 answer    | טענת אחרים

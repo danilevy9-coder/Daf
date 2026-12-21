@@ -6,7 +6,6 @@ question  | איזהו בן
 answer    | ענוותן ושפל
 tannaic   | חזר לעירו
 question  | בשלמא יורה
-statement | מעיקרא נמי
 answer    | התינח היכא
 statement | אלא היכא
 answer    | מעיקרא בעי

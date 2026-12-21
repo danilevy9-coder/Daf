@@ -1,5 +1,4 @@
-statement | ואי בעם
-question  | ואלא בשאין
+question  | ואי בעם
 answer    | לעולם בסמוך
 statement | אמר רבא
 tannaic   | היה משמש
@@ -11,7 +10,7 @@ question  | וכי תימא
 answer    | הא איצטריך
 tannaic   | נמצא על
 question  | אמר ליה
-statement | והא נמצא
+answer    | א"ל רבא
 question  | היכי מצית
 proof     | דתניא עלה
 answer    | אמר ליה
@@ -22,7 +21,6 @@ statement | אמר רבא
 answer    | משום דאנוס
 question  | אי אנוס
 answer    | אמר ליה
-statement | והא דאמרת
 question  | כי פריש
 answer    | שהיה לו
 question  | אמר ליה

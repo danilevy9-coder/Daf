@@ -7,7 +7,6 @@ question  | וכיון דדוד
 answer    | לאתעורי משנתיה
 question  | וכיון דמשה
 answer    | משה קסבר
-statement | דאמר מר
 verse     | איני יודע
 statement | שמא תתבדה
 verse     | לדוד שמרה

@@ -4,7 +4,6 @@ tannaic   | שבת שחל
 statement | אמר רב
 question  | מתיב רב
 answer    | אלא להניח
-statement | מי שאין
 question  | מיתיבי אסור
 tannaic   | אסור לכבס
 question  | תיובתא שלח

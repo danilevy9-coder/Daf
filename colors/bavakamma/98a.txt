@@ -4,14 +4,12 @@ answer    | אלא כי
 statement | אמר רבה
 question  | מאי טעמא
 answer    | אמר הא
-statement | והני מילי
 question  | מתיב רבא
 tannaic   | היו לו
 answer    | אמר רבה
 statement | ואמר רבה
 question  | מאי טעמא
 answer    | דהא לא
-statement | וה"מ דמחייה
 question  | מתיב רבא
 tannaic   | כנגד עינו
 answer    | רבה לטעמיה

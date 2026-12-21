@@ -1,6 +1,6 @@
 statement | לא משכחת
 tannaic   | ולא נברכת
-statement | לא שנו
+statement | אמר רב
 proof     | תניא נמי
 question  | והא אנן
 statement | אלא לאו

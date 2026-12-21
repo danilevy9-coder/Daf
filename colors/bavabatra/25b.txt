@@ -13,7 +13,6 @@ statement | ואמר רפרם
 verse     | יפתח ה'
 statement | בזמן שישראל
 question  | והא רבי
-statement | שכינה במערב
 answer    | דמצדד אצדודי
 question  | אמר ליה
 verse     | דכתיב מצפון

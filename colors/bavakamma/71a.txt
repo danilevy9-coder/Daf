@@ -1,6 +1,6 @@
 statement | אפילו הכי
 tannaic   | גנב וטבח
-question  | אמאי נהי
+question  | אמרי אמאי
 answer    | אמרי הא
 question  | אי ר"מ
 tannaic   | והתניא גנב

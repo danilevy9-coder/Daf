@@ -1,28 +1,25 @@
-question  | והרי טענה דכתיב
-verse     | כי יתן איש אל רעהו
-tannaic   | ותנן שבועת הדיינין
-answer    | התם דומיא דכלים
-question  | והרי מעשר דכתיב
-verse     | וצרת הכסף בידך
-tannaic   | ותנן הפורט סלע
-answer    | כסף הכסף ריבה
-question  | והרי הקדש דכתיב
-verse     | ונתן הכסף וקם לו
-statement | ואמר שמואל הקדש
-answer    | התם נמי כסף כסף
-question  | והרי קידושי אשה
-verse     | כי יקח איש אשה ובעלה
-question  | וגמר קיחה קיחה
-tannaic   | ותנן בית הלל
-question  | נימא רב אסי
-answer    | אלא אי איתמר
-statement | אמר רב יהודה אמר רב אסי כל כסף קצוב
-question  | מאי קמ"ל תנינא
-tannaic   | חמש סלעים של בן
-answer    | ושל דבריהם כסף מדינה איצטריכא
-tannaic   | דתניא התוקע לחבירו
-answer    | ולא תימא מאי סלע
-answer    | רבי שמעון בן לקיש אומר
-statement | דאמר חזקיה אמר קרא
-answer    | אי אמרת בשלמא דיהב
-rejection | ודלמא ה"ק רחמנא
+question  | והרי טענה
+verse     | כי יתן
+tannaic   | ותנן שבועת
+answer    | התם דומיא
+question  | והרי מעשר
+verse     | וצרת הכסף
+tannaic   | ותנן הפורט
+answer    | כסף הכסף
+question  | והרי הקדש
+verse     | ונתן הכסף
+statement | ואמר שמואל
+answer    | התם נמי
+question  | והרי קידושי
+verse     | כי יקח
+question  | וגמר קיחה
+tannaic   | ותנן בית
+question  | נימא רב
+answer    | אלא אי
+statement | אמר רב
+question  | מאי קמ"ל
+tannaic   | חמש סלעים
+answer    | ושל דבריהם
+tannaic   | דתניא התוקע
+answer    | ולא תימא
+rejection | ודלמא ה"ק

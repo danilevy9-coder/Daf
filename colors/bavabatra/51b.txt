@@ -3,7 +3,6 @@ answer    | כדי ליפות
 question  | מיתיבי לוה
 tannaic   | לוה מן
 question  | מ"ט לאו
-statement | לאו משום
 answer    | שאני התם
 statement | אמר רב
 story     | עבד רב

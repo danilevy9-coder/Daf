@@ -5,7 +5,6 @@ statement | אמר רב
 question  | מאי קא
 answer    | תפוס לשון
 question  | הא אמר
-statement | דאמר רב
 answer    | אי מהתם
 statement | ושמואל אמר
 question  | מי אמר

@@ -21,7 +21,6 @@ tannaic   | יו"ט הסמוך
 question  | הא בעינן
 answer    | מי סברת
 question  | אלא הא
-statement | עירב ברגליו
 answer    | א"ל מי
 question  | כמאן כרבי
 answer    | כרבי יוחנן

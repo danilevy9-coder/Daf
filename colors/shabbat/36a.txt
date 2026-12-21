@@ -2,8 +2,6 @@ answer    | לתינוק בציבור
 question  | בציבור נמי
 answer    | אלא לא
 question  | ומאי שופר
-statement | דא"ר חסדא
-question  | למאי נפקא
 answer    | לשופר של
 question  | למאי נ"מ
 answer    | ללולב פתורה
@@ -11,9 +9,6 @@ question  | פתורה פתורתא
 answer    | למקח וממכר
 statement | אמר אביי
 verse     | הובלילא בי
-verse     | בי כסי
-back      | בי כסי
+statement | בי כסי הובלילא
 verse     | בבל בורסיף
-verse     | בורסיף בורסיף
-verse     | בורסיף בבל
-back      | בבל
+statement | בבל

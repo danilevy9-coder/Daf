@@ -1,6 +1,5 @@
 question  | מאי שנא
 answer    | שאני הכא
-statement | דא"ר אלעאי
 verse     | ולא תשאו
 statement | ואם אין
 question  | א"ל רבה
@@ -12,10 +11,8 @@ question  | שלח ליה
 tannaic   | והתניא מאימתי
 question  | ב"ש אומרים משתעמוד בקומתה אע"ג
 answer    | אימא משתעמוד
-statement | והכי קאמרו
 question  | ר' אליעזר
 answer    | הפקר ב"ד
-statement | דאמר ר'
 verse     | כל אשר
 statement | ר' אלעזר
 tannaic   | ומיטמא לה

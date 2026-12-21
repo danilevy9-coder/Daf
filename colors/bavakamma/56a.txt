@@ -10,13 +10,12 @@ answer    | אילימא בבי
 question  | ותו ליכא
 answer    | אין מיהא
 tannaic   | נפרצה בלילה
-question  | אבל לא
+question  | אמר רבה
 answer    | אילימא בכותל
 question  | אלא בכותל
 answer    | תחלתו בפשיעה
 question  | הניחא למ"ד
 answer    | אלא מתני'
-statement | וכי איתמר
 question  | מ"ט דאמר
 answer    | דאמר ליה
 tannaic   | הוציאוה לסטים

@@ -7,7 +7,6 @@ question  | מיתיבי רגילה
 answer    | רגילה שאני
 question  | מאי קאמר
 answer    | אמר אביי
-statement | דא"ר אבהו
 tannaic   | תנא שומרת
 statement | אמר רבא
 question  | והא חנה

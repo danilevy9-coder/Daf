@@ -3,7 +3,6 @@ question  | בתלתא סגי
 answer    | הכי קאמר
 question  | ואפילו לוה
 answer    | כדאמר רבי
-statement | מי קא
 question  | תנן וחכ"א
 answer    | אלא ה"ק
 question  | מאי שנא

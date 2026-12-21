@@ -5,7 +5,6 @@ question  | א"ל אביי
 tannaic   | ותני רב
 answer    | גברא אגברא
 question  | מאי וכן
-statement | האי חצי
 answer    | אלא אחד
 statement | אמר רב
 story     | אשכחיה רב
@@ -17,9 +16,7 @@ question  | אכתי בתרא
 answer    | דהדר אזיל
 story     | א"ל תנוח
 question  | א"ל מאי
-statement | דרבא ואיתימא
 answer    | אמר ליה
-statement | נהרדעי אמרי
 question  | כמאן כר'
 answer    | כר' יהושע
 statement | אמר רב

@@ -49,7 +49,6 @@ verse     | וילך אתה
 answer    | שנעשה לה
 question  | והכתיב הלך
 answer    | על המצוה
-statement | עד בחורים
 verse     | ויהי בחצי
 question  | מאי וילפת
 answer    | אמר רב

@@ -1,6 +1,6 @@
 answer    | אלא לאו
 tannaic   | א"ר מאיר
-inquiry   | מ"ט דרבנן
+inquiry   | איבעיא להו
 answer    | למיפשט מינה
 question  | ואי אמרת
 proof     | ת"ש אמר

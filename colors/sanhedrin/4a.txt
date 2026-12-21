@@ -5,7 +5,6 @@ tannaic   | ב"ש אומרים
 statement | ואמר רב
 question  | מ"ט דב"ש
 answer    | קרנות קרנות
-statement | ובית הלל
 question  | ואימא כולהו
 answer    | כפרה בכדי
 statement | ר"ש דתניא

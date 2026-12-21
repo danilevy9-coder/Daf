@@ -10,7 +10,6 @@ answer    | אלא דטעה
 question  | היכי דמי
 answer    | אמר רב
 question  | לימא כתנאי
-statement | סברוה לכ"ע
 answer    | דין בשנים
 question  | לימא תלתא
 rejection | אמר רב

@@ -5,7 +5,6 @@ answer    | רב טעמא
 statement | ואיכא דאמרי
 question  | ורב מאי
 answer    | אלא הא
-statement | דאמר רב
 ruling    | אמר רבא
 answer    | לא קשיא
 question  | היכי דמי

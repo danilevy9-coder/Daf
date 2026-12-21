@@ -10,7 +10,7 @@ verse     | והקטיר הכהן
 tannaic   | ריבה וכתוב
 verse     | ועשית עולותיך
 tannaic   | מיעט הא
-statement | לא שנו
+statement | אמר רבי
 answer    | אמר רבה
 verse     | לו יהיה
 answer    | בעולה ונאמר

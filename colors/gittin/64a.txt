@@ -15,7 +15,6 @@ answer    | אמר רב
 statement | אמר רבה
 question  | מי איכא
 answer    | אלא אי
-statement | בעל אמר
 question  | ואמאי וליהימניה
 answer    | מי קא
 question  | ולהימניה לבעל

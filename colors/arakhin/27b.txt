@@ -25,7 +25,7 @@ answer    | לא דק
 question  | ולא והא
 answer    | אלא אמר
 tannaic   | שאין מוסיפין
-statement | לא שנו
+statement | אמר רב
 tannaic   | תניא נמי
 question  | היכי דמי
 answer    | אלא דנישום

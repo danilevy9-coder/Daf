@@ -14,7 +14,6 @@ tannaic   | והתניא לא
 answer    | שאני ר"ג
 question  | והא רב
 answer    | התם בחותמו
-statement | חותמה שוקע
 question  | ומי חיישינן
 proof     | והא בי
 answer    | רבים שאני
@@ -24,6 +23,4 @@ tannaic   | לא תלמד
 statement | אמר רב
 proof     | תניא כוותיה
 tannaic   | מכובדין שעל
-tannaic   | מתני' רבי
-tannaic   | גמ' תניא
 verse     | ואת חטאתכם

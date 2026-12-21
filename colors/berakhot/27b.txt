@@ -21,6 +21,5 @@ statement | אמר ר'
 tannaic   | תפלת הערב
 question  | מאי אין
 answer    | כמאן דאמר
-statement | דאמר רב
 ruling    | אמר אביי
 story     | ת"ר מעשה

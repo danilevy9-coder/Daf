@@ -14,11 +14,9 @@ statement | אמר רבי
 question  | מיתיבי ושאר
 tannaic   | ושאר פורעניות
 answer    | לא קשיא
-statement | דאמר רבי
 verse     | ויהי שחין
 question  | ודלת הננעלת
 answer    | מר זוטרא
-statement | ולא היא
 question  | בשבת סלקא
 answer    | אלא כדאמר
 statement | אמר רבי

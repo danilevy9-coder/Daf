@@ -15,16 +15,16 @@ question  | האי מאי
 answer    | אידי ואידי
 tannaic   | ועוד תניא
 verse     | אם בעליו
-back      | איני יודע
+tannaic   | איני יודע
 verse     | בעליו אין עמו לומר
 tannaic   | לומר לך
 verse     | בעליו אין
-back      | איני יודע
+tannaic   | איני יודע
 verse     | אם בעליו
 tannaic   | לומר לך
 rejection | תיובתא דרב
 statement | אביי סבר
 question  | והא כתיב
 verse     | אם בעליו
-statement | טעמא דאיתיה
+question  | טעמא דאיתיה
 answer    | לומר לך

@@ -10,10 +10,9 @@ answer    | א"ל מודינא
 question  | איתיביה רבה
 tannaic   | השב אין
 verse     | תשיבם מכל
-back      | מכל מקום
+tannaic   | מכל מקום
 question  | מאי לגינתו
 answer    | א"ל לעולם
-statement | דא"ר אלעזר
 question  | א"ל אביי
 statement | והא אמר
 question  | ואי ס"ד

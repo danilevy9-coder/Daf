@@ -35,10 +35,8 @@ question  | ויין שלא
 answer    | כרבי מכלל
 statement | מכלל דרבנן
 answer    | התם היינו
-statement | ה"נ בעינא
 question  | הכא אפשר
 answer    | אמר רב
-statement | לא שנו
 question  | מיתיבי ואלו
 tannaic   | ואלו שבמיתה
 question  | בשלמא שתויי
@@ -49,7 +47,6 @@ answer    | (וכתיב) ויין
 statement | קשיא אמר
 question  | אמר ליה
 answer    | אלא גמרא
-statement | (וכי גמרי
 question  | מאי כסום
 tannaic   | תנא כמין
 question  | מאי תספורת

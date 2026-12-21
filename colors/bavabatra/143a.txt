@@ -4,10 +4,7 @@ question  | מנא אמינא
 tannaic   | דתניא רבי
 question  | אמאי את
 answer    | שאני התם
-statement | דאמר רבי
 verse     | שנאמר ולא
-verse     | ולא תשאו
-verse     | ואם אינו
 statement | מכאן לתורם
 story     | אמר ליה
 tannaic   | ואמר הרי

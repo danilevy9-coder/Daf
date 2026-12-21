@@ -8,7 +8,6 @@ question  | אי משום
 answer    | אטו חייבי
 question  | והא קתני
 answer    | ההוא איצטריכא
-statement | דאמר רב
 question  | והא קתני
 answer    | הא נמי
 question  | הא קתני

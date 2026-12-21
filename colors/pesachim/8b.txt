@@ -14,9 +14,8 @@ verse     | תלמוד לומר
 tannaic   | מלמד שתלך
 question  | וכי מאחר
 answer    | לכדר' אמי
-statement | דא"ר אמי
 tannaic   | א"ר אבין
-question  | ובמה אמרו
+question  | מרתף מאן
 answer    | הכי קאמר
 tannaic   | בש"א שתי
 statement | אמר רב עליונה

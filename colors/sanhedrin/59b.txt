@@ -8,7 +8,6 @@ question  | ונשנית בסיני
 answer    | ההוא לכל
 question  | אי הכי
 answer    | הכי קאמר
-statement | ואין לנו
 question  | הני נמי
 answer    | הני איתני
 question  | אלא מעתה

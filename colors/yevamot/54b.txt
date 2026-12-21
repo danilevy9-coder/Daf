@@ -4,7 +4,6 @@ answer    | אלא אמר
 verse     | כי כל
 question  | ואלא נדה
 answer    | לכדרב הונא
-statement | דאמר רב
 question  | הא כתיב
 verse     | יבמה יבא
 question  | אלא רמז
@@ -22,17 +21,17 @@ answer    | איידי דכוליה
 question  | מאי דרשא
 tannaic   | דתניא ערות
 verse     | ערות אחות אביך לא תגלה בין מן האב בין מן האם ערות
-back      | בין מן
+tannaic   | בין מן
 question  | למה לי
 answer    | אמר רבי
 question  | ודודתו דפשיטא
 answer    | אמר רבא
 verse     | ערות דודו
-back      | וכתיב התם
+answer    | וכתיב התם
 verse     | או דודו
-back      | מה להלן
+answer    | מה להלן
 question  | והתם מנלן
 answer    | אמר קרא
 verse     | ממשפחתו יגאלנו
-back      | משפחת אב
+answer    | משפחת אב
 tannaic   | והדתנן אמרו

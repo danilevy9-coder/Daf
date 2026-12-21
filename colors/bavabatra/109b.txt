@@ -6,11 +6,9 @@ tannaic   | שארו זו
 question  | ולמאן דנפקא
 answer    | מיבעי ליה
 verse     | נתינה וכאן
-back      | וכאן נאמרה
-statement | שאין לך
+answer    | וכאן נאמרה
 question  | וממאי דשארו
 verse     | דכתיב שאר
-verse     | שאר אביך
 question  | זו האם
 verse     | שאר אמך
 answer    | אמר רבא
@@ -18,9 +16,7 @@ verse     | ממשפחתו וירש
 answer    | משפחת אם
 question  | ומשפחת אם
 verse     | והא כתיב
-verse     | ויהי נער
-back      | הא גופא
-statement | אלא לאו
+question  | הא גופא
 answer    | אמר רבא
 question  | אי הכי
 answer    | אין דאיתרמי
@@ -29,12 +25,10 @@ verse     | והלא יהונתן
 answer    | אמר ליה
 question  | וליטעמיך וכי
 verse     | והלא בן
-verse     | בני משה
 answer    | אלא מתוך
 statement | אמר רבי
 question  | ופנחס לאו
 verse     | והא כתיב
-verse     | ואלעזר בן
-statement | מאי לאו
+question  | מאי לאו
 answer    | לא דאתי
 question  | והלא שבטים

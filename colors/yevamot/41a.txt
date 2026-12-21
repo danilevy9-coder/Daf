@@ -4,7 +4,7 @@ question  | גמ' מאי
 verse     | אבל המגרש
 answer    | אמר ריש
 tannaic   | שומרת יבם
-statement | הלכה כדברי
+statement | אמר שמואל
 inquiry   | איבעיא להו
 answer    | רב ורבי
 statement | אמר רבא

@@ -1,6 +1,5 @@
 statement | בשלמא לר'
 question  | אלא לרבי
-statement | אימא סייף
 answer    | אמר רבא
 question  | מאי לא
 answer    | קמיפלגי בפלוגתא
@@ -18,6 +17,5 @@ question  | ואלא מכה
 answer    | עד דגמרי
 tannaic   | מתני' אלו
 question  | מאי אינה
-statement | הא לית
 answer    | אלא חייבי
 question  | מתיב רב

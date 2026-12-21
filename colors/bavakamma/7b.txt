@@ -1,6 +1,5 @@
 question  | אפילו פורתא
 answer    | ואמר מר
-statement | והכא נמי
 question  | מתקיף לה
 answer    | אלא אמר
 question  | מתקיף לה

@@ -12,7 +12,6 @@ answer    | שאני התם
 question  | מתיב מר
 statement | טעמא דכלים
 question  | היכי דמי
-statement | לאו דאמר
 answer    | לא לעולם
 question  | מאי קמ"ל
 tannaic   | תנינא זוקקין

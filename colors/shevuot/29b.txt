@@ -1,7 +1,6 @@
 answer    | אלא כי
 tannaic   | ואם לא
 question  | ולא והא
-proof     | והא ההוא
 answer    | אמר שמואל
 question  | כולהו נמי
 tannaic   | שבועה שאוכל

@@ -22,9 +22,9 @@ tannaic   | דתניא רבי
 question  | מ"ט דר'
 answer    | אמר ר'
 verse     | ושם לה
-back      | וכתיב התם
+answer    | וכתיב התם
 verse     | לא תשימון
-back      | מה להלן
+answer    | מה להלן
 inquiry   | בעי רבי
 answer    | פשוט מיהא
 question  | מאי רבנן
@@ -34,7 +34,6 @@ answer    | הכי קאמר
 tannaic   | נמצא ששם
 question  | בשלמא לרבי
 verse     | ובא אליה
-verse     | ואקרב אליה
 question  | אלא לרבנן
 answer    | ובא אליה בעלילות
 question  | בשלמא לרבי
@@ -49,5 +48,4 @@ question  | בשלמא לר"א
 verse     | ופרשו השמלה
 question  | אלא לרבנן
 answer    | אמר רבי
-statement | שלח רבי
 question  | כמאן אי

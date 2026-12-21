@@ -7,7 +7,6 @@ question  | אי ר"ע
 answer    | לא מיבעיא
 question  | רישא רבי
 answer    | אין דא"ר
-statement | תרגמה רבי
 question  | במאי קמיפלגי
 answer    | בשליחות יד
 question  | מתקיף לה
@@ -21,7 +20,6 @@ answer    | אמר ר"נ
 question  | וכי עודן
 statement | ואמר רב
 question  | והא לא
-statement | אלא לאו
 rejection | אימא שהכחישה
 proof     | דיקא נמי
 statement | ומדרב סבר

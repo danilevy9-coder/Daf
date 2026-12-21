@@ -8,7 +8,6 @@ answer    | התם אדם
 statement | אמר רב
 question  | מאי טעמא
 answer    | אלא דילמא
-statement | דאמר רבה
 proof     | ש"מ מדר"ל
 question  | מתקיף לה
 answer    | אמר אביי

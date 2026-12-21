@@ -16,4 +16,3 @@ tannaic   | דתנן הצנועין
 question  | והרי חזרה
 answer    | כשעמד בדין
 question  | היכי דמי
-statement | דאמר רבא

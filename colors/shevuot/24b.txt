@@ -10,16 +10,14 @@ question  | פשיטא מהו
 answer    | מהו דתימא
 question  | מתיב רבא
 tannaic   | ר' מאיר
-statement | ואם איתא
+question  | ואם איתא
 answer    | כי קתני
 question  | והרי הקדש
 answer    | בבכור דקדושתו
 question  | הרי הקדש
 answer    | הא אוקמינן
-statement | כי קתני
 question  | הרי טמא
 answer    | בנשיא ורבי
-statement | כי קתני
 question  | הרי הקדש
 answer    | הא בעינן
 statement | ורב אשי

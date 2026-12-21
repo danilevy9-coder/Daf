@@ -6,7 +6,7 @@ statement | איכא דאמרי
 question  | פשיטא היינו
 answer    | מהו דתימא
 tannaic   | וכן שתי
-statement | לא שנו
+statement | אמר רב
 answer    | ורב לטעמיה
 statement | אמר רבה
 question  | הא גופא

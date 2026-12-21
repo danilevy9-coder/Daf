@@ -6,7 +6,6 @@ question  | סוף סוף
 answer    | דטרח ומייתי
 question  | אי הכי
 answer    | בשלמא מלוה
-statement | והכי קאמר
 question  | רישא דסיפא
 answer    | אמר רב
 question  | ונהמניה לוה

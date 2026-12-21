@@ -1,7 +1,6 @@
 tannaic   | שסופה לטמא
 answer    | אמר חזקיה
 question  | א"ל ר'
-statement | שחט בה
 answer    | א"ל יצתה
 tannaic   | גופא שחט
 statement | אמר ר'
@@ -16,4 +15,4 @@ answer    | א"ל אינה
 question  | אינה מטמאה
 answer    | אמר אביי
 tannaic   | רבי יהודה
-statement | ואמר רב
+statement | אמר רב

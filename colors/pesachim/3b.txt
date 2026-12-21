@@ -5,7 +5,6 @@ answer    | התם משום
 question  | ובאורייתא מי
 verse     | טמא אלא
 answer    | אלא כל
-statement | כדאמר רב
 question  | וכל היכא
 answer    | רכבת כתיב
 story     | הנהו תרי
@@ -14,6 +13,6 @@ tannaic   | אין בודקין
 answer    | לא תימא
 story     | ההוא ארמאה
 verse     | כל בן
-back      | כל ערל
+story     | כל ערל
 question  | מאי הוי
 answer    | אשתקד נעשו

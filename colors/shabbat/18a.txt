@@ -18,5 +18,4 @@ question  | והשתא דאמרת
 answer    | משום דלא
 question  | אונין של
 answer    | התם נמי
-statement | והשתא דאמר
 question  | והשתא דאמרת

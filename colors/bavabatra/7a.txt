@@ -1,7 +1,6 @@
 story     | א"ל איסתריה
 statement | אמר רב
 question  | וכי אתנו
-statement | אמרו רבנן
 answer    | אמר להו
 question  | כי דדיירי
 answer    | אמר רב

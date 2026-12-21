@@ -5,7 +5,6 @@ question  | מאי אפילו
 answer    | א"ר ששת
 verse     | איני יודע
 answer    | עדותן בטילה
-statement | כר"ע דמקיש
 question  | והא עדותן
 answer    | אלא אמר
 verse     | איני יודע

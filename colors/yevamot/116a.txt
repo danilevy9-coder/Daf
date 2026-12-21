@@ -10,7 +10,6 @@ tannaic   | קטטה בינו
 question  | כולהו נמי
 answer    | אלא באומרת
 question  | וליהמנה מדרב
-statement | חזקה אין
 answer    | באומרת גירשתני
 question  | מ"ט דקטטה
 statement | רב חנינא

@@ -2,7 +2,6 @@ question  | והתניא רבי
 answer    | [אלא] הכא
 question  | והרי תפילין
 answer    | התם משום
-statement | דאמר אביי
 tannaic   | ולא בשריון
 statement | שריון זרדא
 tannaic   | מתני' לא

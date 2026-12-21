@@ -17,9 +17,7 @@ question  | איכא למיפרך
 answer    | כרם יוכיח
 question  | מה לכרם
 answer    | קמה תוכיח
-statement | וחזר הדין
 question  | מה להצד
-statement | ואתא נמי
 rejection | וזית במה
 answer    | הוא גופיה
 verse     | ויבער מגדיש

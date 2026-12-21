@@ -1,7 +1,6 @@
 answer    | ואיבעית אימא
 proof     | ת"ש דאמר
 question  | כמאן כר"ש
-statement | כר"ש בן
 rejection | לעולם אימא
 question  | וכי מאחר
 answer    | אמר רב

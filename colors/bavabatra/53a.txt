@@ -2,7 +2,6 @@ answer    | שלא בפניו
 inquiry   | בעי רב
 statement | אמר שמואל
 question  | מאי תבעי
-statement | השתא ומה
 answer    | ורב סבר
 tannaic   | וכמה כל
 answer    | כדשמואל דאמר

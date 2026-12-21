@@ -1,4 +1,4 @@
-statement | ורב יוסף
+answer    | ורב יוסף
 question  | לימא דרב
 rejection | לא בשומר
 question  | לימא כתנאי

@@ -1,5 +1,4 @@
 tannaic   | מתני' אין
-tannaic   | גמ' טעמ'
 question  | ואמאי נימא
 answer    | נימא אכלתיה
 tannaic   | מי לא
@@ -11,8 +10,5 @@ question  | ואין ספק מוציא מידי ודאי והא
 tannaic   | והא תניא
 question  | והא הכא
 answer    | התם ודאי
-statement | דא"ר חנינא
-answer    | ואי בעית
-statement | דא"ר אושעיא
 question  | ואין ספק
 tannaic   | והתניא אמר

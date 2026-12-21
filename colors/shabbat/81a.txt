@@ -2,7 +2,7 @@ tannaic   | מתני' עצם
 question  | גמ' למימרא
 answer    | אמר עולא
 tannaic   | תנו רבנן
-question  | רבי אלעזר
+question  | אמר רבי
 tannaic   | תניא רבי
 story     | זונין על
 tannaic   | תניא רבי

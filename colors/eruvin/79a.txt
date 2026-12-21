@@ -4,7 +4,7 @@ question  | אי רבי
 tannaic   | דתניא רבי
 answer    | אלא אמר
 tannaic   | נתן עליו
-statement | לא שנו
+statement | אמר רבא
 tannaic   | וכן שתי
 statement | אמר רבא
 tannaic   | מתני' מתבן

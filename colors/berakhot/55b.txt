@@ -37,7 +37,6 @@ statement | א"ר ביזנא
 verse     | כל החלומות
 question  | אטו כל
 answer    | אין וכדרבי
-statement | דא"ר אלעזר
 verse     | שנאמר ויהי
 statement | אמר רבא
 verse     | איש כחלומו

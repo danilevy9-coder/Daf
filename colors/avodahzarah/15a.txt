@@ -17,7 +17,6 @@ verse     | ולא תביא
 question  | מתקיף לה
 tannaic   | והא תנן
 question  | ואי ס"ד
-statement | פרה דידיה
 answer    | אלא ש"מ
 statement | והשתא דאמרת
 story     | רב אדא

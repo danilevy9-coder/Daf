@@ -18,7 +18,7 @@ verse     | האשה אם
 tannaic   | אם כן
 verse     | ופרע את
 tannaic   | מלמד שהכהן
-question  | ר' יהודה
+question  | למימרא דר'
 answer    | אמר רבה
 question  | אמר רבא
 answer    | אלא אמר

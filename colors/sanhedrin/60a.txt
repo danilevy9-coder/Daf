@@ -4,7 +4,7 @@ tannaic   | ר"א אומר
 question  | מנה"מ אמר
 answer    | אמר שמואל
 verse     | את חקתי
-statement | חוקים שחקקתי
+answer    | חוקים שחקקתי
 question  | אלא מעתה
 verse     | ושמרתם את
 answer    | התם ושמרתם

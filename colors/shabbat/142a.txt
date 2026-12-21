@@ -1,5 +1,4 @@
 question  | מאי איריא
-statement | לא שנו
 answer    | אבן אי
 proof     | תניא כוותיה
 tannaic   | המוציא אדם

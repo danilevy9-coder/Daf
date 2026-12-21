@@ -4,7 +4,7 @@ answer    | א"ל דכתיב
 verse     | וגם ללוט
 statement | אמר רב
 verse     | ותאמר שרי
-back      | וכתיב ויבא
+statement | וכתיב ויבא
 verse     | ויבא אברהם
 statement | אמר רבי
 tannaic   | תניא נמי
@@ -14,7 +14,7 @@ statement | אמר לה
 verse     | ויהי כי
 statement | אמר רבי
 tannaic   | האומר סמא
-question  | מאי שנא
+question  | א"ל רב
 answer    | אמר ליה
 question  | א"ל וכי
 tannaic   | דתניא הכני

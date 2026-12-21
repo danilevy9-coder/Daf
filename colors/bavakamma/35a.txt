@@ -9,8 +9,6 @@ answer    | אין דההוא
 story     | דההוא תורא
 question  | אמרו רבנן
 answer    | כגון שנתכוון
-statement | דאמר מר
-answer    | רבא אמר
 tannaic   | וכדתנא דבי
 question  | אמרו ליה
 answer    | הכי קאמר

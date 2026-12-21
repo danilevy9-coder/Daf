@@ -17,7 +17,7 @@ verse     | דאמר קרא
 question  | איש ולא
 statement | חטא מי
 tannaic   | אמר להן
-statement | לא שנו
+statement | אמר רב
 question  | והא מעשה
 answer    | אלא אי
 question  | מתיב רב

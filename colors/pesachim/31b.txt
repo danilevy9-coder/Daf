@@ -1,5 +1,4 @@
 answer    | אלא הכא
-statement | דא"ר יצחק
 verse     | שנאמר ולך
 answer    | מכאן לבעל
 question  | תנן נכרי

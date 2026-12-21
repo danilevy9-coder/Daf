@@ -12,6 +12,5 @@ inquiry   | [ו] פשיטא
 proof     | תא שמע
 statement | גופא אמר
 question  | איתיביה רבא
-statement | ואי איתא
 answer    | שאני התם
 question  | איתיביה רבן

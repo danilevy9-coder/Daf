@@ -11,7 +11,6 @@ story     | א"ל ההוא
 ruling    | והלכתא תמרי
 question  | מאי טעמא
 answer    | במלתייהו קיימי
-statement | שתיתא רב
 question  | מתיב רב
 tannaic   | ושוין [ח]
 question  | ואי ס"ד

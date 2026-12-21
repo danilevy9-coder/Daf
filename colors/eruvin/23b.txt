@@ -10,14 +10,13 @@ answer    | אמרה תורה
 question  | פשטיה דקרא
 answer    | אמר אביי
 tannaic   | ר"א אומר
-question  | אם היתה
+question  | והתניא ר"א
 tannaic   | אם היתה
 answer    | אמר רב
 question  | אי הכי
 answer    | איכא בינייהו
 ruling    | ר' יוסי
 answer    | ותרוייהו לקולא
-statement | קרפף שהוא
 question  | כמאן כרבי
 answer    | כרבי שמעון
 tannaic   | דתנן ר'

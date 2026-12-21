@@ -1,26 +1,24 @@
-tannaic   | אינה מקודשת שמחמת
+tannaic   | אינה מקודשת
 statement | גמ' וצריכא
-statement | איתמר רב הונא
 question  | אמר רבה ומותבינן
-tannaic   | אף על פי ששלח
-answer    | אמר ליה אביי
-statement | איכא דאמרי אמר רבה
+tannaic   | אף על
+answer    | אמר ליה
+statement | איכא דאמרי
 answer    | ואביי לא
-question  | מאי הוי עלה אמר רב פפא
-answer    | אמר רב פפא
-inquiry   | בעא מיניה רב אחא
-answer    | אמר ליה וכי
-question  | מאי הוי עלה אמר רב אשי
-answer    | אמר רב אשי
-tannaic   | מתני' המקדש אשה
+question  | מאי הוי
+answer    | אמר רב
+inquiry   | בעא מיניה
+answer    | אמר ליה
+question  | מאי הוי
+answer    | אמר רב
+tannaic   | מתני' המקדש
 question  | גמ' מנהני
 answer    | אמר רמי
-verse     | אשה אל אחותה
-back      | התורה אמרה
-rejection | אמר ליה רבא
-verse     | ונכרתו
-back      | אי קידושין לא
-answer    | אלא אמר רבא
-statement | דאמר רבה כל
+verse     | אשה אל
+answer    | התורה אמרה
+rejection | אמר ליה
+verse     | ונכרתו הנפשות
+rejection | אי קידושין
+answer    | אלא אמר
 statement | גופא אמר
 question  | איתיביה אביי

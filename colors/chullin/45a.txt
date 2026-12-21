@@ -7,7 +7,6 @@ inquiry   | בעא מיניה
 answer    | אמר ליה
 inquiry   | בעופא מאי
 answer    | אמר רבי
-statement | נפחתה כדלת
 question  | אמרוה קמיה
 answer    | אלא אימא
 story     | אמרוה קמיה

@@ -29,7 +29,7 @@ answer    | רבא אמר
 verse     | הוא לבדו
 answer    | הוא ולא
 tannaic   | כלל אמר
-statement | ותנן נמי
+statement | אמר רב
 tannaic   | שחיטה שאי
 ruling    | ואמר רב
 answer    | וצריכא דאי

@@ -1,7 +1,6 @@
 answer    | בקרונות של
 question  | בקרונות סלקא
 answer    | אלא נבעלת
-statement | כי הא
 question  | כלפי לייא
 answer    | אלא הולכין
 question  | מ"ט גזרה
@@ -20,7 +19,7 @@ answer    | אלא מתשעה
 question  | ומדאורייתא מנא
 answer    | אמר קרא
 verse     | וארב לו
-back      | עד שיתכוין
+answer    | עד שיתכוין
 question  | ורבנן אמרי
 answer    | אמרי דבי
 question  | היכי דמי

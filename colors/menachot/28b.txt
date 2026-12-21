@@ -16,7 +16,6 @@ question  | וגביעין למה
 answer    | כמין כוסות
 question  | כמין תפוחי
 answer    | כמין פרחי
-statement | גביעים מעכבין
 question  | בשלמא גביעים
 verse     | שלשה גביעים
 answer    | ארבעה דידה

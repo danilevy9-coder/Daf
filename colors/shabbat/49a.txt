@@ -18,7 +18,7 @@ question  | ומאי שנא
 answer    | משום דאמתיל
 verse     | כנפי יונה
 tannaic   | בנסורת של
-inquiry   | רבי יהודה
+inquiry   | איבעיא להו
 proof     | ת"ש דתניא
 tannaic   | מתני' טומנין
 story     | גמ' יתיב

@@ -2,7 +2,6 @@ question  | מי שמעת
 answer    | אלא כי
 question  | אלא הא
 answer    | אמר לך
-statement | וטעמא מאי
 question  | אימור דשמעת
 answer    | אין מהיכא
 question  | והא רבי

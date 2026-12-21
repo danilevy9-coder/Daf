@@ -3,7 +3,6 @@ question  | ומי מספקא
 answer    | אלא מספקא
 question  | ומי מספקא
 answer    | לרבא פשיטא
-statement | ואיכא דמתני
 question  | פשיטא מדסיפא
 answer    | מהו דתימא
 question  | רבי מאי
@@ -11,7 +10,7 @@ tannaic   | דתניא מהיום
 question  | רבי יוסי
 tannaic   | דתנן כתבו
 verse     | זה גיטיך
-back      | ועמד והלך
+tannaic   | ועמד והלך
 statement | אמר רב
 question  | תנן זה
 answer    | אמר מר

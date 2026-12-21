@@ -1,5 +1,5 @@
 tannaic   | כן מצינו
-question  | בירך התחילה
+question  | מנא ה"מ
 verse     | בתת ה'
 question  | והכתיב וצבתה
 verse     | וצבתה בטנה

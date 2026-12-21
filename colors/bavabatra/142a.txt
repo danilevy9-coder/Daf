@@ -1,6 +1,5 @@
 question  | ולימא ליה
 answer    | רב הונא
-statement | דאמר רב נחמן
 question  | מנא אמינא
 tannaic   | דתניא גר
 statement | ואי סלקא
@@ -11,5 +10,4 @@ proof     | תא שמע
 tannaic   | תינוק בן
 statement | בן יום אחד אין
 answer    | הא אמר
-statement | ודוקא בן
 question  | מאי טעמא

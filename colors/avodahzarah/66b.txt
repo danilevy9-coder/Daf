@@ -6,5 +6,4 @@ answer    | שאני התם
 statement | אמר רב
 tannaic   | רבי יוסי
 question  | מאי לאו
-statement | לרבא ודאי
 answer    | אמר לך

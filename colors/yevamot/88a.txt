@@ -15,7 +15,7 @@ answer    | אמר ר'
 question  | לא ליחמיר
 answer    | משום עיגונא
 tannaic   | תצא מזה
-statement | לא שנו
+statement | אמר רב
 answer    | לא צריכא
 question  | אי דלא
 answer    | לא צריכא

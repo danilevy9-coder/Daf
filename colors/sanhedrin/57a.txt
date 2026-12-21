@@ -17,7 +17,6 @@ verse     | כלאים דכתיב
 answer    | ואידך ההוא
 statement | אמר רב
 question  | מתקיף לה
-statement | בשלמא שפיכות
 answer    | אלא אמר
 statement | אמרי בי
 question  | ועל עבודת
@@ -34,15 +33,12 @@ question  | ליתני אסור
 tannaic   | והתניא כותי
 question  | כיוצא בו
 answer    | אמר רב
-statement | לא נצרכה
 question  | פועל בכרם
 answer    | אלא אמר
 question  | אי הכי
-statement | הא בר
 answer    | נהי דבתר
 question  | כותי בכותי
 answer    | אלא אמר
-statement | לא נצרכה
 question  | כיוצא ביפת
 answer    | כי אתא
 statement | כיוצא בו

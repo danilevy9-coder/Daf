@@ -2,7 +2,6 @@ question  | א] לא
 answer    | ג] למנחת
 question  | ולוג למה
 answer    | ללוג ד]
-statement | ואף שמואל
 verse     | שניהם מלאים
 question  | א"ל רב
 answer    | א"ל לא

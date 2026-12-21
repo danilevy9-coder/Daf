@@ -7,8 +7,6 @@ tannaic   | ת"ר שכיב
 statement | אמר רב
 ruling    | אמר רב
 question  | ומאי שנא
-statement | דאמר רבא
-question  | (מ"ט לאו)
 answer    | לא ב"ד
 tannaic   | מתני' האב
 statement | גמ' תלוש

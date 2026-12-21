@@ -8,7 +8,6 @@ question  | וקטנה מנלן
 answer    | דתנן הממאנת
 question  | וחרשת מנלן
 answer    | דתניא חרש
-statement | טעמא דרצה
 question  | אי הכי
 answer    | יותר משהאיש
 story     | ההוא חרש

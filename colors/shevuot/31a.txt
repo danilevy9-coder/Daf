@@ -8,7 +8,6 @@ verse     | ת"ל מדבר
 tannaic   | מנין לתלמיד
 verse     | תלמוד לומר
 question  | האי מדבר
-statement | הא ודאי
 verse     | לא תענה
 answer    | אלא כגון
 verse     | מדבר שקר
@@ -29,7 +28,7 @@ statement | רב כהנא
 verse     | ואשר לא
 tannaic   | אינה נוהגת
 question  | לאפוקי מאי
-statement | אמר רב
+answer    | אמר רב
 tannaic   | בפני בית
 question  | במאי קמיפלגי
 statement | אמרוה רבנן

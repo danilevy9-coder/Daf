@@ -31,7 +31,7 @@ tannaic   | מתני' בירך
 question  | גמ' מאן
 answer    | אמר רב
 tannaic   | ר' יהודה
-question  | על פירות
+question  | פשיטא א"ר
 answer    | א"ר נחמן
 tannaic   | דתניא אילן
 verse     | וישת מן

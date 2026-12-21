@@ -17,10 +17,8 @@ verse     | כי לא
 answer    | כדקאמרת השתא
 verse     | כי לא
 question  | אשכחן שבועת
-statement | ר' יוחנן
-question  | אילימא שבועה
-proof     | והא איתמר
-statement | ר' יוחנן
+answer    | ר' יוחנן
+question  | והוי בה
 answer    | וא"ר אבהו
 question  | ומאי שנא
 answer    | אמר רבא

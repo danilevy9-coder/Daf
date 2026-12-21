@@ -1,4 +1,4 @@
-statement | אפי' כל
+question  | אפי' כל
 answer    | אי בעית
 question  | מיתיבי מי
 tannaic   | מי שנדר
@@ -9,4 +9,4 @@ question  | והתניא גלח
 answer    | אמר רב
 statement | אמימר אמר
 rejection | ולא היא
-statement | התם רץ
+statement | אמר רבא

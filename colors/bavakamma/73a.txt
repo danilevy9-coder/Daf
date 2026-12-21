@@ -13,6 +13,5 @@ question  | לימא כתנאי
 tannaic   | היו שנים
 question  | מאי בשתי
 answer    | אילימא בשתי
-statement | וסברוה דכולי
 question  | מאי לאו
 answer    | אמרי אי

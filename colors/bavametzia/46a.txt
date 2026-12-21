@@ -11,7 +11,6 @@ statement | אלא לאו
 story     | ואף רב
 statement | וכן אמר
 question  | איתיביה רבי
-statement | ואי סלקא
 answer    | א"ל דלמא
 statement | ש"מ רב
 answer    | לעולם בדמים

@@ -9,6 +9,5 @@ question  | אמר ליה
 answer    | דאמר רבא
 question  | ומאי קסבר
 answer    | אלא קסבר
-statement | דאיתמר רב
 question  | וסבר רב
 tannaic   | והאיתמר כזית

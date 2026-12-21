@@ -1,6 +1,5 @@
 statement | בשלמא לדידי
 question  | אלא לדידך
-statement | לקיימו שטרייהו
 answer    | מי סברת
 proof     | הכי נמי
 statement | לימרו ליה
@@ -8,9 +7,9 @@ answer    | אי משום
 proof     | (ת"ש) שאל
 tannaic   | שאל רבי
 verse     | שלי היא
-back      | והוציא זה
+tannaic   | והוציא זה
 verse     | שמכרתה לי
-back      | או שנתתה
+tannaic   | או שנתתה
 question  | לימא ר'
 answer    | אמר ליה
 question  | והא מיפלג
@@ -19,8 +18,6 @@ answer    | אמר ליה
 question  | אמר ליה
 answer    | אמר ליה
 question  | אמר רבי
-statement | דאמר רבי
-question  | ואמר ליה
 tannaic   | וחכמים אומרים
 statement | אין ראיה
 question  | ברם נראין

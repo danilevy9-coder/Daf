@@ -1,6 +1,6 @@
 answer    | כל קלא
 tannaic   | ניסת ע"פ
-statement | ליתא למתני'
+statement | אמר זעירי
 proof     | א"ר נחמן
 statement | אמר רבא
 proof     | תדע דטעות

@@ -18,7 +18,6 @@ answer    | אלא אמר
 question  | כמאן כר'
 tannaic   | הא קתני
 question  | אם אמר
-statement | וכי תימא
 answer    | סתם ואחר
 question  | ועוד מאי
 answer    | אלא אמר

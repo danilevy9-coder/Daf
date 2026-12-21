@@ -7,7 +7,6 @@ statement | איתמר אמר
 question  | מאי טעמא
 answer    | כיון דקרקע
 question  | איתיביה רבא
-statement | ממשעבדי הוא
 answer    | לא בבעל
 question  | אי בבעל
 answer    | אלא פשיטא
@@ -15,11 +14,9 @@ rejection | מידי אריא
 question  | והא לא
 tannaic   | הרי שגזל
 question  | היכי דמי
-statement | אלא לאו
 answer    | א"ל לאו
 proof     | ת"ש לאכילת
 tannaic   | לאכילת פירות
 question  | היכי דמי
-statement | אלא לאו
 answer    | אמר רבא
 statement | רבה בר

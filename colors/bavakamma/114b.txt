@@ -44,6 +44,5 @@ answer    | א"ר יוסי
 question  | ודלמא הוו
 answer    | אמר רב
 question  | ומי אמר
-statement | והאמר רב
 answer    | ה"מ דקננהו
 statement | אמר רבא

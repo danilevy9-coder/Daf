@@ -20,10 +20,9 @@ question  | ורמינהי אמר
 tannaic   | וכי אלו
 verse     | ששים עיר
 question  | קידשום השתא
-statement | הא אמרינן
 answer    | אלא מצאו
 tannaic   | ולא אלו
-statement | קשיא דר'
+question  | קשיא דר'
 answer    | איבעית אימא
 tannaic   | דתניא ר'
 verse     | אשר לוא

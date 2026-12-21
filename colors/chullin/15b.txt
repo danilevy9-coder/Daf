@@ -1,7 +1,6 @@
 answer    | כגון שהיה
 question  | אי הכי
 answer    | כגון שהיה
-statement | וכי הא
 question  | מאי טעמא
 answer    | האי ראוי
 statement | אמר רב
@@ -11,8 +10,6 @@ statement | המבשל לחולה
 tannaic   | מתני' השוחט
 question  | גמ' השוחט
 answer    | לא קשיא
-statement | דאמר רב
-answer    | עד כאן
 question  | במאי אוקימתא
 answer    | לא רבי
 question  | ואלא מתניתין

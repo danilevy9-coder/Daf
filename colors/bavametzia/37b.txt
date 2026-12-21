@@ -1,5 +1,4 @@
 answer    | צווח מ"ד
-statement | מ"ד הלה
 question  | ושקלי לה
 answer    | אמר רב ספרא
 question  | א"ל אביי

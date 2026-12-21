@@ -32,11 +32,9 @@ answer    | מהתם נפקא
 tannaic   | בא על
 question  | למאי הלכתא
 answer    | אמר רב
-statement | לא נצרכה
 question  | מגרע גרע
 answer    | אלא א"ר
 question  | אבל אשת
-statement | ואי בדינא
 answer    | אמר רב
 question  | מאי אשת
 answer    | כגון שנכנסה

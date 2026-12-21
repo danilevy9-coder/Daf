@@ -7,13 +7,11 @@ tannaic   | מצא גיטי
 question  | וכי נמלך
 answer    | הני מילי
 question  | אלא מתניתין
-statement | בשלמא לרב
 answer    | אמר לך
 question  | ולשמואל דאמר
 answer    | שמואל מוקי
 question  | אי הכי
 answer    | שמואל לטעמיה
-statement | דאמר שמואל
 question  | וכי מאחר
 answer    | אמר רבי
 question  | ונהדריה להו

@@ -38,7 +38,7 @@ question  | למען דעת
 answer    | הוי אומר
 question  | ומנלן דביהודה
 verse     | דכתיב מי
-tannaic   | ר' יוחנן
+statement | ר' יוחנן
 question  | מאי והעליה
 answer    | דמסמכא שוק
 statement | ורבי אלעזר

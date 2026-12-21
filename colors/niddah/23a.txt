@@ -3,7 +3,6 @@ question  | ולרבנן מאי
 answer    | נ"מ היכא
 question  | והכא מאי
 answer    | משום דאיכא
-statement | וכן א"ר
 question  | אלא מעתה
 verse     | כי הנה
 answer    | אמר ליה
@@ -13,7 +12,6 @@ question  | וכי תימא
 verse     | ובורא רוח
 question  | ש"מ לאפנויי
 answer    | א"ל דנין
-statement | (אמר) רבה
 question  | אלא מעתה
 answer    | אי תנא
 verse     | יצירה אבל

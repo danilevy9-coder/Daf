@@ -5,7 +5,7 @@ tannaic   | הרביעי בקדש
 verse     | דכתיב והבשר
 answer    | מי לא
 tannaic   | רביעי מקל
-statement | בחיבורין שנו
+statement | אמר רב
 question  | איתיביה אביי
 tannaic   | ר' יוסי
 answer    | אי אמרת

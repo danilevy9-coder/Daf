@@ -1,23 +1,19 @@
-inquiry   | נערה מהו שתעשה
+inquiry   | נערה מהו
 question  | ומי מספקא
-statement | והאמר רבא
-answer    | אלא לעולם פשיטא
-answer    | א"ל אין עושה
+answer    | אלא לעולם
 question  | איתיביה קטנה
 tannaic   | קטנה שאמרה
 answer    | הכא במאי
 question  | הא מדקתני
 answer    | חסורי מיחסרא
-statement | איתמר קטנה שנתקדשה
+statement | איתמר קטנה
 question  | אמר קרנא
-story     | אמרו ליה הא מר עוקבא
+story     | אמרו ליה
 question  | וטעמא מאי
-answer    | אמר רב אחא בריה
-statement | אמר ר"נ והוא
-statement | עולא אמר אפילו
-statement | איכא דאמרי אמר עולא
-question  | מתיב רב כהנא
-tannaic   | וכולן אם מתו
+answer    | אמר רב
+statement | אמר ר"נ
+question  | מתיב רב
+tannaic   | וכולן אם
 answer    | הוא מותיב
-question  | מתיב רב המנונא
+question  | מתיב רב
 tannaic   | אין מוכרה

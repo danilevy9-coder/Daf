@@ -5,4 +5,3 @@ statement | רב הונא
 tannaic   | תרומה לא
 question  | בשלמא תרומה
 answer    | השתא דאמר
-statement | דאמר רבא

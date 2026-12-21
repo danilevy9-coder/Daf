@@ -4,7 +4,6 @@ statement | ואלא מדתני
 tannaic   | אשתו ארוסה
 rejection | דלמא דכתב
 answer    | מתה אינו
-statement | אלא אביי
 question  | וכי תימא
 answer    | אטו כל
 tannaic   | מתני' מצא

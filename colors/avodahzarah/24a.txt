@@ -8,7 +8,6 @@ tannaic   | והתניא אמרו
 answer    | רבי אליעזר תרתי
 tannaic   | אמר מר
 question  | וניחוש דלמא
-statement | דאמר רבא
 answer    | אימא ישראל
 question  | וניחוש דלמא
 tannaic   | דתנן כל

@@ -1,6 +1,5 @@
 statement | מתניתין מני
 question  | אלא אי
-statement | לא רבנן
 answer    | אמר ליה
 proof     | הכי נמי
 question  | פשיטא אע"ג

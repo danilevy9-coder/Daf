@@ -1,5 +1,4 @@
 answer    | אית ליה
-statement | הכא אי
 question  | לעולם שמיה
 answer    | שלא ניתן
 tannaic   | חזקתן שלש

@@ -5,7 +5,6 @@ verse     | כל שוכב
 tannaic   | סמכו ענין
 question  | וכי מפני
 answer    | אלא אוב
-statement | להקיש עליהן
 question  | לרבי יהודה
 answer    | אמר רבי
 statement | אמר רבי

@@ -7,7 +7,6 @@ answer    | (אלא אמר
 tannaic   | ואידך אמר
 question  | הניחא לרבי
 answer    | איכא הא
-statement | דאמר רב
 question  | על פתן משום שמנן מאי
 answer    | אלא גזרו
 question  | מאי דבר

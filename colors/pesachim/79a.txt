@@ -1,6 +1,6 @@
 answer    | ואיבעית אימא
 tannaic   | דתניא רבי
-question  | במוקדשין אינו
+question  | מתניתין מני
 answer    | רבי יהושע
 tannaic   | דתניא רבי
 question  | מנחה מאי

@@ -6,7 +6,6 @@ question  | אידך איסורי
 answer    | אמר רבא
 question  | שור הנסקל
 answer    | אמר רבא
-statement | ור"מ סבר
 question  | אמר רב
 answer    | א"ל לא
 inquiry   | גנב משל

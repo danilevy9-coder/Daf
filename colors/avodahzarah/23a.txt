@@ -19,6 +19,5 @@ answer    | התם יצרו
 question  | ודלמא דכולי
 verse     | דבר אל
 answer    | לא סלקא
-statement | ואי סלקא
 verse     | קיחה אלא
 question  | אלא כולהו

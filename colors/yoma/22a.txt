@@ -14,5 +14,5 @@ answer    | אמר רב
 question  | מי יימר
 answer    | הדר תקינו
 tannaic   | ובזמן שהן
-answer    | פשיטא לי
+answer    | אמר רב
 inquiry   | בעי רב

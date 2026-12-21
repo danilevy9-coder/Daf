@@ -19,7 +19,6 @@ tannaic   | תנינא אימתי
 answer    | אי מהתם
 question  | וליתני הא
 answer    | סיפא איצטריכא
-statement | (ל"א וכי
 question  | וכי רצו
 answer    | אמר רב
 question  | אדאשמעינן בשאין
@@ -37,7 +36,6 @@ answer    | קנין דברים
 tannaic   | מקום שנהגו
 verse     | כל אלה
 question  | אמר ליה
-statement | כדקאמרינן כפיסין
 answer    | אמר ליה
 statement | איכא דאמרי
 answer    | אמר ליה וליטעמיך

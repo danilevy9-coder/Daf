@@ -3,7 +3,7 @@ tannaic   | אימא סיפא
 question  | כל שכן
 answer    | חסורי מיחסרא
 tannaic   | רבי שמעון
-question  | נותנן לחבירו
+question  | במאי קמיפלגי
 answer    | מר סבר
 tannaic   | וכן בנו
 question  | בנו מאי

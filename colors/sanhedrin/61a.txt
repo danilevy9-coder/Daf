@@ -3,7 +3,6 @@ question  | מתקיף לה
 answer    | עד כאן
 question  | מתקיף לה
 answer    | עד כאן
-statement | מידי דהוה
 question  | א"ל רב
 answer    | מהשתחואה נפקא
 question  | אלא הא

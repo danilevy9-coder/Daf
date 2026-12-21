@@ -5,7 +5,6 @@ question  | הני הלכתא
 answer    | אלא אמר
 question  | גדולות מכלל
 answer    | אלא אמר
-statement | שבועה דבעל
 question  | ומשום כדי
 answer    | בעל הבית
 question  | שכיר גופיה

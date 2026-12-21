@@ -5,7 +5,6 @@ question  | הניחא למ"ד
 answer    | כדאמר רבא
 statement | ב] רבי
 answer    | ג] לא
-statement | וכן אמר
 question  | א"ל רב
 answer    | הא הדר
 tannaic   | דתניא ששה

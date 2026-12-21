@@ -17,7 +17,6 @@ question  | מ"ט רב
 answer    | רב יימר
 question  | מאי בינייהו
 answer    | איכא בינייהו
-statement | בי סדיא
 question  | והא דרב
 answer    | דרב איקלע
 tannaic   | מתני' נותנין

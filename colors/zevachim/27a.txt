@@ -17,4 +17,3 @@ question  | בשלמא לריש
 answer    | ה"ק אם
 question  | ורבי יוחנן
 answer    | סבר לה
-statement | דאמר רב

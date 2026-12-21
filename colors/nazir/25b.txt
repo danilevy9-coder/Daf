@@ -9,8 +9,6 @@ tannaic   | ר"ע אומר
 verse     | אשם הוא
 question  | בהוייתו יהא
 answer    | הכי נמי
-statement | דאמר רב
-answer    | טעמא דניתק
 verse     | הוא בהוייתו
 answer    | בהוייתו יהא
 tannaic   | אמר מר

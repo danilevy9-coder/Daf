@@ -18,14 +18,12 @@ question  | מאי [ולא
 answer    | אלא אי
 question  | (מאי טעמא
 answer    | דאיברו ביה
-statement | האי מאן
 question  | מ"ט משום
 answer    | משום דאיפליגו
 question  | מ"ט משום
 answer    | משום דאיברו
 question  | מ"ט משום
 answer    | משום דאיתלו
-statement | האי מאן
 question  | מ"ט משום
 answer    | משום דאיברו
 statement | האי מאן
@@ -36,10 +34,8 @@ answer    | משום דאיתיליד
 statement | אמר ר"נ
 question  | ואזדא רבי
 verse     | שנאמר כה
-verse     | כה אמר
-back      | הם יחתו
+question  | הם יחתו
 verse     | שנאמר ויוצא
-verse     | ויוצא אותו
 statement | אמר אברהם
 verse     | לאו כי
 statement | אמר לפניו

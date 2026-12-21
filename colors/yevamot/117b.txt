@@ -7,14 +7,13 @@ statement | גמ' טעמא
 question  | והאמר עולא
 answer    | הכי קאמר
 verse     | מת והתירוה
-back      | והתירוה להנשא
+answer    | והתירוה להנשא
 tannaic   | עד אומר
 verse     | מת פשיטא
 question  | פשיטא דאין
 answer    | לא צריכא
 tannaic   | דתניא רבי
 answer    | ואיבעית אימא
-statement | ותרצה לדרבי
 question  | שנים אומרים
 answer    | מהו דתימא
 tannaic   | מתני' אחת

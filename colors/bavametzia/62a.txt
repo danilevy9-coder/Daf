@@ -17,7 +17,6 @@ question  | גזלנין מאי
 answer    | אלא אימא
 tannaic   | רבי נחמיה
 question  | מאי קום
-statement | מכלל דתנא
 answer    | לא מאי
 question  | מאי קסבר
 answer    | לעולם קסבר

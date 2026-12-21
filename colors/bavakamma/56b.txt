@@ -1,6 +1,5 @@
 question  | פשיטא כיון
 answer    | לא צריכא
-statement | כי הא
 question  | מעמיד פשיטא
 answer    | לא צריכא
 statement | אמר ליה

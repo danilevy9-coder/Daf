@@ -2,17 +2,14 @@ inquiry   | או דילמא
 proof     | ת"ש בחזקת
 tannaic   | בחזקת שנתן
 question  | היכי דמי
-statement | אלמא אפילו
 rejection | שאני הכא
 proof     | ת"ש מד'
 tannaic   | מד' אמות
 question  | ה"ד אילימא
-statement | אלמא במקום
 rejection | שאני הכא
 proof     | א"ל רב
 tannaic   | אין לך
 question  | מאי לאו
-statement | וקתני חייב
 rejection | לא מאי
 statement | כל האומר
 tannaic   | סמך לו

@@ -9,11 +9,9 @@ question  | ומאן דמדמי
 answer    | טריפה מחתכי
 tannaic   | תני תנא
 question  | אין בו
-statement | פשיטא אלא
 answer    | אלא יש
 statement | אמר רבא
 verse     | דכתי' ובערת
-verse     | ובערת הרע
 statement | שלא בפני
 verse     | ובערת הרע
 statement | שלא בפני
@@ -22,12 +20,9 @@ answer    | היינו הך
 statement | ואמר רבא
 question  | מאי טעמא
 verse     | אמר קרא
-verse     | השור יסקל
 statement | כל היכא
 question  | מאי טעמא
 answer    | כיון דאילו
 tannaic   | שיסה בו
 statement | לדברי חכמים
 tannaic   | לפיכך נחש
-tannaic   | מתני' המכה
-tannaic   | גמ' תנו

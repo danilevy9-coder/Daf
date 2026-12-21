@@ -4,7 +4,6 @@ question  | א] ומי
 answer    | הניחא למ"ד
 question  | אלא למאן
 answer    | אמר רבי
-statement | דאמר רב
 question  | איני ז]
 answer    | לענין עדות
 question  | ותו תלתא

@@ -1,6 +1,5 @@
 tannaic   | תנא חדא
 answer    | א"ר אילא
-statement | דאמר ר'
 question  | היכי דמי
 answer    | אמר רב
 question  | מתיב רב

@@ -8,7 +8,6 @@ tannaic   | מאומד וכו'
 question  | כמאן כר'
 tannaic   | כר' אחא
 question  | וליטעמיך עד
-statement | אלמא אף
 answer    | הכא נמי
 tannaic   | הוו יודעים
 statement | וא"ר יהודה

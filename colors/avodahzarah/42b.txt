@@ -1,13 +1,11 @@
 question  | והא שיפויין
 answer    | רב הונא
 question  | איתיביה ר'
-statement | קס"ד כגון
 answer    | הב"ע כגון
 statement | דיקא נמי
 tannaic   | לא נהנין
 statement | אי אמרת
 question  | אלא אי
-statement | הא קדישי
 rejection | מידי איריא
 answer    | הכא בגידולין
 question  | מאי יתיז
@@ -17,10 +15,9 @@ tannaic   | מתני' המוצא
 question  | גמ' למימרא
 tannaic   | השוחט לשום
 answer    | אמר אביי
-statement | מנקיט רב
 question  | הכא במאי
 verse     | והכתיב לא
-statement | לא תעשון כדמות
+question  | לא תעשון כדמות
 answer    | אלא פשיטא
 question  | אי במוצא
 tannaic   | והתנן המוצא

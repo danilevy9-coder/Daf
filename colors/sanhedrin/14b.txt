@@ -17,7 +17,6 @@ question  | אילימא לדבר
 verse     | והכתיב שררך
 answer    | אלא פשיטא
 question  | היכי דמי
-statement | לאו למדידת
 answer    | אמר ליה
 proof     | תניא כוותיה
 verse     | ת"ל וקמת

@@ -21,6 +21,6 @@ tannaic   | מתני' לעולם
 question  | גמ' מאי
 answer    | הא קמ"ל
 tannaic   | נמנין ומושכין
-answer    | דרבנן סברי
+answer    | אמר אביי
 verse     | במכסת נפשות
 proof     | תניא נמי

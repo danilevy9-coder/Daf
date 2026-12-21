@@ -12,7 +12,6 @@ story     | רבה זבין
 question  | מ"ט עבד
 answer    | א"ל אנא
 question  | א"ל והא
-statement | והא אזיל
 answer    | כוכבים לעובד
 question  | איתיביה מקום
 tannaic   | והתניא אין

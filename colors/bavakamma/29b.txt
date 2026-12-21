@@ -12,14 +12,12 @@ question  | א"ל מר
 answer    | אלא אמר
 question  | ומאי דוחקיה
 answer    | אמר רבא
-statement | ומדרבי אלעזר
 question  | ומי א"ר
 tannaic   | והתנן המצניע
 statement | ואמר רבי
 question  | מכלל דחיובא
 answer    | לא לעולם
 question  | ומי אמר
-statement | והא א"ר
 answer    | אלא לעולם
 question  | ומדרבי יוחנן
 statement | והאמר ר"א

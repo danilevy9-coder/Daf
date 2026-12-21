@@ -4,7 +4,7 @@ answer    | מני רבי
 question  | אימא סיפא
 answer    | אמר ר'
 tannaic   | הכניס פירותיו
-statement | לא שנו
+statement | אמר רב
 question  | מאי טעמא
 answer    | הוה לה
 statement | אמר רב

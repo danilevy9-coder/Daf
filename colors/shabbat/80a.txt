@@ -19,6 +19,6 @@ answer    | אמר רב
 question  | מיתיבי רבי
 answer    | כי תניא
 tannaic   | (שעוה כדי
-question  | חרסית כדי
+question  | למימרא דשיעורא
 answer    | אימא כדי
 tannaic   | (סובין כדי

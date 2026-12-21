@@ -6,6 +6,5 @@ statement | רב תנא
 answer    | מלוה אזביני
 tannaic   | ת"ר אכלה
 question  | למימרא דלוקח
-statement | ואי סלקא
 answer    | אמר רב
 tannaic   | מתני' האומנין

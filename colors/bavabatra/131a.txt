@@ -6,5 +6,4 @@ tannaic   | דתנן לא
 statement | בנין דכרין
 question  | אמר ליה
 answer    | ואפי' לר'
-statement | הדר אמר
 question  | אמר ליה

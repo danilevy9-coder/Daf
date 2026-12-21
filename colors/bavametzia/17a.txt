@@ -3,11 +3,10 @@ question  | מ"ט אשתמוטי
 answer    | אשתמוטי הוא
 statement | אמר רבה
 verse     | אין לך
-back      | והעדים מעידים
+statement | והעדים מעידים
 story     | כי הא
 statement | א"ר אבין
 question  | א"ל ר'
-statement | אלא לאו
 answer    | א"ל מי
 question  | אי הכי
 answer    | מהו דתימא

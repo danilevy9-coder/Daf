@@ -3,8 +3,6 @@ question  | נימא כתנאי
 tannaic   | הגונב טבלו
 question  | מאי לאו
 answer    | לא דכולי
-statement | דאמר שמואל
-answer    | ואיבעית אימא
 question  | תנן המקדש
 tannaic   | המקדש בתרומות
 question  | ורמינהו הנוטל

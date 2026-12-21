@@ -22,15 +22,12 @@ answer    | בקורא להגיה
 tannaic   | ת"ר ק"ש
 question  | מ"ט דרבי
 verse     | אמר קרא
-verse     | והיו בהוייתן
-back      | בהוייתן יהו
+question  | בהוייתן יהו
 verse     | אמר קרא
-verse     | שמע בכל
 statement | בכל לשון
 question  | ולרבי נמי
 verse     | שמע ההוא
 answer    | ההוא מבעי
-statement | השמע לאזניך
 question  | ורבנן סברי
 answer    | סברי להו
 question  | ולרבנן נמי
@@ -46,7 +43,6 @@ answer    | איצטריך משום
 verse     | והיו ת"ר
 tannaic   | ת"ר והיו
 verse     | והיו שלא
-back      | שלא יקרא
+tannaic   | שלא יקרא
 verse     | תלמוד לומר
-verse     | האלה עד
-back      | עד כאן
+tannaic   | עד כאן

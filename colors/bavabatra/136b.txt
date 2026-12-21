@@ -7,6 +7,5 @@ question  | איתיביה רבי
 tannaic   | מת שני בחיי
 statement | ואם איתא
 answer    | אמר ליה
-statement | אחריך שאני
 question  | והתניא יחזרו
 tannaic   | יחזרו ליורשי

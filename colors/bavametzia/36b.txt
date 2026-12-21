@@ -9,7 +9,6 @@ answer    | דאמרינן הבלא
 statement | רבא משמיה
 question  | מאי טעמא
 answer    | דאמרינן מלאך
-statement | ומודי אביי
 question  | מ"ט דהא
 answer    | דהא הדרא
 question  | מאי טעמא

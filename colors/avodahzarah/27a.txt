@@ -18,7 +18,6 @@ question  | מנין למילה
 statement | דרו בר
 question  | מאי בינייהו
 answer    | ערבי מהול
-statement | מאן דאמר
 question  | ולמאן דאמר
 answer    | אלא איכא
 question  | ולמ"ד המול

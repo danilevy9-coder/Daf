@@ -5,11 +5,7 @@ statement | והלה אומר
 verse     | לא קצצתי
 question  | מי נשבע
 answer    | אמר להן
-statement | קציצה ודאי
 question  | איני והא
-proof     | והא תני
-question  | אמאי ישבע
-statement | ישבע בעל
 answer    | אמר רב
 question  | מיתיבי הנותן
 tannaic   | הנותן טליתו
@@ -17,8 +13,7 @@ verse     | קצצת לי
 tannaic   | והלה אומר
 verse     | לא קצצתי
 tannaic   | כל זמן
-statement | בזמנו מיהא
-question  | אמאי ישבע
+question  | בזמנו מיהא
 answer    | אמר רב
 question  | הי ר'
 tannaic   | רבי יהודה
@@ -29,13 +24,9 @@ tannaic   | או שאמר
 verse     | לא קצצתי
 tannaic   | אבל אמר
 question  | מתקיף לה
-statement | השתא היכי
-question  | ואלא מאי
 answer    | לא רבי
-statement | ובדרבנן הואי
 tannaic   | נגזל כיצד
 question  | מי לא
-statement | אלמא עביד
 answer    | אימא ומשכנו
 question  | וליחזי מאי
 answer    | אמר רבה

@@ -8,7 +8,6 @@ verse     | עד שתנקב
 answer    | ואמר רבה
 question  | הכי השתא
 answer    | התם לבית
-statement | קנה הלב
 question  | הי ניהו
 answer    | אמר רבה
 question  | דפנות סלקא

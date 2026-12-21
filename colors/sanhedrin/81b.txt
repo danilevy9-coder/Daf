@@ -4,7 +4,6 @@ question  | גמ' משום
 answer    | אמר ר'
 tannaic   | מי שלקה
 question  | שנה אע"ג
-statement | דאי רשב"ג
 answer    | אמר רבינא
 question  | מיתיבי עבר
 tannaic   | עבר עבירה

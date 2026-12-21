@@ -4,7 +4,6 @@ question  | ומאי שנא
 answer    | אלא כי
 statement | כי תיבעי
 answer    | אמר רבא
-statement | דאמר רבי
 inquiry   | בעי רמי
 statement | אמר רבא
 answer    | אלא אמר

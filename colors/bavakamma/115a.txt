@@ -8,7 +8,6 @@ question  | ולאביי דאמר
 answer    | בדרב חסדא
 statement | רב זביד
 question  | וסבר רב
-statement | והא רב
 answer    | שאני חנן
 statement | אמר רבא
 question  | והא חנן

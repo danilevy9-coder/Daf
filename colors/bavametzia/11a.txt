@@ -15,7 +15,7 @@ statement | מאי טעמא דליתיה
 rejection | ממאי דלמא
 answer    | אמר קרא
 verse     | לא תשוב
-back      | לרבות שכחת
+answer    | לרבות שכחת
 question  | האי מיבעי
 answer    | אם כן
 verse     | לא תקחנו
@@ -24,7 +24,6 @@ question  | ואכתי מיבעי
 tannaic   | שלפניו אין
 answer    | אמר רב
 verse     | יהיה לרבות
-back      | לרבות שכחת
-statement | וכן אמר
+answer    | לרבות שכחת
 question  | איתיביה רבי
 tannaic   | אמר רבן

@@ -1,6 +1,4 @@
 answer    | לשאר דברים
 question  | לימא אביי
-statement | דאמר רבא
-question  | לימא אביי
 answer    | אמר לך
 statement | ע"כ לא

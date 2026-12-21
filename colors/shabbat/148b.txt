@@ -2,7 +2,6 @@ answer    | ניפרוס סודרא
 question  | וא"ל רבא
 tannaic   | תנן לא
 question  | ולטעמיך הא
-statement | לא ליתיב
 answer    | אלא הנח
 statement | סבור מינה
 answer    | ולא היא

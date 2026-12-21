@@ -18,7 +18,6 @@ story     | מכריז רבי
 verse     | אדם נצרתי
 tannaic   | הגיע לכיפה
 question  | פשיטא משמשי
-statement | משמשי עבודת
 answer    | אמר רבי
 question  | עבודת כוכבים
 answer    | אלא אמר

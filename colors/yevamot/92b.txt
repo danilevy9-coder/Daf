@@ -6,8 +6,6 @@ answer    | אלא אם
 statement | אמר רב
 question  | אי קדושין
 answer    | אימא קדושין
-statement | דא"ר המנונא
-answer    | ואי בעית
 statement | א"ר ינאי
 question  | אמר ליה
 answer    | א"ל אי

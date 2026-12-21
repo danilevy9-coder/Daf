@@ -1,8 +1,6 @@
 tannaic   | רבי אליעזר
 verse     | תלמוד לומר
-verse     | וישלחו מן
 tannaic   | בשעה שטמאי
-tannaic   | מתני' אחת
 question  | גמ' הא
 answer    | אמר ב]
 question  | מאי ג]
@@ -14,7 +12,7 @@ answer    | דלמא מאי
 question  | והא דרב
 answer    | אי אפייה
 tannaic   | ר' יהודה
-answer    | ושניהן מקרא
+answer    | אמר רבי
 question  | דרך חול קא
 verse     | אף כי
 answer    | רבי שמעון
@@ -22,6 +20,5 @@ question  | לא דרך
 answer    | שלחן הוא
 question  | ומי מצית
 verse     | והכתיב ויתן
-verse     | ויתן לו
 question  | אלא מאי
 answer    | אמר להו לא

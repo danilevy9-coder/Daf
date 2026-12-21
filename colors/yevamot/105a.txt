@@ -11,10 +11,8 @@ question  | מי כתיב
 verse     | וחלצה ביד
 question  | ומי כתיב
 verse     | וירקה רוק
-verse     | אבל אגיד
 question  | וכי יש
 answer    | לא קשיא
-statement | כדרב שמואל
 verse     | לכן נשבעתי
 statement | אמר רבה
 story     | רבה ואביי
@@ -31,7 +29,6 @@ verse     | דרשו ה'
 answer    | לא קשיא
 question  | יחיד אימת
 answer    | אמר רב
-statement | שלחו ליה
 question  | מיתיבי יכול
 tannaic   | יכול יהא
 verse     | זובו טמא

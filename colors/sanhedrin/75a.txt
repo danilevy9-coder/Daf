@@ -6,12 +6,10 @@ question  | בשלמא למאן
 answer    | רב פפא
 question  | ולינסבה מינסב
 answer    | לא מייתבה
-statement | דא"ר יצחק
 verse     | מים גנובים
 none      | הדרן עלך
 tannaic   | ואלו הן
 question  | וקתני יש
-statement | הניחא לאביי
 answer    | רבי עקיבא
 question  | אלא לרבא
 answer    | אמר לך

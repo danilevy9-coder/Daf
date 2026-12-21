@@ -12,7 +12,6 @@ proof     | ת"ש נפש
 tannaic   | נפש שבנאו
 answer    | הכא במאי
 question  | אי הכי
-statement | כי לא
 answer    | לא צריכא
 statement | אמר רפרם
 proof     | ת"ש החוצב

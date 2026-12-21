@@ -5,14 +5,13 @@ statement | אמר רבי
 verse     | ויחפרו עבדי
 tannaic   | ר' נתן
 verse     | כי מוצאי
-back      | וכתיב הכא
+tannaic   | וכתיב הכא
 verse     | באר מים
-tannaic   | רבא אמר
-statement | אמר רבי
+statement | רבא אמר
 verse     | הנני נוטה
-back      | צפור דכתיב
+statement | צפור דכתיב
 verse     | כצפרים עפות
-back      | קדרה דכתיב
+statement | קדרה דכתיב
 tannaic   | תנו רבנן
 verse     | קנה חכמה
 tannaic   | קנים יצפה
@@ -22,7 +21,7 @@ tannaic   | תניא אין
 question  | והתניא רכבו
 answer    | לא קשיא
 verse     | הנה מלכך
-back      | הרואה חתול
+answer    | הרואה חתול
 statement | אמר רבי
 verse     | מאי קראה
 statement | רב נחמן

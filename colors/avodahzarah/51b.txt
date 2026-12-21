@@ -20,9 +20,7 @@ verse     | ותראו את
 answer    | וכתוב אחד
 verse     | לא תחמוד
 answer    | הא כיצד
-statement | עמהם דומיא
 question  | ואימא עליהם
-statement | עליהם דומיא
 answer    | א"כ לא
 question  | מעות דבר
 answer    | אמרי דבי

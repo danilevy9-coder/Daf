@@ -33,6 +33,5 @@ answer    | שאני מת
 statement | איתמר האורג
 question  | מאי טעמא
 answer    | גמר שם
-statement | מה עגלה
 question  | ורבא מאי
 answer    | אמר לך

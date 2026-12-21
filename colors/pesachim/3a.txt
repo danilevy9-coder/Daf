@@ -4,11 +4,9 @@ answer    | מדקאמר ב"ה
 question  | מיתיבי יכול
 tannaic   | יכול יהא
 verse     | ת"ל ביום
-verse     | ביום זבחכם
 tannaic   | בעוד יום
 verse     | תלמוד לומר
-verse     | והנותר מבשר
-back      | ביום אתה
+tannaic   | ביום אתה
 answer    | מדקאמר יהא
 proof     | שמע מינה
 tannaic   | ר' חנינא
@@ -17,7 +15,6 @@ proof     | שמע מינה
 answer    | אלא בין
 question  | ותנא דידן
 answer    | לישנא מעליא
-statement | וכדר' יהושע
 verse     | מן הבהמה
 statement | רב פפא
 verse     | כי יהיה
@@ -25,7 +22,7 @@ statement | רבינא אמר
 verse     | כי אמר
 tannaic   | תניא דבי
 verse     | ותבחר לשון
-back      | ואומר ודעת
+tannaic   | ואומר ודעת
 verse     | ודעת שפתי
 question  | מאי ואומר
 answer    | וכי תימא

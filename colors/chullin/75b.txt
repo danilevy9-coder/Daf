@@ -9,7 +9,7 @@ story     | כי סליק
 question  | מכלל דפליג
 answer    | משהא הוה
 tannaic   | רבי שמעון
-question  | אפילו וכו'
+question  | היינו תנא
 answer    | אמר רב
 statement | אמר רב
 answer    | כל מלתא

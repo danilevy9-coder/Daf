@@ -15,10 +15,8 @@ question  | אלא נתפתחו
 answer    | מידע ידע
 question  | והתניא יין
 answer    | כר' עקיבא
-statement | לא הוה
 question  | ונימא להו
 answer    | באתרא דההוא
-statement | והשתא דתני
 question  | ונימא להו
 answer    | באתרא דההוא
 proof     | תא שמע

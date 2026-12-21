@@ -27,7 +27,6 @@ answer    | מיבדל בדילי
 statement | ואמר רב
 question  | אמר ליה
 answer    | אלא אמר
-statement | דאמר רבא
 question  | הני שלשים
 answer    | כדתניא שואלין
 tannaic   | שואלין ודורשין

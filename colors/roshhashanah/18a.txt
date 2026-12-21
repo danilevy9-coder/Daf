@@ -4,8 +4,7 @@ question  | מפני מה
 answer    | זה התפלל תפלה
 question  | וגזר דין
 verse     | והא כתוב
-verse     | כבסי מרעה
-back      | וכתיב כי
+question  | וכתיב כי
 verse     | כי אם
 question  | מאי לאו
 answer    | לא אידי
@@ -17,10 +16,8 @@ tannaic   | לכו ועסקו
 statement | אמר רב
 question  | מניין לגזר
 verse     | והכתיב נכתם
-verse     | נכתם עונך
 answer    | אלא אע"ג
 verse     | והכתיב דרשו
-verse     | דרשו ה'
 answer    | התם ביחיד
 question  | ביחיד אימת
 answer    | אמר רבה
@@ -30,7 +27,6 @@ statement | (אמר) רב
 tannaic   | בר"ה כל
 question  | מאי כבני
 answer    | הכא תרגימו
-statement | (אמר) רב
 question  | מאי קאמר
 answer    | אלא לאו
 tannaic   | מתני' על

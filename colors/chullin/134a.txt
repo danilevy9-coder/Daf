@@ -6,7 +6,7 @@ question  | ורמינהו על
 tannaic   | על מנת
 answer    | מר סבר
 tannaic   | אמר לו
-statement | לא שנו
+statement | אמר רב
 question  | לימא בדרב
 answer    | דמר אית
 statement | איכא דמתני

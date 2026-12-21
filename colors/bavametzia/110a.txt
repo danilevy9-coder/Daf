@@ -6,7 +6,6 @@ statement | רב יהודה
 ruling    | והלכתא כוותיה
 question  | והא קי"ל
 answer    | התם מילתא
-statement | מלוה אומר
 question  | א"ל רב
 answer    | מאי טעמא
 question  | א"ל רבינא

@@ -3,7 +3,6 @@ proof     | תא שמע
 tannaic   | הכותב פירות
 statement | טעמא דיצא
 question  | אילימא בשכ"מ
-statement | אלא לאו
 rejection | לעולם בשכיב
 statement | אמר רב
 question  | למימרא דלא

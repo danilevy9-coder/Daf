@@ -1,5 +1,5 @@
 tannaic   | יחקה את
-question  | גמ' אין
+question  | מאי שנא
 answer    | דאמרי לשרא
 question  | לתוך עוגה
 answer    | אמר רבא

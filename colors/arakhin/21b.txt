@@ -1,6 +1,5 @@
 tannaic   | לדעת יצא
 answer    | אמר לך
-statement | לא חילקו
 question  | מיתיבי חטאתו
 tannaic   | חטאתו ואשמו
 answer    | שמואל מוקי

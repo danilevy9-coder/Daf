@@ -1,5 +1,4 @@
 tannaic   | מתני' לא
-tannaic   | גמ' לא
 question  | פשיטא אמר
 answer    | אמר רבה
 question  | מכלל דבצל
@@ -16,7 +15,6 @@ question  | מני רבי
 answer    | רבי יהודה
 tannaic   | רבי יהודה
 verse     | שנאמר ויצמדו
-verse     | ויצמדו לבעל
 tannaic   | מה מת
 inquiry   | איבעיא להו
 statement | רבי יצחק
@@ -33,7 +31,6 @@ tannaic   | רבי יוסי
 verse     | לא ידבק
 statement | קשיא דרבנן
 answer    | בשלמא דרבי
-statement | מה שמשביח
 question  | וסבר רבי
 proof     | (והתניא) רבי
 tannaic   | רבי יוסי

@@ -11,6 +11,6 @@ statement | אמרי במערבא
 question  | והא שלחו
 answer    | אלא איפוך
 tannaic   | וכמה יהא
-question  | מאה ועשרים
+question  | מאה ועשרים מאי
 answer    | עשרים ושלשה
 tannaic   | ותניא כל

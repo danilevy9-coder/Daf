@@ -3,7 +3,6 @@ answer    | הכא במאי
 question  | וכי כתב
 answer    | הכא במאי
 question  | וכי קנו
-statement | הרי מעמידה
 answer    | הכא במאי
 question  | אחריות דמאן
 answer    | אלא אחריות

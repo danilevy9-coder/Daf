@@ -3,12 +3,11 @@ answer    | אמר לך
 tannaic   | אבל אמרו
 statement | רבא אמר
 verse     | ונשיא בעמך
-back      | בעושה מעשה
+statement | בעושה מעשה
 story     | דר' חייא
 statement | ואי אמרת
 question  | ואלא מאי
 answer    | רבי חייא
-statement | אלא רבי
 question  | מיתיבי הנותן
 tannaic   | הנותן ערבון
 statement | רבי יוסי לטעמיה

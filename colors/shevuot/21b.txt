@@ -7,11 +7,11 @@ answer    | כולה ר"ע
 question  | ומאי שנא
 answer    | מסתברא קאי
 tannaic   | שבועה שלא
-inquiry   | ר"ע בכל
+inquiry   | איבעיא להו
 tannaic   | דתניא ר"ש
-statement | ובדין הוא
+inquiry   | ובדין הוא
 proof     | ת"ש דאמרו
-statement | ואם איתא
+question  | ואם איתא
 answer    | לדבריהם דרבנן
 statement | לא תא
 proof     | תא שמע
@@ -23,8 +23,7 @@ statement | מושבע מהר
 answer    | אלא לאו
 statement | שמע מינה אמרו
 tannaic   | אמרו לו
-question  | היכן מצינו
-proof     | והרי נמלה
+question  | ולא והרי
 answer    | בריה שאני
 question  | והרי הקדש
 answer    | הא בעינן

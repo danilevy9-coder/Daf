@@ -16,7 +16,6 @@ tannaic   | ואומר והיו
 verse     | והיו לנו
 question  | מאי ואומר
 answer    | וכי תימא
-statement | קא סלקא
 question  | ואי אמרת
 answer    | אלא שמע
 rejection | לא עני

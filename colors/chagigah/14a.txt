@@ -40,7 +40,6 @@ statement | מאי והמכשלה
 verse     | לא תשא
 question  | ודלמא שאני
 answer    | הוה ליה
-statement | מאי לא
 question  | איני והאמר
 ruling    | לא חרבה
 verse     | שוטטו בחוצות

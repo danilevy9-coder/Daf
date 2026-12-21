@@ -25,7 +25,6 @@ answer    | אפילו תימא
 tannaic   | תנו רבנן
 question  | אטו בתלתא
 answer    | הכי קאמר
-statement | אלמא קסבר
 question  | מגדף בה
 verse     | אלא אספה
 answer    | אלא היינו

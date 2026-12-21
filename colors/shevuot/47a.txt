@@ -3,10 +3,8 @@ tannaic   | היה אחד
 question  | הא תו
 answer    | תנא פסולא
 tannaic   | היו שניהן
-inquiry   | א"ל רבא
-question  | היכי תנן
+question  | א"ל רבא
 answer    | א"ל לא
-inquiry   | לא ידענא
 question  | הלכתא מאי
 answer    | א"ל לא
 statement | איתמר אמר

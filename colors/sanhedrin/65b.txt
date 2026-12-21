@@ -1,7 +1,6 @@
 question  | מתיב ר'
 answer    | אמר רבא
 question  | וקול לרבי
-statement | והא איתמר
 answer    | אלא אמר
 tannaic   | ת"ר בעל
 question  | מיתיבי והיה

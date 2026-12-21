@@ -17,7 +17,6 @@ story     | ההיא גיורתא
 question  | וכי מאחר
 answer    | משום דמפקע
 question  | והאמר רב
-statement | מותר לאדם
 answer    | התם מקדושת
 tannaic   | מתני' כהנים
 answer    | גמ'

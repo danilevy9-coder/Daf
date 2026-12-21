@@ -8,9 +8,7 @@ answer    | ואידך ההוא
 statement | רב הונא
 tannaic   | ולאפוקי ממצות
 verse     | וקראו לו
-verse     | והיא אומרת
-verse     | לא חפצתי
-back      | ובלשון הקדש
+tannaic   | ובלשון הקדש
 verse     | ונגשה יבמתו
 statement | ואמר רב
 question  | והוינן בה
@@ -19,7 +17,6 @@ tannaic   | תניא נמי
 statement | ולאפוקי מהא
 tannaic   | כהן גדול
 verse     | שנאמר ומכנסי
-verse     | ומכנסי בד
 question  | ותנא מאי
 answer    | משום דאקדמיה
 question  | וקרא מאי
@@ -27,5 +24,4 @@ answer    | משום דמכסיא
 tannaic   | סקילה שריפה
 answer    | שכן פושט
 question  | אדרבה שריפה
-statement | שריפה חמורה
 answer    | שכן מחללת

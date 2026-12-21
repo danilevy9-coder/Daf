@@ -22,9 +22,7 @@ answer    | שללה ולא
 tannaic   | אמר ר"ש
 question  | מי גרם
 answer    | ממונם לפיכך
-statement | לפיכך ממונם
 question  | ה"ד אי
-statement | ואי אין
 answer    | לא לעולם
 statement | אמר רב
 question  | מאי טעמא
@@ -35,7 +33,7 @@ statement | תיקו בעי
 inquiry   | בעי רב
 question  | אמר רבא
 verse     | תקבץ ושרפת
-statement | מי שאינו
+question  | מי שאינו
 answer    | אלא אמר
 question  | בפיאה נכרית
 answer    | לא צריכא

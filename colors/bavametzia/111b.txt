@@ -3,7 +3,6 @@ verse     | בארצך כל
 tannaic   | כל שבארצך
 question  | מני אי
 answer    | אמר רבא
-statement | מ"ט דת"ק
 question  | נהי דלא
 answer    | תני רבי
 verse     | ולא תבא
@@ -13,7 +12,6 @@ answer    | ההוא מיבעי
 statement | ההוא מלא
 question  | ות"ק חד
 answer    | חד להקדים
-statement | וצריכא דאי
 question  | ותנא דידן
 answer    | לעולם לא
 verse     | ולא תלין

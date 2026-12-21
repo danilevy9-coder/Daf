@@ -25,7 +25,6 @@ answer    | אמר הקב"ה
 verse     | כי ילד
 question  | והאיכא חזקיה
 answer    | שחזקו יה
-statement | סנחריב דכתיב
 question  | והאיכא סנחריב
 answer    | שסיחתו ריב
 statement | א"ר יוחנן

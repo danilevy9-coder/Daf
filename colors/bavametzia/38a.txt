@@ -6,8 +6,7 @@ answer    | אמר רב
 statement | ורב נחמן
 question  | מיתיבי המפקיד
 tannaic   | המפקיד פירות
-statement | בשלמא לרב
-question  | אלא לרב
+question  | בשלמא לרב
 answer    | הכי קאמר
 statement | אמר רבה
 question  | אדרב כהנא

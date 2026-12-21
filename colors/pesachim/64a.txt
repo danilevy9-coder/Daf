@@ -3,11 +3,10 @@ answer    | ולטעמיך תיקשי
 question  | רבי יהודה
 answer    | אמר לך
 tannaic   | ר"ש אומר
-question  | הפסח בארבעה
+question  | מ"ט דר"ש
 answer    | דכתיב זבחי
 verse     | זבחי זבחי
-verse     | זבחי תרי
-back      | תרי זמני
+answer    | תרי זמני
 question  | למאי הלכתא
 answer    | למימר בזמן
 tannaic   | ובמועד לשמו

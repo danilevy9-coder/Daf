@@ -6,7 +6,6 @@ question  | מיתיבי האשה
 tannaic   | האשה שנתאלמנה
 statement | טעמא דאיכא
 question  | ואמאי לימא
-statement | לימא הלך
 answer    | אמר רבינא
 question  | אי כל
 answer    | מדלית לה

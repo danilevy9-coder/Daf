@@ -37,7 +37,6 @@ answer    | שאני התם
 verse     | מות יומת
 question  | וליגמר מיניה
 answer    | משום דהוה
-statement | רוצח הא
 question  | גואל הדם
 tannaic   | דתניא גואל
 verse     | שנאמר בפגעו

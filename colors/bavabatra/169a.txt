@@ -11,7 +11,6 @@ verse     | קרעניה לאדרכתא
 statement | לאו שומא
 answer    | לא צריכא
 question  | אמר ליה
-statement | תיפוק ליה
 answer    | אם כן
 question  | ולכתוב להאי
 story     | אמרוה רבנן

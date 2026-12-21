@@ -11,12 +11,10 @@ answer    | א"ל עני
 statement | א"ל לצור
 question  | מ"ט כיון
 answer    | כיון דמית
-statement | משכונו של
 question  | ואמאי תקני
 answer    | אמרי הכא
 ruling    | והלכתא דליתיה
 tannaic   | מתני' החופר
-tannaic   | גמ' ת"ר
 statement | אמר רבה
 question  | בבור ברה"ר
 answer    | אמר קרא

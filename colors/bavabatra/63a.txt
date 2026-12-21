@@ -3,5 +3,4 @@ inquiry   | פשיטא אמר
 proof     | אמר רבינא
 tannaic   | דתניא האומר
 question  | אמאי אין
-statement | על מנת
 answer    | אמר ריש

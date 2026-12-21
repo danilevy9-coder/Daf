@@ -12,7 +12,6 @@ verse     | הכתיב בצאת
 statement | ואמר רבי
 verse     | כי טוב
 answer    | לפי שאין
-statement | דאמר ר'
 verse     | מאי דכתיב
 statement | באותה שעה
 verse     | ישיש ולא

@@ -5,7 +5,6 @@ question  | מאימתי פתיחת
 answer    | אמר אביי
 question  | עד מתי
 answer    | אמר אביי
-statement | כדרב עולא
 question  | לחיה ל'
 answer    | אמרי נהרדעי
 statement | אמר רבא

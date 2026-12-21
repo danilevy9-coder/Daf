@@ -3,7 +3,6 @@ question  | אמר ליה
 answer    | לא סלקא
 verse     | כי טוב
 question  | אדרבה נחמיר
-statement | דאמר רבי
 verse     | בשנת היובל
 statement | וכתיב וכי
 verse     | וכי תמכרו

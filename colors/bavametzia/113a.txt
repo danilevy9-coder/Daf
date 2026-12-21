@@ -13,15 +13,11 @@ proof     | הכי נמי
 rejection | אי משום
 question  | מתיב רב
 verse     | לא יחבל
-verse     | לא תחבל
-statement | אי נימא
+question  | אי נימא
 verse     | לא תבא
 answer    | תרגמה רב
 proof     | ת"ש ממשמע
 verse     | ממשמע שנאמר
-verse     | בחוץ תעמוד
-back      | אשר אתה
+proof     | אשר אתה
 verse     | אלא מה
-verse     | והאיש לרבות
-verse     | לרבות שליח
 question  | מאי לאו

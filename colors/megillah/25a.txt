@@ -7,7 +7,6 @@ statement | אמר רבי
 verse     | ועתה ישראל
 question  | מכלל דיראה
 answer    | אין לגבי
-statement | קטן ואין
 question  | מיתיבי הקורא
 tannaic   | הקורא את
 question  | מגונה הוא

@@ -1,7 +1,6 @@
 answer    | ודוקא כתב
 question  | ורב מי
 answer    | התם תינשא
-statement | זימנין אמר
 question  | הא כיצד
 answer    | יש לה
 question  | מתיב מר
@@ -21,10 +20,8 @@ statement | כי אמריתה
 question  | ורב סבר
 tannaic   | הא קתני
 answer    | רבי אלעזר
-statement | וכן אמר
 question  | ורבי ינאי לית
 answer    | הכי קאמר
-statement | וכן אמר
 question  | לימא ר'
 answer    | הכי קאמר
 inquiry   | שלח ליה

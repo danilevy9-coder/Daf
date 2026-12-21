@@ -4,7 +4,6 @@ question  | נכנסה לחופה
 answer    | לפי שאין
 question  | מסר האב
 answer    | לא פלוג
-statement | ובית הלל
 question  | נכנסה לחופה
 answer    | לא ניחא
 question  | מסר האב

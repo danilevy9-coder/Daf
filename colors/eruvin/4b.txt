@@ -6,16 +6,14 @@ question  | ותיסברא שיעורין
 answer    | אלא הלכתא
 question  | חציצין דאורייתא
 verse     | ורחץ את
-back      | שלא יהא
+question  | שלא יהא
 answer    | במים במי
 question  | שערו נמי
 tannaic   | ורחץ את
 answer    | כי אתאי
-statement | דאמר ר'
 question  | וליגזור נמי
 answer    | היא גופה
 question  | מחיצות דאורייתא
-statement | דאמר מר
 answer    | לא צריכא
 question  | כל האמות
 answer    | לר' מאיר
