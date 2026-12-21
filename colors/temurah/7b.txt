@@ -1,7 +1,4 @@
 tannaic   | נדבה תעשה
-question  | יכול אפי'
-verse     | תלמוד לומר
-question  | זה קדשי
 verse     | ת"ל נדבה
 tannaic   | רבי אומר
 verse     | לא ירצה

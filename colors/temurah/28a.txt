@@ -10,9 +10,5 @@ question  | ובחולין נמי
 tannaic   | ואלו אסורין
 answer    | צריכי דאי
 tannaic   | דתנו רבנן
-question  | והלא דין
-answer    | חורש בשור
-question  | נעבדה בהן
-tannaic   | אמר רבי
 verse     | ת"ל מן
 tannaic   | להוציא רובע

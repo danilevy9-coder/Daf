@@ -24,7 +24,6 @@ answer    | אלא אמר
 question  | טרפה כג]
 answer    | לא דמיא
 statement | אמר שמואל
-question  | המקדיש את
 answer    | אלא אימא
 tannaic   | כח] תנן
 question  | תנן כל

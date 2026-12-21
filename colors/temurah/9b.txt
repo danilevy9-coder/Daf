@@ -13,7 +13,7 @@ statement | א"ר יהושע
 answer    | אמר רב
 question  | מאי טעמא
 verse     | אמר קרא
-question  | מקדיש ולא
+answer    | מקדיש ולא
 inquiry   | בעי רבי
 answer    | אמר אביי
 question  | מאי קא

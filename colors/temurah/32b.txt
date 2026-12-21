@@ -26,7 +26,6 @@ question  | בשלמא לרבי
 answer    | אמר לך
 proof     | תניא כותיה
 verse     | אם י]
-question  | אתה אומר
-answer    | כשהוא אומר
+tannaic   | אתה אומר
 verse     | אם בבהמה
-answer    | הרי בהמה
+tannaic   | הרי בהמה

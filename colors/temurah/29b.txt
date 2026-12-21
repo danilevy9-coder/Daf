@@ -32,7 +32,7 @@ question  | ורב האי
 answer    | מיבעי ליה
 question  | מ"ט כתיב
 verse     | כתיב הכא
-question  | וכתיב התם
+answer    | וכתיב התם
 verse     | כי כל
 question  | מה להלן
 verse     | דאמר קרא

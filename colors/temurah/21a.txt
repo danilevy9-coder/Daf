@@ -10,10 +10,8 @@ answer    | דרחמנא מעטינהו
 tannaic   | ואם באו
 answer    | אמר רב
 tannaic   | דתניא ר'
-question  | מה לביכורים
 verse     | תלמוד לומר
-question  | הקיש מעשר
-tannaic   | מה בכור
+tannaic   | הקיש מעשר
 question  | וליהדר דינא
 answer    | אמר רב
 question  | ומאי קסבר

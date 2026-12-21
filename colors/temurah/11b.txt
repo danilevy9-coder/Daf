@@ -1,11 +1,8 @@
-question  | תנו רבנן
+tannaic   | תנו רבנן
 verse     | ת"ל כל
-answer    | ממנו לה' ולא
-question  | יכול תצא
+tannaic   | ממנו לה' ולא
 verse     | ת"ל יהיה
-question  | הא כיצד
-answer    | תמכר לצרכי
-tannaic   | ור' יוסי
+tannaic   | הא כיצד
 verse     | רגלה של
 tannaic   | שכולה עולה
 verse     | שנאמר כל

@@ -5,7 +5,7 @@ answer    | תיקו אמר
 tannaic   | אמר מר
 question  | מ"ט ד]
 verse     | דכתיב נפש
-question  | וילפינן חטא
+answer    | וילפינן חטא
 verse     | בני ישראל
 answer    | ולא עובדי
 tannaic   | ואין ו]
@@ -30,7 +30,6 @@ answer    | ולא עובדי
 tannaic   | ואין מביא
 question  | מנה"מ דתנו
 tannaic   | דתנו רבנן
-question  | אזרח יג]
 verse     | ת"ל ככה
 tannaic   | אמר ר'
 question  | מאי טעמא

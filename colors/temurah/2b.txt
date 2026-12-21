@@ -13,14 +13,13 @@ question  | היכי דמי
 answer    | אלא כי
 verse     | כי יפליא
 answer    | לרבות מופלא
-question  | מדאקדושי מקדיש
-inquiry   | אם תימצי
+inquiry   | מדאקדושי מקדיש
 verse     | איש איש לרבות
 inquiry   | לרבות את
 answer    | אמר רבא
 proof     | ת"ש דתניא
 tannaic   | א"ר יוסי
 answer    | ורמי בר
-question  | בתר מקדיש
+inquiry   | בתר מקדיש
 answer    | תיפשוט ליה
 statement | המקדיש מוסיף

@@ -15,7 +15,6 @@ answer    | כי ז]
 question  | מי קתני
 answer    | יש בקרבנות
 tannaic   | דת"ר דבר
-question  | יכול לא
 verse     | ת"ל מנחתם
 answer    | בלילה מנחתם
 question  | ונסכים מי

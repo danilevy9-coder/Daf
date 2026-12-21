@@ -8,7 +8,6 @@ verse     | איש אותו
 answer    | אותו אי
 verse     | בבהמה בבהמה
 answer    | בבהמה עסקתי
-question  | יכול לא
 verse     | ת"ל אשר
 tannaic   | יכול אף
 verse     | אך ה]

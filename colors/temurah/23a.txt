@@ -10,8 +10,6 @@ tannaic   | גופא אמר
 statement | לא נחלקו
 question  | מותיב רב
 tannaic   | מלמד שאם
-question  | יאכלוה מה
-tannaic   | שאם היתה
 question  | מאי לאו
 answer    | לא רבנן
 question  | ורבי אבא

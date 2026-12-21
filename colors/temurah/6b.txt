@@ -19,8 +19,6 @@ statement | הדין דמסיק
 question  | מ"ט כולה
 answer    | כולה בתורת
 tannaic   | ת"ר ה]
-question  | כל אשר
-tannaic   | אם בלא
 verse     | בל תקריבו
 tannaic   | מכאן אמרו
 question  | היכן אמור
@@ -32,7 +30,7 @@ tannaic   | הרי כבר
 verse     | בל תקריבו
 question  | ואשה לא
 verse     | ת"ל מהם
-question  | זריקת דמים
+tannaic   | זריקת דמים
 verse     | ת"ל על
 tannaic   | לה' לרבות
 question  | ולה' לרבות
