@@ -36,6 +36,45 @@
   function lset(k, v) { try { if (v == null || v === '') localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} }
   var opts = { nikud: !!ls('daf-nikud'), margin: !!ls('daf-margin') };
 
+  // Google Analytics, for page views and nothing else: no advertising signals, no search terms (a search
+  // never changes the address, so none can be sent). Turning a page changes the address, and the tag
+  // counts that as a page view by itself. Only on the real site, never on a test copy.
+  // Where the law asks for consent first (Europe and the UK, told by the device's time zone), nothing
+  // is loaded or sent until the reader says yes; the answer is kept and not asked again.
+  (function () {
+    var GA = 'G-X3GRL97VWY';
+    if (!/^(www\.)?easyshas\.com$/.test(location.hostname)) return;
+    var tz = '';
+    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+    var ask = !tz || /^(Europe\/|Arctic\/|Atlantic\/(Canary|Madeira|Azores|Reykjavik|Faroe)|Asia\/(Nicosia|Famagusta))/.test(tz);
+    function start() {
+      if (window.gtag) return;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
+      window.gtag('js', new Date());
+      window.gtag('config', GA, { allow_google_signals: false, allow_ad_personalization_signals: false });
+      var sc = document.createElement('script');
+      sc.async = true; sc.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA;
+      document.head.appendChild(sc);
+    }
+    var said = ls('daf-consent');
+    if (!ask || said === '1') { start(); return; }
+    if (said === '0') return;
+    var bar = document.createElement('div');
+    bar.id = 'consent'; bar.setAttribute('role', 'dialog'); bar.setAttribute('aria-label', 'Visitor counting');
+    bar.innerHTML = '<p>May this site count your visit with Google Analytics? Page views only, no advertising.</p>' +
+      '<span><button type="button" data-c="1">Yes</button><button type="button" data-c="0">No</button></span>';
+    bar.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-c]');
+      if (!b) return;
+      lset('daf-consent', b.getAttribute('data-c'));
+      bar.parentNode.removeChild(bar);
+      if (b.getAttribute('data-c') === '1') start();
+    });
+    document.body.appendChild(bar);
+  })();
+
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
   function pageName(p) { var m = /^(\d+)([ab])$/.exec(p); return m ? 'דף ' + heb(+m[1]) + (m[2] === 'a' ? '.' : ':') : p; }
   function heb(n) {
