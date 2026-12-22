@@ -110,11 +110,10 @@ body.nocolor .chip{background:#fff;border-color:#d9d4c8;}
 
 #sheet{position:fixed;left:0;right:0;bottom:0;z-index:15;max-height:48vh;display:flex;flex-direction:column;overflow:hidden;background:var(--panel);color:var(--ptext);
   border-top:1px solid var(--line);border-radius:14px 14px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.28);padding:0;direction:ltr;}
-#sheet.sized{height:var(--sheet-h);max-height:none;}
 #sheet.dragging{user-select:none;-webkit-user-select:none;}
 /* the head of the panel stays put and is the handle for dragging it taller or shorter */
-#sheeth{flex:none;position:relative;display:flex;align-items:center;gap:8px;padding:16px 16px 8px;touch-action:none;cursor:ns-resize;}
-#sheetgrip{position:absolute;top:6px;left:50%;width:44px;height:5px;margin-left:-22px;border-radius:3px;background:var(--ptext);opacity:.28;}
+#sheeth{flex:none;position:relative;display:flex;align-items:center;gap:8px;padding:22px 16px 8px;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;cursor:ns-resize;}
+#sheetgrip{position:absolute;top:8px;left:50%;width:52px;height:6px;margin-left:-26px;border-radius:3px;background:var(--ptext);opacity:.32;}
 #sheett{flex:1;min-width:0;direction:rtl;text-align:right;font-family:"Mekorot Vilna Bold","Mekorot Vilna",serif;font-size:24px;line-height:1.2;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;}
 #sheetx{flex:none;width:34px;height:34px;border:0;border-radius:17px;background:var(--hover);color:inherit;font-size:16px;cursor:pointer;}
 #sheetnav{flex:none;display:flex;gap:8px;}

@@ -531,32 +531,47 @@
   sheeth.appendChild($('sheetx')); sheeth.appendChild(sheetnav); sheeth.appendChild(sheett);
   // Dragging the head up or down gives the panel more or less of the screen; the choice is kept.
   var sheetFrac = parseFloat(ls('daf-sheet')) || 0, drag = null;
-  function sizeSheet(px) {
+  function sizeSheet(px, moving) {
     var vh = window.innerHeight;
     if (px == null) { if (!sheetFrac) return; px = sheetFrac * vh; }
     px = Math.max(130, Math.min(vh - 64, px));
-    sheet.style.setProperty('--sheet-h', px + 'px');
-    sheet.classList.add('sized');
-    document.body.style.setProperty('--sheet-pad', (px + 16) + 'px');
+    sheet.style.height = px + 'px';
+    sheet.style.maxHeight = 'none';
+    if (!moving) document.body.style.setProperty('--sheet-pad', (px + 16) + 'px');   // while the finger moves, only the panel is resized
     return px;
   }
-  sheeth.addEventListener('pointerdown', function (e) {
-    if (e.target.closest('button')) return;
-    drag = { y: e.clientY, h: sheet.getBoundingClientRect().height };
-    try { sheeth.setPointerCapture(e.pointerId); } catch (x) {}
-    sheet.classList.add('dragging');
-    e.preventDefault();
-  });
-  sheeth.addEventListener('pointermove', function (e) { if (drag) sizeSheet(drag.h + drag.y - e.clientY); });
+  // Touch events, not pointer events: on an iPhone the page behind starts to scroll and the pointer
+  // is taken away, unless the touch itself is claimed as it moves.
+  function dragStart(y) { drag = { y: y, h: sheet.getBoundingClientRect().height }; sheet.classList.add('dragging'); }
+  function dragMove(y) { if (drag) sizeSheet(drag.h + drag.y - y, true); }
   function dragEnd() {
     if (!drag) return;
     drag = null; sheet.classList.remove('dragging');
-    var fw = page.querySelector('.w.sg') || page.querySelector('.w.sel'); if (fw) bring(fw);
-    sheetFrac = sheet.getBoundingClientRect().height / window.innerHeight;
+    var h = sheet.getBoundingClientRect().height;
+    document.body.style.setProperty('--sheet-pad', (h + 16) + 'px');
+    sheetFrac = h / window.innerHeight;
     lset('daf-sheet', sheetFrac.toFixed(3));
+    var fw = page.querySelector('.w.sg') || page.querySelector('.w.sel'); if (fw) bring(fw);
   }
-  sheeth.addEventListener('pointerup', dragEnd);
-  sheeth.addEventListener('pointercancel', dragEnd);
+  sheeth.addEventListener('touchstart', function (e) {
+    if (e.touches.length !== 1 || e.target.closest('button')) return;
+    dragStart(e.touches[0].clientY);
+    e.preventDefault();
+  }, { passive: false });
+  sheeth.addEventListener('touchmove', function (e) {
+    if (!drag) return;
+    dragMove(e.touches[0].clientY);
+    e.preventDefault();
+  }, { passive: false });
+  sheeth.addEventListener('touchend', dragEnd);
+  sheeth.addEventListener('touchcancel', dragEnd);
+  sheeth.addEventListener('mousedown', function (e) {
+    if (e.button || e.target.closest('button')) return;
+    dragStart(e.clientY);
+    e.preventDefault();
+  });
+  window.addEventListener('mousemove', function (e) { if (drag) dragMove(e.clientY); });
+  window.addEventListener('mouseup', dragEnd);
   window.addEventListener('resize', function () { if (!sheet.hidden) sizeSheet(); });
   function passOrder() {                    // the passages of this amud, in the order they stand on the daf
     var o = [];
