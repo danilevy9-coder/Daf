@@ -108,14 +108,20 @@ body.nocolor .chip{background:#fff;border-color:#d9d4c8;}
 #sres span{font-family:"Mekorot Vilna",serif;font-size:19px;line-height:1.5;}
 #sres span.c{font-family:"Mekorot Rashi",serif;font-size:17px;}
 
-#sheet{position:fixed;left:0;right:0;bottom:0;z-index:15;max-height:48vh;overflow:auto;background:var(--panel);color:var(--ptext);
-  border-top:1px solid var(--line);border-radius:14px 14px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.28);padding:12px 16px calc(16px + env(safe-area-inset-bottom));direction:ltr;-webkit-overflow-scrolling:touch;}
-#sheetx{position:sticky;top:0;float:left;margin-right:10px;width:34px;height:34px;border:0;border-radius:17px;background:var(--hover);color:inherit;font-size:16px;cursor:pointer;}
-#sheetnav{position:sticky;top:0;float:left;display:flex;gap:8px;margin-right:10px;}
+#sheet{position:fixed;left:0;right:0;bottom:0;z-index:15;max-height:48vh;display:flex;flex-direction:column;overflow:hidden;background:var(--panel);color:var(--ptext);
+  border-top:1px solid var(--line);border-radius:14px 14px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.28);padding:0;direction:ltr;}
+#sheet.sized{height:var(--sheet-h);max-height:none;}
+#sheet.dragging{user-select:none;-webkit-user-select:none;}
+/* the head of the panel stays put and is the handle for dragging it taller or shorter */
+#sheeth{flex:none;position:relative;display:flex;align-items:center;gap:8px;padding:16px 16px 8px;touch-action:none;cursor:ns-resize;}
+#sheetgrip{position:absolute;top:6px;left:50%;width:44px;height:5px;margin-left:-22px;border-radius:3px;background:var(--ptext);opacity:.28;}
+#sheett{flex:1;min-width:0;direction:rtl;text-align:right;font-family:"Mekorot Vilna Bold","Mekorot Vilna",serif;font-size:24px;line-height:1.2;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;}
+#sheetx{flex:none;width:34px;height:34px;border:0;border-radius:17px;background:var(--hover);color:inherit;font-size:16px;cursor:pointer;}
+#sheetnav{flex:none;display:flex;gap:8px;}
 #sheetnav[hidden]{display:none;}
 #sheetnav button{width:34px;height:34px;padding:0;border:0;border-radius:17px;background:linear-gradient(var(--hover),var(--hover)),var(--panel);color:inherit;cursor:pointer;display:flex;align-items:center;justify-content:center;}
 #sheetnav button:disabled,#sheetb .pnav button:disabled{opacity:.3;cursor:default;}
-#sheetb{max-width:760px;margin:0 auto;font-size:15px;line-height:1.5;}
+#sheetb{flex:1 1 auto;min-height:0;overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;width:100%;max-width:792px;margin:0 auto;padding:2px 16px calc(16px + env(safe-area-inset-bottom));font-size:15px;line-height:1.5;}
 #sheetb .pnav{display:flex;justify-content:space-between;gap:10px;margin-top:14px;}
 #sheetb .pnav button{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:15px;padding:8px 14px;border-radius:18px;border:1px solid var(--line);background:var(--hover);color:inherit;cursor:pointer;}
 #sheetb h3{margin:0 0 4px;font-family:"Mekorot Vilna Bold","Mekorot Vilna",serif;font-weight:normal;font-size:26px;direction:rtl;text-align:right;}
@@ -137,12 +143,13 @@ body.nocolor .chip{background:#fff;border-color:#d9d4c8;}
 #sheetb .act button{font:inherit;font-size:15px;padding:9px 16px;border-radius:8px;border:1px solid var(--line);background:var(--hover);color:inherit;cursor:pointer;}
 #sheetb .act button.go{background:var(--bar);color:#fff;border-color:var(--bar);}
 #sheetb .chipk{display:inline-block;padding:2px 9px;border-radius:6px;font-size:13px;color:#141414;}
-body.sheet-open{padding-bottom:50vh;}
+body.sheet-open{padding-bottom:var(--sheet-pad,50vh);}
 
 /* study pages: words can be tapped */
 .study .w{cursor:pointer;}
 .w.ref{color:var(--accent);text-decoration:underline dotted;text-underline-offset:3px;}
-.w.sg{box-shadow:inset 0 -2px 0 rgba(20,20,20,.45);}
+.ln>span{position:relative;}
+.veil{position:absolute;top:0;bottom:0;pointer-events:none;border-radius:3px;background:rgba(60,40,0,.17);mix-blend-mode:multiply;}
 .w.sel{outline:2px solid var(--ink);outline-offset:1px;border-radius:2px;}
 .w.tg{outline:2px solid #c2410c;outline-offset:0;background:#fed7aa !important;border-radius:2px;}
 .w.cm{background:rgba(250,204,21,.28);}
@@ -185,7 +192,7 @@ body.night #kshow{color:#a39d90;}
 body.night .tbox{border-color:#ddd;border-image:repeating-linear-gradient(45deg,#ddd 0 1.6px,var(--paper) 1.6px 4.2px) 12;}
 body.night .tbox:before,body.night .tbox:after{border-color:#ddd;}
 body.night .w.tg{background:#9a3412 !important;outline-color:#fdba74;}
-body.night .w.sg{box-shadow:inset 0 -2px 0 rgba(233,228,216,.55);}
+body.night .veil{background:rgba(255,255,255,.2);mix-blend-mode:screen;}
 body.night #pick{background:#e9e4d8;}
 body.night #sheetb .chipk{color:var(--ink);}
 
@@ -199,6 +206,7 @@ body.night #sheetb .chipk{color:var(--ink);}
   #key{background:none;border:0;padding:0 0 4px;}
   .chip{font-size:10px;padding:1px 6px;}
   body.sheet-open{padding-bottom:0;}
+  .veil{display:none !important;}
   /* The daf is scaled to fit one A4 sheet (--ps, --pw and --ph are set in app.js). The frame is cut
      to the scaled size, so the full-size box behind it cannot spill onto a second sheet. */
   #wrap{padding:0;overflow:hidden;width:calc(var(--pw) * var(--ps));height:calc(var(--ph) * var(--ps)) !important;margin:0 auto;}
@@ -251,8 +259,7 @@ body.plain #ptop a{color:#f3efe6;text-decoration:none;font-family:"Mekorot Vilna
 @media print{#pager,#intro,#shas,#english{display:none !important;}}
 
 /* the close button and the passage arrows stay put while the panel scrolls: solid, so the text does not show through */
-#sheetx{background:linear-gradient(var(--hover),var(--hover)),var(--panel);box-shadow:0 0 0 5px var(--panel);}
-#sheetnav{background:var(--panel);border-radius:20px;box-shadow:0 0 0 5px var(--panel);}
+#sheetx{background:var(--hover);}
 
 /* Lists below the daf that open on request: the back of the volume, the masechtos, the credits. */
 details.fold{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:10px 16px;}

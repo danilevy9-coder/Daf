@@ -166,10 +166,13 @@
     if (study) Array.prototype.forEach.call(page.querySelectorAll('.w'), function (w) {
       wordEl[w.closest('.ln').getAttribute('data-kind')][+w.getAttribute('data-i')] = w;
     });
+    var BIGLH = 0.56;
     doc.bigs.forEach(function (b, bi) {
       var d = el('big', null, {
         left: (b.x + OX) + 'px', top: b.y + 'px', width: b.w + 'px',
-        height: b.h + 'px', lineHeight: (b.h * 1.04) + 'px', fontSize: (g.bigF * sSide) + 'px'
+        // As in the print: the large word stands on the first of its two lines, level with the words
+        // beside it, and only hangs a little into the second (it used to float between the two).
+        height: b.h + 'px', lineHeight: (b.h * BIGLH) + 'px', fontSize: (g.bigF * sSide) + 'px'
       });
       d.setAttribute('data-big', bi); d.setAttribute('data-kind', b.k);
       var s = document.createElement('span');
@@ -459,6 +462,31 @@
     Array.prototype.forEach.call(page.querySelectorAll('.sel,.tg,.cm,.dh,.sg,.warm,.on,.found'), function (e) {
       e.classList.remove('sel', 'tg', 'cm', 'dh', 'sg', 'warm', 'on', 'found');
     });
+    unveil();
+  }
+  // The passage the panel is quoting is shaded on the daf, lightly, over its colour: one band on each
+  // line, from its first word of the passage to its last, so the spaces between the words are covered too.
+  function unveil() { Array.prototype.forEach.call(page.querySelectorAll('.veil'), function (v) { v.parentNode.removeChild(v); }); }
+  function veil() {
+    unveil();
+    var rows = [];
+    Array.prototype.forEach.call(page.querySelectorAll('.w.sg'), function (w) {
+      var ln = w.closest('.ln'), box = w;
+      if (!ln) return;
+      while (box.parentNode !== ln) box = box.parentNode;   // the line's own span, which is what gets squeezed to fit
+      var r = w.getBoundingClientRect(), row = rows.length && rows[rows.length - 1].box === box ? rows[rows.length - 1] : null;
+      if (!row) rows.push(row = { box: box, l: r.left, r: r.right });
+      row.l = Math.min(row.l, r.left); row.r = Math.max(row.r, r.right);
+    });
+    rows.forEach(function (row) {
+      var br = row.box.getBoundingClientRect(), sx = br.width / (row.box.offsetWidth || 1);
+      if (!sx) return;
+      var v = document.createElement('span');
+      v.className = 'veil';
+      v.style.left = ((row.l - br.left) / sx - 2) + 'px';
+      v.style.width = ((row.r - row.l) / sx + 4) + 'px';
+      row.box.appendChild(v);
+    });
   }
   function mark(kind, a, b, cls) { for (var i = a; i < b; i++) if (wordEl[kind][i]) wordEl[kind][i].classList.add(cls); }
   function words(kind, a, b) {
@@ -483,7 +511,7 @@
   }
   function bring(e) {                       // bring an element into the part of the screen the panel leaves free
     if (!e) return;
-    var r = e.getBoundingClientRect(), free = window.innerHeight * (sheet.hidden ? 1 : 0.5);
+    var r = e.getBoundingClientRect(), free = sheet.hidden ? window.innerHeight : Math.max(160, sheet.getBoundingClientRect().top);
     if (r.top < 70 || r.bottom > free - 10) window.scrollBy({ top: r.top - Math.max(80, free * 0.4), behavior: 'smooth' });
   }
   // The passage the panel is showing (null when it shows something that is not a passage), and the
@@ -496,7 +524,40 @@
   sheetnav.id = 'sheetnav'; sheetnav.hidden = true;
   sheetnav.innerHTML = '<button type="button" data-pstep="1" aria-label="Next passage" title="Next passage">' + LEFT + '</button>' +
     '<button type="button" data-pstep="-1" aria-label="Previous passage" title="Previous passage">' + RIGHT + '</button>';
-  sheet.insertBefore(sheetnav, sheetb);
+  var sheeth = document.createElement('div'), sheett = document.createElement('div');
+  sheeth.id = 'sheeth'; sheett.id = 'sheett';
+  sheeth.innerHTML = '<span id="sheetgrip" aria-hidden="true"></span>';
+  sheet.insertBefore(sheeth, sheet.firstChild);
+  sheeth.appendChild($('sheetx')); sheeth.appendChild(sheetnav); sheeth.appendChild(sheett);
+  // Dragging the head up or down gives the panel more or less of the screen; the choice is kept.
+  var sheetFrac = parseFloat(ls('daf-sheet')) || 0, drag = null;
+  function sizeSheet(px) {
+    var vh = window.innerHeight;
+    if (px == null) { if (!sheetFrac) return; px = sheetFrac * vh; }
+    px = Math.max(130, Math.min(vh - 64, px));
+    sheet.style.setProperty('--sheet-h', px + 'px');
+    sheet.classList.add('sized');
+    document.body.style.setProperty('--sheet-pad', (px + 16) + 'px');
+    return px;
+  }
+  sheeth.addEventListener('pointerdown', function (e) {
+    if (e.target.closest('button')) return;
+    drag = { y: e.clientY, h: sheet.getBoundingClientRect().height };
+    try { sheeth.setPointerCapture(e.pointerId); } catch (x) {}
+    sheet.classList.add('dragging');
+    e.preventDefault();
+  });
+  sheeth.addEventListener('pointermove', function (e) { if (drag) sizeSheet(drag.h + drag.y - e.clientY); });
+  function dragEnd() {
+    if (!drag) return;
+    drag = null; sheet.classList.remove('dragging');
+    var fw = page.querySelector('.w.sg') || page.querySelector('.w.sel'); if (fw) bring(fw);
+    sheetFrac = sheet.getBoundingClientRect().height / window.innerHeight;
+    lset('daf-sheet', sheetFrac.toFixed(3));
+  }
+  sheeth.addEventListener('pointerup', dragEnd);
+  sheeth.addEventListener('pointercancel', dragEnd);
+  window.addEventListener('resize', function () { if (!sheet.hidden) sizeSheet(); });
   function passOrder() {                    // the passages of this amud, in the order they stand on the daf
     var o = [];
     if (study) study.gw.forEach(function (x, j) { if (x[0] != null && wordEl.g[j] && o.indexOf(x[0]) < 0) o.push(x[0]); });
@@ -511,7 +572,12 @@
   }
   function openSheet(html, seg) {
     curSeg = seg == null ? null : seg;
-    sheetb.innerHTML = html; sheet.hidden = false; sheet.scrollTop = 0; document.body.classList.add('sheet-open');
+    sheetb.innerHTML = html;
+    var t = sheetb.querySelector('h3');       // the title rides in the head, beside the buttons
+    sheett.innerHTML = t ? t.innerHTML : '';
+    if (t) t.parentNode.removeChild(t);
+    sheet.hidden = false; sizeSheet(); sheetb.scrollTop = 0; document.body.classList.add('sheet-open');
+    veil();
     sheetnav.hidden = curSeg == null;
     Array.prototype.forEach.call(sheet.querySelectorAll('[data-pstep]'), function (b) { b.disabled = !canStep(+b.getAttribute('data-pstep')); });
   }
@@ -689,6 +755,7 @@
     var seg = study.gw[i][0];
     Array.prototype.forEach.call(page.querySelectorAll('.sg'), function (x) { x.classList.remove('sg'); });
     study.gw.forEach(function (x, j) { if (x[0] === seg && wordEl.g[j]) wordEl.g[j].classList.add('sg'); });
+    veil();
     var r = e.getBoundingClientRect();
     window.scrollBy({ top: r.top - 110, behavior: 'smooth' });
   }
