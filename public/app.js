@@ -39,15 +39,17 @@
   // Google Analytics, for page views and nothing else: no advertising signals, no search terms (a search
   // never changes the address, so none can be sent). Turning a page changes the address, and the tag
   // counts that as a page view by itself. Only on the real site, never on a test copy.
-  // Where the law asks for consent first (Europe and the UK, told by the device's time zone), nothing
-  // is loaded or sent until the reader says yes; the answer is kept and not asked again.
-  (function () {
-    var GA = 'G-X3GRL97VWY';
-    if (!/^(www\.)?easyshas\.com$/.test(location.hostname)) return;
-    var tz = '';
-    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
-    var ask = !tz || /^(Europe\/|Arctic\/|Atlantic\/(Canary|Madeira|Azores|Reykjavik|Faroe)|Asia\/(Nicosia|Famagusta))/.test(tz);
+  // One rule for every reader, wherever they are (RULE):
+  //   'ask'   nothing is loaded or sent until the reader says yes to the notice
+  //   'tell'  counted from the first visit; the notice says so and offers to turn it off
+  // The answer is kept on the device. It can be changed at any time in the menu, or in the privacy
+  // note that the menu and the notice both open.
+  var stats = (function () {
+    var GA = 'G-X3GRL97VWY', RULE = 'ask';
+    var live = /^(www\.)?easyshas\.com$/.test(location.hostname), bar = null;
+    function on() { var c = ls('daf-consent'); return c === '1' || (RULE === 'tell' && c !== '0'); }
     function start() {
+      window['ga-disable-' + GA] = false;
       if (window.gtag) return;
       window.dataLayer = window.dataLayer || [];
       window.gtag = function () { window.dataLayer.push(arguments); };
@@ -58,21 +60,71 @@
       sc.async = true; sc.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA;
       document.head.appendChild(sc);
     }
-    var said = ls('daf-consent');
-    if (!ask || said === '1') { start(); return; }
-    if (said === '0') return;
-    var bar = document.createElement('div');
-    bar.id = 'consent'; bar.setAttribute('role', 'dialog'); bar.setAttribute('aria-label', 'Visitor counting');
-    bar.innerHTML = '<p>May this site count your visit with Google Analytics? Page views only, no advertising.</p>' +
-      '<span><button type="button" data-c="1">Yes</button><button type="button" data-c="0">No</button></span>';
-    bar.addEventListener('click', function (e) {
-      var b = e.target.closest('[data-c]');
-      if (!b) return;
-      lset('daf-consent', b.getAttribute('data-c'));
-      bar.parentNode.removeChild(bar);
-      if (b.getAttribute('data-c') === '1') start();
-    });
-    document.body.appendChild(bar);
+    function stop() {                          // nothing more is sent, and the tag's own cookies are thrown away
+      window['ga-disable-' + GA] = true;
+      ['_ga', '_ga_' + GA.slice(2)].forEach(function (n) {
+        ['', '; domain=' + location.hostname, '; domain=.' + location.hostname.replace(/^www\./, '')].forEach(function (d) {
+          document.cookie = n + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + d;
+        });
+      });
+    }
+    function set(yes) {
+      lset('daf-consent', yes ? '1' : '0');
+      if (yes) start(); else stop();
+      if (bar) { bar.parentNode.removeChild(bar); bar = null; }
+      sync();
+    }
+    function sync() {
+      var o = $('ostats'); if (o) o.checked = on();
+      var b = sheetb.querySelector('[data-stats]');
+      if (b) { b.setAttribute('data-stats', on() ? '0' : '1'); b.innerHTML = on() ? 'כבה את הספירה · Turn counting off' : 'הפעל את הספירה · Turn counting on'; }
+      var st = sheetb.querySelector('#pstate');
+      if (st) st.innerHTML = on() ? 'הספירה פועלת במכשיר הזה · Counting is <b>on</b> on this device' : 'הספירה כבויה במכשיר הזה · Counting is <b>off</b> on this device';
+    }
+    function note() {                          // the privacy note, in the panel
+      toggleMenu(false);
+      openSheet('<h3>פרטיות · Privacy</h3><div class="priv">' +
+        '<p id="pstate"></p><p><button type="button" class="pill" data-stats="1"></button></p>' +
+        '<div dir="rtl" lang="he"><h4>מה נספר</h4>' +
+        '<p>כשהספירה פועלת, האתר משתמש ב־Google Analytics כדי לדעת כמה לומדים בו ובאילו דפים. לגוגל נשלחים: כתובת הדף שנפתח וכותרתו (למשל איזה דף גמרא), הדף שממנו הגעתם, סוג המכשיר והדפדפן, והמדינה או העיר בקירוב. מזהה אקראי נשמר בעוגייה במכשיר, עד שנתיים, כדי לזהות ביקור חוזר.</p>' +
+        '<p>לא נשלחים: מה שחיפשתם, שם, דוא״ל, סימניות או הגדרות. אין פרסום ואין מעקב לצורכי פרסום.</p>' +
+        '<p>אפשר לכבות או להפעיל את הספירה בכל רגע, כאן או בתפריט. כיבוי מוחק את העוגיות של הספירה מהמכשיר.</p></div>' +
+        '<div dir="ltr" lang="en"><h4>What is counted</h4>' +
+        '<p>When counting is on, this site uses Google Analytics to see how many people learn here and which pages they open. Google is sent: the address and title of each page you open (for example, which daf), the page you came from, the kind of device and browser, and your country or city, roughly. A random ID is kept in a cookie on your device, for up to two years, so that a return visit is recognised.</p>' +
+        '<p>Not sent: what you search for, your name or email, your bookmarks or settings. There is no advertising and no tracking for advertising.</p>' +
+        '<p>You can turn counting off or on at any time, here or in the menu. Turning it off deletes the counting cookies from this device.</p></div></div>');
+      sync();
+    }
+    if (!live) return { note: function () {} };
+    // the menu: a switch, and the way to the note
+    var lab = document.createElement('label'), pb = document.createElement('button');
+    lab.id = 'lstats'; lab.innerHTML = '<input type="checkbox" id="ostats"> Count my visits <small>ספירת ביקורים · Google Analytics</small>';
+    pb.type = 'button'; pb.id = 'mpriv'; pb.textContent = 'Privacy · פרטיות';
+    menu.appendChild(lab); menu.appendChild(pb);
+    lab.firstChild.addEventListener('change', function () { set(this.checked); });
+    pb.addEventListener('click', note);
+    sheet.addEventListener('click', function (e) { var b = e.target.closest('[data-stats]'); if (b) set(b.getAttribute('data-stats') === '1'); });
+    if (on()) start(); else if (ls('daf-consent') === '0') window['ga-disable-' + GA] = true;
+    // the notice, until the reader has answered it
+    if (ls('daf-consent') == null) {
+      bar = document.createElement('div');
+      bar.id = 'consent'; bar.setAttribute('role', 'dialog'); bar.setAttribute('aria-label', 'Privacy · פרטיות');
+      var ask = RULE === 'ask';
+      bar.innerHTML =
+        '<p dir="rtl" lang="he">' + (ask ? 'האם מותר לאתר לספור את הביקור שלך בעזרת Google Analytics? נספרים הדפים שנפתחים, המדינה וסוג המכשיר. בלי פרסום.' : 'האתר סופר ביקורים בעזרת Google Analytics: הדפים שנפתחים, המדינה וסוג המכשיר. בלי פרסום. אפשר לכבות.') + '</p>' +
+        '<p dir="ltr" lang="en">' + (ask ? 'May this site count your visit with Google Analytics? It counts the pages opened, the country and the kind of device. No advertising.' : 'This site counts visits with Google Analytics: the pages opened, the country and the kind of device. No advertising. You can turn it off.') + '</p>' +
+        '<span><button type="button" data-c="1">' + (ask ? 'כן · Yes' : 'בסדר · OK') + '</button>' +
+        '<button type="button" data-c="0">' + (ask ? 'לא · No' : 'כבה · Turn off') + '</button>' +
+        '<button type="button" data-c="more" class="more">פרטים · Details</button></span>';
+      bar.addEventListener('click', function (e) {
+        var b = e.target.closest('[data-c]');
+        if (!b) return;
+        if (b.getAttribute('data-c') === 'more') note(); else set(b.getAttribute('data-c') === '1');
+      });
+      document.body.appendChild(bar);
+    }
+    sync();
+    return { note: note };
   })();
 
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
