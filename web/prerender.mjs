@@ -199,11 +199,11 @@ ${o.ld ? '<script type="application/ld+json">' + o.ld + '</script>\n' : ''}<meta
 <link rel="apple-touch-icon" href="/icons/icon-180.png">
 <link rel="stylesheet" href="/style.css">
 <script>
-/* Google Analytics (G-X3GRL97VWY), page views only, and only for a reader who has already
-   said yes to the counting notice (public/app.js asks, and loads the tag itself then).
+/* Google Analytics (G-X3GRL97VWY), page views only. Counting is on from the first visit
+   unless the reader has turned it off (public/app.js shows the notice and the off switch).
    This copy covers the pages app.js does not run on: a masechta's list and the credits. */
 (function () {
-  try { if (localStorage.getItem('daf-consent') !== '1') return; } catch (e) { return; }
+  try { if (localStorage.getItem('daf-consent') === '0') return; } catch (e) { return; }
   if (!/^(www\.)?easyshas\.com$/.test(location.hostname)) return;
   window.dataLayer = window.dataLayer || [];
   window.gtag = function () { window.dataLayer.push(arguments); };

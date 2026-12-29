@@ -45,7 +45,7 @@
   // The answer is kept on the device. It can be changed at any time in the menu, or in the privacy
   // note that the menu and the notice both open.
   var stats = (function () {
-    var GA = 'G-X3GRL97VWY', RULE = 'ask';
+    var GA = 'G-X3GRL97VWY', RULE = 'tell';
     var live = /^(www\.)?easyshas\.com$/.test(location.hostname), bar = null;
     function on() { var c = ls('daf-consent'); return c === '1' || (RULE === 'tell' && c !== '0'); }
     function start() {
@@ -86,11 +86,11 @@
       openSheet('<h3>פרטיות · Privacy</h3><div class="priv">' +
         '<p id="pstate"></p><p><button type="button" class="pill" data-stats="1"></button></p>' +
         '<div dir="rtl" lang="he"><h4>מה נספר</h4>' +
-        '<p>כשהספירה פועלת, האתר משתמש ב־Google Analytics כדי לדעת כמה לומדים בו ובאילו דפים. לגוגל נשלחים: כתובת הדף שנפתח וכותרתו (למשל איזה דף גמרא), הדף שממנו הגעתם, סוג המכשיר והדפדפן, והמדינה או העיר בקירוב. מזהה אקראי נשמר בעוגייה במכשיר, עד שנתיים, כדי לזהות ביקור חוזר.</p>' +
+        '<p>הספירה פועלת מהביקור הראשון, אלא אם כיביתם אותה.</p><p>כשהספירה פועלת, האתר משתמש ב־Google Analytics כדי לדעת כמה לומדים בו ובאילו דפים. לגוגל נשלחים: כתובת הדף שנפתח וכותרתו (למשל איזה דף גמרא), הדף שממנו הגעתם, סוג המכשיר והדפדפן, והמדינה או העיר בקירוב. מזהה אקראי נשמר בעוגייה במכשיר, עד שנתיים, כדי לזהות ביקור חוזר.</p>' +
         '<p>לא נשלחים: מה שחיפשתם, שם, דוא״ל, סימניות או הגדרות. אין פרסום ואין מעקב לצורכי פרסום.</p>' +
         '<p>אפשר לכבות או להפעיל את הספירה בכל רגע, כאן או בתפריט. כיבוי מוחק את העוגיות של הספירה מהמכשיר.</p></div>' +
         '<div dir="ltr" lang="en"><h4>What is counted</h4>' +
-        '<p>When counting is on, this site uses Google Analytics to see how many people learn here and which pages they open. Google is sent: the address and title of each page you open (for example, which daf), the page you came from, the kind of device and browser, and your country or city, roughly. A random ID is kept in a cookie on your device, for up to two years, so that a return visit is recognised.</p>' +
+        '<p>Counting is on from your first visit, unless you turn it off.</p><p>When counting is on, this site uses Google Analytics to see how many people learn here and which pages they open. Google is sent: the address and title of each page you open (for example, which daf), the page you came from, the kind of device and browser, and your country or city, roughly. A random ID is kept in a cookie on your device, for up to two years, so that a return visit is recognised.</p>' +
         '<p>Not sent: what you search for, your name or email, your bookmarks or settings. There is no advertising and no tracking for advertising.</p>' +
         '<p>You can turn counting off or on at any time, here or in the menu. Turning it off deletes the counting cookies from this device.</p></div></div>');
       sync();

@@ -9,11 +9,11 @@
 <link rel="icon" href="/icons/icon-192.png">
 <style>body{font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;max-width:680px;margin:32px auto;padding:0 18px;line-height:1.6;color:#222;background:#fffdf8}h1,h2{font-size:22px}a{color:#1a4f8a}</style>
 <script>
-/* Google Analytics (G-X3GRL97VWY), page views only, and only for a reader who has already
-   said yes to the counting notice (public/app.js asks, and loads the tag itself then).
+/* Google Analytics (G-X3GRL97VWY), page views only. Counting is on from the first visit
+   unless the reader has turned it off (public/app.js shows the notice and the off switch).
    This copy covers the pages app.js does not run on: a masechta's list and the credits. */
 (function () {
-  try { if (localStorage.getItem('daf-consent') !== '1') return; } catch (e) { return; }
+  try { if (localStorage.getItem('daf-consent') === '0') return; } catch (e) { return; }
   if (!/^(www\.)?easyshas\.com$/.test(location.hostname)) return;
   window.dataLayer = window.dataLayer || [];
   window.gtag = function () { window.dataLayer.push(arguments); };
@@ -46,10 +46,10 @@
 <li><strong>Word meanings:</strong> Marcus Jastrow, <em>A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature</em> (1903, public domain), looked up through Sefaria. Only his English renderings are shown, and not every word has an entry.</li>
 </ul>
 <h2 id="privacy">Privacy · פרטיות</h2>
-<p>Visits are counted with Google Analytics only if you agree to the notice shown on your first visit. You can change your answer at any time in the reader's menu (☰), under “Count my visits”, or in the note that “Privacy · פרטיות” opens there.</p>
+<p>Visits are counted with Google Analytics from your first visit. A notice on that first visit says so and offers to turn counting off; you can also turn it off or on at any time in the reader's menu (☰), under “Count my visits”, or in the note that “Privacy · פרטיות” opens there.</p>
 <p>When counting is on, Google is sent the address and title of each page you open (for example, which daf), the page you came from, the kind of device and browser, and your country or city, roughly. A random ID is kept in a cookie on your device, for up to two years, so that a return visit is recognised. Not sent: what you search for, your name or email, your bookmarks or settings. There is no advertising and no tracking for advertising. Turning counting off deletes the counting cookies from your device.</p>
 <div dir="rtl" lang="he">
-<p>הביקורים נספרים בעזרת Google Analytics רק אם הסכמתם להודעה שמופיעה בביקור הראשון. אפשר לשנות את התשובה בכל רגע בתפריט של הדף (☰), תחת “Count my visits”, או בהערה שנפתחת מ“Privacy · פרטיות”.</p>
+<p>הביקורים נספרים בעזרת Google Analytics מהביקור הראשון. הודעה בביקור הראשון אומרת זאת ומציעה לכבות את הספירה; אפשר גם לכבות או להפעיל אותה בכל רגע בתפריט של הדף (☰), תחת “Count my visits”, או בהערה שנפתחת מ“Privacy · פרטיות”.</p>
 <p>כשהספירה פועלת, נשלחים לגוגל: כתובת הדף שנפתח וכותרתו (למשל איזה דף גמרא), הדף שממנו הגעתם, סוג המכשיר והדפדפן, והמדינה או העיר בקירוב. מזהה אקראי נשמר בעוגייה במכשיר, עד שנתיים, כדי לזהות ביקור חוזר. לא נשלחים: מה שחיפשתם, שם, דוא״ל, סימניות או הגדרות. אין פרסום ואין מעקב לצורכי פרסום. כיבוי הספירה מוחק את העוגיות שלה מהמכשיר.</p>
 </div>
 </body>
