@@ -198,6 +198,23 @@ ${o.ld ? '<script type="application/ld+json">' + o.ld + '</script>\n' : ''}<meta
 <link rel="icon" href="/icons/icon-192.png">
 <link rel="apple-touch-icon" href="/icons/icon-180.png">
 <link rel="stylesheet" href="/style.css">
+<script>
+/* Google Analytics (G-X3GRL97VWY), page views only, and only for a reader who has already
+   said yes to the counting notice (public/app.js asks, and loads the tag itself then).
+   This copy covers the pages app.js does not run on: a masechta's list and the credits. */
+(function () {
+  try { if (localStorage.getItem('daf-consent') !== '1') return; } catch (e) { return; }
+  if (!/^(www\.)?easyshas\.com$/.test(location.hostname)) return;
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { window.dataLayer.push(arguments); };
+  window.gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
+  window.gtag('js', new Date());
+  window.gtag('config', 'G-X3GRL97VWY', { allow_google_signals: false, allow_ad_personalization_signals: false });
+  var sc = document.createElement('script');
+  sc.async = true; sc.src = 'https://www.googletagmanager.com/gtag/js?id=G-X3GRL97VWY';
+  document.head.appendChild(sc);
+})();
+</script>
 </head>
 <body class="plain">
 <header id="ptop"><a href="/">${NAME}</a></header>
